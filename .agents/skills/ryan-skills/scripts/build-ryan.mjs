@@ -532,6 +532,7 @@ R.timeline = b => {
       const d0 = Math.max(prevAt + 0.1, at - 0.45), x0 = xs[k - 1], x1 = xs[k];
       html += `<div id="${b.id}-ln${k}" class="tline" style="left:${x0}px;top:${y - 3}px;width:${x1 - x0}px;transform:scaleX(0.001)"></div><div id="${b.id}-dt${k}" class="tdot" style="left:${x0}px;top:${y}px;opacity:0"></div>`;
       add(`#${b.id}-ln${k}`, d0, at - d0, { scaleX: 0.001 }, { scaleX: 1 }, 'power2.inOut');
+      set(`#${b.id}-dt${k}`, 0, { opacity: 0 });   // hidden until it travels (it used to sit on the line, at the next stop, from the start)
       add(`#${b.id}-dt${k}`, d0, at - d0, { opacity: 1, x: 0 }, { opacity: 1, x: x1 - x0 }, 'power2.inOut');
       add(`#${b.id}-dt${k}`, at, 0.2, { opacity: 1 }, { opacity: 0 }, 'power1.in');
       cue(d0 + 0.05, 'draw', { x: (x0 + x1) / 2, what: `timeline line ${k}` });
@@ -891,11 +892,25 @@ const premix = join(P, 'work', 'audio', 'premix.wav');
 mixArgs[mixArgs.length - 1] = premix;
 const mx = spawnSync('ffmpeg', mixArgs, { encoding: 'utf8' });
 if (mx.status !== 0) die(`ffmpeg mix failed:\n${String(mx.stderr).slice(-1200)}`);
-const meas = spawnSync('ffmpeg', ['-hide_banner', '-i', premix, '-af', 'ebur128', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
-const Iin = +((meas.match(/I:\s+(-?[\d.]+) LUFS/g) || []).pop() || 'I: -23 LUFS').match(/-?[\d.]+/)[0];
-const ln = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', premix, '-af', `volume=${(LUFS - Iin).toFixed(2)}dB,alimiter=limit=0.82:attack=2:release=50:level=false`,
-  '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s16le', join(P, 'assets', 'audio', 'mix.wav')], { encoding: 'utf8' });
-if (ln.status !== 0) die(`ffmpeg loudness pass failed:\n${String(ln.stderr).slice(-800)}`);
+const measure = f => {
+  const e = spawnSync('ffmpeg', ['-hide_banner', '-i', f, '-af', 'ebur128=peak=true', '-f', 'null', '-'], { encoding: 'utf8' }).stderr;
+  const num = re => +(((e.match(re) || []).pop() || 'x -70').match(/-?[\d.]+/)[0]);
+  return { I: num(/I:\s+(-?[\d.]+) LUFS/g), TP: num(/Peak:\s+(-?[\d.]+) dBFS/g) };
+};
+// True-peak limiting: the limiter runs at 4x the sample rate, so it also catches inter-sample peaks (the old
+// sample-peak limiter let a -1.7 dBFS master reach -0.5 dBTP, and the AAC encode then lifted it to -0.6).
+// The ceiling leaves headroom for the encode; the gain is re-measured until the loudness lands on the target.
+const TPC = plan.truePeak ?? -2.0, LIM = Math.pow(10, TPC / 20).toFixed(3), mixOut = join(P, 'assets', 'audio', 'mix.wav');
+let gain = LUFS - measure(premix).I, got = null;
+for (let pass = 0; pass < 3; pass++) {
+  const ln = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', premix, '-af', `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=${LIM}:attack=2:release=50:level=false,aresample=48000`,
+    '-ar', '48000', '-ac', '2', '-c:a', 'pcm_s16le', mixOut], { encoding: 'utf8' });
+  if (ln.status !== 0) die(`ffmpeg loudness pass failed:\n${String(ln.stderr).slice(-800)}`);
+  got = measure(mixOut);
+  if (Math.abs(got.I - LUFS) < 0.3) break;
+  gain += LUFS - got.I;
+}
+console.log(`mix: ${got.I} LUFS (target ${LUFS}), true peak ${got.TP} dBTP (ceiling ${TPC})`);
 
 writeFileSync(join(P, 'work', 'cues.json'), JSON.stringify({
   duration: D, takeovers, overlays,

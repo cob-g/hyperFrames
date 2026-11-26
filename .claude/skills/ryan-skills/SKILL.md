@@ -69,6 +69,10 @@ nothing from that video is copied.
    status/goal, things he does not do, the backstory, the agenda, each product named, each new section,
    each tip, each "it only takes X", and the final result. Aim for 8-10 beats in the first 60 s, then a
    pill or callout at least every 2.5 minutes. Keep takeovers under ~9 s; the app and face carry the video.
+   Long walkthroughs: the big designed beats must not stop after the first minute (owner: "why are the graphics
+   only at the beginning"). Give each real highlight one takeover or overlay, about one every 1.5-2 minutes: a
+   feature list he names (`chapters` cards on each word), a striking result (`phones` with a badge), a roster or
+   list (`chapters`), a prompt or rule (`tip`); pins in between. Still a tutorial: never two takeovers in a row.
 6. **Plan.** Write `ryan-plan.json` (start from [templates/ryan-plan.example.json](templates/ryan-plan.example.json)).
    Anchor every time to a spoken phrase, not a number, so beats land on the word. Set `accent` from the
    product UI, `bubble.face` to frame the face, and `bubble.states` where he shows something to camera.
@@ -95,7 +99,7 @@ nothing from that video is copied.
 | Overlay | app dims to 42 % and blurs 6 px over 0.45 s; card 40 px radius focuses in (blur 14 → 0, 26 px rise, 0.65 s); timeline lines and dots run behind the tiles |
 | Pin | pill 118 px tall, gold disc icon, focuses in from 24 px above, then a gloss highlight sweeps across it; curved gold arrow draws in 0.45 s |
 | Counter | ease-out cubic over 1.6-2 s, per-frame text, gold chart line draws beneath, label and pill on their words, 1.08 bump on landing |
-| Sound | [references/sound-map.md](references/sound-map.md): one modern sampled sound per element (the kit's bundled SFX, layered and pitch-stepped; synthesized fallback), ducked, two-pass -14 LUFS / -1.5 dBTP |
+| Sound | [references/sound-map.md](references/sound-map.md): one modern sampled sound per element (the kit's bundled SFX, layered and pitch-stepped; synthesized fallback), ducked, -14 LUFS, re-measured until it lands, through a 4x-oversampled true-peak limiter at -2 dBTP (headroom for the AAC encode) |
 
 ## Gates before delivery
 
@@ -122,7 +126,7 @@ nothing from that video is copied.
   same time window) and fix any entrance, exit or layout that is not the same: the owner's standard is "the
   replication of the reference's editing style; if an animation is not as smooth and polished, fix it".
 - Do not stack takeovers for more than ~9 s or fill the walkthrough with them; after the first minute use
-  pins and short overlays.
+  pins and short overlays, plus one designed takeover at each real highlight (~every 1.5-2 minutes).
 - Do not hand-edit `index.html`; change the plan and rebuild.
 
 ## Files

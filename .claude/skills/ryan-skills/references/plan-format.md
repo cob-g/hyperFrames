@@ -34,7 +34,8 @@ writing anchors. `--dry` prints every resolved time with the words spoken there.
 | `beats` | `[]` | the designed moments, below |
 | `music` | none | `{ "src", "gainDb": -24 }` a licensed or local bed, looped and ducked under the voice |
 | `sfx` | on | `{ "level": 0, "mute": ["tick"], "enabled": true }` |
-| `loudness` | -14 | integrated LUFS of the mix (YouTube); true peak -1.5 dB |
+| `loudness` | -14 | integrated LUFS of the mix (YouTube); the build re-measures until it lands within 0.3 LU |
+| `truePeak` | -2 | true-peak ceiling (dBTP) of the 4x-oversampled limiter; the AAC encode adds up to ~1 dB, so the delivered file stays under -1 dBTP |
 
 ### bubble
 
