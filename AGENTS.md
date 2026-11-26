@@ -22,6 +22,7 @@ For one stage, load the matching local skill:
 | --- | --- |
 | Reels, Shorts, and short advertisements | `short-form-edit` |
 | Existing May Shorts example maintenance | `short-form-video` |
+| Screen-recording walkthroughs with a facecam bubble, word-by-word captions, dark/gold counters, progress bars and callouts, one sound per element (the Ryan style) | `ryan-skills` |
 | New motion-graphics video from a brief | `make-a-video` |
 | Website-inspired compositions | `website-to-hyperframes` |
 | Full raw-video edit | `edit-video` |
