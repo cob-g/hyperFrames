@@ -13,7 +13,7 @@
 // Each sound has a `hit` (seconds from its start to its transient); a cue puts the hit on the visual contact.
 // Sounds are peak-normalised; KINDS sets the level of each cue (voice-first: effects sit well under speech).
 //
-//   node .claude/skills/ryan-skills/scripts/ryan-sfx.mjs --palette <dir>   # write every sound as WAV to audition
+//   node .claude/skills/ryan-creative-elevation/scripts/ryan-sfx.mjs --palette <dir>   # write every sound as WAV to audition
 
 import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';

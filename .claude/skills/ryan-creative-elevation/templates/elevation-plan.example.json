@@ -241,7 +241,8 @@
   },
   "exit": {
    "at": "I'll run you+0.5",
-   "titleAt": "my workflow."
+   "titleAt": "my workflow.",
+   "home": false
   }
  },
  "beats": [

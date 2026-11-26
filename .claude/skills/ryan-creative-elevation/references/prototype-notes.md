@@ -56,3 +56,17 @@ work/world.mjs (the world, camera, spotlight, all story beats), work/build-creat
 - A second speaker ("Alex", 48 s, synthetic media) built from `templates/elevation-plan.short.example.json`:
   no date, ruler, iceberg or payoff; app beats section/tip/flow/payoff. It surfaced the camera-overlap and
   career-label collision cases, both now handled.
+
+## The full-length edit (2026-11-26, video-projects/ryan-creative-full, approved "I like it")
+- Whole raw (8:53 -> 8:01). Intro pacing identical to the approved 1:35 (cut decisions from the same Whisper
+  transcript); captions from MMS force-aligned words mapped through the cut.
+- Owner notes and what changed in the skill:
+  - "the yellow circle starts moving without the line": every world line used dash draw-on, which rendered nothing
+    until ~50 % and then the whole line -> clip-mask reveals following the dots (C1 checks it).
+  - the bubble: the raw's own bubble is a rounded square, a circle, then a rounded square again -> prep-media detects
+    the frames, the mask switches with the bubble sound (C4).
+  - "change the format… two animation be seen is off" -> one designed format per highlight; prompt and vault added (C2).
+  - endings: the iceberg pull-back "looks off"; a story "home" ending "you over do it"; approved: a simple end slate
+    (C7).
+  - "lower the sound effects" -> sfx -4 dB on long edits (C9); gold-light exits on takeovers (C3).
+- qa-elevation.mjs was validated on the approved render (0 errors) and on sabotaged copies (C1, C2, C4, C7 each fail).

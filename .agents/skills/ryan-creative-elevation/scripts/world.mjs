@@ -49,7 +49,22 @@ export function buildWorld(A) {
   const ctr = (x, y, inner) => `<div class="ctr" style="left:${x}px;top:${y}px">${inner}</div>`;
   const rgt = (x, y, inner) => `<div style="position:absolute;left:${x}px;top:${y}px;transform:translateX(-100%)">${inner}</div>`;
   const path = (id, d, cls, len = true) => `<path id="${id}" d="${d}" class="${cls}"${len ? ' pathLength="1"' : ''}/>`;
-  const drawPath = (sel, t, dur, ease = 'power2.inOut') => add(sel, t, dur, { strokeDashoffset: 1 }, { strokeDashoffset: 0 }, ease);
+  // Lines are revealed by a clip rectangle that grows left to right (attr width), not by stroke-dashoffset: on
+  // this 11000 px world SVG the dash draw-on rendered as nothing until ~50 % of the draw, then the whole line at
+  // once, so the travelling dot ran ahead of an invisible line. A clip edge can also follow a dot exactly.
+  const DEFS = [], CL = {};
+  const clipped = (key, paths, [x0, y0, x1, y1]) => {
+    CL[key] = { x0: x0 - 4, w: x1 - x0 + 8 };
+    DEFS.push(`<clipPath id="cl-${key}" clipPathUnits="userSpaceOnUse"><rect id="cr-${key}" x="${x0 - 4}" y="${y0 - 60}" width="0" height="${y1 - y0 + 120}"/></clipPath>`);
+    return paths.map(([id, d, cls]) => `<path id="${id}" d="${d}" class="${cls}" clip-path="url(#cl-${key})" style="stroke-dasharray:none;stroke-dashoffset:0"/>`).join('');
+  };
+  const reveal = (key, t, dur, ease = 'power2.inOut') => add(`#cr-${key}`, t, dur, { attr: { width: 0 } }, { attr: { width: CL[key].w } }, ease);
+  const revealAlong = (key, pts, t0, t1) => {   // the clip edge follows a dot travelling at constant speed along pts
+    const L = pts.slice(1).map((p, k) => segLen(pts[k], p)), tot = L.reduce((a, b) => a + b, 0);
+    let t = t0, w0 = pts[0][0] - CL[key].x0;
+    pts.slice(1).forEach((p, k) => { const d = (t1 - t0) * L[k] / tot, w1 = (k === pts.length - 2 ? CL[key].w : p[0] - CL[key].x0); add(`#cr-${key}`, t, d, { attr: { width: w0 } }, { attr: { width: w1 } }, 'none'); t += d; w0 = w1; });
+  };
+  const bb = pts => [Math.min(...pts.map(p => p[0])), Math.min(...pts.map(p => p[1])), Math.max(...pts.map(p => p[0])), Math.max(...pts.map(p => p[1]))];
   const poly = pts => pts.map((p, k) => `${k ? 'L' : 'M'}${p[0]} ${p[1]}`).join(' ');
   const segLen = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]);
   const travel = (sel, pts, t0, t1, off = [0, 0]) => {   // constant speed along points
@@ -78,22 +93,23 @@ export function buildWorld(A) {
 
   // ------------------------------------------------------------------ the line (one SVG in world coords)
   if (WP.career) svg += `<g id="g-ghost" class="wg">${path('p-ghost', poly([C0, O]), 'w-ghost', false)}</g>`;
-  svg += `<g id="g-chart" class="wg">${path('p-chart-gl', poly(CH), 'w-glow')}${path('p-chart', poly(CH), 'w-line')}</g>`;
-  if (WP.goal) svg += `<g id="g-track" class="wg">${path('p-track-gh', poly([TD, GOLD]), 'w-ghost', false)}${path('p-track-gl', poly([TD, HS]), 'w-glow')}${path('p-track', poly([TD, HS]), 'w-line')}</g>`;
+  svg += `<g id="g-chart" class="wg">${clipped('chart', [['p-chart-gl', poly(CH), 'w-glow'], ['p-chart', poly(CH), 'w-line']], bb(CH))}</g>`;
+  if (WP.goal) svg += `<g id="g-track" class="wg">${path('p-track-gh', poly([TD, GOLD]), 'w-ghost', false)}${clipped('track', [['p-track-gl', poly([TD, HS]), 'w-glow'], ['p-track', poly([TD, HS]), 'w-line']], bb([TD, HS]))}</g>`;
   SEG.forEach(s => {
-    svg += `<g id="g-${s.id}" class="wg">${path(`p-${s.id}`, `M${s.x0} 0 L${s.x1} 0`, s.gold ? 'w-line w-thick' : 'w-past')}`
+    svg += `<g id="g-${s.id}" class="wg">${clipped(s.id, [[`p-${s.id}`, `M${s.x0} 0 L${s.x1} 0`, s.gold ? 'w-line w-thick' : 'w-past']], [s.x0, 0, s.x1, 0])}`
       + `<path d="M${s.x0} 18 L${s.x0} 34 L${s.x1} 34 L${s.x1} 18" class="w-brk"/></g>`;
   });
   if (WP.iceberg) {
-    svg += `<g id="g-water" class="wg">${path('p-water', `M3300 ${WL} L5760 ${WL}`, 'w-water')}</g>`;
-    svg += `<g id="g-tip" class="wg">${path('p-tip', `M4240 ${WL} L4390 -230 L4470 -300 L4560 -250 L4760 ${WL} Z`, 'w-tip')}</g>`;
-    svg += `<g id="g-mass" class="wg">${path('p-mass', `M3460 ${WL} L3420 280 L3560 520 L4480 600 L5420 520 L5560 280 L5520 ${WL} Z`, 'w-mass')}</g>`;
+    svg += `<g id="g-water" class="wg">${clipped('water', [['p-water', `M3300 ${WL} L5760 ${WL}`, 'w-water']], [3300, WL, 5760, WL])}</g>`;
+    svg += `<g id="g-tip" class="wg">${clipped('tip', [['p-tip', `M4240 ${WL} L4390 -230 L4470 -300 L4560 -250 L4760 ${WL} Z`, 'w-tip']], [4240, -300, 4760, WL])}</g>`;
+    svg += `<g id="g-mass" class="wg">${clipped('mass', [['p-mass', `M3460 ${WL} L3420 280 L3560 520 L4480 600 L5420 520 L5560 280 L5520 ${WL} Z`, 'w-mass']], [3420, WL, 5560, 600])}</g>`;
   }
 
   // ------------------------------------------------------------------ HOOK: the head, the name, the date
   const HK = WP.hook ?? {};
   const tHey = HK.dotAt ?? 0.05;
   h += grp('hd', `<div class="w-head"><i class="w-pulse" id="hp1"></i><i class="w-pulse" id="hp2"></i><i class="w-halo"></i><i class="w-dot"></i></div>`, 6);
+  set('#hp1', 0, { opacity: 0 }); set('#hp2', 0, { opacity: 0 });   // the pulse rings exist only while they pulse
   [[tHey + 0.2, 'hp1'], [tHey + 0.7, 'hp2']].forEach(([t, id]) => add(`#${id}`, t, 1.3, { scale: 1, opacity: 0.9 }, { scale: 4.2, opacity: 0 }, 'power2.out'));
   set('#hd', 0, { x: O[0], y: O[1] });
   draw('hd', tHey);
@@ -126,7 +142,7 @@ export function buildWorld(A) {
     camTo(tToday - 0.05, W_CHART, 1.1, 'power2.inOut', 'chart');
     if (HK.date) retire(tToday + 0.3, 'g-date');
     draw('g-chart', tCount);
-    drawPath('#p-chart', tCount, tLand - tCount, 'none'); drawPath('#p-chart-gl', tCount, tLand - tCount, 'none');
+    revealAlong('chart', CH, tCount, tLand);   // the line's end stays under the head the whole climb
     travel('#hd', CH, tCount, tLand);
     h += grp('g-val', `<div id="val" class="w-val"><div class="w-num"><span class="nv">${esc(pre + fmt(PR.from ?? 0, dec) + suf)}</span></div><div class="w-sub" id="val-l">${esc(PR.label?.text ?? '')}</div></div>`, 5);
     draw('g-val', tCount - 0.2);
@@ -169,7 +185,7 @@ export function buildWorld(A) {
     focusIn('#g-gold > div', tPlant + 0.25, { y: 0, s: 0.9, blur: 8, dur: 0.45 }); cue(tPlant + 0.3, 'pop', { i: 7, what: 'goal, ahead' });
     lit(tPlant + 0.25, ['g-silver', 'g-gold']);
     const tAway = T(GL.reachAt, 'goal.reachAt');
-    drawPath('#p-track', tAway, 1.0, 'power2.inOut'); drawPath('#p-track-gl', tAway, 1.0, 'power2.inOut');
+    reveal('track', tAway, 1.0, 'power2.inOut');   // same duration and ease as the head's run below
     add('#hd', tAway, 1.0, { x: TD[0], y: TD[1] }, { x: HS[0], y: HS[1] }, 'power2.inOut');
     h += grp('g-gap', `<svg class="w-svg2" style="left:${HS[0]}px;top:${HS[1] - 120}px;width:${GOLD[0] - HS[0]}px;height:60px" viewBox="0 0 ${GOLD[0] - HS[0]} 60"><path d="M2 58 L2 44 L${GOLD[0] - HS[0] - 2} 44 L${GOLD[0] - HS[0] - 2} 58" class="w-brk" style="stroke:${ACC}"/></svg>` + ctr((HS[0] + GOLD[0]) / 2, HS[1] - 168, `<span class="w-chip w-goldc" id="gap-c">${esc(GL.gap ?? '')}</span>`), 5);
     draw('g-gap', tAway + 0.45);
@@ -249,7 +265,7 @@ export function buildWorld(A) {
       const tLbl = T(s.labelAt ?? s.from, `career.segments[${k}].labelAt`), tYrs = s.yrsAt != null ? T(s.yrsAt, `career.segments[${k}].yrsAt`) : null;
       if (k === 0) { camTo(T(s.camAt ?? s.from, 'career.segments[0].camAt') - (s.camAt ? 0 : 0.75), win(s.camX ?? mid, -120, 2200), 1.0, 'power2.inOut', s.label); draw('cd', a - 0.1); add('#cd .w-head', a - 0.1, 0.4, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1 }, 'power3.out'); }
       else if (s.camAt) camTo(T(s.camAt, `career.segments[${k}].camAt`), win(s.camX ?? mid, -120, 2200), s.camDur ?? 1.0, 'power2.inOut', s.label);
-      draw(`g-${s.id}`, a); drawPath(`#p-${s.id}`, a, b - a, 'none');
+      draw(`g-${s.id}`, a); reveal(s.id, a, b - a, 'none');   // same timing as the career dot
       add(`#g-${s.id} .w-brk`, 0, 0.01, { opacity: 0 }, { opacity: 0 }, 'none');
       if (tYrs != null) add(`#g-${s.id} .w-brk`, tYrs - 0.1, 0.35, { opacity: 0 }, { opacity: 1 }, 'power1.out');
       add('#cd', a, b - a, { x: s.x0, y: 0 }, { x: s.x1, y: 0 }, 'none');
@@ -325,8 +341,8 @@ export function buildWorld(A) {
     if (!PM) warn('world.iceberg needs world.promise (the stations are the hidden mass)');
     const tMore = T(IB.at, 'iceberg.at');
     camTo(tMore - 0.05, W_TIP, 1.1, 'power2.inOut', 'the tip');
-    draw('g-water', tMore + 0.2); drawPath('#p-water', tMore + 0.2, 0.9, 'power2.inOut'); cue(tMore + 0.3, 'draw', { what: 'waterline' });
-    draw('g-tip', tMore + 0.8); drawPath('#p-tip', tMore + 0.8, 0.8, 'power2.inOut');
+    draw('g-water', tMore + 0.2); reveal('water', tMore + 0.2, 0.9, 'power2.inOut'); cue(tMore + 0.3, 'draw', { what: 'waterline' });
+    draw('g-tip', tMore + 0.8); reveal('tip', tMore + 0.8, 0.8, 'power2.inOut');
     const TIP = (IB.tip ?? []).slice(0, 2);
     h += grp('g-tipc', TIP.map((c, k) => (k === 0 ? rgt(4250, -200, `<span class="w-chip w-dark w-big" id="tc0">${icon(c.icon ?? 'phone')}${esc(c.text)}</span>`) : at(4750, -200, `<span class="w-chip w-dark w-big" id="tc1">${icon(c.icon ?? 'film')}${esc(c.text)}</span>`))).join('')
       + (IB.note ? ctr(4470, -410, `<div class="w-lbl w-ok" id="tc2">${esc(IB.note.text)}</div>`) : ''), 5);
@@ -340,7 +356,7 @@ export function buildWorld(A) {
     if (TIP.length) lit(tTip[0], ['g-tip', 'g-tipc']);
     const tDive = T(IB.diveAt, 'iceberg.diveAt'), tMass = T(IB.massAt ?? IB.diveAt, 'iceberg.massAt');
     camTo(tDive - 0.05, W_DEEP, 1.7, 'power2.inOut', 'the dive');
-    draw('g-mass', tMass); drawPath('#p-mass', tMass, 1.3, 'power2.inOut'); cue(tMass + 0.1, 'land', { what: 'the hidden mass' });
+    draw('g-mass', tMass); reveal('mass', tMass, 1.3, 'power2.inOut'); cue(tMass + 0.1, 'land', { what: 'the hidden mass' });
     lit(tMass, ['g-mass', ...stations.map((_, k) => `st${k}`), 'g-title']);
     if (IB.driftAt) camTo(T(IB.driftAt, 'iceberg.driftAt'), W_DRIFT, 3.0, 'sine.inOut', 'drift', null);
   }
@@ -363,15 +379,45 @@ export function buildWorld(A) {
       SWAP_OUT = +T(EX.at, 'exit.at').toFixed(3);
       set('#cam', SWAP_OUT, { opacity: 1 });
       add('#sc0', SWAP_OUT + 0.1, 0.8, { borderRadius: 0 }, { borderRadius: 12 }, 'power1.out');
-      camTo(SWAP_OUT + 0.02, WP.iceberg ? W_DEEP : W_PROMISE, 2.3, 'power2.inOut', 'back to the world');
-      lit(SWAP_OUT + 0.4, ['st0']);
-      if (EX.titleAt) { const tw = Math.max(T(EX.titleAt, 'exit.titleAt') - 0.05, SWAP_OUT + 2.4); lit(tw, ['g-title', 'st0', ...(WP.iceberg ? ['g-mass'] : [])]); cue(tw + 0.05, 'chime', { what: 'title again', gain: -3 }); }
+      if (EX.home !== true) {   // intro-only edits: pull back to the dive / promise window and relight the title (full edits end on an endslate instead; the story 'home' ending is opt-in)
+        camTo(SWAP_OUT + 0.02, WP.iceberg ? W_DEEP : W_PROMISE, 2.3, 'power2.inOut', 'back to the world');
+        lit(SWAP_OUT + 0.4, ['st0']);
+        if (EX.titleAt) { const tw = Math.max(T(EX.titleAt, 'exit.titleAt') - 0.05, SWAP_OUT + 2.4); lit(tw, ['g-title', 'st0', ...(WP.iceberg ? ['g-mass'] : [])]); cue(tw + 0.05, 'chime', { what: 'title again', gain: -3 }); }
+      } else {
+        // The story's ending (default). 1) Out of the app to the stations, framed clean: the iceberg said its piece
+        // and retires, so nothing from an earlier act crowds the last shots. 2) Station 01 is ticked gold (this video
+        // covered it); 02 and 03 stay ghosted. 3) The camera goes home to the gold head, still parked $X short of
+        // the ghost coin: it pulses like the opening and the coin glints once ahead - the story closes on the image it
+        // opened on, and the goal stays open. The plan's fadeOut takes it to black.
+        ['g-tipc', 'g-tip', 'g-water', 'g-mass'].forEach(id => retire(SWAP_OUT, id));
+        camTo(SWAP_OUT + 0.02, W_PROMISE, 2.0, 'power2.inOut', 'back to the stations');
+        lit(SWAP_OUT + 0.4, ['st0', 'g-title']);
+        const tDone = EX.doneAt != null ? T(EX.doneAt, 'exit.doneAt') : SWAP_OUT + 1.5;
+        h += grp('g-done', ctr(SX[0] + SW - 4, SY - 44, `<div class="w-done" id="dn0">${icon('check')}</div>`), 7);
+        draw('g-done', tDone);
+        focusIn('#dn0', tDone, { y: -16, s: 1.25, blur: 10, dur: 0.45, ease: 'power3.out' });
+        cue(tDone + 0.05, 'check', { what: 'station 01 done', gain: -2 });
+        lit(tDone, ['st0', 'g-done', 'g-title']);
+        if (WP.goal) {
+          const tHome = Math.max(camEnd + 0.15, tDone + 0.9);
+          camTo(tHome, W_GOAL, 1.8, 'power2.inOut', 'home: where he is now');
+          ['g-done', 'g-title', 'st0'].forEach(id => retire(tHome + 0.9, id));
+          lit(tHome + 0.5, ['hd', 'g-gold', 'g-gap', 'g-track']);
+          const tp = tHome + 1.6;
+          [[tp, 'hp1'], [tp + 0.5, 'hp2']].forEach(([t, id]) => add(`#${id}`, t, 1.3, { scale: 1, opacity: 0.9 }, { scale: 4.2, opacity: 0 }, 'power2.out'));
+          cue(tp, 'pop', { i: 2, what: 'the head pulses (as in the opening)', gain: -3 });
+          add('#cg-f', tp + 0.3, 0.35, { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1.15 }, 'power2.out');
+          add('#cg-f', tp + 0.7, 0.8, { opacity: 1, scale: 1.15 }, { opacity: 0, scale: 1 }, 'power2.inOut');
+          cue(tp + 0.3, 'chime', { what: 'the goal, still ahead', gain: -5 });
+          A.dry(tp, 'ending: the head pulses, the goal glints ahead');
+        }
+      }
     }
   }
 
   const html = `<div id="cam"><div id="cbg"></div><div id="world">
 <div class="w-ground"></div>
-<svg class="w-svg" style="left:-${4400 + Math.max(0, -C0[0] - 3800)}px;top:-1700px;width:${11000 + Math.max(0, -C0[0] - 3800)}px;height:3400px" viewBox="-${4400 + Math.max(0, -C0[0] - 3800)} -1700 ${11000 + Math.max(0, -C0[0] - 3800)} 3400">${svg}</svg>
+<svg class="w-svg" style="left:-${4400 + Math.max(0, -C0[0] - 3800)}px;top:-1700px;width:${11000 + Math.max(0, -C0[0] - 3800)}px;height:3400px" viewBox="-${4400 + Math.max(0, -C0[0] - 3800)} -1700 ${11000 + Math.max(0, -C0[0] - 3800)} 3400"><defs>${DEFS.join('')}</defs>${svg}</svg>
 ${h}
 </div></div>`;
   return { html, SWAP_IN, SWAP_OUT };

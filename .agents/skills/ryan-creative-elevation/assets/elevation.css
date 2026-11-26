@@ -293,3 +293,26 @@ svg .wg { position: static; }
 .w-chip.w-big { height: 64px; padding: 0 30px; border-radius: 32px; font-size: 30px; }
 .w-chip.w-big svg { width: 28px; height: 28px; }
 .w-ghostcard { background: rgba(255,255,255,0.05); border-color: rgba(235, 237, 243, 0.55); color: #dfe2ea; }
+
+/* ===== long-form formats: prompt (typed directions) and vault (a kept collection) ===== */
+.pBar { position: absolute; border-radius: 36px; background: #fbfbfd; box-shadow: 0 0 0 4px __ACCENT__, 0 0 60px rgba(__ARGB__,0.35), 0 40px 110px rgba(0,0,0,0.55); display: flex; align-items: center; }
+.pRow { display: flex; align-items: center; gap: 18px; padding: 0 52px; font-weight: 700; font-size: 48px; color: #15161c; white-space: nowrap; }
+.pChip { display: inline-flex; align-items: center; height: 72px; padding: 0 18px; border-radius: 18px; background: __ACCENT__; color: #1d1500; font-weight: 900; box-shadow: 0 6px 20px rgba(__ARGB__,0.45); }
+.pNotes { position: absolute; display: flex; gap: 22px; }
+.pNt { color: __ACCENT__; font-weight: 900; margin-right: 6px; text-transform: none; letter-spacing: 0.02em; }
+.vFrame { position: absolute; border-radius: 46px; border: 3px solid rgba(__ARGB__,0.6); background: rgba(10,12,18,0.55); }
+.vTile { position: absolute; z-index: 2; border-radius: 30px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+  background: linear-gradient(180deg, rgba(36,39,52,0.97), rgba(18,20,29,0.97)); border: 2px solid rgba(255,255,255,0.08); box-shadow: 0 24px 60px rgba(0,0,0,0.5); }
+.vTile .n { position: absolute; left: 26px; top: 20px; font-weight: 900; font-size: 26px; color: __ACCENT__; }
+.vTile .disc { width: 92px; height: 92px; }
+.vl { font-weight: 900; font-size: 36px; letter-spacing: 0.05em; text-transform: uppercase; color: #f2f3f6; }
+
+/* the ending: station 01 ticked done */
+.w-done { width: 76px; height: 76px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(145deg, #ffe680, __ACCENT__ 55%, __ACCENT2__); box-shadow: 0 0 30px rgba(__ARGB__,0.6), 0 10px 24px rgba(0,0,0,0.5); }
+.w-done svg { width: 42px; height: 42px; stroke: #2a1e00; stroke-width: 3; }
+
+/* the ending of a full edit: a simple end slate */
+.esTitle { position: relative; display: inline-block; overflow: hidden; padding: 0 6px; font-weight: 900; font-size: 84px; letter-spacing: 0.02em; text-transform: uppercase; color: #f4f5f8; line-height: 1.1; }
+.esGlint { position: absolute; top: 0; bottom: 0; left: 0; width: 90px; transform: skewX(-18deg); background: linear-gradient(90deg, rgba(__ARGB__,0), rgba(255,240,190,0.85) 50%, rgba(__ARGB__,0)); }
+.esLine { position: absolute; height: 4px; border-radius: 2px; background: linear-gradient(90deg, rgba(__ARGB__,0), __ACCENT__ 20%, __ACCENT__ 80%, rgba(__ARGB__,0)); box-shadow: 0 0 16px rgba(__ARGB__,0.6); transform-origin: 50% 50%; }

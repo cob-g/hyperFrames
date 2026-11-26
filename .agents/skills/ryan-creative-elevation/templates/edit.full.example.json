@@ -1,0 +1,100 @@
+{
+ "_": "Approved full-length cut (2026-11-26): the intro cuts as approved + the walkthrough's filler, retakes and false starts ('So, okay,', the QR retake, 'replace person, let's say,', 'This one looks actually,', 'And we're going to, okay,', 'So yeah,') and the raw's cut-off last sentence. Cut decisions from Whisper (transcript-raw.json, the approved pacing); captions from the force-aligned words. split/captions are read by prep-media.mjs.",
+ "src": "assets/media/raw.mp4",
+ "transcript": "work/transcript-raw.json",
+ "pad": 0.07,
+ "maxGap": 0.42,
+ "keepGap": 0.26,
+ "hold": 3.5,
+ "segments": [
+  {
+   "label": "STORY",
+   "from": "Hey, and welcome",
+   "to": "or a shoe video",
+   "after": 0
+  },
+  {
+   "label": "MORE",
+   "from": "Those are great.",
+   "to": "application called Vidora.",
+   "after": 66
+  },
+  {
+   "label": "UI",
+   "from": "UI is just absolutely insane,",
+   "to": "on point.",
+   "after": 82
+  },
+  {
+   "label": "ALLINONE",
+   "from": "They have everything from daily virals",
+   "to": "and my workflow.",
+   "after": 88
+  },
+  {
+   "label": "CREATE",
+   "from": "so first we're gonna come",
+   "to": "just scan this QR code",
+   "after": 100
+  },
+  {
+   "label": "PHONE",
+   "from": "So if I scan this QR code with my camera",
+   "to": "do with it? So I can",
+   "after": 270
+  },
+  {
+   "label": "REPLACE",
+   "from": "replace the person in at clip one.",
+   "to": "I kind of like the first one.",
+   "after": 335
+  },
+  {
+   "label": "GOOD",
+   "from": "this one looks good too",
+   "to": "the woman is wearing the product that I chose.",
+   "after": 416
+  },
+  {
+   "label": "EASY",
+   "from": "so super easy here for the directions",
+   "to": "pretty cool.",
+   "after": 430
+  },
+  {
+   "label": "WEAR",
+   "from": "so replace the person with the clip",
+   "to": "a character that you made.",
+   "after": 468,
+   "tail": 0.3
+  }
+ ],
+ "split": {
+  "camCrop": [
+   148,
+   148,
+   864,
+   415
+  ],
+  "extraHold": 0.5
+ },
+ "captions": {
+  "aligned": "work/transcript-aligned.json",
+  "spell": {
+   "Vidora": "Vidorra",
+   "Vidura": "Vidorra",
+   "Fedora": "Vidorra",
+   "Vedora": "Vidorra"
+  },
+  "merge": [
+   [
+    "at clip one",
+    "@clip1"
+   ],
+   [
+    "at character",
+    "@character"
+   ]
+  ]
+ }
+}

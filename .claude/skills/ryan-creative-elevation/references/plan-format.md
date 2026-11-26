@@ -54,7 +54,8 @@ story order and must be in time order.
             "note": { "text": "✓  THOSE ARE GREAT", "at": "Those are great-0.05" },
             "diveAt": "But I think", "massAt": "there's a lot more-0.2", "driftAt": "And I wanna show" },
 "enter":  { "lightAt": "So first,", "pushAt": "what you wanna do-0.1", "landAt": "to this application+0.05" },
-"exit":   { "at": "I'll run you+0.5", "titleAt": "my workflow." },
+"exit":   { "at": "I'll run you+0.5", "titleAt": "my workflow.", "home": false },   // intro-only edits: pull back and relight the title
+// full edits: no exit - end on an "endslate" beat + fadeOut (the story "home" ending, exit.home: true, was rejected)
 "windows":{ "chart": [750, -330, 2300] }   // optional: override a camera window [centre x, centre y, width] in world px
 ```
 
@@ -94,3 +95,22 @@ The ryan-skills beat types work here (`callout`, `section`, `tip`, `flow`, `payo
 | `checklist`, `stack` | as in the retention prototype: a ticked list card; "most people stop at" -> strike -> reveal |
 
 List beats in time order (a beat's start is searched after the previous beat's start).
+
+
+## Long walkthroughs (full-length edits)
+
+- The world story covers the intro; `enter` pushes into the app and the walkthrough stays in the app to the end. No
+  `world.exit`: the ending is an `endslate` beat after his last words (`{ "type": "endslate", "t": "last words>+0.3",
+  "kicker": "My AI UGC workflow", "title": "Thanks for watching" }`) and `fadeOut: 0.9` (owner: "a simple ending,
+  don't connect it to the story"). The story "home" ending still exists (`exit.home: true`) but the owner rejected it.
+- In the app phase give each real highlight ONE designed beat and never reuse a format in the same video (owner):
+  `converge` (features merge into one pill), `checklist` (details ticked beside the live clip), `prompt` (the app's
+  prompt typed word by word: `words: [{text, at, chip?}]`, `notes: [{token, text, at}]`), `vault` (a kept collection:
+  `items` (4), `lock: {text, at}`, `exit: "gold"`), `tip` (rule in pairs). Pins (`callout`, `section`) in between.
+- Takeovers that return to the app: `exit: "gold"` (the scene softens as gold streaks cross).
+- Footage with its own bubble that changes shape: detect the frames (lime ring in the crop's corners) and add
+  `bubble.states: [{ at, radius }]`; the mask switches on that frame and the bubble sound plays (`sound: false` to mute).
+- Long edits: `sfx: { level: -4 }`. The mix is true-peak limited (`truePeak`, default -2 dBTP) and re-measured to
+  `loudness`.
+- Cut with the same transcript the approved intro used (pacing), and map force-aligned word times through
+  `work/cutmap.json` for the captions.

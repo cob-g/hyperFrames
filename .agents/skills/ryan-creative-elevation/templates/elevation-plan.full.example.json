@@ -1,0 +1,605 @@
+{
+ "_": "Approved full-length example (2026-11-26): Ryan's whole raw, 8:01. The world story is the approved intro; the camera pushes through station 01 into the app; the walkthrough has pins plus one designed beat per highlight (converge, checklist, prompt, vault, tip - no format twice); it ends on a simple endslate + fadeOut (no story ending). bubble.states and duration were written by prep-media.mjs for this cut. No music; sfx -4 dB.",
+ "title": "Ryan - Creative Elevation",
+ "duration": 480.87,
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   0,
+   852,
+   479
+  ]
+ },
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "bubble": {
+  "d": 278,
+  "margin": 24,
+  "shape": "squircle",
+  "radius": 82,
+  "face": [
+   74,
+   74,
+   148
+  ],
+  "ring": false,
+  "glow": "edge",
+  "states": [
+   {
+    "at": 92.1,
+    "radius": 139
+   },
+   {
+    "at": 238.633,
+    "radius": 82
+   }
+  ]
+ },
+ "captions": {
+  "maxWords": 5,
+  "maxChars": 30,
+  "fixes": {
+   "7.50": "7:50",
+   "p.m.": "PM",
+   "Vidorra": "Vidorra"
+  },
+  "keywords": [
+   "@character",
+   "@clip1",
+   "Vidorra",
+   "commission",
+   "gold"
+  ]
+ },
+ "world": {
+  "hook": {
+   "dotAt": 0.05,
+   "name": "RYAN",
+   "nameAt": "Ryan",
+   "kicker": "AI UGC CREATOR",
+   "date": {
+    "text": "NOV 24",
+    "at": "November",
+    "more": " · 7:50 PM ET",
+    "moreAt": "7.50"
+   }
+  },
+  "proof": {
+   "at": "Today,",
+   "countAt": "done",
+   "countDur": 1.8,
+   "prefix": "$",
+   "to": 500,
+   "label": {
+    "text": "IN COMMISSION",
+    "at": "commission"
+   },
+   "origin": {
+    "label": "DAY 1",
+    "chip": "BRAND NEW ACCOUNT",
+    "at": "brand new account"
+   }
+  },
+  "goal": {
+   "at": "I'm a silver",
+   "from": {
+    "letter": "S",
+    "label": "SILVER CREATOR",
+    "at": "silver"
+   },
+   "chip": {
+    "text": "2 WEEKS IN",
+    "icon": "clock",
+    "at": "two weeks ago"
+   },
+   "plantAt": "creator on this account+0.2",
+   "to": {
+    "letter": "G",
+    "label": "GOLD"
+   },
+   "reachAt": "$30 away",
+   "gap": "$30 TO GO",
+   "goalAt": "gold."
+  },
+  "method": {
+   "at": "All through AI",
+   "cards": [
+    "assets/media/clip1.mp4",
+    "assets/media/clip3.mp4",
+    "assets/media/still1.png",
+    "assets/media/clip2.mp4",
+    "assets/media/clip4.mp4"
+   ],
+   "not": [
+    {
+     "text": "SLIDESHOWS",
+     "icon": "layers",
+     "at": "slideshows,-0.35"
+    },
+    {
+     "text": "ORGANIC POSTING",
+     "icon": "phone",
+     "at": "organic posting-0.2"
+    }
+   ],
+   "strikeAt": "posting.+0.15",
+   "allAt": "It is all AI",
+   "chip": {
+    "text": "100% AI CONTENT",
+    "icon": "sparkle",
+    "at": "all AI content+0.35"
+   },
+   "ruler": {
+    "from": "8s",
+    "to": "15s",
+    "at": "8 to 15"
+   }
+  },
+  "career": {
+   "at": "So if you're new",
+   "kicker": "ABOUT RYAN",
+   "kickerAt": "a little bit about",
+   "unit": 200,
+   "payoffAt": "months ago.+0.42",
+   "segments": [
+    {
+     "label": "Amazon Robotics",
+     "sub": "Senior software engineer",
+     "years": 9,
+     "yrs": "9 YRS",
+     "from": "senior",
+     "to": "nine years+0.2",
+     "labelAt": "Amazon Robotics",
+     "yrsAt": "nine years",
+     "chip": {
+      "text": "PRIME DAY",
+      "icon": "star",
+      "at": "Prime Day"
+     }
+    },
+    {
+     "label": "Cybersecurity",
+     "sub": "Security",
+     "years": 3,
+     "yrs": "3 YRS",
+     "from": "cybersecurity",
+     "to": "three years+0.3",
+     "labelAt": "cybersecurity",
+     "yrsAt": "three years",
+     "camAt": "And then I was-0.05"
+    },
+    {
+     "label": "E-commerce",
+     "sub": "Online brands",
+     "years": 4,
+     "yrs": "~4 YRS",
+     "from": "joined the e-commerce",
+     "to": "four years+0.25",
+     "labelAt": "e-commerce",
+     "yrsAt": "four years",
+     "camAt": "and joined-0.05",
+     "camX": -470,
+     "camDur": 0.9
+    },
+    {
+     "label": "AI content",
+     "years": 0.55,
+     "yrs": "6–7 MO",
+     "gold": true,
+     "from": "the AI content space",
+     "to": "AI content space+0.7",
+     "labelAt": "AI content space",
+     "yrsAt": "six to seven"
+    }
+   ]
+  },
+  "promise": {
+   "at": "this video,+0.3",
+   "kicker": "IN THIS VIDEO",
+   "title": "MY *AI UGC* WORKFLOW",
+   "stations": [
+    {
+     "n": "01",
+     "label": "What I do",
+     "icon": "play",
+     "at": "what I do"
+    },
+    {
+     "n": "02",
+     "label": "What I look for",
+     "icon": "search",
+     "at": "what I look for"
+    },
+    {
+     "n": "03",
+     "label": "How to do it",
+     "icon": "list",
+     "at": "how to go about"
+    }
+   ]
+  },
+  "iceberg": {
+   "at": "It is a lot more",
+   "tip": [
+    {
+     "text": "MIRROR SELFIES",
+     "icon": "phone",
+     "at": "mirror-0.15"
+    },
+    {
+     "text": "SHOE VIDEOS",
+     "icon": "film",
+     "at": "shoe video-0.1"
+    }
+   ],
+   "note": {
+    "text": "✓  THOSE ARE GREAT",
+    "at": "Those are great-0.05"
+   },
+   "diveAt": "But I think",
+   "massAt": "there's a lot more-0.2",
+   "driftAt": "And I wanna show"
+  },
+  "enter": {
+   "lightAt": "So first,",
+   "pushAt": "what you wanna do-0.1",
+   "landAt": "to this application+0.05"
+  }
+ },
+ "beats": [
+  {
+   "type": "callout",
+   "t": "application called Vidorra",
+   "until": "absolutely",
+   "icon": "globe",
+   "title": "Vidorra",
+   "sub": "vidorra.io",
+   "pos": [
+    1000,
+    196
+   ],
+   "arrowTo": [
+    430,
+    84
+   ]
+  },
+  {
+   "_": "slow push while he praises the UI",
+   "type": "focus",
+   "t": "absolutely",
+   "until": "They have-0.05",
+   "rect": [
+    230,
+    90,
+    905,
+    470
+   ],
+   "zoom": 1.1,
+   "drift": true
+  },
+  {
+   "type": "converge",
+   "t": "They have everything",
+   "until": "I'll run you+0.42",
+   "target": [
+    1300,
+    250
+   ],
+   "items": [
+    {
+     "text": "Daily virals",
+     "icon": "chart",
+     "rect": [
+      6,
+      175,
+      98,
+      192
+     ],
+     "at": "daily virals"
+    },
+    {
+     "text": "TikTok posting",
+     "icon": "send",
+     "rect": [
+      6,
+      289,
+      98,
+      307
+     ],
+     "at": "TikTok posting"
+    },
+    {
+     "text": "Content calendar",
+     "icon": "clock",
+     "rect": [
+      6,
+      310,
+      98,
+      327
+     ],
+     "at": "content calendar"
+    }
+   ],
+   "merge": {
+    "text": "All in one",
+    "at": "all in one"
+   }
+  },
+  {
+   "_": "daily virals",
+   "type": "ring",
+   "t": "daily virals",
+   "until": "all in one+0.1",
+   "rect": [
+    6,
+    175,
+    98,
+    192
+   ],
+   "pad": 4,
+   "radius": 10,
+   "pitch": 5
+  },
+  {
+   "_": "TikTok posting",
+   "type": "ring",
+   "t": "TikTok posting",
+   "until": "all in one+0.1",
+   "rect": [
+    6,
+    289,
+    98,
+    307
+   ],
+   "pad": 4,
+   "radius": 10,
+   "pitch": 7
+  },
+  {
+   "_": "content calendar",
+   "type": "ring",
+   "t": "content calendar",
+   "until": "all in one+0.1",
+   "rect": [
+    6,
+    310,
+    98,
+    327
+   ],
+   "pad": 4,
+   "radius": 10,
+   "pitch": 9
+  },
+  {
+   "type": "section",
+   "t": "number one-0.1",
+   "until": "where you are recreating",
+   "n": "01",
+   "icon": "film",
+   "title": "Motion control",
+   "sub": "Replace the person in any clip"
+  },
+  {
+   "type": "callout",
+   "t": "I would suggest-0.1",
+   "until": "So some of these videos-0.2",
+   "icon": "user",
+   "title": "Make your own character",
+   "sub": "Pinterest works too"
+  },
+  {
+   "type": "callout",
+   "t": "So cute-0.2",
+   "until": "The lip sync-0.2",
+   "icon": "play",
+   "title": "Example clip",
+   "sub": "AI motion swap, made in Vidorra"
+  },
+  {
+   "type": "checklist",
+   "t": "The shadow on point-0.15",
+   "until": "So in the motion controller-0.1",
+   "title": "The realism",
+   "pos": [
+    1400,
+    300
+   ],
+   "w": 460,
+   "items": [
+    {
+     "text": "Shadows",
+     "icon": "star",
+     "at": "shadow"
+    },
+    {
+     "text": "Store sign",
+     "icon": "star",
+     "at": "store sign"
+    },
+    {
+     "text": "People in the store",
+     "icon": "user",
+     "at": "person in here"
+    },
+    {
+     "text": "Car driving by",
+     "icon": "star",
+     "at": "car with"
+    }
+   ],
+   "done": {
+    "text": "Absolutely incredible",
+    "at": "absolutely incredible"
+   }
+  },
+  {
+   "type": "callout",
+   "t": "choose a clip-0.1",
+   "until": "I could select from phone",
+   "icon": "film",
+   "title": "Step 1 · Choose a clip",
+   "sub": "From your computer or your phone"
+  },
+  {
+   "type": "callout",
+   "t": "Now it says sent-0.1",
+   "until": "Now what do you want-0.2",
+   "icon": "send",
+   "title": "Sent in ~2 seconds",
+   "sub": "Phone → the Vidorra editor",
+   "pos": [
+    1160,
+    700
+   ]
+  },
+  {
+   "type": "prompt",
+   "t": "And in the directions-0.1",
+   "until": "We're going to get into this-0.1",
+   "kicker": "Directions",
+   "icon": "sparkle",
+   "words": [
+    {
+     "text": "replace",
+     "at": "replace"
+    },
+    {
+     "text": "the",
+     "at": "the"
+    },
+    {
+     "text": "person",
+     "at": "person"
+    },
+    {
+     "text": "in",
+     "at": "in"
+    },
+    {
+     "text": "@clip1",
+     "at": "@clip1",
+     "chip": true
+    },
+    {
+     "text": "with",
+     "at": "with"
+    },
+    {
+     "text": "@character",
+     "at": "@character",
+     "chip": true
+    }
+   ],
+   "notes": [
+    {
+     "token": "@clip1",
+     "text": " = the clip you filmed",
+     "at": "which is the clip"
+    },
+    {
+     "token": "@character",
+     "text": " = your character",
+     "at": "@character+0.45"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "all of your characters are saved-0.1",
+   "until": "basically roster-0.45",
+   "icon": "lock",
+   "title": "Your characters are saved",
+   "sub": "They never leave Vidorra"
+  },
+  {
+   "type": "vault",
+   "t": "basically roster-0.4",
+   "until": "So replace the person with the clip-0.2",
+   "kicker": "Saved for life",
+   "title": "Your AI|*roster*",
+   "items": [
+    {
+     "icon": "user",
+     "label": "Characters",
+     "at": "AI characters"
+    },
+    {
+     "icon": "layers",
+     "label": "Scenes",
+     "at": "scenes"
+    },
+    {
+     "icon": "shirt",
+     "label": "Products",
+     "at": "products"
+    },
+    {
+     "icon": "image",
+     "label": "Images",
+     "at": "images"
+    }
+   ],
+   "lock": {
+    "text": "Use it for life",
+    "at": "use lifetime"
+   },
+   "exit": "gold"
+  },
+  {
+   "type": "tip",
+   "t": "but something similar-0.15",
+   "until": "Okay, so now let's give it-0.1",
+   "kicker": "Tip",
+   "title": "Wear something similar",
+   "cols": [
+    "You film",
+    "AI makes"
+   ],
+   "rows": [
+    {
+     "from": "jacket",
+     "to": "jacket",
+     "label": "jacket",
+     "at": "jacket for jacket"
+    },
+    {
+     "from": "hoodie",
+     "to": "hoodie",
+     "label": "hoodie",
+     "at": "hoodie for hoodie"
+    },
+    {
+     "from": "shirt",
+     "to": "shirt",
+     "label": "t-shirt",
+     "at": "t-shirt for t-shirt"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "It usually takes-0.1",
+   "until": "two options here-0.2",
+   "icon": "clock",
+   "title": "About 1 min to 1:20",
+   "sub": "to generate"
+  },
+  {
+   "type": "endslate",
+   "t": "you made.>+0.3",
+   "kicker": "My AI UGC workflow",
+   "title": "Thanks for watching"
+  }
+ ],
+ "music": false,
+ "sfx": {
+  "level": -4
+ },
+ "fadeOut": 0.95
+}
