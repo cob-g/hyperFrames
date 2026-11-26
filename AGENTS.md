@@ -23,6 +23,8 @@ For one stage, load the matching local skill:
 | Reels, Shorts, and short advertisements | `short-form-edit` |
 | Existing May Shorts example maintenance | `short-form-video` |
 | Screen-recording walkthroughs with a facecam bubble, word-by-word captions, dark/gold counters, progress bars and callouts, one sound per element (the Ryan style) | `ryan-skills` |
+| Creative Elevation of the Ryan style: one persistent world ("The Gold Line"), camera-as-edit storytelling, career to scale, push through a station into the app; no music | `ryan-creative-elevation` |
+| Ryan style in 3D ("depth"): app swings away like a door, carousels, odometer, split-flap, dominoes, flip-over cards; with a QA error-check script | `ryan-depth-style` |
 | New motion-graphics video from a brief | `make-a-video` |
 | Website-inspired compositions | `website-to-hyperframes` |
 | Full raw-video edit | `edit-video` |
