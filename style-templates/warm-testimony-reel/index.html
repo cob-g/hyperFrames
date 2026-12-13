@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><script src="assets/gsap.min.js"></script><link rel="stylesheet" href="tokens.css"><style>
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--olive)}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(circle at 52% 30%,#314536 0,var(--olive) 48%,var(--olive-deep) 100%);color:var(--ivory);font-family:var(--display)}
+#world{position:absolute;inset:-80px;background:radial-gradient(circle at 50% 35%,rgba(230,196,125,.16),transparent 43%);transform-origin:540px 500px}
+#body,#ending{opacity:0}#hook,#body,#ending{position:absolute;left:90px;width:900px;text-align:center;text-shadow:0 5px 25px rgba(0,0,0,.7)}
+#hook{top:510px;font-size:92px;font-weight:900;line-height:1.02;letter-spacing:-.055em}#hook b{color:var(--gold)}
+#rule{position:absolute;left:180px;top:810px;width:720px;height:4px;background:var(--gold);box-shadow:0 0 20px rgba(230,196,125,.5);transform-origin:center}
+#body{top:690px;font-size:46px;font-weight:800;letter-spacing:.12em;color:var(--sage)}#body strong{display:block;margin-top:24px;font-size:105px;letter-spacing:-.055em;color:var(--ivory)}
+#ending{top:610px}#ending small{display:block;font-size:30px;letter-spacing:.18em}#ending strong{display:block;margin-top:25px;font-size:124px;line-height:.94;color:var(--gold)}#ending em{display:block;margin-top:32px;font:600 italic 84px/1 var(--editorial);color:var(--ivory)}
+#brand{position:absolute;left:82px;top:1668px;font:italic 64px/1 Didot,var(--editorial);letter-spacing:-.055em}
+#pulse{position:absolute;left:420px;top:450px;width:240px;height:240px;border:2px solid var(--gold);border-radius:50%;opacity:0}
+#blank{position:absolute;inset:0;background:#000;opacity:0;z-index:20}
+</style></head><body><div id="root" data-composition-id="warm-testimony-reel" data-start="0" data-duration="8" data-width="1080" data-height="1920" data-fps="30"><div id="world"></div><div id="hook">WHAT IF YOU <b>STARTED</b><br>BEFORE YOU FELT READY?</div><div id="rule"></div><div id="body">ONE FAITHFUL STEP<strong>CHANGES THE STORY.</strong></div><div id="ending"><small>THE REMINDER</small><strong>START</strong><em>while learning.</em></div><div id="pulse"></div><div id="brand">your.name</div><div id="blank"></div></div><script>
+window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
+tl.set('#world',{scale:1},0);
+tl.from('#hook',{opacity:0,y:28,scale:.93,duration:.35,ease:'power3.out'},0);
+tl.from('#rule',{scaleX:0,duration:.5,ease:'power3.out'},.18);
+tl.to('#world',{scale:1.12,duration:2.8,ease:'sine.inOut'},0);
+tl.to(['#hook','#rule'],{opacity:0,y:-24,duration:.3,ease:'power2.in'},2.7);
+tl.fromTo('#body',{opacity:0,y:34},{opacity:1,y:0,duration:.45,ease:'power3.out'},3);
+tl.to('#body',{opacity:0,y:-20,duration:.3,ease:'power2.in'},5.35);
+tl.fromTo('#ending',{opacity:0,y:30},{opacity:1,y:0,duration:.45,ease:'power3.out'},5.65);
+tl.fromTo('#pulse',{opacity:0,scale:.45},{opacity:.5,scale:1,duration:.12,ease:'power2.out'},6.05);
+tl.to('#pulse',{opacity:0,scale:2.5,duration:.7,ease:'sine.out'},6.17);
+tl.to('#blank',{opacity:1,duration:.333333,ease:'sine.inOut'},7.6);tl.set('#blank',{opacity:1},7.933333);
+tl.to({}, {duration:8},0);window.__timelines['warm-testimony-reel']=tl;
+</script></body></html>

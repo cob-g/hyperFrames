@@ -8,7 +8,7 @@
 // Example: node scripts/preflight.mjs video-projects/may-shorts-19
 
 import { readFileSync, existsSync, statSync } from "node:fs";
-import { join, resolve, dirname } from "node:path";
+import { join, resolve, dirname, relative, isAbsolute } from "node:path";
 
 const SHADER_BLOCK_NAMES = new Set([
   "glitch", "whip-pan", "cinematic-zoom", "flash-through-white", "light-leak",
@@ -169,35 +169,13 @@ if (!rootWidth || !rootHeight) {
   ok("root_dimensions", `${rootWidth}x${rootHeight}`);
 }
 
-// Per the CLI's root_composition_missing_data_start warning, the runtime wants
-// data-start="0". But with an inline <video data-start=...>, the video_nested_in_timed_element
-// rule fires if the root also has data-start. Surface the tradeoff — don't fail either way.
-const inlineVideos = scanAllTags(html, "video");
-const videoWithDataStart = inlineVideos.find((v) => readAttr(v.raw, "data-start") !== null);
-
+// Composition roots are exempt from HyperFrames' timed-parent media rule.
+// Ordinary timed wrappers are checked by HyperFrames lint, not this root check.
 if (!rootStart) {
-  if (videoWithDataStart) {
-    warn(
-      "root_data_start_omitted_intentionally",
-      `root lacks data-start="0" — this is the correct choice when an inline <video data-start=...> exists (avoids video_nested_in_timed_element lint error). Acceptable.`
-    );
-  } else {
-    warn(
-      "root_missing_data_start",
-      `root <div> missing data-start="0" (CLI lint warns on this; add it if there is no inline <video data-start=...>)`
-    );
-    warns++;
-  }
+  warn("root_missing_data_start", 'root <div> missing data-start="0"');
+  warns++;
 } else {
-  if (videoWithDataStart) {
-    fail(
-      "root_data_start_conflicts_with_video",
-      `root has data-start="${rootStart}" AND an inline <video ${readAttr(videoWithDataStart.raw, "id") ? `id="${readAttr(videoWithDataStart.raw, "id")}"` : ""} data-start=...>. This triggers video_nested_in_timed_element at render time. Either remove data-start from root, or remove data-start from the <video>.`
-    );
-    hardFail++;
-  } else {
-    ok("root_data_start", `"${rootStart}"`);
-  }
+  ok("root_data_start", `"${rootStart}"`);
 }
 
 // 2) Inline-script timeline registration + duration
@@ -221,10 +199,20 @@ if (reg.keys.length === 0) {
   ok("timeline_registration", `window.__timelines["${rootId}"]`);
 }
 
-if (!hasTimelineContent(scriptBody)) {
+// A local runtime may build the registered timeline synchronously (for example
+// the simplicity kit). Inspect those scripts as well as inline tweens.
+const localScripts = scanAllTags(html, "script").flatMap(({ raw }) => {
+  const src = readAttr(raw, "src");
+  if (!src || /^(?:[a-z]+:|\/\/)/i.test(src)) return [];
+  const path = resolve(projectDir, src);
+  const rel = relative(projectDir, path);
+  if (rel.startsWith("..") || isAbsolute(rel) || !existsSync(path) || !statSync(path).isFile()) return [];
+  return [readFileSync(path, "utf8")];
+});
+if (!hasTimelineContent([scriptBody, ...localScripts].join("\n"))) {
   fail(
     "empty_timeline",
-    `script body contains no tl.to / tl.from / tl.set / tl.add calls — tl.duration() will be 0 and Studio will show 0:00 / 0:00. Add padding like tl.to({}, { duration: <seconds> }, 0) at minimum.`
+    `no visual timeline operations found in inline or local scripts. Add actual visual tweens or load the local runtime that constructs them.`
   );
   hardFail++;
 } else {

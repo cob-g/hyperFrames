@@ -28,3 +28,10 @@ placeholders. Replace them with your own verified copy before publishing a video
 The three videos in examples/showcase were also explicitly supplied by Nate for
 public inclusion as finished-output references. They retain their existing asset
 rights; inclusion does not grant rights to third-party brands or embedded media.
+# HyperFrames audio integration
+
+The helper subset in `vendor/hyperframes-media` comes from HeyGen HyperFrames,
+commit `a94466256ee0d59ac33b0866b74320b8460fb93c`. Its Apache-2.0 license and
+per-file provenance are retained in that directory. The local SFX bundle is
+stored separately under ignored `raw-media/hyperframes-audio/sfx`, with the
+upstream Pixabay credits. The source-code license does not replace media terms.

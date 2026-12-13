@@ -22,16 +22,23 @@ https://github.com/user-attachments/assets/4ad48761-d14c-407a-9dec-1b76a9afb04a
 
 ## What's included
 
-- **14 skills**, mirrored for both assistants, with their helper scripts and references.
+- **17 skills**, mirrored for both assistants, with their helper scripts and references.
 - **406 draft motion-graphics cards** across two styles, with manifests, CSS tokens, and editable slots.
 - **Two scene templates:** dark graph paper and a left glass popout.
 - Transcription, silence cutting, mistake detection, reviewed cut rendering,
   transcript retiming, EDL review, beat-sync validation, and preflight tools.
 - **Short-form editing:** reels, YouTube Shorts, hook and payoff planning, precise captions, moving B-roll, and audio review.
+- **Hype edits:** reference breakdowns, audio hit maps, 16th-note drum-grid pacing, masked-transition montages with on-device subject cutouts, and frame-checked beat sync.
 - **12 existing teaching projects** preserved from the original student kit.
 - A synthetic starter composition and editing fixture that need no footage or API key.
 
 ## Tools and optional services
+
+Local music/SFX integration is available through the [audio library guide](docs/AUDIO-LIBRARY.md).
+Use `$sound-design` in Codex or `/sound-design` in Claude Code to apply the
+[reusable soundtrack workflow](.claude/skills/sound-design/SKILL.md) to future edits.
+Run `npm run audio:list` for 19 offline effects. HeyGen catalogue music uses a
+one-time browser sign-in with `npm run audio:login`; editing and rendering stay local.
 
 **Nate uses ElevenLabs Scribe to transcribe and Kie.ai to generate videos and
 image assets.** Bring your own API keys and credits when using those services.
