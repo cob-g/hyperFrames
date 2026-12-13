@@ -1,0 +1,783 @@
+{
+  "duration": 90,
+  "tweens": [
+    {
+      "start": 7.5416667,
+      "end": 7.5416667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 7.5416667,
+      "end": 8.0416667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.4166667,
+      "end": 16.5833334,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.4166667,
+      "end": 16.6666667,
+      "targets": [
+        "person caller-real sticker"
+      ],
+      "props": [
+        "scale",
+        "y",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.4166667,
+      "end": 16.5,
+      "targets": [
+        "person caller-echo coral"
+      ],
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.5,
+      "end": 16.75,
+      "targets": [
+        "person caller-echo coral"
+      ],
+      "props": [
+        "x",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.5416667,
+      "end": 16.625,
+      "targets": [
+        "person caller-echo teal"
+      ],
+      "props": [
+        "x",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.5833333,
+      "end": 16.75,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.625,
+      "end": 16.875,
+      "targets": [
+        "person caller-echo teal"
+      ],
+      "props": [
+        "x",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 16.75,
+      "end": 16.9166667,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 18,
+      "end": 18,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 18,
+      "end": 18.4583333,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 20.7916667,
+      "end": 20.9583334,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 20.875,
+      "end": 21.0416667,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 20.9583333,
+      "end": 21.125,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 26.0416667,
+      "end": 26.0416667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 26.0416667,
+      "end": 26.5833334,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 31.4583333,
+      "end": 31.625,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 31.625,
+      "end": 31.7916667,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 31.7916667,
+      "end": 31.9583334,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 31.9583333,
+      "end": 32.125,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 34.75,
+      "end": 34.75,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 34.75,
+      "end": 35.1666667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 37.0416667,
+      "end": 37.25,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 40.25,
+      "end": 40.25,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 40.25,
+      "end": 40.9166667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 43,
+      "end": 43.2083333,
+      "targets": [
+        "meme-title"
+      ],
+      "props": [
+        "scale",
+        "y",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 43,
+      "end": 43.25,
+      "targets": [
+        "person officer-center sticker"
+      ],
+      "props": [
+        "scale",
+        "y",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 43.3333333,
+      "end": 43.5833333,
+      "targets": [
+        "person officer-left sticker"
+      ],
+      "props": [
+        "x",
+        "scale",
+        "rotation",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 43.6666667,
+      "end": 43.9166667,
+      "targets": [
+        "person officer-right sticker"
+      ],
+      "props": [
+        "x",
+        "scale",
+        "rotation",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 43.75,
+      "end": 43.9583333,
+      "targets": [
+        "multiply"
+      ],
+      "props": [
+        "scale",
+        "rotation",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 44.0416667,
+      "end": 44.7083335,
+      "targets": [
+        "person officer-center sticker"
+      ],
+      "props": [
+        "rotation"
+      ],
+      "repeat": 3
+    },
+    {
+      "start": 45.3333333,
+      "end": 45.3333333,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 45.3333333,
+      "end": 45.75,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 49.2916667,
+      "end": 49.2916667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 49.2916667,
+      "end": 49.7083334,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 53.0416667,
+      "end": 53.25,
+      "targets": [
+        "person mini mini-center sticker"
+      ],
+      "props": [
+        "y",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 53.2916667,
+      "end": 53.5,
+      "targets": [
+        "person mini mini-left sticker"
+      ],
+      "props": [
+        "y",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 53.5416667,
+      "end": 53.75,
+      "targets": [
+        "person mini mini-right sticker"
+      ],
+      "props": [
+        "y",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 54.2916667,
+      "end": 54.5,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 54.2916667,
+      "end": 54.5416667,
+      "targets": [
+        "person chorus-caller sticker"
+      ],
+      "props": [
+        "x",
+        "rotation",
+        "scale"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 54.2916667,
+      "end": 54.5,
+      "targets": [
+        "rays"
+      ],
+      "props": [
+        "scale",
+        "opacity"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 54.2916667,
+      "end": 54.625,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 54.3216667,
+      "end": 54.53,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 56.375,
+      "end": 56.375,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 56.375,
+      "end": 56.75,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 58.125,
+      "end": 58.3333333,
+      "targets": [
+        "reaction-panel panel-0"
+      ],
+      "props": [
+        "x",
+        "rotation",
+        "scale"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 58.2916667,
+      "end": 58.5,
+      "targets": [
+        "reaction-panel panel-1"
+      ],
+      "props": [
+        "y",
+        "rotation",
+        "scale"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 58.4583333,
+      "end": 58.6666666,
+      "targets": [
+        "reaction-panel panel-2"
+      ],
+      "props": [
+        "x",
+        "rotation",
+        "scale"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 61.25,
+      "end": 61.25,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 61.25,
+      "end": 61.6666667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 65.4583333,
+      "end": 65.66666660000001,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 67.5416667,
+      "end": 67.5416667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 67.5416667,
+      "end": 67.95833339999999,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 69.2916667,
+      "end": 69.45833339999999,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 69.3216667,
+      "end": 69.48833339999999,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 71.0416667,
+      "end": 71.2916667,
+      "targets": [
+        "person small-caller sticker"
+      ],
+      "props": [
+        "y",
+        "rotation",
+        "scale"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 74.1666667,
+      "end": 74.1666667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 74.1666667,
+      "end": 74.58333339999999,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 76.625,
+      "end": 76.7916667,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 76.75,
+      "end": 76.9166667,
+      "targets": [
+        {}
+      ],
+      "props": [
+        "attr"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 79.4166667,
+      "end": 79.4166667,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "transformOrigin"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 79.4166667,
+      "end": 79.83333339999999,
+      "targets": [
+        "camera"
+      ],
+      "props": [
+        "scale",
+        "startAt"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 82.25,
+      "end": 82.6666667,
+      "targets": [
+        "photo-card"
+      ],
+      "props": [
+        "scale",
+        "rotation",
+        "x",
+        "y"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 82.6666667,
+      "end": 84.4166667,
+      "targets": [
+        "photo-card"
+      ],
+      "props": [
+        "scale",
+        "rotation"
+      ],
+      "repeat": 0
+    },
+    {
+      "start": 89,
+      "end": 90,
+      "targets": [
+        "fade"
+      ],
+      "props": [
+        "opacity"
+      ],
+      "repeat": 0
+    }
+  ],
+  "errors": [],
+  "method": "Headless Studio timeline introspection; packaged animation-map tool unavailable because @hyperframes/producer is not installed.",
+  "deliberateHolds": "Live family footage continues between overlay bursts. Stills and brief graphic freezes are intentional."
+}

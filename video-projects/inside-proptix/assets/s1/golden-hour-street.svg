@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="Illustrated Australian suburban street at golden hour">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#CA7768"/><stop offset=".52" stop-color="#F2B66D"/><stop offset="1" stop-color="#FFD9A0"/>
+    </linearGradient>
+    <radialGradient id="sunrise">
+      <stop stop-color="#FFECD0" stop-opacity=".9"/>
+      <stop offset=".38" stop-color="#FFD9A0" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#FFD9A0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="boards" width="110" height="16" patternUnits="userSpaceOnUse">
+      <rect width="110" height="16" fill="#D9AD82"/>
+      <path d="M0 1h110" stroke="#F6D4A7" stroke-width="2"/>
+      <path d="M0 14h110" stroke="#B98970" stroke-width="2"/>
+    </pattern>
+    <pattern id="bricks" width="96" height="36" patternUnits="userSpaceOnUse">
+      <rect width="96" height="36" fill="#C5745A"/>
+      <path d="M0 0h96M0 18h96M47 0v18M0 18v18" stroke="#E1A583" stroke-width="2"/>
+      <path d="M6 7h24m32 19h29" stroke="#D08465" stroke-width="2"/>
+    </pattern>
+    <pattern id="fence" width="25" height="120" patternUnits="userSpaceOnUse">
+      <rect width="25" height="120" fill="#768276"/>
+      <path d="M3 0v120m16-120v120" stroke="#68736E" stroke-width="3"/>
+      <path d="M8 0v120" stroke="#939989" stroke-width="3"/>
+    </pattern>
+    <pattern id="tin" width="42" height="30" patternUnits="userSpaceOnUse" patternTransform="skewX(-22)">
+      <rect width="42" height="30" fill="#886963"/>
+      <path d="M0 0v30" stroke="#634F55" stroke-width="4"/>
+      <path d="M6 0v30" stroke="#B18B76" stroke-width="2"/>
+    </pattern>
+    <g id="front-window">
+      <rect width="118" height="142" fill="#F2D7AA"/>
+      <rect x="9" y="8" width="100" height="121" fill="#564D57"/>
+      <path d="M9 101 109 37v44l-78 48H9Z" fill="#766068"/>
+      <path d="M59 8v121M9 61h100" stroke="#D2B08D" stroke-width="5"/>
+      <path d="M-7 135h132v7H-7Z" fill="#FCE1B5"/>
+    </g>
+    <g id="shrubs">
+      <path d="M-14 28q-3-26 15-25 18-13 26 8 19-6 20 17Z" fill="#5D695E"/>
+      <path d="M-14 28q0-15 16-15 12-14 24 2 12-3 15 13Z" fill="#78816A"/>
+    </g>
+    <g id="blooms">
+      <path d="M-28 1q9-15 28-8 12-12 29 0 9 12-1 20-16 9-27 2-24 7-29-14Z" fill="currentColor"/>
+      <path d="M-20 0q9-5 17 0m10-3q8-6 16 0M0 9q10 3 15-2" fill="none" stroke="#E3A6C3" stroke-width="2.5" stroke-linecap="round" opacity=".65"/>
+    </g>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <ellipse cx="1390" cy="418" rx="540" ry="430" fill="url(#sunrise)"/>
+  <circle cx="1390" cy="419" r="84" fill="#FFE8BB"/>
+  <path d="M134 224q136-42 319-18 107 11 186-12-19 25-98 32H121ZM970 269q111-24 218-9-32 15-107 17H943Z" fill="#FFD9A0" opacity=".37"/>
+  <path d="M0 482q160-70 297-37 119-34 271-3 165-53 338-8 176-41 310 10 223-79 374 1 139-46 330-19v217H0Z" fill="#BB8274"/>
+  <path d="M0 516q211-60 363-31 170-46 323 1 142-29 299-9 146-20 275 13 165-24 298-10 145-27 362 1v158H0Z" fill="#9D716D"/>
+  <path d="M925 539v-48l66-45 74 56v35m25 3v-66l61-41 68 55v49m-1058 23v-62l68-39 64 43v50m1468 2v-64l51-36 73 45v55" fill="#845F64"/>
+  <path d="M903 499l89-60 87 59h-13l-74-47-73 48Zm178-15 71-57 76 60h-14l-62-47-60 44Zm-938 24 89-56 74 46-7 9-68-41-74 43Zm1595-7 83-58 86 53-6 10-79-46-69 48Z" fill="#A37770"/>
+
+  <path d="M0 708 1920 663v209H0Z" fill="#8C8469"/>
+  <path d="M0 733q359-34 648-12l242 18 604-28 426-43v135H0Z" fill="#A89668"/>
+  <path d="m0 775 1920-39v41L0 855Z" fill="#D1AD87"/>
+  <path d="m0 820 1920-56v17L0 856Z" fill="#F2CE9D"/>
+  <path d="m0 859 1920-78v299H0Z" fill="#826D69"/>
+  <path d="m0 862 1920-78v18L0 895Z" fill="#A88171"/>
+  <path d="m867 847 234-11 810 153 9 91h-360Z" fill="#6D6065" opacity=".56"/>
+  <path d="m0 975 532-20 382 125H0Z" fill="#695D64" opacity=".58"/>
+  <path d="m385 1064 286-11m288-17 213-8m259-17 192-7m218-16 79-2" fill="none" stroke="#C8AB92" stroke-width="6" stroke-linecap="round" opacity=".48"/>
+  <path d="M178 820l49-4m246-6 60-1m382-15 72-3m259-5 74-4m284-5 53-4" fill="none" stroke="#9F8574" stroke-width="3" opacity=".8"/>
+
+  <!-- corrugated steel boundary fence -->
+  <path d="M869 590 1248 566v153l-379 32Z" fill="url(#fence)"/>
+  <path d="m867 586 386-25v11l-386 27Z" fill="#A7A48C"/>
+  <path d="M968 583v160m112-168v159m118-166v157" stroke="#57675F" stroke-width="9"/>
+  <path d="M872 729l376-30v21l-376 31Z" fill="#5C685F" opacity=".6"/>
+  <path d="M925 748q198-18 313-23l75 42-333 27Z" fill="#736C5D" opacity=".6"/>
+
+  <!-- brick veneer home -->
+  <path d="M1200 545h642v171l-642 26Z" fill="url(#bricks)"/>
+  <path d="M1691 544h151v173l-151 7Z" fill="#9F5C54" opacity=".49"/>
+  <path d="m1163 551 143-127 441 4 139 105-37 27-649 18Z" fill="#78585C"/>
+  <path d="m1165 542 151-123 435 7 133 102-50 16-518-5Z" fill="#A46860"/>
+  <path d="m1316 425 434 8 126 92-559-6-132 16Z" fill="#B87B68"/>
+  <path d="m1304 441 468 13m-491 7 520 13m-544 6 574 14m-603 6 627 15m-659 6 681 12" stroke="#7F575C" stroke-width="4" opacity=".6"/>
+  <path d="m1318 425-4 113m76-110 16 112m59-111 34 113m42-111 53 112m23-112 71 113m7-111 87 112" stroke="#E3A27A" stroke-width="2.5" opacity=".57"/>
+  <path d="m1177 550 666-11v18l-663 16Z" fill="#F1B986"/>
+  <path d="M1482 459v-69h47v70Z" fill="#A65D53"/>
+  <path d="M1477 385h58v9h-58Z" fill="#E8AD83"/>
+  <path d="M1264 594h145v89l-145 4Z" fill="#F3CEA4"/>
+  <path d="M1274 602h125v70l-125 4Z" fill="#5D525B"/>
+  <path d="m1274 649 125-45v27l-112 44h-13Z" fill="#79636B"/>
+  <path d="M1336 601v74" stroke="#DDB997" stroke-width="5"/>
+  <path d="M1435 605h97v129l-97 5Z" fill="#986057"/>
+  <path d="M1449 610h70v120l-70 4Z" fill="#604B53"/>
+  <path d="M1499 668h8" stroke="#F2B66D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M1579 594h203v120l-203 10Z" fill="#D4A484"/>
+  <path d="M1590 601h180v106l-180 9Z" fill="#AD8273"/>
+  <path d="m1590 619 180-7m-180 24 180-7m-180 24 180-7m-180 24 180-8m-180 25 180-9" stroke="#D3A48A" stroke-width="3"/>
+  <path d="m1595 716 176-8 68 58-280 9Z" fill="#BAAB8B"/>
+  <path d="m1442 736 83-4 11 44-113 5Z" fill="#CEAE88"/>
+  <use href="#shrubs" x="1220" y="711"/>
+  <use href="#shrubs" x="1261" y="712"/>
+  <use href="#shrubs" x="1370" y="704"/>
+
+  <!-- weatherboard bungalow and verandah -->
+  <path d="M115 519h715v225l-715 19Z" fill="url(#boards)"/>
+  <path d="M115 519h157v239l-157 5Z" fill="#846760" opacity=".39"/>
+  <path d="m73 521 173-173 413 22 226 137-32 30-604 10Z" fill="#6F555A"/>
+  <path d="m238 345 428 20 220 140-630-1Z" fill="url(#tin)"/>
+  <path d="m69 523 169-178 30 1-16 32-155 156Z" fill="#F0C599"/>
+  <path d="m103 522 147-150 113 149Z" fill="url(#boards)"/>
+  <path d="m131 511 121-119 98 120" stroke="#F2CEA6" stroke-width="6" fill="none"/>
+  <path d="M224 466h53v36h-53Z" fill="#E8C39B"/>
+  <path d="M230 472h41v23h-41Z" fill="#745E61"/>
+  <path d="M250 472v23" stroke="#E8C39B" stroke-width="4"/>
+  <path d="M340 485h529l-11 19-492 16Z" fill="#B88C75"/>
+  <path d="M377 332h60v71h-60Z" fill="url(#bricks)"/>
+  <path d="M371 330h71v10h-71Z" fill="#F0B88C"/>
+  <path d="M796 414v-34m-37 8 74 8m-65-24 55 7m-40-19 26 5" stroke="#624F58" stroke-width="3"/>
+  <path d="m272 562 91-59 502 1 50 42-34 17-610 20Z" fill="url(#tin)"/>
+  <path d="m265 563 646-20v16l-646 24Z" fill="#F1C999"/>
+  <path d="m268 584 623-24v181l-623 18Z" fill="#624C57" opacity=".27"/>
+  <use href="#front-window" x="125" y="565" transform="translate(20 39) scale(.94)"/>
+  <use href="#front-window" x="360" y="588"/>
+  <use href="#front-window" x="642" y="579"/>
+  <path d="M520 592h91v152l-91 3Z" fill="#E7C39C"/>
+  <path d="M530 603h71v140l-71 3Z" fill="#665259"/>
+  <path d="M543 615h45v54h-45Z" fill="#95716D"/>
+  <path d="M590 687h5" stroke="#FFD9A0" stroke-width="5" stroke-linecap="round"/>
+  <path d="M276 739l613-16v24l-613 21Z" fill="#947368"/>
+  <path d="m280 735 609-15v6l-609 17Z" fill="#F2CEA6"/>
+  <path d="m286 576 12-1v170l-12 1Zm208-7 12-1v170l-12 1Zm130-4 12-1v170l-12 1Zm235-8 12-1v171l-12 1Z" fill="#FCE1B5"/>
+  <path d="M300 686l192-5m147-4 218-7m-557 52 192-5m147-5 218-8" stroke="#F2CEA6" stroke-width="6"/>
+  <path d="M323 685v37m34-38v37m36-38v37m35-38v37m35-38v37m200-42v37m34-38v37m37-38v37m35-38v37m35-38v37m34-38v37" stroke="#DCC19A" stroke-width="3.5"/>
+  <path d="m499 746 134-5 20 11-171 6Zm-17 12 171-6 17 12-204 6Zm-16 12 204-6 9 7-217 9Z" fill="#BD9A81"/>
+  <path d="m505 776 122-6 17 34-156 7Z" fill="#CFAC88"/>
+  <use href="#shrubs" x="298" y="738"/>
+  <use href="#shrubs" x="353" y="738"/>
+  <use href="#shrubs" x="768" y="724"/>
+  <use href="#shrubs" x="827" y="719"/>
+
+  <!-- jacaranda and dappled verge -->
+  <path d="M116 772q-19-76-21-160t24-207l18-33 14 14q-29 123-24 222 8 91 29 155Z" fill="#6D5158"/>
+  <path d="M119 585q-26-106-98-168L0 379l3-25q113 89 131 174m-8 40q49-105 134-140l19 7q-109 72-143 170m-11-112q1-87-39-152l11-15q52 77 48 148" fill="#6D5158"/>
+  <path d="M129 625q14 115 36 135l-21 7q-18-46-23-101Z" fill="#926662"/>
+  <path d="M0 365q34-74 101-47 62-75 139-25 37-23 88 14 33 25 28 56 52 49 6 90-51 34-93 5-34 45-101 12-49 43-91-10-45 12-77-13Z" fill="#7D587C"/>
+  <path d="M0 335q31-50 89-37 35-59 92-40 37-14 89 17 35-18 78 24 32 24 2 57-36 32-72 8-55 37-96 13-56 37-100-3-50 38-82 2Z" fill="#9C6796"/>
+  <path d="M0 321q43-28 85-18 21-47 66-43 51-38 84 13 48-11 64 16-22 30-58 25-42 16-69-4-46 38-81 18-49 29-91 4Z" fill="#AD75A8"/>
+  <path d="M0 407q48-39 94-8 35-18 74 9 46-33 98 18 50-24 91-5-34 55-88 37-42 42-100 12-54 41-92-9-52 15-77-13Z" fill="#8B5B89"/>
+  <g color="#BD84B4">
+    <use href="#blooms" x="39" y="318"/><use href="#blooms" x="135" y="285"/><use href="#blooms" x="206" y="265"/>
+    <use href="#blooms" x="278" y="296"/><use href="#blooms" x="333" y="318"/><use href="#blooms" x="162" y="330"/>
+    <use href="#blooms" x="91" y="357"/><use href="#blooms" x="234" y="351"/><use href="#blooms" x="304" y="374"/>
+  </g>
+  <g color="#A976A2">
+    <use href="#blooms" x="57" y="407"/><use href="#blooms" x="110" y="435"/><use href="#blooms" x="181" y="401"/>
+    <use href="#blooms" x="226" y="439"/><use href="#blooms" x="288" y="420"/><use href="#blooms" x="342" y="434"/>
+  </g>
+  <path d="m73 764 83-7 234 67-45 4Zm14 14 46-1 182 54-41 2Z" fill="#6D615D" opacity=".62"/>
+  <g fill="#BB86A6">
+    <ellipse cx="60" cy="783" rx="9" ry="3"/><ellipse cx="91" cy="791" rx="14" ry="3"/>
+    <ellipse cx="150" cy="776" rx="8" ry="3"/><ellipse cx="176" cy="801" rx="12" ry="3"/>
+    <ellipse cx="218" cy="785" rx="12" ry="3"/><ellipse cx="261" cy="804" rx="7" ry="2"/>
+    <ellipse cx="294" cy="790" rx="10" ry="2"/><ellipse cx="328" cy="813" rx="12" ry="3"/>
+    <ellipse cx="348" cy="794" rx="6" ry="2"/><ellipse cx="408" cy="808" rx="8" ry="2"/>
+  </g>
+
+  <!-- poles and overhead lines -->
+  <path d="M715 713l18-486 10 1-12 483Z" fill="#74575C"/>
+  <path d="m707 258 78 9m-39 16 61 7" stroke="#74575C" stroke-width="7"/>
+  <path d="m725 251 0 10m31-6 0 10m24-7 0 10m-17 10 0 9m32-5 0 9" stroke="#594955" stroke-width="4"/>
+  <path d="m1836 715 9-567h13l-4 566Z" fill="#664F57"/>
+  <path d="m1810 173 76 4m-70 24 69 4" stroke="#664F57" stroke-width="8"/>
+  <path d="M1818 163v12m28-11v12m33-10v13m-50 12v13m39-11v13" stroke="#534652" stroke-width="4"/>
+  <path d="M0 151q382 126 725 104 550 35 1124-83l71-19M0 177q413 119 756 83 544 34 1123-85l41-11M0 216q384 96 766 69 488 31 1064-83l90-21M0 238q407 92 795 52 491 23 1074-87l51-12" stroke="#624F58" stroke-width="2.8" fill="none" opacity=".79"/>
+</svg>

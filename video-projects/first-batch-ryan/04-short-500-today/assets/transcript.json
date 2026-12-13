@@ -1,0 +1,624 @@
+{
+ "words": [
+  {
+   "text": "I've",
+   "start": 0.06,
+   "end": 0.2
+  },
+  {
+   "text": "already",
+   "start": 0.26,
+   "end": 0.52
+  },
+  {
+   "text": "made",
+   "start": 0.62,
+   "end": 1
+  },
+  {
+   "text": "about",
+   "start": 1.12,
+   "end": 1.36
+  },
+  {
+   "text": "$500",
+   "start": 1.38,
+   "end": 1.94
+  },
+  {
+   "text": "in",
+   "start": 2.08,
+   "end": 2.18
+  },
+  {
+   "text": "commission,",
+   "start": 2.3,
+   "end": 2.82
+  },
+  {
+   "text": "working",
+   "start": 2.97,
+   "end": 3.37
+  },
+  {
+   "text": "roughly",
+   "start": 3.43,
+   "end": 3.71
+  },
+  {
+   "text": "two",
+   "start": 3.91,
+   "end": 4.19
+  },
+  {
+   "text": "to",
+   "start": 4.27,
+   "end": 4.33
+  },
+  {
+   "text": "two",
+   "start": 4.39,
+   "end": 4.53
+  },
+  {
+   "text": "and",
+   "start": 4.53,
+   "end": 4.59
+  },
+  {
+   "text": "a",
+   "start": 4.59,
+   "end": 4.61
+  },
+  {
+   "text": "half",
+   "start": 4.65,
+   "end": 4.83
+  },
+  {
+   "text": "hours",
+   "start": 4.87,
+   "end": 5.19
+  },
+  {
+   "text": "today",
+   "start": 5.23,
+   "end": 5.55
+  },
+  {
+   "text": "on",
+   "start": 5.79,
+   "end": 5.97
+  },
+  {
+   "text": "AI",
+   "start": 6.17,
+   "end": 6.43
+  },
+  {
+   "text": "generated",
+   "start": 6.49,
+   "end": 6.91
+  },
+  {
+   "text": "content,",
+   "start": 6.93,
+   "end": 7.45
+  },
+  {
+   "text": "specifically",
+   "start": 7.59,
+   "end": 8.21
+  },
+  {
+   "text": "in",
+   "start": 8.37,
+   "end": 8.47
+  },
+  {
+   "text": "the",
+   "start": 8.55,
+   "end": 8.65
+  },
+  {
+   "text": "fashion",
+   "start": 8.77,
+   "end": 9.19
+  },
+  {
+   "text": "niche",
+   "start": 9.21,
+   "end": 9.55
+  },
+  {
+   "text": "on",
+   "start": 9.83,
+   "end": 10.07
+  },
+  {
+   "text": "TikTok.",
+   "start": 10.25,
+   "end": 10.65
+  },
+  {
+   "text": "And",
+   "start": 10.79,
+   "end": 10.87
+  },
+  {
+   "text": "this",
+   "start": 10.87,
+   "end": 10.99
+  },
+  {
+   "text": "is",
+   "start": 11.03,
+   "end": 11.11
+  },
+  {
+   "text": "a",
+   "start": 11.15,
+   "end": 11.17
+  },
+  {
+   "text": "fresh",
+   "start": 11.31,
+   "end": 11.69
+  },
+  {
+   "text": "list",
+   "start": 11.83,
+   "end": 12.19
+  },
+  {
+   "text": "that",
+   "start": 12.45,
+   "end": 12.63
+  },
+  {
+   "text": "runs",
+   "start": 12.79,
+   "end": 13.11
+  },
+  {
+   "text": "every",
+   "start": 13.17,
+   "end": 13.33
+  },
+  {
+   "text": "single",
+   "start": 13.41,
+   "end": 13.63
+  },
+  {
+   "text": "morning.",
+   "start": 13.65,
+   "end": 14.01
+  },
+  {
+   "text": "So",
+   "start": 14.19,
+   "end": 14.31
+  },
+  {
+   "text": "when",
+   "start": 14.65,
+   "end": 14.77
+  },
+  {
+   "text": "you",
+   "start": 14.79,
+   "end": 14.87
+  },
+  {
+   "text": "wake",
+   "start": 14.89,
+   "end": 15.07
+  },
+  {
+   "text": "up",
+   "start": 15.09,
+   "end": 15.19
+  },
+  {
+   "text": "in",
+   "start": 15.23,
+   "end": 15.29
+  },
+  {
+   "text": "the",
+   "start": 15.29,
+   "end": 15.37
+  },
+  {
+   "text": "morning,",
+   "start": 15.39,
+   "end": 15.75
+  },
+  {
+   "text": "you",
+   "start": 15.87,
+   "end": 15.99
+  },
+  {
+   "text": "will",
+   "start": 16.01,
+   "end": 16.17
+  },
+  {
+   "text": "have",
+   "start": 16.25,
+   "end": 16.57
+  },
+  {
+   "text": "a",
+   "start": 16.73,
+   "end": 16.75
+  },
+  {
+   "text": "list",
+   "start": 16.97,
+   "end": 17.25
+  },
+  {
+   "text": "of",
+   "start": 17.35,
+   "end": 17.47
+  },
+  {
+   "text": "the",
+   "start": 17.55,
+   "end": 17.63
+  },
+  {
+   "text": "top",
+   "start": 17.75,
+   "end": 18.13
+  },
+  {
+   "text": "products,",
+   "start": 18.27,
+   "end": 18.95
+  },
+  {
+   "text": "the",
+   "start": 19.01,
+   "end": 19.11
+  },
+  {
+   "text": "top",
+   "start": 19.19,
+   "end": 19.47
+  },
+  {
+   "text": "videos",
+   "start": 19.67,
+   "end": 20.21
+  },
+  {
+   "text": "that",
+   "start": 20.25,
+   "end": 20.39
+  },
+  {
+   "text": "are",
+   "start": 20.45,
+   "end": 20.57
+  },
+  {
+   "text": "trending",
+   "start": 20.63,
+   "end": 21.07
+  },
+  {
+   "text": "right",
+   "start": 21.13,
+   "end": 21.33
+  },
+  {
+   "text": "now",
+   "start": 21.35,
+   "end": 21.61
+  },
+  {
+   "text": "on",
+   "start": 21.89,
+   "end": 22.09
+  },
+  {
+   "text": "TikTok.",
+   "start": 22.41,
+   "end": 22.91
+  },
+  {
+   "text": "The",
+   "start": 23.037,
+   "end": 23.117
+  },
+  {
+   "text": "nice",
+   "start": 23.157,
+   "end": 23.457
+  },
+  {
+   "text": "thing",
+   "start": 23.497,
+   "end": 23.697
+  },
+  {
+   "text": "about",
+   "start": 23.737,
+   "end": 24.037
+  },
+  {
+   "text": "the",
+   "start": 24.097,
+   "end": 24.177
+  },
+  {
+   "text": "viral",
+   "start": 24.237,
+   "end": 24.577
+  },
+  {
+   "text": "product",
+   "start": 24.637,
+   "end": 25.037
+  },
+  {
+   "text": "section",
+   "start": 25.077,
+   "end": 25.357
+  },
+  {
+   "text": "that",
+   "start": 25.377,
+   "end": 25.477
+  },
+  {
+   "text": "I",
+   "start": 25.557,
+   "end": 25.577
+  },
+  {
+   "text": "absolutely",
+   "start": 25.617,
+   "end": 25.937
+  },
+  {
+   "text": "love,",
+   "start": 26.037,
+   "end": 26.317
+  },
+  {
+   "text": "your",
+   "start": 26.457,
+   "end": 26.577
+  },
+  {
+   "text": "top",
+   "start": 26.657,
+   "end": 26.957
+  },
+  {
+   "text": "40",
+   "start": 26.977,
+   "end": 27.477
+  },
+  {
+   "text": "is",
+   "start": 27.617,
+   "end": 27.717
+  },
+  {
+   "text": "going",
+   "start": 27.777,
+   "end": 28.097
+  },
+  {
+   "text": "to",
+   "start": 28.137,
+   "end": 28.217
+  },
+  {
+   "text": "be",
+   "start": 28.257,
+   "end": 28.357
+  },
+  {
+   "text": "filtered",
+   "start": 28.497,
+   "end": 28.997
+  },
+  {
+   "text": "already",
+   "start": 29.057,
+   "end": 29.377
+  },
+  {
+   "text": "for",
+   "start": 29.557,
+   "end": 29.757
+  },
+  {
+   "text": "you",
+   "start": 29.837,
+   "end": 29.977
+  },
+  {
+   "text": "for",
+   "start": 30.277,
+   "end": 30.577
+  },
+  {
+   "text": "saturation",
+   "start": 30.717,
+   "end": 31.517
+  },
+  {
+   "text": "levels",
+   "start": 31.597,
+   "end": 32.017
+  },
+  {
+   "text": "that",
+   "start": 32.077,
+   "end": 32.277
+  },
+  {
+   "text": "are",
+   "start": 32.357,
+   "end": 32.497
+  },
+  {
+   "text": "going",
+   "start": 32.577,
+   "end": 32.957
+  },
+  {
+   "text": "to",
+   "start": 33.077,
+   "end": 33.237
+  },
+  {
+   "text": "be",
+   "start": 33.357,
+   "end": 33.457
+  },
+  {
+   "text": "the",
+   "start": 33.597,
+   "end": 33.677
+  },
+  {
+   "text": "best",
+   "start": 33.837,
+   "end": 34.177
+  },
+  {
+   "text": "possible",
+   "start": 34.257,
+   "end": 34.757
+  },
+  {
+   "text": "scenario",
+   "start": 34.897,
+   "end": 35.417
+  },
+  {
+   "text": "for",
+   "start": 35.577,
+   "end": 35.717
+  },
+  {
+   "text": "you",
+   "start": 35.757,
+   "end": 35.857
+  },
+  {
+   "text": "to",
+   "start": 35.917,
+   "end": 36.017
+  },
+  {
+   "text": "achieve",
+   "start": 36.157,
+   "end": 36.457
+  },
+  {
+   "text": "results,",
+   "start": 36.457,
+   "end": 36.837
+  },
+  {
+   "text": "none",
+   "start": 37.023,
+   "end": 37.183
+  },
+  {
+   "text": "of",
+   "start": 37.183,
+   "end": 37.243
+  },
+  {
+   "text": "that",
+   "start": 37.283,
+   "end": 37.463
+  },
+  {
+   "text": "is",
+   "start": 37.503,
+   "end": 37.603
+  },
+  {
+   "text": "guaranteed,",
+   "start": 37.643,
+   "end": 38.103
+  },
+  {
+   "text": "of",
+   "start": 38.123,
+   "end": 38.183
+  },
+  {
+   "text": "course,",
+   "start": 38.223,
+   "end": 38.523
+  },
+  {
+   "text": "but",
+   "start": 38.583,
+   "end": 38.783
+  },
+  {
+   "text": "we're",
+   "start": 38.943,
+   "end": 39.063
+  },
+  {
+   "text": "going",
+   "start": 39.063,
+   "end": 39.183
+  },
+  {
+   "text": "to",
+   "start": 39.183,
+   "end": 39.223
+  },
+  {
+   "text": "filter",
+   "start": 39.263,
+   "end": 39.563
+  },
+  {
+   "text": "out",
+   "start": 39.643,
+   "end": 39.823
+  },
+  {
+   "text": "products",
+   "start": 39.883,
+   "end": 40.323
+  },
+  {
+   "text": "that",
+   "start": 40.323,
+   "end": 40.463
+  },
+  {
+   "text": "are",
+   "start": 40.483,
+   "end": 40.583
+  },
+  {
+   "text": "heavily",
+   "start": 40.683,
+   "end": 41.083
+  },
+  {
+   "text": "saturated.",
+   "start": 41.203,
+   "end": 41.883
+  }
+ ]
+}

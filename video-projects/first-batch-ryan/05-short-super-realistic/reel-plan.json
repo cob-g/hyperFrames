@@ -1,0 +1,133 @@
+{
+ "title": "Ryan - Super realistic AI fashion (Short)",
+ "duration": 44.43,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "headline": {
+  "kicker": "AI fashion UGC",
+  "text": "*Super* realistic|and fully AI"
+ },
+ "captions": {
+  "maxWords": 4,
+  "maxChars": 22,
+  "keywords": [
+   "Vidorra",
+   "Kalodata",
+   "Cassie",
+   "AI",
+   "iPhone"
+  ],
+  "fixes": {
+   "i'll": "I'll",
+   "i'm": "I'm",
+   "i": "I",
+   "duo": "duet"
+  }
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "t": 0,
+   "until": "pulling up-0.6",
+   "clips": [
+    "assets/media/still-robe.png",
+    "assets/media/still-robe-close.png",
+    "assets/media/still-cassie.png"
+   ],
+   "exit": "flash"
+  },
+  {
+   "type": "checks",
+   "t": "pulling up-0.5",
+   "until": "one thing i want-0.1",
+   "media": "assets/media/still-robe-close.png",
+   "kicker": "Made with AI",
+   "title": "The realism",
+   "items": [
+    {
+     "text": "Pulling the string",
+     "at": "pulling up on the string"
+    },
+    {
+     "text": "Fabric twills",
+     "at": "little twills"
+    },
+    {
+     "text": "Hands + nails",
+     "at": "hands nails"
+    },
+    {
+     "text": "Freckles",
+     "at": "freckles"
+    }
+   ],
+   "stamp": {
+    "text": "Looks really good",
+    "at": "backdrop"
+   }
+  },
+  {
+   "type": "callout",
+   "t": "one thing i want-0.1",
+   "until": "this sort of style-0.15",
+   "icon": "image",
+   "title": "\"What a mess?\"",
+   "sub": "The background on purpose"
+  },
+  {
+   "type": "callout",
+   "t": "this sort of style-0.1",
+   "until": "perfectly clean-0.15",
+   "icon": "bolt",
+   "title": "This style works",
+   "sub": "Really well, right now"
+  },
+  {
+   "type": "callout",
+   "t": "perfectly clean-0.1",
+   "until": "I love the freckles-0.1",
+   "icon": "star",
+   "title": "Too perfect looks fake",
+   "sub": "This looks realistic"
+  },
+  {
+   "type": "endslate",
+   "t": "the freckles on her.>+0.3",
+   "kicker": "AI fashion UGC",
+   "title": "Follow for more",
+   "sub": "Full video on the channel"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   96,
+   66,
+   1594,
+   897
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 250,
+  "pos": [
+   770,
+   280
+  ],
+  "shape": "circle",
+  "face": [
+   101,
+   101,
+   202
+  ],
+  "ring": false,
+  "glow": "edge",
+  "radius": 125,
+  "states": []
+ },
+ "music": false
+}

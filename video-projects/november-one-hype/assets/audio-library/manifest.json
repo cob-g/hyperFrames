@@ -1,0 +1,42 @@
+[
+  {
+    "kind": "sfx",
+    "name": "pop",
+    "source": "HyperFrames bundled SFX",
+    "file": "assets/sfx/pop.mp3",
+    "start": 43,
+    "volume": 0.1,
+    "duration": 0.72,
+    "license": "Pixabay Content License; see assets/sfx/HYPERFRAMES-CREDITS.md"
+  },
+  {
+    "kind": "sfx",
+    "name": "whoosh-short",
+    "source": "HyperFrames bundled SFX",
+    "file": "assets/sfx/whoosh-short.mp3",
+    "start": 53.8,
+    "volume": 0.1,
+    "duration": 0.574688,
+    "license": "Pixabay Content License; see assets/sfx/HYPERFRAMES-CREDITS.md"
+  },
+  {
+    "kind": "sfx",
+    "name": "impact-bass-1",
+    "source": "HyperFrames bundled SFX",
+    "file": "assets/sfx/impact-bass-1.mp3",
+    "start": 54.33,
+    "volume": 0.07,
+    "duration": 2.115906,
+    "license": "Pixabay Content License; see assets/sfx/HYPERFRAMES-CREDITS.md"
+  },
+  {
+    "kind": "sfx",
+    "name": "click-soft",
+    "source": "HyperFrames bundled SFX",
+    "file": "assets/sfx/click-soft.mp3",
+    "start": 57,
+    "volume": 0.08,
+    "duration": 0.365688,
+    "license": "Pixabay Content License; see assets/sfx/HYPERFRAMES-CREDITS.md"
+  }
+]

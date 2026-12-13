@@ -1,0 +1,96 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "l4.rough.json",
+ "words": [
+  {
+   "text": "Every",
+   "start": 0.04,
+   "end": 0.34,
+   "nucleus": 0.04
+  },
+  {
+   "text": "good",
+   "start": 0.46,
+   "end": 0.64,
+   "nucleus": 0.52
+  },
+  {
+   "text": "property",
+   "start": 0.68,
+   "end": 1.0,
+   "nucleus": 0.78
+  },
+  {
+   "text": "decision",
+   "start": 1.06,
+   "end": 1.46,
+   "nucleus": 1.1
+  },
+  {
+   "text": "starts",
+   "start": 1.62,
+   "end": 2.0,
+   "nucleus": 1.78
+  },
+  {
+   "text": "in",
+   "start": 2.04,
+   "end": 2.1,
+   "nucleus": 2.04
+  },
+  {
+   "text": "the",
+   "start": 2.12,
+   "end": 2.18,
+   "nucleus": 2.16
+  },
+  {
+   "text": "same",
+   "start": 2.24,
+   "end": 2.48,
+   "nucleus": 2.32
+  },
+  {
+   "text": "place.",
+   "start": 2.48,
+   "end": 2.9,
+   "nucleus": 2.62
+  },
+  {
+   "text": "Not",
+   "start": 3.7,
+   "end": 3.84,
+   "nucleus": 3.76
+  },
+  {
+   "text": "with",
+   "start": 3.86,
+   "end": 3.96,
+   "nucleus": 3.88
+  },
+  {
+   "text": "a",
+   "start": 4.0,
+   "end": 4.02,
+   "nucleus": 4.0
+  },
+  {
+   "text": "listing.",
+   "start": 4.08,
+   "end": 4.44,
+   "nucleus": 4.12
+  },
+  {
+   "text": "With",
+   "start": 5.02,
+   "end": 5.16,
+   "nucleus": 5.06
+  },
+  {
+   "text": "you.",
+   "start": 5.18,
+   "end": 5.32,
+   "nucleus": 5.18
+  }
+ ]
+}

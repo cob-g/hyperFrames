@@ -1,0 +1,598 @@
+{
+ "title": "Ryan - Creating AI characters (proof-first)",
+ "duration": 472.03,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "music": false,
+ "captions": {
+  "maxWords": 6,
+  "maxChars": 34,
+  "highlight": true,
+  "keywords": [
+   "Vidorra",
+   "Vidorra.io",
+   "Kalodata",
+   "Higgsfield",
+   "Claude",
+   "ChatGPT",
+   "Cassie",
+   "Nano Banana",
+   "TikTok",
+   "GMV",
+   "also"
+  ],
+  "fixes": {
+   "7.50": "7:50",
+   "p.m.": "PM",
+   "months,": "months."
+  }
+ },
+ "beats": [
+  {
+   "_": "v2 cold open: his claim as kinetic type, a new picture on each part of the sentence, his face on the punchline",
+   "type": "coldopen",
+   "t": 0,
+   "until": "First things first-0.12",
+   "exit": "flash",
+   "shots": [
+    {
+     "kind": "wall",
+     "text": "I did *all of this*",
+     "hero": "assets/media/result.mp4",
+     "wall": "assets/media/open-wall.png",
+     "cardsAt": "all of this",
+     "cards": [
+      "assets/media/still-red.png",
+      "assets/media/still-burgundy.png",
+      "assets/media/cassie-photo.png",
+      "assets/media/still-coat.png"
+     ]
+    },
+    {
+     "kind": "timer",
+     "at": "in probably-0.06",
+     "from": "in probably",
+     "land": "two minutes",
+     "to": "2:00",
+     "bg": "assets/media/open-wall.png",
+     "text": "*2 minutes*",
+     "textAt": "two minutes",
+     "chip": {
+      "text": "at most",
+      "at": "at most",
+      "icon": "clock"
+     }
+    },
+    {
+     "kind": "panel",
+     "at": "using mostly-0.06",
+     "media": "assets/media/open-assistant.png",
+     "side": "assets/media/open-videos.png",
+     "text": "mostly|*AI*",
+     "chip": {
+      "text": "AI assistant",
+      "at": "assistant",
+      "icon": "sparkle"
+     },
+     "size": 196
+    },
+    {
+     "kind": "face",
+     "at": "and I barely-0.06",
+     "text": "I barely had to do",
+     "text2": "*any work*",
+     "face": [
+      101,
+      101,
+      170
+     ],
+     "meter": {
+      "label": "My work",
+      "at": "work",
+      "fill": 0.05
+     }
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "head to Vidorra.io-0.1",
+   "until": "My background-0.3",
+   "icon": "globe",
+   "title": "Vidorra.io",
+   "sub": "My tool for the past 6 months"
+  },
+  {
+   "_": "v2: the backstory as a big track, one stage per line (was a small timeline over the dimmed app for 27 s)",
+   "type": "story",
+   "t": "My background-0.12",
+   "until": "First things first, where+0.3",
+   "kicker": "How I got here",
+   "stages": [
+    {
+     "at": "My background",
+     "icon": "cart",
+     "title": "Seller",
+     "sub": "Built a brand on TikTok",
+     "chip": {
+      "text": "1.5 years",
+      "at": "a year and a half",
+      "icon": "clock"
+     }
+    },
+    {
+     "at": "became an affiliate",
+     "icon": "user",
+     "title": "Affiliate",
+     "sub": "UGC · brand deals"
+    },
+    {
+     "at": "got tired of that",
+     "icon": "x",
+     "title": "Tired of",
+     "items": [
+      {
+       "text": "Waiting for samples",
+       "at": "wait for samples"
+      },
+      {
+       "text": "Filming myself",
+       "at": "film myself"
+      }
+     ]
+    },
+    {
+     "at": "found AI content",
+     "icon": "sparkle",
+     "title": "AI content",
+     "chips": [
+      {
+       "text": "Higgsfield",
+       "at": "Higgsfield",
+       "icon": "film"
+      },
+      {
+       "text": "Claude",
+       "at": "Claude",
+       "icon": "robot"
+      }
+     ]
+    },
+    {
+     "at": "came across Vidorra",
+     "icon": "bolt",
+     "title": "Vidorra",
+     "gold": true,
+     "big": {
+      "text": "10× easier",
+      "at": "10 times"
+     }
+    }
+   ]
+  },
+  {
+   "_": "a whole bunch of characters -> struck -> one anchor avatar",
+   "type": "stack",
+   "t": "I think for a lot of beginners-0.1",
+   "until": "So to do that-0.1",
+   "kicker": "Beginners make",
+   "items": [
+    {
+     "text": "A whole bunch of characters",
+     "icon": "user",
+     "at": "whole bunch"
+    }
+   ],
+   "strike": {
+    "at": "the best pages"
+   },
+   "result": {
+    "text": "One anchor avatar",
+    "sub": "The same face across your portfolio",
+    "kicker": "The best pages",
+    "at": "anchor image"
+   }
+  },
+  {
+   "type": "callout",
+   "t": "library under your work-0.1",
+   "until": "Now I have a few-0.1",
+   "icon": "list",
+   "title": "Library → Characters",
+   "sub": "Under Your work"
+  },
+  {
+   "type": "callout",
+   "t": "I usually use him-0.1",
+   "until": "Alyssa and Cassie-0.1",
+   "icon": "user",
+   "title": "Martin",
+   "sub": "Men's skincare · athletic wear"
+  },
+  {
+   "type": "callout",
+   "t": "So Cassie is-0.1",
+   "until": "So let's figure out-0.2",
+   "icon": "star",
+   "title": "Cassie",
+   "sub": "My go-to UGC affiliate"
+  },
+  {
+   "type": "point",
+   "t": "So step one-0.1",
+   "until": "So make your character-0.05",
+   "kicker": "Step 1",
+   "title": "Make your *character*",
+   "sub": "Who are they?"
+  },
+  {
+   "type": "callout",
+   "t": "this enhance feature-0.1",
+   "until": "just wait and see-0.1",
+   "icon": "sparkle",
+   "title": "Enhance",
+   "sub": "Your words → a detailed prompt"
+  },
+  {
+   "type": "callout",
+   "t": "A woman in her-0.1",
+   "until": "Once your character has generated-0.1",
+   "icon": "user",
+   "title": "My prompt",
+   "sub": "A woman in her 30s, curly dark hair, warm smile"
+  },
+  {
+   "type": "callout",
+   "t": "builds your whole sheet-0.1",
+   "until": "which looks great>+0.2",
+   "icon": "layers",
+   "title": "A full character sheet",
+   "sub": "Face · front, side, back · hairstyles"
+  },
+  {
+   "type": "callout",
+   "t": "So what does that one credit-0.1",
+   "until": "The prompting here-0.1",
+   "icon": "sparkle",
+   "title": "What 1 credit gets you",
+   "sub": "A full, detailed prompt"
+  },
+  {
+   "type": "point",
+   "t": "next we're going to find-0.1",
+   "until": "so i like this daily viral-0.05",
+   "kicker": "Step 2",
+   "title": "Find a *product*",
+   "sub": "Vidorra's daily viral"
+  },
+  {
+   "type": "callout",
+   "t": "i was using Kalodata-0.1",
+   "until": "daily viral section that they have for us>+0.2",
+   "icon": "dollar",
+   "title": "One subscription",
+   "sub": "Kalodata and other tools cancelled"
+  },
+  {
+   "type": "counter",
+   "t": "Only 11 creators-0.1",
+   "until": "Creators posting videos-0.1",
+   "kicker": "Vintage oversize hoodie · $30",
+   "prefix": "$",
+   "to": 123,
+   "suffix": "K",
+   "countAt": "and-0.05",
+   "countDur": 0.8,
+   "label": {
+    "text": "all-time GMV",
+    "at": "all time"
+   },
+   "pill": {
+    "text": "Only 11 creators selling it",
+    "at": "11 creators"
+   }
+  },
+  {
+   "type": "point",
+   "t": "Number one-0.1",
+   "until": "create video-0.05",
+   "kicker": "Step 3",
+   "title": "Ask the *assistant*",
+   "sub": "Character + product, one ask"
+  },
+  {
+   "type": "prompt",
+   "t": "i'm gonna say-0.1",
+   "until": "Cool so the assistant-0.1",
+   "kicker": "To the assistant",
+   "icon": "sparkle",
+   "words": [
+    {
+     "text": "an",
+     "at": "a eight-0.2"
+    },
+    {
+     "text": "8-second",
+     "at": "eight"
+    },
+    {
+     "text": "video",
+     "at": "video"
+    },
+    {
+     "text": "of",
+     "at": "of"
+    },
+    {
+     "text": "Cassie",
+     "at": "cassie",
+     "chip": true
+    },
+    {
+     "text": "wearing",
+     "at": "wearing"
+    },
+    {
+     "text": "this",
+     "at": "this"
+    },
+    {
+     "text": "sweatshirt",
+     "at": "sweatshirt",
+     "chip": true
+    }
+   ],
+   "notes": [
+    {
+     "token": "Scene",
+     "text": " = her bedroom",
+     "at": "bedroom",
+     "icon": "image"
+    }
+   ]
+  },
+  {
+   "type": "checklist",
+   "t": "Cool so the assistant-0.1",
+   "until": "We're going to hit generate-0.1",
+   "title": "The assistant",
+   "pos": [
+    1360,
+    300
+   ],
+   "w": 470,
+   "items": [
+    {
+     "text": "Looked at my characters",
+     "icon": "user",
+     "at": "looked at my characters"
+    },
+    {
+     "text": "Added the product",
+     "icon": "cart",
+     "at": "added the product"
+    },
+    {
+     "text": "Wrote the script",
+     "icon": "list",
+     "at": "wrote a script"
+    },
+    {
+     "text": "Wrote the prompt",
+     "icon": "sparkle",
+     "at": "wrote the prompt"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "hit generate-0.1",
+   "until": "video just finished up+0.3",
+   "icon": "clock",
+   "title": "Hit generate",
+   "sub": "Back in about a minute"
+  },
+  {
+   "type": "callout",
+   "t": "I could try again with feedback-0.1",
+   "until": "So exactly what-0.1",
+   "icon": "arrow",
+   "title": "Try again with feedback",
+   "sub": "Tell it what to change"
+  },
+  {
+   "type": "callout",
+   "t": "generate again at no cost-0.1",
+   "until": "You notice how-0.2",
+   "icon": "sparkle",
+   "title": "Regenerate",
+   "sub": "At no cost"
+  },
+  {
+   "type": "callout",
+   "t": "because remember-0.1",
+   "until": "So we are done here-0.2",
+   "icon": "clock",
+   "title": "The first 2 seconds matter",
+   "sub": "Cut the dead space"
+  },
+  {
+   "type": "point",
+   "t": "is posting directly-0.15",
+   "until": "So again-0.1",
+   "kicker": "Step 4",
+   "title": "Post *directly*",
+   "sub": "Straight to TikTok"
+  },
+  {
+   "type": "callout",
+   "t": "I can caption-0.1",
+   "until": "I'm not going to post-0.1",
+   "icon": "send",
+   "title": "Caption, audience, post",
+   "sub": "TikTok + Instagram"
+  },
+  {
+   "type": "recap",
+   "t": "So yeah, that is it-0.1",
+   "until": "Go ahead and comment-0.15",
+   "top": 130,
+   "items": [
+    {
+     "label": "Character",
+     "icon": "user"
+    },
+    {
+     "label": "Product",
+     "icon": "cart"
+    },
+    {
+     "label": "Assistant",
+     "icon": "sparkle"
+    },
+    {
+     "label": "Post",
+     "icon": "send"
+    }
+   ],
+   "active": {
+    "at": "Pretty seamless",
+    "index": 3
+   }
+  },
+  {
+   "type": "outro",
+   "t": "Go ahead and comment-0.1",
+   "_": "v3 (owner): from 7:27 his face moves to the middle and his closing words are animated under it, one picture of each beside him; replaces the two callouts and the end slate",
+   "lines": [
+    {
+     "at": "Go ahead and comment",
+     "text": "Go ahead and|*comment* for more"
+    },
+    {
+     "at": "and I can get you guys",
+     "text": "and I can get you guys|a *30% off* discount code"
+    },
+    {
+     "at": "for Vidorra at this time",
+     "text": "for *Vidorra*|at this time."
+    },
+    {
+     "at": "I think it's running up",
+     "text": "I think it's running up|until the end of *December.*"
+    },
+    {
+     "at": "And make sure you guys subscribe",
+     "text": "And make sure you guys|*subscribe* to the channel."
+    },
+    {
+     "at": "I'll be dropping knowledge",
+     "text": "I'll be dropping knowledge|*every single day*"
+    },
+    {
+     "at": "on video creation",
+     "text": "on *video creation,*|new topics in the *AIGC* space,"
+    },
+    {
+     "at": "and then trending products",
+     "text": "and then *trending products*|every single day."
+    }
+   ],
+   "props": [
+    {
+     "kind": "comment",
+     "side": "left",
+     "at": "Go ahead and comment",
+     "pressAt": "for more",
+     "until": "a 30"
+    },
+    {
+     "kind": "coupon",
+     "side": "right",
+     "at": "a 30>-0.05",
+     "big": "30% OFF",
+     "kicker": "Discount code",
+     "sub": "Vidorra",
+     "until": "I think it's running"
+    },
+    {
+     "kind": "date",
+     "side": "left",
+     "at": "the end of December",
+     "kicker": "Running until",
+     "text": "End of|December",
+     "until": "And make sure you guys"
+    },
+    {
+     "kind": "subscribe",
+     "side": "right",
+     "at": "subscribe to the channel",
+     "pressAt": "the channel",
+     "until": "I'll be dropping"
+    },
+    {
+     "kind": "chips",
+     "side": "left",
+     "at": "every single day on video",
+     "kicker": "Every single day",
+     "items": [
+      {
+       "text": "Video creation",
+       "icon": "film",
+       "at": "video creation"
+      },
+      {
+       "text": "AIGC",
+       "icon": "sparkle",
+       "at": "AIGC"
+      },
+      {
+       "text": "Trending products",
+       "icon": "cart",
+       "at": "trending products"
+      }
+     ]
+    }
+   ],
+   "end": {
+    "at": "trending products every single day.>+0.3",
+    "kicker": "AI UGC with Vidorra",
+    "title": "Thanks for watching"
+   }
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   66,
+   1680,
+   945
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "punch": {
+  "screen": 1,
+  "cam": 1.08
+ },
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 202,
+  "margin": 23,
+  "shape": "circle",
+  "radius": 101,
+  "face": [
+   101,
+   101,
+   202
+  ],
+  "ring": false,
+  "glow": "edge",
+  "states": []
+ },
+ "_": "Ryan batch 1 / video 02 'Creating AI characters' (13:07 raw -> ~8:05): proof-first. Cold open = his own line 'I did all of this in about two minutes...' over the finished AI video; numbered spine Step 1-4 (character, product, assistant, post); no name card (he never says his name in this video). Cut decisions: work/CUT-REVIEW.md.",
+ "fadeOut": 0.95
+}

@@ -1,0 +1,102 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "l2.rough.json",
+ "words": [
+  {
+   "text": "Sound",
+   "start": 0.04,
+   "end": 0.26,
+   "nucleus": 0.1
+  },
+  {
+   "text": "familiar?",
+   "start": 0.28,
+   "end": 0.66,
+   "nucleus": 0.32
+  },
+  {
+   "text": "Most",
+   "start": 1.6,
+   "end": 1.86,
+   "nucleus": 1.66
+  },
+  {
+   "text": "investors",
+   "start": 1.9,
+   "end": 2.38,
+   "nucleus": 1.9
+  },
+  {
+   "text": "aren't",
+   "start": 2.56,
+   "end": 2.72,
+   "nucleus": 2.56
+  },
+  {
+   "text": "short",
+   "start": 2.84,
+   "end": 3.08,
+   "nucleus": 2.94
+  },
+  {
+   "text": "on",
+   "start": 3.12,
+   "end": 3.2,
+   "nucleus": 3.12
+  },
+  {
+   "text": "information.",
+   "start": 3.3,
+   "end": 3.98,
+   "nucleus": 3.3
+  },
+  {
+   "text": "They're",
+   "start": 4.58,
+   "end": 4.74,
+   "nucleus": 4.64
+  },
+  {
+   "text": "short",
+   "start": 4.78,
+   "end": 5.0,
+   "nucleus": 4.88
+  },
+  {
+   "text": "on",
+   "start": 5.04,
+   "end": 5.1,
+   "nucleus": 5.04
+  },
+  {
+   "text": "a",
+   "start": 5.14,
+   "end": 5.16,
+   "nucleus": 5.14
+  },
+  {
+   "text": "way",
+   "start": 5.2,
+   "end": 5.34,
+   "nucleus": 5.26
+  },
+  {
+   "text": "to",
+   "start": 5.38,
+   "end": 5.44,
+   "nucleus": 5.42
+  },
+  {
+   "text": "connect",
+   "start": 5.5,
+   "end": 5.9,
+   "nucleus": 5.54
+  },
+  {
+   "text": "it.",
+   "start": 5.96,
+   "end": 6.06,
+   "nucleus": 5.96
+  }
+ ]
+}

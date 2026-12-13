@@ -1,0 +1,13 @@
+{
+  "agent": "cut-mistakes",
+  "source_duration": 683.51,
+  "edited_duration": 683.51,
+  "removed": 0,
+  "delete_ranges": [],
+  "keep_ranges": [
+    {
+      "start": 0,
+      "end": 683.51
+    }
+  ]
+}

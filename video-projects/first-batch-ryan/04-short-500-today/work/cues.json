@@ -1,0 +1,342 @@
+{
+ "duration": 44.87,
+ "takeovers": [
+  [
+   0,
+   5.69
+  ],
+  [
+   17.3,
+   23.16
+  ]
+ ],
+ "overlays": [],
+ "beats": [
+  {
+   "i": 0,
+   "type": "payoff",
+   "t": 0,
+   "until": 5.69,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "callout",
+   "t": 7.49,
+   "until": 10.64,
+   "tier": "pin"
+  },
+  {
+   "i": 2,
+   "type": "callout",
+   "t": 11.21,
+   "until": 16.77,
+   "tier": "pin"
+  },
+  {
+   "i": 3,
+   "type": "hub",
+   "t": 17.3,
+   "until": 23.16,
+   "tier": "tko"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 28.397,
+   "until": 36.873,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "section",
+   "t": 36.923,
+   "until": 41.883,
+   "tier": "pin"
+  },
+  {
+   "i": 6,
+   "type": "endslate",
+   "t": 42.183,
+   "until": 44.87,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "payoff#0 START",
+   "said": "I've already made"
+  },
+  {
+   "t": 1.04,
+   "what": "payoff#0 count",
+   "said": "already made about $500"
+  },
+  {
+   "t": 2.3,
+   "what": "payoff#0 label",
+   "said": "$500 in commission, working"
+  },
+  {
+   "t": 3.91,
+   "what": "payoff#0 pill",
+   "said": "working roughly two to two and a"
+  },
+  {
+   "t": 7.49,
+   "what": "callout#1 START",
+   "said": "generated content, specifically"
+  },
+  {
+   "t": 11.21,
+   "what": "callout#2 START",
+   "said": "TikTok. And this is a fresh list"
+  },
+  {
+   "t": 17.3,
+   "what": "hub#3 START",
+   "said": "a list of the top"
+  },
+  {
+   "t": 17.75,
+   "what": "hub#3 item 0",
+   "said": "list of the top products,"
+  },
+  {
+   "t": 19.19,
+   "what": "hub#3 item 1",
+   "said": "products, the top videos"
+  },
+  {
+   "t": 20.63,
+   "what": "hub#3 item 2",
+   "said": "videos that are trending right"
+  },
+  {
+   "t": 28.397,
+   "what": "callout#4 START",
+   "said": "is going to be filtered already"
+  },
+  {
+   "t": 36.923,
+   "what": "section#5 START",
+   "said": "achieve results, none of that is"
+  },
+  {
+   "t": 42.183,
+   "what": "endslate#6 START",
+   "said": "saturated."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": -0.22,
+   "event": "payoff#0 in"
+  },
+  {
+   "t": 0.35,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "payoff tags"
+  },
+  {
+   "t": 1.04,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 1.131,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 1.185,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 1.246,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 1.319,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 1.41,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 1.54,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "payoff#0 count"
+  },
+  {
+   "t": 2.04,
+   "kind": "cash",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": -0.22,
+   "event": "payoff#0 lands"
+  },
+  {
+   "t": 2.3,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "payoff label"
+  },
+  {
+   "t": 3.91,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "payoff pill"
+  },
+  {
+   "t": 5.61,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 5.67,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 7.51,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Fashion niche"
+  },
+  {
+   "t": 11.23,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Fresh every morning"
+  },
+  {
+   "t": 17.46,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 17.7,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "hub in"
+  },
+  {
+   "t": 17.8,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item Top products"
+  },
+  {
+   "t": 19.24,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item Top videos"
+  },
+  {
+   "t": 20.68,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item Trending now"
+  },
+  {
+   "t": 23.22,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 28.417,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Top 40, filtered"
+  },
+  {
+   "t": 36.943,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "section  Not guaranteed"
+  },
+  {
+   "t": 36.943,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": -0.22,
+   "event": "section in"
+  },
+  {
+   "t": 42.783,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

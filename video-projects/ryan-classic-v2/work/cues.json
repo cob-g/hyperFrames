@@ -1,0 +1,1465 @@
+{
+ "duration": 465.2,
+ "takeovers": [
+  [
+   0,
+   1.62
+  ],
+  [
+   1.62,
+   3.32
+  ],
+  [
+   5.7,
+   10.9
+  ],
+  [
+   19.78,
+   23.44
+  ],
+  [
+   23.44,
+   26.54
+  ],
+  [
+   48.62,
+   54.58
+  ],
+  [
+   83.2,
+   91.44
+  ],
+  [
+   395.81,
+   404.43
+  ]
+ ],
+ "overlays": [
+  [
+   10.9,
+   18.78
+  ],
+  [
+   27.37,
+   47.28
+  ],
+  [
+   187.1,
+   200.84
+  ],
+  [
+   302.34,
+   312.86
+  ],
+  [
+   436.03,
+   441.65
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "hook",
+   "t": 0,
+   "until": 1.62,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "title",
+   "t": 1.62,
+   "until": 3.32,
+   "tier": "tko"
+  },
+  {
+   "i": 2,
+   "type": "counter",
+   "t": 5.7,
+   "until": 10.9,
+   "tier": "tko"
+  },
+  {
+   "i": 3,
+   "type": "progress",
+   "t": 10.9,
+   "until": 18.78,
+   "tier": "ovl"
+  },
+  {
+   "i": 4,
+   "type": "compare",
+   "t": 19.78,
+   "until": 23.44,
+   "tier": "tko"
+  },
+  {
+   "i": 5,
+   "type": "phones",
+   "t": 23.44,
+   "until": 26.54,
+   "tier": "tko"
+  },
+  {
+   "i": 6,
+   "type": "timeline",
+   "t": 27.37,
+   "until": 47.28,
+   "tier": "ovl"
+  },
+  {
+   "i": 7,
+   "type": "chapters",
+   "t": 48.62,
+   "until": 54.58,
+   "tier": "tko"
+  },
+  {
+   "i": 8,
+   "type": "callout",
+   "t": 74.34,
+   "until": 83.16,
+   "tier": "pin"
+  },
+  {
+   "i": 9,
+   "type": "hub",
+   "t": 83.2,
+   "until": 91.44,
+   "tier": "tko"
+  },
+  {
+   "i": 10,
+   "type": "section",
+   "t": 102.98,
+   "until": 109.32,
+   "tier": "pin"
+  },
+  {
+   "i": 11,
+   "type": "callout",
+   "t": 118.8,
+   "until": 129.04,
+   "tier": "pin"
+  },
+  {
+   "i": 12,
+   "type": "callout",
+   "t": 140.32,
+   "until": 147.26,
+   "tier": "pin"
+  },
+  {
+   "i": 13,
+   "type": "callout",
+   "t": 177.66,
+   "until": 182.86,
+   "tier": "pin"
+  },
+  {
+   "i": 14,
+   "type": "checks",
+   "t": 187.1,
+   "until": 200.84,
+   "tier": "ovl"
+  },
+  {
+   "i": 15,
+   "type": "section",
+   "t": 213.84,
+   "until": 222.14,
+   "tier": "pin"
+  },
+  {
+   "i": 16,
+   "type": "callout",
+   "t": 275.58,
+   "until": 286.64,
+   "tier": "pin"
+  },
+  {
+   "i": 17,
+   "type": "prompt",
+   "t": 302.34,
+   "until": 312.86,
+   "tier": "ovl"
+  },
+  {
+   "i": 18,
+   "type": "callout",
+   "t": 365.21,
+   "until": 371.71,
+   "tier": "pin"
+  },
+  {
+   "i": 19,
+   "type": "callout",
+   "t": 391.43,
+   "until": 395.81,
+   "tier": "pin"
+  },
+  {
+   "i": 20,
+   "type": "vault",
+   "t": 395.81,
+   "until": 404.43,
+   "tier": "tko"
+  },
+  {
+   "i": 21,
+   "type": "tip",
+   "t": 436.03,
+   "until": 441.65,
+   "tier": "ovl"
+  },
+  {
+   "i": 22,
+   "type": "callout",
+   "t": 446.58,
+   "until": 450.83,
+   "tier": "pin"
+  },
+  {
+   "i": 23,
+   "type": "endslate",
+   "t": 459.73,
+   "until": 465.2,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "hook#0 START",
+   "said": "Hey, and welcome to"
+  },
+  {
+   "t": 1.62,
+   "what": "title#1 START",
+   "said": "channel. My name is Ryan. It"
+  },
+  {
+   "t": 2.0700000000000003,
+   "what": "title#1 kicker",
+   "said": "name is Ryan. It is"
+  },
+  {
+   "t": 5.7,
+   "what": "counter#2 START",
+   "said": "Eastern. Today, I have"
+  },
+  {
+   "t": 6.92,
+   "what": "counter#2 count",
+   "said": "I have done almost $500"
+  },
+  {
+   "t": 8.58,
+   "what": "counter#2 label",
+   "said": "$500 in commission"
+  },
+  {
+   "t": 9.74,
+   "what": "counter#2 pill",
+   "said": "on a brand new account."
+  },
+  {
+   "t": 10.9,
+   "what": "progress#3 START",
+   "said": "account. I'm a silver creator"
+  },
+  {
+   "t": 12.66,
+   "what": "progress#3 fill 0",
+   "said": "creator on this account. I just started it"
+  },
+  {
+   "t": 14.1,
+   "what": "progress#3 chip 0",
+   "said": "about two weeks ago,"
+  },
+  {
+   "t": 15.6,
+   "what": "progress#3 fill 1",
+   "said": "and I am $30"
+  },
+  {
+   "t": 15.6,
+   "what": "progress#3 flag",
+   "said": "and I am $30"
+  },
+  {
+   "t": 17.5,
+   "what": "progress#3 unlock",
+   "said": "from hitting gold. All"
+  },
+  {
+   "t": 19.78,
+   "what": "compare#4 START",
+   "said": "content. I don't do any slideshows,"
+  },
+  {
+   "t": 19.78,
+   "what": "compare#4 item 0",
+   "said": "content. I don't do any slideshows,"
+  },
+  {
+   "t": 20.57,
+   "what": "compare#4 stamp 0",
+   "said": "any slideshows,"
+  },
+  {
+   "t": 21.18,
+   "what": "compare#4 item 1",
+   "said": "slideshows, organic posting."
+  },
+  {
+   "t": 21.9,
+   "what": "compare#4 stamp 1",
+   "said": "organic posting."
+  },
+  {
+   "t": 23.44,
+   "what": "phones#5 START",
+   "said": "is all AI content,"
+  },
+  {
+   "t": 23.54,
+   "what": "phones#5 badge",
+   "said": "is all AI content,"
+  },
+  {
+   "t": 24.74,
+   "what": "phones#5 slider",
+   "said": "content, 8 to 15"
+  },
+  {
+   "t": 27.37,
+   "what": "timeline#6 START",
+   "said": "if you're new to the channel, a little bit about myself."
+  },
+  {
+   "t": 29.22,
+   "what": "timeline#6 node 0",
+   "said": "I was a senior software"
+  },
+  {
+   "t": 30.98,
+   "what": "timeline#6 node 0 label",
+   "said": "engineer for Amazon Robotics."
+  },
+  {
+   "t": 32.7,
+   "what": "timeline#6 node 0 note",
+   "said": "helped build their Prime Day service"
+  },
+  {
+   "t": 34.64,
+   "what": "timeline#6 node 0 chip",
+   "said": "for about nine years."
+  },
+  {
+   "t": 36.58,
+   "what": "timeline#6 node 1",
+   "said": "then I was in cybersecurity"
+  },
+  {
+   "t": 38,
+   "what": "timeline#6 node 1 chip",
+   "said": "cybersecurity for about three years"
+  },
+  {
+   "t": 39.38,
+   "what": "timeline#6 node 2",
+   "said": "and joined the e-commerce space"
+  },
+  {
+   "t": 41.56,
+   "what": "timeline#6 node 2 chip",
+   "said": "been about almost four years"
+  },
+  {
+   "t": 43.92,
+   "what": "timeline#6 node 3",
+   "said": "just got into the AI content"
+  },
+  {
+   "t": 45.98,
+   "what": "timeline#6 node 3 chip",
+   "said": "roughly about six to seven months"
+  },
+  {
+   "t": 48.62,
+   "what": "chapters#7 START",
+   "said": "this video, I'm gonna break"
+  },
+  {
+   "t": 50.88,
+   "what": "chapters#7 card 0",
+   "said": "technique, what I do, what"
+  },
+  {
+   "t": 51.52,
+   "what": "chapters#7 card 1",
+   "said": "what I do, what I look for,"
+  },
+  {
+   "t": 53.1,
+   "what": "chapters#7 card 2",
+   "said": "and how to go about it."
+  },
+  {
+   "t": 74.34,
+   "what": "callout#8 START",
+   "said": "here to this application called Vidorra."
+  },
+  {
+   "t": 83.2,
+   "what": "hub#9 START",
+   "said": "incredible. They have everything"
+  },
+  {
+   "t": 84.44,
+   "what": "hub#9 item 0",
+   "said": "everything from daily virals"
+  },
+  {
+   "t": 86.06,
+   "what": "hub#9 item 1",
+   "said": "to TikTok posting"
+  },
+  {
+   "t": 88.08,
+   "what": "hub#9 item 2",
+   "said": "integration to a content calendar."
+  },
+  {
+   "t": 90.6,
+   "what": "hub#9 merge",
+   "said": "everything and all in one."
+  },
+  {
+   "t": 95.9,
+   "what": "bubble -> circle (instant, r 139)",
+   "said": "workflow. So first we're"
+  },
+  {
+   "t": 102.98,
+   "what": "section#10 START",
+   "said": "content. So number one,"
+  },
+  {
+   "t": 118.8,
+   "what": "callout#11 START",
+   "said": "find online. I would suggest"
+  },
+  {
+   "t": 140.32,
+   "what": "callout#12 START",
+   "said": "videos. So cute."
+  },
+  {
+   "t": 177.66,
+   "what": "callout#13 START",
+   "said": "And this, by the way, was in my"
+  },
+  {
+   "t": 187.1,
+   "what": "checks#14 START",
+   "said": "this one is the realism"
+  },
+  {
+   "t": 189.2,
+   "what": "checks#14 item 0",
+   "said": "outside, right? The shadow"
+  },
+  {
+   "t": 191.72,
+   "what": "checks#14 item 1",
+   "said": "the store sign."
+  },
+  {
+   "t": 193.08,
+   "what": "checks#14 item 2",
+   "said": "sign. I just saw a person in here in"
+  },
+  {
+   "t": 195.2,
+   "what": "checks#14 item 3",
+   "said": "person in the car with driving"
+  },
+  {
+   "t": 199.82,
+   "what": "checks#14 stamp",
+   "said": "just absolutely incredible."
+  },
+  {
+   "t": 213.84,
+   "what": "section#15 START",
+   "said": "All right? So that's step one. Choose"
+  },
+  {
+   "t": 225.8,
+   "what": "bubble -> squircle (instant, r 82)",
+   "said": "here. So if I select from"
+  },
+  {
+   "t": 275.58,
+   "what": "callout#16 START",
+   "said": "video. Now it says sent,"
+  },
+  {
+   "t": 302.34,
+   "what": "prompt#17 START",
+   "said": "to Vidorra. And in the directions,"
+  },
+  {
+   "t": 304.18,
+   "what": "prompt#17 types \"replace\"",
+   "said": "you have to say is replace"
+  },
+  {
+   "t": 304.96,
+   "what": "prompt#17 types \"the\"",
+   "said": "replace the person in"
+  },
+  {
+   "t": 305.1,
+   "what": "prompt#17 types \"person\"",
+   "said": "replace the person in"
+  },
+  {
+   "t": 305.54,
+   "what": "prompt#17 types \"in\"",
+   "said": "the person in @clip1,"
+  },
+  {
+   "t": 305.96,
+   "what": "prompt#17 types \"@clip1\"",
+   "said": "person in @clip1,"
+  },
+  {
+   "t": 307.26,
+   "what": "prompt#17 note 0",
+   "said": "@clip1, which is the clip that"
+  },
+  {
+   "t": 309.46,
+   "what": "prompt#17 types \"with\"",
+   "said": "ourself, with @character."
+  },
+  {
+   "t": 310.14,
+   "what": "prompt#17 types \"@character\"",
+   "said": "with @character."
+  },
+  {
+   "t": 310.44,
+   "what": "prompt#17 note 1",
+   "said": "with @character."
+  },
+  {
+   "t": 365.21,
+   "what": "callout#18 START",
+   "said": "going to say, wear it,"
+  },
+  {
+   "t": 391.43,
+   "what": "callout#19 START",
+   "said": "the way, all of your characters"
+  },
+  {
+   "t": 395.81,
+   "what": "vault#20 START",
+   "said": "you have a basically"
+  },
+  {
+   "t": 397.91,
+   "what": "vault#20 tile 0",
+   "said": "roster of AI characters,"
+  },
+  {
+   "t": 398.91,
+   "what": "vault#20 tile 1",
+   "said": "characters, scenes,"
+  },
+  {
+   "t": 399.79,
+   "what": "vault#20 tile 2",
+   "said": "scenes, products, and"
+  },
+  {
+   "t": 400.53,
+   "what": "vault#20 tile 3",
+   "said": "products, and images that you can"
+  },
+  {
+   "t": 401.49,
+   "what": "vault#20 lock",
+   "said": "images that you can use lifetime,"
+  },
+  {
+   "t": 436.03,
+   "what": "tip#21 START",
+   "said": "have to be exact, but something"
+  },
+  {
+   "t": 437.99,
+   "what": "tip#21 row 0",
+   "said": "similar. So jacket for jacket,"
+  },
+  {
+   "t": 438.95,
+   "what": "tip#21 row 1",
+   "said": "jacket for jacket, hoodie for hoodie,"
+  },
+  {
+   "t": 440.03,
+   "what": "tip#21 row 2",
+   "said": "hoodie, t-shirt for t-shirt,"
+  },
+  {
+   "t": 446.58,
+   "what": "callout#22 START",
+   "said": "It usually takes about"
+  },
+  {
+   "t": 459.73,
+   "what": "endslate#23 START",
+   "said": "that you made."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 33,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 0.405,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 1"
+  },
+  {
+   "t": 0.81,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 2"
+  },
+  {
+   "t": 1.215,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 3"
+  },
+  {
+   "t": 1.82,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": -0.23,
+   "event": "title card 0 pops up"
+  },
+  {
+   "t": 1.92,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -20,
+   "pan": -0.08,
+   "event": "title card 1 pops up"
+  },
+  {
+   "t": 2.02,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": 0.08,
+   "event": "title card 2 pops up"
+  },
+  {
+   "t": 3.24,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 5.86,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 6.92,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.013,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.066,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.124,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.188,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.262,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.35,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.46,
+   "kind": "tick",
+   "pitch": 8,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.617,
+   "kind": "tick",
+   "pitch": 9,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 8.22,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "counter#2 lands"
+  },
+  {
+   "t": 8.58,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "counter label"
+  },
+  {
+   "t": 9.74,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "counter pill"
+  },
+  {
+   "t": 10.82,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 10.88,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 11.2,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "progress card"
+  },
+  {
+   "t": 14.1,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -22,
+   "pan": 0.23,
+   "event": "chip 2 weeks in"
+  },
+  {
+   "t": 15.6,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -22,
+   "pan": 0.13,
+   "event": "flag $30 to go"
+  },
+  {
+   "t": 17.5,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0.28,
+   "event": "unlock"
+  },
+  {
+   "t": 18.6,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": 0,
+   "event": "progress#3 out"
+  },
+  {
+   "t": 19.84,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -20,
+   "pan": -0.14,
+   "event": "compare Slideshows pops up"
+  },
+  {
+   "t": 20.57,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": -0.14,
+   "event": "X Slideshows"
+  },
+  {
+   "t": 21.24,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": 0.14,
+   "event": "compare Organic posting pops up"
+  },
+  {
+   "t": 21.9,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0.14,
+   "event": "X Organic posting"
+  },
+  {
+   "t": 23.56,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "gold phone pops up"
+  },
+  {
+   "t": 24.86,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "slider"
+  },
+  {
+   "t": 27.49,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "timeline#6 in"
+  },
+  {
+   "t": 29.22,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -22,
+   "pan": -0.33,
+   "event": "node Amazon Robotics"
+  },
+  {
+   "t": 32.7,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -22,
+   "pan": -0.33,
+   "event": "note Prime Day service"
+  },
+  {
+   "t": 34.64,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": -0.33,
+   "event": "chip 9 YRS"
+  },
+  {
+   "t": 36.18,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": -0.22,
+   "event": "timeline line 1"
+  },
+  {
+   "t": 36.58,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -22,
+   "pan": -0.11,
+   "event": "node Cybersecurity"
+  },
+  {
+   "t": 38,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": -0.11,
+   "event": "chip 3 YRS"
+  },
+  {
+   "t": 38.98,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "timeline line 2"
+  },
+  {
+   "t": 39.38,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": 0.11,
+   "event": "node E-commerce"
+  },
+  {
+   "t": 41.56,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -22,
+   "pan": 0.11,
+   "event": "chip ~4 YRS"
+  },
+  {
+   "t": 43.52,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0.22,
+   "event": "timeline line 3"
+  },
+  {
+   "t": 43.92,
+   "kind": "chime",
+   "pitch": 8,
+   "gainDb": -21,
+   "pan": 0.33,
+   "event": "node AI content"
+  },
+  {
+   "t": 45.98,
+   "kind": "pop",
+   "pitch": 9,
+   "gainDb": -22,
+   "pan": 0.33,
+   "event": "chip 6-7 MO"
+  },
+  {
+   "t": 47.1,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": 0,
+   "event": "timeline#6 out"
+  },
+  {
+   "t": 50.92,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": -0.23,
+   "event": "chapter What I do pops up"
+  },
+  {
+   "t": 51.56,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "chapter What I look for pops up"
+  },
+  {
+   "t": 53.14,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": 0.23,
+   "event": "chapter How to go about it pops up"
+  },
+  {
+   "t": 74.36,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Vidorra"
+  },
+  {
+   "t": 74.64,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": -0.19,
+   "event": "callout arrow"
+  },
+  {
+   "t": 83.36,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 83.6,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "hub in"
+  },
+  {
+   "t": 84.49,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -22,
+   "pan": -0.26,
+   "event": "hub item Daily virals"
+  },
+  {
+   "t": 86.11,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0.26,
+   "event": "hub item TikTok posting"
+  },
+  {
+   "t": 88.13,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item Content calendar"
+  },
+  {
+   "t": 90.6,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "features fly into the hub"
+  },
+  {
+   "t": 91.1,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "hub lights"
+  },
+  {
+   "t": 91.5,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 95.9,
+   "kind": "morph",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0.41,
+   "event": "bubble -> circle"
+  },
+  {
+   "t": 103,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "section 01 Motion control"
+  },
+  {
+   "t": 103,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "section in"
+  },
+  {
+   "t": 118.82,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Make your own character"
+  },
+  {
+   "t": 140.34,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Motion swap example"
+  },
+  {
+   "t": 177.68,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Filmed in my room"
+  },
+  {
+   "t": 187.4,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "checks card"
+  },
+  {
+   "t": 189.4,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check The shadow"
+  },
+  {
+   "t": 191.92,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check The store sign"
+  },
+  {
+   "t": 193.28,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Person in the store"
+  },
+  {
+   "t": 195.4,
+   "kind": "check",
+   "pitch": 6,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Car driving by"
+  },
+  {
+   "t": 199.82,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stamp"
+  },
+  {
+   "t": 200.66,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": 0,
+   "event": "checks#14 out"
+  },
+  {
+   "t": 213.86,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "section  Step 1 · Choose a clip"
+  },
+  {
+   "t": 213.86,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "section in"
+  },
+  {
+   "t": 225.8,
+   "kind": "morph",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0.41,
+   "event": "bubble -> squircle"
+  },
+  {
+   "t": 275.6,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Sent within 2 seconds"
+  },
+  {
+   "t": 302.54,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "prompt bar"
+  },
+  {
+   "t": 305.96,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "token @clip1"
+  },
+  {
+   "t": 307.26,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "note the clip we just took"
+  },
+  {
+   "t": 310.14,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "token @character"
+  },
+  {
+   "t": 310.44,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "note your character"
+  },
+  {
+   "t": 312.68,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": 0,
+   "event": "prompt#17 out"
+  },
+  {
+   "t": 365.23,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Wear it"
+  },
+  {
+   "t": 391.45,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout Characters saved"
+  },
+  {
+   "t": 395.97,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 397.91,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -22,
+   "pan": 0.02,
+   "event": "vault Characters"
+  },
+  {
+   "t": 398.91,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -22,
+   "pan": 0.22,
+   "event": "vault Scenes"
+  },
+  {
+   "t": 399.79,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": 0.02,
+   "event": "vault Products"
+  },
+  {
+   "t": 400.53,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -22,
+   "pan": 0.22,
+   "event": "vault Images"
+  },
+  {
+   "t": 401.79,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "vault locks"
+  },
+  {
+   "t": 404.49,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 436.15,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "tip#21 in"
+  },
+  {
+   "t": 436.33,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "tip card"
+  },
+  {
+   "t": 438.09,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "tip row 0"
+  },
+  {
+   "t": 438.59,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "tip row 0 ok"
+  },
+  {
+   "t": 439.05,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "tip row 1"
+  },
+  {
+   "t": 439.55,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "tip row 1 ok"
+  },
+  {
+   "t": 440.13,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "tip row 2"
+  },
+  {
+   "t": 440.63,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "tip row 2 ok"
+  },
+  {
+   "t": 441.47,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": 0,
+   "event": "tip#21 out"
+  },
+  {
+   "t": 446.6,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "callout About 1 min to 1:20"
+  },
+  {
+   "t": 460.33,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

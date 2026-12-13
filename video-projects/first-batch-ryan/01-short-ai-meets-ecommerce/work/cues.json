@@ -1,0 +1,399 @@
+{
+ "duration": 38.03,
+ "takeovers": [
+  [
+   0,
+   2.593
+  ],
+  [
+   5.74,
+   9.247
+  ],
+  [
+   9.247,
+   12.667
+  ],
+  [
+   23.6,
+   28.353
+  ]
+ ],
+ "overlays": [],
+ "beats": [
+  {
+   "i": 0,
+   "type": "hook",
+   "t": 0,
+   "until": 2.593,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "callout",
+   "t": 3.433,
+   "until": 5.69,
+   "tier": "pin"
+  },
+  {
+   "i": 2,
+   "type": "counter",
+   "t": 5.74,
+   "until": 9.247,
+   "tier": "tko"
+  },
+  {
+   "i": 3,
+   "type": "hub",
+   "t": 9.247,
+   "until": 12.667,
+   "tier": "tko"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 13.78,
+   "until": 17.78,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "section",
+   "t": 19.853,
+   "until": 23.06,
+   "tier": "pin"
+  },
+  {
+   "i": 6,
+   "type": "phones",
+   "t": 23.6,
+   "until": 28.353,
+   "tier": "tko"
+  },
+  {
+   "i": 7,
+   "type": "endslate",
+   "t": 35.423,
+   "until": 38.03,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "hook#0 START",
+   "said": "So this is what happens"
+  },
+  {
+   "t": 3.433,
+   "what": "callout#1 START",
+   "said": "First, you're going to go to Vidorra.io"
+  },
+  {
+   "t": 5.74,
+   "what": "counter#2 START",
+   "said": "for a plan. This is about 30"
+  },
+  {
+   "t": 6.24,
+   "what": "counter#2 count",
+   "said": "plan. This is about 30 %"
+  },
+  {
+   "t": 7.02,
+   "what": "counter#2 label",
+   "said": "about 30 % cheaper than Higgsfield."
+  },
+  {
+   "t": 7.5,
+   "what": "counter#2 pill",
+   "said": "% cheaper than Higgsfield. So"
+  },
+  {
+   "t": 9.247,
+   "what": "hub#3 START",
+   "said": "only can you connect your"
+  },
+  {
+   "t": 9.987,
+   "what": "hub#3 item 0",
+   "said": "connect your TikTok account,"
+  },
+  {
+   "t": 11.047,
+   "what": "hub#3 item 1",
+   "said": "TikTok account, Instagram,"
+  },
+  {
+   "t": 12.027,
+   "what": "hub#3 item 2",
+   "said": "Instagram, and Facebook,"
+  },
+  {
+   "t": 13.78,
+   "what": "callout#4 START",
+   "said": "actually see all of the data"
+  },
+  {
+   "t": 19.853,
+   "what": "section#5 START",
+   "said": "down to the estimated"
+  },
+  {
+   "t": 23.6,
+   "what": "phones#6 START",
+   "said": "post. Now, if you want to create"
+  },
+  {
+   "t": 27.033,
+   "what": "phones#6 badge",
+   "said": "like this, Flawless execution"
+  },
+  {
+   "t": 35.423,
+   "what": "endslate#7 START",
+   "said": "Vidorra"
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 25,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 0.864,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 1"
+  },
+  {
+   "t": 1.729,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 2"
+  },
+  {
+   "t": 2.513,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 2.573,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 3.453,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Vidorra.io"
+  },
+  {
+   "t": 5.9,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 6.24,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 6.305,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 6.381,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 6.477,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 6.538,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 6.614,
+   "kind": "tick",
+   "pitch": 8,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 6.722,
+   "kind": "tick",
+   "pitch": 9,
+   "gainDb": -26,
+   "pan": -0.22,
+   "event": "counter#2 count"
+  },
+  {
+   "t": 7.02,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "counter label"
+  },
+  {
+   "t": 7.14,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.22,
+   "event": "counter#2 lands"
+  },
+  {
+   "t": 7.5,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "counter pill"
+  },
+  {
+   "t": 9.367,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": -0.22,
+   "event": "hub#3 in"
+  },
+  {
+   "t": 9.647,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "hub in"
+  },
+  {
+   "t": 10.037,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item TikTok"
+  },
+  {
+   "t": 11.097,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item Instagram"
+  },
+  {
+   "t": 12.077,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "hub item Facebook"
+  },
+  {
+   "t": 12.727,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 13.8,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout All the data"
+  },
+  {
+   "t": 19.873,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "section  Estimated earnings"
+  },
+  {
+   "t": 19.873,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": -0.22,
+   "event": "section in"
+  },
+  {
+   "t": 23.72,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": -0.22,
+   "event": "gold phone pops up"
+  },
+  {
+   "t": 27.033,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "badge"
+  },
+  {
+   "t": 28.413,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 36.023,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

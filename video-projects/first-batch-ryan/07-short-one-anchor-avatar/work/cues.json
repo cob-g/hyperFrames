@@ -1,0 +1,241 @@
+{
+ "duration": 38,
+ "takeovers": [
+  [
+   0,
+   2.007
+  ],
+  [
+   15.307,
+   21.133
+  ]
+ ],
+ "overlays": [],
+ "beats": [
+  {
+   "i": 0,
+   "type": "hook",
+   "t": 0,
+   "until": 2.007,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "callout",
+   "t": 5.327,
+   "until": 6.403,
+   "tier": "pin"
+  },
+  {
+   "i": 2,
+   "type": "callout",
+   "t": 10.073,
+   "until": 11.597,
+   "tier": "pin"
+  },
+  {
+   "i": 3,
+   "type": "phones",
+   "t": 15.307,
+   "until": 21.133,
+   "tier": "tko"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 21.133,
+   "until": 26.763,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "callout",
+   "t": 26.813,
+   "until": 30.523,
+   "tier": "pin"
+  },
+  {
+   "i": 6,
+   "type": "section",
+   "t": 31.267,
+   "until": 35.027,
+   "tier": "pin"
+  },
+  {
+   "i": 7,
+   "type": "endslate",
+   "t": 35.327,
+   "until": 38,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "hook#0 START",
+   "said": "I think for"
+  },
+  {
+   "t": 5.327,
+   "what": "callout#1 START",
+   "said": "creating a whole bunch of characters."
+  },
+  {
+   "t": 10.073,
+   "what": "callout#2 START",
+   "said": "sense that the best"
+  },
+  {
+   "t": 15.307,
+   "what": "phones#3 START",
+   "said": "now has the same consistent"
+  },
+  {
+   "t": 18.227,
+   "what": "phones#3 badge",
+   "said": "image or anchor avatar"
+  },
+  {
+   "t": 21.133,
+   "what": "callout#4 START",
+   "said": "portfolio. So Cassie"
+  },
+  {
+   "t": 26.813,
+   "what": "callout#5 START",
+   "said": "for me so far. So I use"
+  },
+  {
+   "t": 31.267,
+   "what": "section#6 START",
+   "said": "said, right now, we're at 1.7K"
+  },
+  {
+   "t": 35.327,
+   "what": "endslate#7 START",
+   "said": "week for me."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 20,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 0.669,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 1"
+  },
+  {
+   "t": 1.338,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 2"
+  },
+  {
+   "t": 1.927,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 1.987,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 5.347,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Lots of characters?"
+  },
+  {
+   "t": 10.093,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout The best pages"
+  },
+  {
+   "t": 15.427,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": -0.22,
+   "event": "gold phone pops up"
+  },
+  {
+   "t": 18.227,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "badge"
+  },
+  {
+   "t": 21.153,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Cassie"
+  },
+  {
+   "t": 21.193,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 26.833,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Most of my products"
+  },
+  {
+   "t": 31.287,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "section  1.7K this week"
+  },
+  {
+   "t": 31.287,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": -0.22,
+   "event": "section in"
+  },
+  {
+   "t": 35.927,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

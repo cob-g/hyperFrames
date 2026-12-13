@@ -1,0 +1,9 @@
+{ "cuts": [
+  { "start": 95.90, "end": 96.70, "reason": "filler restart: 'So, okay,' before 'so first we're gonna come to this create section'" },
+  { "start": 233.30, "end": 242.66, "reason": "retake: 'and it's going to open up a... Hopefully you guys can see this okay. It's going to open up a website that just says Vidorra. No. Okay, select from phone.' - he restarts with 'So if I scan this QR code with my camera'; the screen is static (QR modal) across the cut" },
+  { "start": 299.00, "end": 301.98, "reason": "false start: 'replace person, let's say,' then 'replace the person in @clip1'" },
+  { "start": 374.89, "end": 376.16, "reason": "false start: 'This one looks actually,' then 'this one looks good too'" },
+  { "start": 386.30, "end": 388.26, "reason": "false start: 'And we're going to, okay,' then 'so super easy here for the directions'" },
+  { "start": 420.88, "end": 421.30, "reason": "filler: 'So yeah,' before 'so replace the person'" },
+  { "start": 476.45, "end": 479.94, "reason": "end of the edit: the raw stops mid-sentence ('I think you guys can see me on on camera right now. I think there's some'); the edit ends on '...a character that you made.'" }
+] }

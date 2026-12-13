@@ -1,0 +1,250 @@
+{
+  "fps": 24,
+  "tolerance": 1,
+  "rows": [
+    {
+      "id": "story",
+      "at": 0,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "caller-punch",
+      "at": 7.541666666666667,
+      "on": "tick",
+      "nearest": 7.569,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "caller-lift",
+      "at": 16.416666666666668,
+      "on": "hit",
+      "nearest": 16.464,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "laugh-focus",
+      "at": 18,
+      "on": "hit",
+      "nearest": 18.057,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "laugh-slash",
+      "at": 20.791666666666668,
+      "on": "hit",
+      "nearest": 20.848,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "banter-close",
+      "at": 26.041666666666668,
+      "on": "tick",
+      "nearest": 26.088,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "family-slats",
+      "at": 31.458333333333332,
+      "on": "hit",
+      "nearest": 31.487,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "family-reaction",
+      "at": 34.75,
+      "on": "hit",
+      "nearest": 34.8,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "bingo-detail",
+      "at": 37.041666666666664,
+      "on": "tick",
+      "nearest": 37.067,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "officer-arrival",
+      "at": 40.25,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "officer-triptych",
+      "at": 43,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "officer-left",
+      "at": 43.333333333333336,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "officer-right",
+      "at": 43.666666666666664,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "officer-return",
+      "at": 45.333333333333336,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "officer-response",
+      "at": 49.291666666666664,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "officer-callback",
+      "at": 53.041666666666664,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "callback-left",
+      "at": 53.291666666666664,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "callback-right",
+      "at": 53.541666666666664,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    },
+    {
+      "id": "chorus-popout",
+      "at": 54.291666666666664,
+      "on": "hit",
+      "nearest": 54.334,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "laugh-hit",
+      "at": 56.375,
+      "on": "hit",
+      "nearest": 56.427,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "laugh-triptych",
+      "at": 58.125,
+      "on": "hit",
+      "nearest": 58.162,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "happy-punch",
+      "at": 61.25,
+      "on": "hit",
+      "nearest": 61.311,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "cards-tear",
+      "at": 65.45833333333333,
+      "on": "hit",
+      "nearest": 65.495,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "girl-reaction",
+      "at": 67.54166666666667,
+      "on": "hit",
+      "nearest": 67.59,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "family-cross",
+      "at": 69.29166666666667,
+      "on": "hit",
+      "nearest": 69.324,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "caller-callback",
+      "at": 71.04166666666667,
+      "on": "hit",
+      "nearest": 71.078,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "cheer-punch",
+      "at": 74.16666666666667,
+      "on": "hit",
+      "nearest": 74.216,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "family-strips",
+      "at": 76.625,
+      "on": "hit",
+      "nearest": 76.658,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "last-laugh",
+      "at": 79.41666666666667,
+      "on": "hit",
+      "nearest": 79.448,
+      "offsetFrames": -1,
+      "ok": true
+    },
+    {
+      "id": "selfie-keepsake",
+      "at": 82.25,
+      "on": "free",
+      "nearest": null,
+      "offsetFrames": null,
+      "ok": true
+    }
+  ],
+  "failures": [],
+  "warnings": [
+    "Hits with no state change: 16.289, 16.813, 19.105, 19.278, 19.629, 19.801, 20.325, 30.79, 30.963, 33.035, 33.58, 55.382, 55.73, 56.08, 59.917, 60.963, 61.66, 62.008, 63.054, 66.545, 66.893, 67.241, 68.296, 72.125, 72.474, 72.823, 73.17, 78.227, 80.494, 80.67, 81.192, 81.716, 83.285, 83.46, 85.031, 85.372, 86.25, 87.298"
+  ]
+}

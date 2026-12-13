@@ -1,0 +1,21 @@
+{
+  "file": "renders/november-one-hype-final.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": "24/1",
+  "frames": 2160,
+  "duration": 90,
+  "audio": {
+    "codec": "aac",
+    "channels": 2,
+    "sampleRate": "48000"
+  },
+  "failures": [],
+  "blackFramesBeforeFinalFade": [],
+  "longestNearFrozenFrames": 30,
+  "integratedLUFS": -14.1,
+  "truePeakDbTP": -3.5,
+  "audioMasterOffsetMs": 0,
+  "decodeError": "",
+  "decodeExitCode": 0
+}

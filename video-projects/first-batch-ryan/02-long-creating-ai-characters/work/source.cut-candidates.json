@@ -1,0 +1,42 @@
+{
+  "agent": "cut-mistakes",
+  "source_transcript": "/Users/cob/HyperFrames/video-projects/first-batch-ryan/02-long-creating-ai-characters/work/source.silence-transcript.json",
+  "word_count": 2167,
+  "segment_count": 59,
+  "counts": {
+    "stutter": 1,
+    "retake": 1
+  },
+  "proposed_cut_seconds": 70.22,
+  "candidates": [
+    {
+      "id": "c001",
+      "type": "stutter",
+      "confidence": "high",
+      "recommend": "cut",
+      "cut": {
+        "start": 316.13,
+        "end": 316.41
+      },
+      "removes": "really",
+      "keeps": "really",
+      "context": "tremendous and it came out really really nice okay now that we",
+      "note": "repeated \"really\""
+    },
+    {
+      "id": "c002",
+      "type": "retake",
+      "confidence": "medium",
+      "recommend": "cut",
+      "score": 0.409,
+      "cut": {
+        "start": 503.79,
+        "end": 573.73
+      },
+      "removes": "obsessed so relaxed and oversized love the vintage wash look and the kangaroo pocket is perfect for staying in. Tap to shop it.",
+      "keeps": "Okay. This washed hoodie obsessed, so relaxed and oversized love the vintage wash look perfect um that's great you notice how the beginning here there's a little bit of a delay so i'm going to take this i'm going to use the editing feature here and i'm just going to split um let's do",
+      "gapBetween": 62.46,
+      "note": "seg 45 ~ seg 52 (jaccard 0.41)"
+    }
+  ]
+}

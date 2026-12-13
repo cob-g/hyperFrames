@@ -1,0 +1,426 @@
+{
+ "duration": 42.13,
+ "takeovers": [
+  [
+   0,
+   1.737
+  ],
+  [
+   1.737,
+   6.697
+  ]
+ ],
+ "overlays": [
+  [
+   8.843,
+   18.303
+  ],
+  [
+   30.11,
+   39.137
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "hook",
+   "t": 0,
+   "until": 1.737,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "phones",
+   "t": 1.737,
+   "until": 6.697,
+   "tier": "tko"
+  },
+  {
+   "i": 2,
+   "type": "prompt",
+   "t": 8.843,
+   "until": 18.303,
+   "tier": "ovl"
+  },
+  {
+   "i": 3,
+   "type": "callout",
+   "t": 19.923,
+   "until": 24.773,
+   "tier": "pin"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 24.823,
+   "until": 27.113,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "callout",
+   "t": 27.163,
+   "until": 28.357,
+   "tier": "pin"
+  },
+  {
+   "i": 6,
+   "type": "section",
+   "t": 28.357,
+   "until": 30.11,
+   "tier": "pin"
+  },
+  {
+   "i": 7,
+   "type": "checks",
+   "t": 30.11,
+   "until": 39.137,
+   "tier": "ovl"
+  },
+  {
+   "i": 8,
+   "type": "endslate",
+   "t": 39.437,
+   "until": 42.13,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "hook#0 START",
+   "said": "I did all"
+  },
+  {
+   "t": 1.737,
+   "what": "phones#1 START",
+   "said": "this in probably"
+  },
+  {
+   "t": 3.317,
+   "what": "phones#1 badge",
+   "said": "probably about two minutes"
+  },
+  {
+   "t": 8.843,
+   "what": "prompt#2 START",
+   "said": "I'm gonna say make"
+  },
+  {
+   "t": 9.143,
+   "what": "prompt#2 types \"make\"",
+   "said": "gonna say make me"
+  },
+  {
+   "t": 9.643,
+   "what": "prompt#2 types \"me\"",
+   "said": "say make me a eight"
+  },
+  {
+   "t": 9.843,
+   "what": "prompt#2 types \"an\"",
+   "said": "make me a eight"
+  },
+  {
+   "t": 10.143,
+   "what": "prompt#2 types \"8-second\"",
+   "said": "make me a eight"
+  },
+  {
+   "t": 12.343,
+   "what": "prompt#2 types \"video\"",
+   "said": "second video of"
+  },
+  {
+   "t": 12.843,
+   "what": "prompt#2 types \"of\"",
+   "said": "video of my character"
+  },
+  {
+   "t": 13.043,
+   "what": "prompt#2 types \"my\"",
+   "said": "video of my character"
+  },
+  {
+   "t": 13.283,
+   "what": "prompt#2 types \"character\"",
+   "said": "video of my character"
+  },
+  {
+   "t": 14.223,
+   "what": "prompt#2 types \"Cassie\"",
+   "said": "character cassie"
+  },
+  {
+   "t": 15.003,
+   "what": "prompt#2 types \"wearing\"",
+   "said": "cassie wearing this"
+  },
+  {
+   "t": 15.683,
+   "what": "prompt#2 types \"this\"",
+   "said": "wearing this sweatshirt"
+  },
+  {
+   "t": 16.003,
+   "what": "prompt#2 types \"sweatshirt\"",
+   "said": "wearing this sweatshirt"
+  },
+  {
+   "t": 17.13,
+   "what": "prompt#2 types \"in\"",
+   "said": "sweatshirt in her"
+  },
+  {
+   "t": 17.45,
+   "what": "prompt#2 types \"her\"",
+   "said": "sweatshirt in her bedroom."
+  },
+  {
+   "t": 17.97,
+   "what": "prompt#2 types \"bedroom\"",
+   "said": "in her bedroom. Cool so"
+  },
+  {
+   "t": 19.923,
+   "what": "callout#3 START",
+   "said": "assistant is done it looked at my characters"
+  },
+  {
+   "t": 24.823,
+   "what": "callout#4 START",
+   "said": "showcase. So it actually added the product"
+  },
+  {
+   "t": 27.163,
+   "what": "callout#5 START",
+   "said": "And then it also wrote a script"
+  },
+  {
+   "t": 28.357,
+   "what": "section#6 START",
+   "said": "script for me. It already wrote"
+  },
+  {
+   "t": 30.11,
+   "what": "checks#7 START",
+   "said": "prompt for me. This is how it turned"
+  },
+  {
+   "t": 31.29,
+   "what": "checks#7 item 0",
+   "said": "it turned out washed hoodie"
+  },
+  {
+   "t": 32.937,
+   "what": "checks#7 item 1",
+   "said": "obsessed so relaxed and oversized"
+  },
+  {
+   "t": 34.817,
+   "what": "checks#7 item 2",
+   "said": "oversized love the vintage wash"
+  },
+  {
+   "t": 36.097,
+   "what": "checks#7 item 3",
+   "said": "wash look and the kangaroo pocket"
+  },
+  {
+   "t": 38.377,
+   "what": "checks#7 stamp",
+   "said": "staying in. Tap to shop it."
+  },
+  {
+   "t": 39.437,
+   "what": "endslate#8 START",
+   "said": "shop it."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 67,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 0.579,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 1"
+  },
+  {
+   "t": 1.158,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 2"
+  },
+  {
+   "t": 1.857,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -20,
+   "pan": -0.22,
+   "event": "gold phone pops up"
+  },
+  {
+   "t": 3.317,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "badge"
+  },
+  {
+   "t": 6.757,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 9.043,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "prompt bar"
+  },
+  {
+   "t": 14.223,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "token Cassie"
+  },
+  {
+   "t": 16.003,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "token sweatshirt"
+  },
+  {
+   "t": 18.123,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": -0.22,
+   "event": "prompt#2 out"
+  },
+  {
+   "t": 19.943,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Read my characters"
+  },
+  {
+   "t": 24.843,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Added the product"
+  },
+  {
+   "t": 27.183,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Wrote the script"
+  },
+  {
+   "t": 28.377,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "section  Wrote the prompt"
+  },
+  {
+   "t": 28.377,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": -0.22,
+   "event": "section in"
+  },
+  {
+   "t": 30.41,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "checks card"
+  },
+  {
+   "t": 31.49,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Washed hoodie"
+  },
+  {
+   "t": 33.137,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Relaxed + oversized"
+  },
+  {
+   "t": 35.017,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Vintage wash"
+  },
+  {
+   "t": 36.297,
+   "kind": "check",
+   "pitch": 6,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Kangaroo pocket"
+  },
+  {
+   "t": 38.377,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stamp"
+  },
+  {
+   "t": 38.957,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": -0.22,
+   "event": "checks#7 out"
+  },
+  {
+   "t": 40.037,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

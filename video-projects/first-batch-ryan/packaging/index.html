@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="assets/gsap.min.js"></script>
+<style>
+  html, body { margin: 0; background: #05070c; }
+  body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+  #root { position: relative; width: 1280px; height: 720px; overflow: hidden; background: #05070c; }
+  .th { position: absolute; inset: 0; overflow: hidden;
+        background: radial-gradient(900px 620px at 78% 30%, rgba(252, 212, 68, 0.20), transparent 60%),
+                    linear-gradient(160deg, #0d1426 0%, #05070c 70%); }
+  .grid { position: absolute; inset: 0; opacity: 0.18;
+          background-image: linear-gradient(rgba(255,255,255,0.10) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.10) 1px, transparent 1px);
+          background-size: 64px 64px; }
+  .phone { position: absolute; border-radius: 46px; overflow: hidden; border: 7px solid #fcd444;
+           box-shadow: 0 0 70px rgba(252, 212, 68, 0.45), 0 40px 90px rgba(0, 0, 0, 0.7); background: #111; }
+  .phone img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .face { position: absolute; border-radius: 50%; overflow: hidden; border: 9px solid #a4cc74;
+          box-shadow: 0 0 40px rgba(164, 204, 116, 0.55), 0 26px 60px rgba(0, 0, 0, 0.7); background: #222; }
+  .face img { position: absolute; left: -9%; top: -9%; width: 118%; height: 118%; object-fit: cover; }
+  .words { position: absolute; font-weight: 900; line-height: 0.92; letter-spacing: -0.02em; text-transform: uppercase;
+           color: #fff; text-shadow: 0 6px 0 rgba(0,0,0,0.35), 0 18px 50px rgba(0,0,0,0.6); }
+  .gold { color: #fcd444; }
+  .tag { position: absolute; display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px; border-radius: 999px;
+         background: #fcd444; color: #0b1020; font-weight: 900; font-size: 30px; letter-spacing: 0.04em; text-transform: uppercase;
+         box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+  .arrow { position: absolute; height: 10px; background: #fcd444; border-radius: 6px; transform-origin: 0 50%;
+           box-shadow: 0 0 24px rgba(252,212,68,0.6); }
+  .arrow::after { content: ''; position: absolute; right: -6px; top: -15px; border-left: 34px solid #fcd444;
+                  border-top: 20px solid transparent; border-bottom: 20px solid transparent; }
+  .rcpt { position: absolute; border-radius: 50%; overflow: hidden; border: 9px solid #a4cc74;
+          box-shadow: 0 0 50px rgba(164,204,116,0.5), 0 30px 70px rgba(0,0,0,0.7); }
+  .rcpt img { position: absolute; left: -2%; top: -2%; width: 104%; height: 104%; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="thumbs" data-start="0" data-duration="4" data-width="1280" data-height="720">
+
+  <!-- 02 A: AI DID THE WORK -->
+  <div id="t02a" class="clip th" data-start="0" data-duration="1" data-track-index="0">
+    <div class="grid"></div>
+    <div class="phone" style="left:70px;top:40px;width:372px;height:662px"><img src="assets/girl02.png"></div>
+    <div class="tag" style="left:470px;top:70px">⚡ 2 minutes</div>
+    <div class="words" style="left:470px;top:150px;font-size:136px">AI did<br><span class="gold">the work</span></div>
+    <div class="face" style="left:500px;top:440px;width:230px;height:230px"><img src="assets/face02b.png"></div>
+  </div>
+
+  <!-- 02 B: NO FILMING -->
+  <div id="t02b" class="clip th" data-start="1" data-duration="1" data-track-index="0">
+    <div class="grid"></div>
+    <div class="words" style="left:60px;top:90px;font-size:158px">No<br><span class="gold">filming</span></div>
+    <div class="face" style="left:80px;top:440px;width:230px;height:230px"><img src="assets/face02b.png"></div>
+    <div class="arrow" style="left:340px;top:560px;width:330px;transform:rotate(-14deg)"></div>
+    <div class="phone" style="left:752px;top:26px;width:360px;height:640px;transform:rotate(4deg)"><img src="assets/girl02.png"></div>
+    <div class="tag" style="left:716px;top:540px;transform:rotate(-3deg)">100% AI</div>
+  </div>
+
+  <!-- 03 A: 2 HOURS OF WORK -->
+  <div id="t03a" class="clip th" data-start="2" data-duration="1" data-track-index="0">
+    <div class="grid"></div>
+    <div class="phone" style="left:70px;top:40px;width:372px;height:662px"><img src="assets/robe03.png"></div>
+    <div class="words" style="left:480px;top:70px;font-size:142px">2 hours<br><span class="gold">of work</span></div>
+    <div class="rcpt" style="left:500px;top:380px;width:300px;height:300px"><img src="assets/receipt03.png"></div>
+    <div class="face" style="left:830px;top:410px;width:220px;height:220px"><img src="assets/face03a.png"></div>
+  </div>
+
+  <!-- 03 B: SHE'S NOT REAL -->
+  <div id="t03b" class="clip th" data-start="3" data-duration="1" data-track-index="0">
+    <div class="grid"></div>
+    <div class="words" style="left:60px;top:100px;font-size:124px">She's<br><span class="gold">not real</span></div>
+    <div class="face" style="left:80px;top:440px;width:230px;height:230px"><img src="assets/face03a.png"></div>
+    <div class="arrow" style="left:340px;top:560px;width:330px;transform:rotate(-14deg)"></div>
+    <div class="phone" style="left:752px;top:26px;width:360px;height:640px;transform:rotate(4deg)"><img src="assets/robe03.png"></div>
+    <div class="tag" style="left:716px;top:540px;transform:rotate(-3deg)">AI fashion</div>
+  </div>
+
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  tl.set('#t02a', { opacity: 1 }, 0).set('#t02b', { opacity: 1 }, 1).set('#t03a', { opacity: 1 }, 2).set('#t03b', { opacity: 1 }, 3).set({}, {}, 4);
+  window.__timelines['thumbs'] = tl;
+</script>
+</body>
+</html>

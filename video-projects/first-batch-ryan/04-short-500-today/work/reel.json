@@ -1,0 +1,50 @@
+{
+ "src": "assets/media/raw.clean.mp4",
+ "transcript": "work/transcript-source.json",
+ "hold": 3.0,
+ "crop": [
+  96,
+  66,
+  1594,
+  897
+ ],
+ "bubble": [
+  1695,
+  855,
+  202
+ ],
+ "spell": {
+  "Vedora": "Vidorra",
+  "vedora": "Vidorra",
+  "Vidora": "Vidorra",
+  "vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vadora": "Vidorra",
+  "Caladata": "Kalodata",
+  "Casey": "Cassie"
+ },
+ "segments": [
+  {
+   "label": "proof",
+   "from": "I've already made about",
+   "to": "fashion niche on TikTok."
+  },
+  {
+   "label": "fresh list",
+   "from": "And this is a fresh list",
+   "to": "trending right now on TikTok."
+  },
+  {
+   "label": "filtered",
+   "from": "The nice thing about the viral product section",
+   "to": "to achieve results,",
+   "tail": 0.12
+  },
+  {
+   "label": "not guaranteed",
+   "from": "None of that is guaranteed",
+   "to": "heavily saturated."
+  }
+ ]
+}

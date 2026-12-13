@@ -1,0 +1,1865 @@
+{
+ "duration": 472.03,
+ "takeovers": [
+  [
+   0,
+   9.487
+  ],
+  [
+   107.61,
+   110.494
+  ],
+  [
+   219.141,
+   221.291
+  ],
+  [
+   263.721,
+   272.127
+  ],
+  [
+   285.387,
+   288.037
+  ],
+  [
+   413.97,
+   415.92
+  ],
+  [
+   446.48,
+   472.03
+  ]
+ ],
+ "overlays": [
+  [
+   15.783,
+   39.23
+  ],
+  [
+   44.377,
+   68.677
+  ],
+  [
+   291.487,
+   304.307
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "coldopen",
+   "t": 0,
+   "until": 9.487,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "callout",
+   "t": 10.747,
+   "until": 15.603,
+   "tier": "pin"
+  },
+  {
+   "i": 2,
+   "type": "story",
+   "t": 15.783,
+   "until": 39.23,
+   "tier": "ovl"
+  },
+  {
+   "i": 3,
+   "type": "stack",
+   "t": 44.377,
+   "until": 68.677,
+   "tier": "ovl"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 70.997,
+   "until": 74.477,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "callout",
+   "t": 77.717,
+   "until": 87.464,
+   "tier": "pin"
+  },
+  {
+   "i": 6,
+   "type": "callout",
+   "t": 89.637,
+   "until": 104.963,
+   "tier": "pin"
+  },
+  {
+   "i": 7,
+   "type": "point",
+   "t": 107.61,
+   "until": 110.494,
+   "tier": "tko"
+  },
+  {
+   "i": 8,
+   "type": "callout",
+   "t": 125.397,
+   "until": 135.183,
+   "tier": "pin"
+  },
+  {
+   "i": 9,
+   "type": "callout",
+   "t": 145.196,
+   "until": 148.023,
+   "tier": "pin"
+  },
+  {
+   "i": 10,
+   "type": "callout",
+   "t": 163.523,
+   "until": 176.183,
+   "tier": "pin"
+  },
+  {
+   "i": 11,
+   "type": "callout",
+   "t": 189.311,
+   "until": 202.914,
+   "tier": "pin"
+  },
+  {
+   "i": 12,
+   "type": "point",
+   "t": 219.141,
+   "until": 221.291,
+   "tier": "tko"
+  },
+  {
+   "i": 13,
+   "type": "callout",
+   "t": 225.161,
+   "until": 239.261,
+   "tier": "pin"
+  },
+  {
+   "i": 14,
+   "type": "counter",
+   "t": 263.721,
+   "until": 272.127,
+   "tier": "tko"
+  },
+  {
+   "i": 15,
+   "type": "point",
+   "t": 285.387,
+   "until": 288.037,
+   "tier": "tko"
+  },
+  {
+   "i": 16,
+   "type": "prompt",
+   "t": 291.487,
+   "until": 304.307,
+   "tier": "ovl"
+  },
+  {
+   "i": 17,
+   "type": "checklist",
+   "t": 304.307,
+   "until": 317.967,
+   "tier": "pin"
+  },
+  {
+   "i": 18,
+   "type": "callout",
+   "t": 318.322,
+   "until": 326.022,
+   "tier": "pin"
+  },
+  {
+   "i": 19,
+   "type": "callout",
+   "t": 357.249,
+   "until": 360.389,
+   "tier": "pin"
+  },
+  {
+   "i": 20,
+   "type": "callout",
+   "t": 377.522,
+   "until": 380.533,
+   "tier": "pin"
+  },
+  {
+   "i": 21,
+   "type": "callout",
+   "t": 394.84,
+   "until": 403.309,
+   "tier": "pin"
+  },
+  {
+   "i": 22,
+   "type": "point",
+   "t": 413.97,
+   "until": 415.92,
+   "tier": "tko"
+  },
+  {
+   "i": 23,
+   "type": "callout",
+   "t": 428.207,
+   "until": 431.687,
+   "tier": "pin"
+  },
+  {
+   "i": 24,
+   "type": "recap",
+   "t": 443.226,
+   "until": 446.43,
+   "tier": "pin"
+  },
+  {
+   "i": 25,
+   "type": "outro",
+   "t": 446.48,
+   "until": 472.03,
+   "tier": "tko",
+   "endT": 469.206
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "coldopen#0 START",
+   "said": "I did all"
+  },
+  {
+   "t": 0.06,
+   "what": "b0-s0-tx \"I\"",
+   "said": "I did"
+  },
+  {
+   "t": 0.14,
+   "what": "b0-s0-tx \"did\"",
+   "said": "I did"
+  },
+  {
+   "t": 0.5,
+   "what": "coldopen#0 wall",
+   "said": "I did all of this"
+  },
+  {
+   "t": 0.5,
+   "what": "b0-s0-tx \"all\"",
+   "said": "did all of"
+  },
+  {
+   "t": 0.72,
+   "what": "b0-s0-tx \"of\"",
+   "said": "all of this"
+  },
+  {
+   "t": 0.86,
+   "what": "b0-s0-tx \"this\"",
+   "said": "all of this"
+  },
+  {
+   "t": 1.34,
+   "what": "coldopen#0 shot 1",
+   "said": "all of this in"
+  },
+  {
+   "t": 1.4,
+   "what": "coldopen#0 timer start",
+   "said": "of this in probably"
+  },
+  {
+   "t": 3.56,
+   "what": "coldopen#0 timer land",
+   "said": "probably about two minutes"
+  },
+  {
+   "t": 3.56,
+   "what": "coldopen#0 timer text",
+   "said": "probably about two minutes"
+  },
+  {
+   "t": 3.56,
+   "what": "b0-s1-tx \"2\"",
+   "said": "about two minutes"
+  },
+  {
+   "t": 3.84,
+   "what": "b0-s1-tx \"minutes\"",
+   "said": "two minutes"
+  },
+  {
+   "t": 4.28,
+   "what": "coldopen#0 timer chip",
+   "said": "two minutes at most"
+  },
+  {
+   "t": 5.08,
+   "what": "coldopen#0 shot 2",
+   "said": "most using mostly"
+  },
+  {
+   "t": 5.43,
+   "what": "coldopen#0 panel side",
+   "said": "most using mostly an"
+  },
+  {
+   "t": 5.733,
+   "what": "b0-s2-tx \"mostly\"",
+   "said": "using mostly"
+  },
+  {
+   "t": 6.213,
+   "what": "coldopen#0 panel chip",
+   "said": "using mostly an assistant AI"
+  },
+  {
+   "t": 6.713,
+   "what": "b0-s2-tx \"AI\"",
+   "said": "assistant AI"
+  },
+  {
+   "t": 6.993,
+   "what": "coldopen#0 shot 3",
+   "said": "assistant AI and I barely"
+  },
+  {
+   "t": 7.233,
+   "what": "b0-s3-t1 \"I\"",
+   "said": "AI and I barely"
+  },
+  {
+   "t": 7.493,
+   "what": "b0-s3-t1 \"barely\"",
+   "said": "I barely had"
+  },
+  {
+   "t": 7.753,
+   "what": "b0-s3-t1 \"had\"",
+   "said": "barely had to do"
+  },
+  {
+   "t": 7.853,
+   "what": "b0-s3-t1 \"to\"",
+   "said": "barely had to do any"
+  },
+  {
+   "t": 7.933,
+   "what": "b0-s3-t1 \"do\"",
+   "said": "barely had to do any work."
+  },
+  {
+   "t": 8.053,
+   "what": "b0-s3-t2 \"any\"",
+   "said": "had to do any work."
+  },
+  {
+   "t": 8.193,
+   "what": "b0-s3-t2 \"work\"",
+   "said": "do any work."
+  },
+  {
+   "t": 8.193,
+   "what": "coldopen#0 meter",
+   "said": "barely had to do any work. All right, so let's"
+  },
+  {
+   "t": 10.747,
+   "what": "callout#1 START",
+   "said": "things first, you're going to head to"
+  },
+  {
+   "t": 15.783,
+   "what": "story#2 START",
+   "said": "six months, My background"
+  },
+  {
+   "t": 15.803,
+   "what": "story#2 stage 0 Seller",
+   "said": "six months, My background"
+  },
+  {
+   "t": 15.903,
+   "what": "story#2 stage 0",
+   "said": "six months, My background"
+  },
+  {
+   "t": 21.91,
+   "what": "story#2 stage 0 chip",
+   "said": "for about a year and a half"
+  },
+  {
+   "t": 23.369999999999997,
+   "what": "story#2 stage 1 Affiliate",
+   "said": "and then I became an affiliate."
+  },
+  {
+   "t": 23.47,
+   "what": "story#2 stage 1",
+   "said": "and then I became an affiliate."
+  },
+  {
+   "t": 25.229999999999997,
+   "what": "story#2 stage 2 Tired of",
+   "said": "And then I kind of got tired of"
+  },
+  {
+   "t": 25.33,
+   "what": "story#2 stage 2",
+   "said": "then I kind of got tired of that"
+  },
+  {
+   "t": 26.97,
+   "what": "story#2 stage 2 item 0",
+   "said": "didn't want to have to wait for samples"
+  },
+  {
+   "t": 29.61,
+   "what": "story#2 stage 2 item 1",
+   "said": "I didn't want to have to film myself"
+  },
+  {
+   "t": 31.176,
+   "what": "story#2 stage 3 AI content",
+   "said": "and so then I found AI"
+  },
+  {
+   "t": 31.276,
+   "what": "story#2 stage 3",
+   "said": "and so then I found AI"
+  },
+  {
+   "t": 33.696,
+   "what": "story#2 stage 3 chip 0",
+   "said": "mainly through Higgsfield and Claude."
+  },
+  {
+   "t": 34.376,
+   "what": "story#2 stage 3 chip 1",
+   "said": "Higgsfield and Claude. And"
+  },
+  {
+   "t": 35.443,
+   "what": "story#2 stage 4 Vidorra",
+   "said": "Claude. And then I just came across Vidorra"
+  },
+  {
+   "t": 35.543,
+   "what": "story#2 stage 4",
+   "said": "And then I just came across Vidorra"
+  },
+  {
+   "t": 37.213,
+   "what": "story#2 stage 4 big",
+   "said": "and this has been 10"
+  },
+  {
+   "t": 44.377,
+   "what": "stack#3 START",
+   "said": "a character. I think"
+  },
+  {
+   "t": 50.877,
+   "what": "stack#3 item 0",
+   "said": "creating a whole bunch of characters."
+  },
+  {
+   "t": 55.623,
+   "what": "stack#3 strike",
+   "said": "sense that the best pages"
+  },
+  {
+   "t": 64.436,
+   "what": "stack#3 result",
+   "said": "consistent anchor image"
+  },
+  {
+   "t": 70.997,
+   "what": "callout#4 START",
+   "said": "go down to library"
+  },
+  {
+   "t": 77.717,
+   "what": "callout#5 START",
+   "said": "for Martin. I usually use"
+  },
+  {
+   "t": 89.637,
+   "what": "callout#6 START",
+   "said": "Cassie. So Cassie"
+  },
+  {
+   "t": 107.61,
+   "what": "point#7 START",
+   "said": "walk through this together. So step one,"
+  },
+  {
+   "t": 125.397,
+   "what": "callout#8 START",
+   "said": "the bottom is this enhance"
+  },
+  {
+   "t": 145.196,
+   "what": "callout#9 START",
+   "said": "let's just copy this. A woman in her"
+  },
+  {
+   "t": 163.523,
+   "what": "callout#10 START",
+   "said": "nice. It actually also builds"
+  },
+  {
+   "t": 189.311,
+   "what": "callout#11 START",
+   "said": "this one. So what does that"
+  },
+  {
+   "t": 219.141,
+   "what": "point#12 START",
+   "said": "videos next we're going"
+  },
+  {
+   "t": 225.161,
+   "what": "callout#13 START",
+   "said": "in Vidorra i was using"
+  },
+  {
+   "t": 263.721,
+   "what": "counter#14 START",
+   "said": "Pocket, $30. Only"
+  },
+  {
+   "t": 264.801,
+   "what": "counter#14 pill",
+   "said": "Only 11 creators"
+  },
+  {
+   "t": 268.517,
+   "what": "counter#14 count",
+   "said": "today and 123K"
+  },
+  {
+   "t": 269.367,
+   "what": "counter#14 label",
+   "said": "and 123K all time."
+  },
+  {
+   "t": 285.387,
+   "what": "point#15 START",
+   "said": "things that I like to do. Number one,"
+  },
+  {
+   "t": 291.487,
+   "what": "prompt#16 START",
+   "said": "um i'm gonna say"
+  },
+  {
+   "t": 292.947,
+   "what": "prompt#16 types \"an\"",
+   "said": "say make me a eight"
+  },
+  {
+   "t": 293.447,
+   "what": "prompt#16 types \"8-second\"",
+   "said": "make me a eight"
+  },
+  {
+   "t": 295.647,
+   "what": "prompt#16 types \"video\"",
+   "said": "second video of"
+  },
+  {
+   "t": 296.127,
+   "what": "prompt#16 types \"of\"",
+   "said": "video of"
+  },
+  {
+   "t": 299.527,
+   "what": "prompt#16 types \"Cassie\"",
+   "said": "character cassie"
+  },
+  {
+   "t": 300.307,
+   "what": "prompt#16 types \"wearing\"",
+   "said": "cassie wearing"
+  },
+  {
+   "t": 301.287,
+   "what": "prompt#16 types \"this\"",
+   "said": "wearing this sweatshirt"
+  },
+  {
+   "t": 301.607,
+   "what": "prompt#16 types \"sweatshirt\"",
+   "said": "this sweatshirt"
+  },
+  {
+   "t": 303.907,
+   "what": "prompt#16 note 0",
+   "said": "in her bedroom Cool"
+  },
+  {
+   "t": 304.307,
+   "what": "checklist#17 START",
+   "said": "her bedroom Cool so the"
+  },
+  {
+   "t": 306.027,
+   "what": "checklist#17 item 0",
+   "said": "assistant is done it looked at my characters"
+  },
+  {
+   "t": 310.954,
+   "what": "checklist#17 item 1",
+   "said": "showcase. So it actually added the product"
+  },
+  {
+   "t": 313.294,
+   "what": "checklist#17 item 2",
+   "said": "then it also wrote a script"
+  },
+  {
+   "t": 316.741,
+   "what": "checklist#17 item 3",
+   "said": "hook. It already wrote the prompt"
+  },
+  {
+   "t": 318.322,
+   "what": "callout#18 START",
+   "said": "for me. We're going to hit generate"
+  },
+  {
+   "t": 357.249,
+   "what": "callout#19 START",
+   "said": "can do is I could try again"
+  },
+  {
+   "t": 377.522,
+   "what": "callout#20 START",
+   "said": "caption and then I could generate again"
+  },
+  {
+   "t": 394.84,
+   "what": "callout#21 START",
+   "said": "want as soon because remember"
+  },
+  {
+   "t": 413.97,
+   "what": "point#22 START",
+   "said": "completely seamless is"
+  },
+  {
+   "t": 428.207,
+   "what": "callout#23 START",
+   "said": "TikTok. I can caption,"
+  },
+  {
+   "t": 443.226,
+   "what": "recap#24 START",
+   "said": "my own time. So yeah,"
+  },
+  {
+   "t": 445.126,
+   "what": "recap#24 active",
+   "said": "it. Pretty seamless"
+  },
+  {
+   "t": 446.42,
+   "what": "outro#25 face flies to the centre",
+   "said": "seamless process. Go ahead and comment"
+  },
+  {
+   "t": 446.48,
+   "what": "outro#25 START",
+   "said": "seamless process. Go ahead and comment"
+  },
+  {
+   "t": 446.58,
+   "what": "outro#25 line 0",
+   "said": "seamless process. Go ahead and comment"
+  },
+  {
+   "t": 446.58,
+   "what": "b25-l0k \"Go\"",
+   "said": "process. Go ahead and"
+  },
+  {
+   "t": 446.58,
+   "what": "outro#25 prop 0 (comment)",
+   "said": "seamless process. Go ahead and comment"
+  },
+  {
+   "t": 446.7,
+   "what": "b25-l0k \"ahead\"",
+   "said": "process. Go ahead and"
+  },
+  {
+   "t": 446.86,
+   "what": "b25-l0k \"and\"",
+   "said": "Go ahead and comment"
+  },
+  {
+   "t": 447,
+   "what": "b25-l0k \"comment\"",
+   "said": "ahead and comment"
+  },
+  {
+   "t": 447.72,
+   "what": "b25-l0k \"for\"",
+   "said": "comment for"
+  },
+  {
+   "t": 447.72,
+   "what": "outro#25 prop 0 press",
+   "said": "comment for more"
+  },
+  {
+   "t": 448.18,
+   "what": "b25-l0k \"more\"",
+   "said": "for more"
+  },
+  {
+   "t": 448.82,
+   "what": "outro#25 line 1",
+   "said": "more and I can"
+  },
+  {
+   "t": 448.82,
+   "what": "b25-l1k \"and\"",
+   "said": "more and"
+  },
+  {
+   "t": 449.26,
+   "what": "b25-l1k \"I\"",
+   "said": "and I can get"
+  },
+  {
+   "t": 449.32,
+   "what": "b25-l1k \"can\"",
+   "said": "and I can get"
+  },
+  {
+   "t": 449.52,
+   "what": "b25-l1k \"get\"",
+   "said": "I can get you"
+  },
+  {
+   "t": 449.7,
+   "what": "b25-l1k \"you\"",
+   "said": "can get you guys"
+  },
+  {
+   "t": 449.84,
+   "what": "b25-l1k \"guys\"",
+   "said": "get you guys"
+  },
+  {
+   "t": 450.26,
+   "what": "b25-l1k \"a\"",
+   "said": "guys a 30"
+  },
+  {
+   "t": 450.26,
+   "what": "outro#25 prop 0 until",
+   "said": "get you guys a 30 %"
+  },
+  {
+   "t": 450.38,
+   "what": "b25-l1k \"30%\"",
+   "said": "guys a 30"
+  },
+  {
+   "t": 450.7,
+   "what": "outro#25 prop 1 (coupon)",
+   "said": "guys a 30 % off"
+  },
+  {
+   "t": 451.26,
+   "what": "b25-l1k \"off\"",
+   "said": "% off"
+  },
+  {
+   "t": 451.68,
+   "what": "b25-l1k \"discount\"",
+   "said": "off discount"
+  },
+  {
+   "t": 452.2,
+   "what": "b25-l1k \"code\"",
+   "said": "discount code"
+  },
+  {
+   "t": 452.66,
+   "what": "outro#25 line 2",
+   "said": "discount code for Vidorra"
+  },
+  {
+   "t": 452.66,
+   "what": "b25-l2k \"for\"",
+   "said": "code for"
+  },
+  {
+   "t": 452.98,
+   "what": "b25-l2k \"Vidorra\"",
+   "said": "for Vidorra"
+  },
+  {
+   "t": 453.58,
+   "what": "b25-l2k \"at\"",
+   "said": "Vidorra at this"
+  },
+  {
+   "t": 453.7,
+   "what": "b25-l2k \"this\"",
+   "said": "at this time."
+  },
+  {
+   "t": 453.92,
+   "what": "b25-l2k \"time.\"",
+   "said": "at this time."
+  },
+  {
+   "t": 454.28,
+   "what": "outro#25 line 3",
+   "said": "at this time. I think it's running up"
+  },
+  {
+   "t": 454.28,
+   "what": "b25-l3k \"I\"",
+   "said": "time. I think it's"
+  },
+  {
+   "t": 454.28,
+   "what": "outro#25 prop 1 until",
+   "said": "at this time. I think it's running up"
+  },
+  {
+   "t": 454.3,
+   "what": "b25-l3k \"think\"",
+   "said": "time. I think it's"
+  },
+  {
+   "t": 454.46,
+   "what": "b25-l3k \"it's\"",
+   "said": "time. I think it's running"
+  },
+  {
+   "t": 454.62,
+   "what": "b25-l3k \"running\"",
+   "said": "think it's running"
+  },
+  {
+   "t": 454.96,
+   "what": "b25-l3k \"up\"",
+   "said": "running up until"
+  },
+  {
+   "t": 455.08,
+   "what": "b25-l3k \"until\"",
+   "said": "running up until"
+  },
+  {
+   "t": 455.586,
+   "what": "b25-l3k \"the\"",
+   "said": "until the"
+  },
+  {
+   "t": 455.586,
+   "what": "outro#25 prop 2 (date)",
+   "said": "running up until the end"
+  },
+  {
+   "t": 455.926,
+   "what": "b25-l3k \"end\"",
+   "said": "the end"
+  },
+  {
+   "t": 456.346,
+   "what": "b25-l3k \"of\"",
+   "said": "end of"
+  },
+  {
+   "t": 456.706,
+   "what": "b25-l3k \"December.\"",
+   "said": "of December."
+  },
+  {
+   "t": 457.486,
+   "what": "outro#25 line 4",
+   "said": "December. And make sure you guys"
+  },
+  {
+   "t": 457.486,
+   "what": "b25-l4k \"And\"",
+   "said": "December. And make"
+  },
+  {
+   "t": 457.486,
+   "what": "outro#25 prop 2 until",
+   "said": "December. And make sure you guys"
+  },
+  {
+   "t": 457.666,
+   "what": "b25-l4k \"make\"",
+   "said": "And make sure"
+  },
+  {
+   "t": 457.826,
+   "what": "b25-l4k \"sure\"",
+   "said": "And make sure you guys"
+  },
+  {
+   "t": 457.986,
+   "what": "b25-l4k \"you\"",
+   "said": "make sure you guys"
+  },
+  {
+   "t": 458.046,
+   "what": "b25-l4k \"guys\"",
+   "said": "make sure you guys subscribe"
+  },
+  {
+   "t": 458.326,
+   "what": "b25-l4k \"subscribe\"",
+   "said": "you guys subscribe"
+  },
+  {
+   "t": 458.326,
+   "what": "outro#25 prop 3 (subscribe)",
+   "said": "make sure you guys subscribe to the channel."
+  },
+  {
+   "t": 458.766,
+   "what": "b25-l4k \"to\"",
+   "said": "subscribe to the channel."
+  },
+  {
+   "t": 458.846,
+   "what": "b25-l4k \"the\"",
+   "said": "subscribe to the channel."
+  },
+  {
+   "t": 458.846,
+   "what": "outro#25 prop 3 press",
+   "said": "guys subscribe to the channel. I'll"
+  },
+  {
+   "t": 458.946,
+   "what": "b25-l4k \"channel.\"",
+   "said": "subscribe to the channel."
+  },
+  {
+   "t": 459.446,
+   "what": "outro#25 line 5",
+   "said": "subscribe to the channel. I'll be dropping"
+  },
+  {
+   "t": 459.446,
+   "what": "b25-l5k \"I'll\"",
+   "said": "channel. I'll be"
+  },
+  {
+   "t": 459.446,
+   "what": "outro#25 prop 3 until",
+   "said": "subscribe to the channel. I'll be dropping"
+  },
+  {
+   "t": 459.686,
+   "what": "b25-l5k \"be\"",
+   "said": "I'll be"
+  },
+  {
+   "t": 460.066,
+   "what": "b25-l5k \"dropping\"",
+   "said": "be dropping"
+  },
+  {
+   "t": 460.826,
+   "what": "b25-l5k \"knowledge\"",
+   "said": "dropping knowledge"
+  },
+  {
+   "t": 461.446,
+   "what": "b25-l5k \"every\"",
+   "said": "knowledge every single"
+  },
+  {
+   "t": 461.446,
+   "what": "outro#25 prop 4 (chips)",
+   "said": "knowledge every single day"
+  },
+  {
+   "t": 461.666,
+   "what": "b25-l5k \"single\"",
+   "said": "every single day"
+  },
+  {
+   "t": 461.926,
+   "what": "b25-l5k \"day\"",
+   "said": "single day"
+  },
+  {
+   "t": 462.446,
+   "what": "outro#25 line 6",
+   "said": "single day on video"
+  },
+  {
+   "t": 462.446,
+   "what": "b25-l6k \"on\"",
+   "said": "day on"
+  },
+  {
+   "t": 462.866,
+   "what": "b25-l6k \"video\"",
+   "said": "on video"
+  },
+  {
+   "t": 462.866,
+   "what": "outro#25 prop 4 chip 0",
+   "said": "on video creation,"
+  },
+  {
+   "t": 463.186,
+   "what": "b25-l6k \"creation,\"",
+   "said": "video creation,"
+  },
+  {
+   "t": 464.386,
+   "what": "b25-l6k \"new\"",
+   "said": "new topics"
+  },
+  {
+   "t": 464.606,
+   "what": "b25-l6k \"topics\"",
+   "said": "new topics"
+  },
+  {
+   "t": 465.066,
+   "what": "b25-l6k \"in\"",
+   "said": "topics in the AIGC"
+  },
+  {
+   "t": 465.146,
+   "what": "b25-l6k \"the\"",
+   "said": "topics in the AIGC"
+  },
+  {
+   "t": 465.286,
+   "what": "b25-l6k \"AIGC\"",
+   "said": "topics in the AIGC"
+  },
+  {
+   "t": 465.286,
+   "what": "outro#25 prop 4 chip 1",
+   "said": "topics in the AIGC"
+  },
+  {
+   "t": 466.046,
+   "what": "b25-l6k \"space,\"",
+   "said": "AIGC space,"
+  },
+  {
+   "t": 466.646,
+   "what": "outro#25 line 7",
+   "said": "space, and then trending"
+  },
+  {
+   "t": 466.646,
+   "what": "b25-l7k \"and\"",
+   "said": "space, and then"
+  },
+  {
+   "t": 466.766,
+   "what": "b25-l7k \"then\"",
+   "said": "space, and then"
+  },
+  {
+   "t": 467.086,
+   "what": "b25-l7k \"trending\"",
+   "said": "then trending"
+  },
+  {
+   "t": 467.086,
+   "what": "outro#25 prop 4 chip 2",
+   "said": "space, and then trending products"
+  },
+  {
+   "t": 467.766,
+   "what": "b25-l7k \"products\"",
+   "said": "trending products"
+  },
+  {
+   "t": 468.306,
+   "what": "b25-l7k \"every\"",
+   "said": "products every single"
+  },
+  {
+   "t": 468.526,
+   "what": "b25-l7k \"single\"",
+   "said": "products every single day."
+  },
+  {
+   "t": 468.766,
+   "what": "b25-l7k \"day.\"",
+   "said": "single day."
+  },
+  {
+   "t": 469.206,
+   "what": "outro#25 end",
+   "said": "single day."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 94,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 0.04,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "b0-s0-tx line"
+  },
+  {
+   "t": 0.46,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "wall of AI pictures bursts in"
+  },
+  {
+   "t": 0.62,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": -0.16,
+   "event": "cold open card 0"
+  },
+  {
+   "t": 0.84,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -19,
+   "pan": 0.16,
+   "event": "cold open card 1"
+  },
+  {
+   "t": 0.98,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -19,
+   "pan": -0.3,
+   "event": "cold open card 2"
+  },
+  {
+   "t": 1.16,
+   "kind": "bubble",
+   "pitch": 3,
+   "gainDb": -19,
+   "pan": 0.3,
+   "event": "cold open card 3"
+  },
+  {
+   "t": 1.4,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "stopwatch rolls"
+  },
+  {
+   "t": 3.56,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "stopwatch lands on his time"
+  },
+  {
+   "t": 4.28,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "timer chip"
+  },
+  {
+   "t": 5.02,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "cold open cut 2"
+  },
+  {
+   "t": 5.58,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -19,
+   "pan": -0.03,
+   "event": "his AI videos"
+  },
+  {
+   "t": 5.713,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "b0-s2-tx line"
+  },
+  {
+   "t": 6.213,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -21,
+   "pan": 0.18,
+   "event": "panel chip"
+  },
+  {
+   "t": 6.933,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "cold open cut 3"
+  },
+  {
+   "t": 7.213,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0.18,
+   "event": "b0-s3-t1 line"
+  },
+  {
+   "t": 8.053,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0.18,
+   "event": "punchline lands"
+  },
+  {
+   "t": 9.407,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 10.767,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Vidorra.io"
+  },
+  {
+   "t": 15.903,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "story opens"
+  },
+  {
+   "t": 21.91,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "story chip 0"
+  },
+  {
+   "t": 23.32,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "story stage 1"
+  },
+  {
+   "t": 25.18,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "story stage 2"
+  },
+  {
+   "t": 26.97,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "story: Waiting for samples"
+  },
+  {
+   "t": 29.61,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "story: Filming myself"
+  },
+  {
+   "t": 31.126,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "story stage 3"
+  },
+  {
+   "t": 33.696,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "story: Higgsfield"
+  },
+  {
+   "t": 34.376,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "story: Claude"
+  },
+  {
+   "t": 35.393,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -28,
+   "pan": 0,
+   "event": "story stage 4"
+  },
+  {
+   "t": 37.213,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "story: 10× easier"
+  },
+  {
+   "t": 39.05,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -29,
+   "pan": 0,
+   "event": "story#2 out"
+  },
+  {
+   "t": 44.497,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "stack#3 in"
+  },
+  {
+   "t": 44.677,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "stack card"
+  },
+  {
+   "t": 50.877,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stack A whole bunch of characters"
+  },
+  {
+   "t": 55.623,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "strike"
+  },
+  {
+   "t": 64.536,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "card turns over"
+  },
+  {
+   "t": 64.836,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "reveal"
+  },
+  {
+   "t": 68.497,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -29,
+   "pan": 0,
+   "event": "stack#3 out"
+  },
+  {
+   "t": 71.017,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Library → Characters"
+  },
+  {
+   "t": 77.737,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Martin"
+  },
+  {
+   "t": 89.657,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Cassie"
+  },
+  {
+   "t": 107.73,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 107.93,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Step 1 Make your  character "
+  },
+  {
+   "t": 110.494,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 125.417,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Enhance"
+  },
+  {
+   "t": 145.216,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout My prompt"
+  },
+  {
+   "t": 163.543,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout A full character sheet"
+  },
+  {
+   "t": 189.331,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout What 1 credit gets you"
+  },
+  {
+   "t": 219.261,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 219.461,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Step 2 Find a  product "
+  },
+  {
+   "t": 221.291,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 225.181,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout One subscription"
+  },
+  {
+   "t": 263.841,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 264.801,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "counter pill"
+  },
+  {
+   "t": 268.517,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0,
+   "event": "odometer rolls"
+  },
+  {
+   "t": 269.367,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "counter label"
+  },
+  {
+   "t": 269.457,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "odometer lands"
+  },
+  {
+   "t": 272.127,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 285.507,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 285.707,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Step 3 Ask the  assistant "
+  },
+  {
+   "t": 288.037,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 291.787,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "prompt bar"
+  },
+  {
+   "t": 299.527,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "token Cassie"
+  },
+  {
+   "t": 301.607,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "token sweatshirt"
+  },
+  {
+   "t": 303.907,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "note  = her bedroom"
+  },
+  {
+   "t": 304.127,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -29,
+   "pan": 0,
+   "event": "prompt#16 out"
+  },
+  {
+   "t": 304.407,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0.33,
+   "event": "checklist in"
+  },
+  {
+   "t": 306.227,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -23,
+   "pan": 0.33,
+   "event": "check Looked at my characters"
+  },
+  {
+   "t": 311.154,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -23,
+   "pan": 0.33,
+   "event": "check Added the product"
+  },
+  {
+   "t": 313.494,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -23,
+   "pan": 0.33,
+   "event": "check Wrote the script"
+  },
+  {
+   "t": 316.941,
+   "kind": "check",
+   "pitch": 6,
+   "gainDb": -23,
+   "pan": 0.33,
+   "event": "check Wrote the prompt"
+  },
+  {
+   "t": 318.342,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Hit generate"
+  },
+  {
+   "t": 357.269,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Try again with feedback"
+  },
+  {
+   "t": 377.542,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Regenerate"
+  },
+  {
+   "t": 394.86,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout The first 2 seconds matter"
+  },
+  {
+   "t": 414.09,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 414.29,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Step 4 Post  directly "
+  },
+  {
+   "t": 415.92,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 428.227,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Caption, audience, post"
+  },
+  {
+   "t": 443.276,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.19,
+   "event": "recap Character"
+  },
+  {
+   "t": 443.436,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0.09,
+   "event": "recap Assistant"
+  },
+  {
+   "t": 445.126,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "chapter 01 next"
+  },
+  {
+   "t": 446.6,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 446.66,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": -0.29,
+   "event": "outro comment"
+  },
+  {
+   "t": 447.72,
+   "kind": "check",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": -0.29,
+   "event": "comment button pressed"
+  },
+  {
+   "t": 450.7,
+   "kind": "cash",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0.29,
+   "event": "outro 30% OFF"
+  },
+  {
+   "t": 455.666,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -19,
+   "pan": -0.29,
+   "event": "outro date"
+  },
+  {
+   "t": 458.406,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0.29,
+   "event": "outro subscribe"
+  },
+  {
+   "t": 458.846,
+   "kind": "check",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0.29,
+   "event": "subscribe pressed"
+  },
+  {
+   "t": 462.926,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": -0.29,
+   "event": "outro chip Video creation"
+  },
+  {
+   "t": 465.346,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -19,
+   "pan": -0.29,
+   "event": "outro chip AIGC"
+  },
+  {
+   "t": 467.146,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -19,
+   "pan": -0.29,
+   "event": "outro chip Trending products"
+  },
+  {
+   "t": 469.606,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "end card"
+  }
+ ]
+}

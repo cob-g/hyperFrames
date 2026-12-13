@@ -1,0 +1,150 @@
+{
+ "title": "Ryan - $500 today with AI fashion (Short)",
+ "duration": 44.87,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "headline": {
+  "kicker": "AI fashion · TikTok Shop",
+  "text": "*$500* today|in 2-2.5 hours"
+ },
+ "captions": {
+  "maxWords": 4,
+  "maxChars": 22,
+  "keywords": [
+   "Vidorra",
+   "Kalodata",
+   "Cassie",
+   "TikTok",
+   "$500"
+  ],
+  "fixes": {
+   "i'll": "I'll",
+   "i'm": "I'm",
+   "i": "I",
+   "duo": "duet"
+  }
+ },
+ "beats": [
+  {
+   "_": "proof in frame 1: his own phone, $494 on screen, as he says \"about $500\"",
+   "type": "payoff",
+   "t": 0,
+   "until": "on AI generated-0.1",
+   "media": "assets/media/receipt.png",
+   "tags": [
+    "Today"
+   ],
+   "prefix": "$",
+   "to": 500,
+   "countAt": "about-0.08",
+   "countDur": 1.0,
+   "label": {
+    "text": "in commission",
+    "at": "commission"
+   },
+   "pill": {
+    "text": "2-2.5 hours of work",
+    "at": "two to two"
+   },
+   "exit": "flash"
+  },
+  {
+   "type": "callout",
+   "t": "specifically-0.1",
+   "until": "And this is a fresh-0.15",
+   "icon": "shirt",
+   "title": "Fashion niche",
+   "sub": "AI content on TikTok"
+  },
+  {
+   "type": "callout",
+   "t": "fresh list-0.1",
+   "until": "list of the top products-0.2",
+   "icon": "clock",
+   "title": "Fresh every morning",
+   "sub": "Vidorra daily viral"
+  },
+  {
+   "type": "hub",
+   "t": "of the top products-0.05",
+   "until": "TikTok.>+0.25",
+   "kicker": "When you wake up",
+   "title": "Your *list*",
+   "hub": "Daily",
+   "icon": "clock",
+   "items": [
+    {
+     "label": "Top products",
+     "icon": "cart",
+     "at": "top products"
+    },
+    {
+     "label": "Top videos",
+     "icon": "play",
+     "at": "top videos"
+    },
+    {
+     "label": "Trending now",
+     "icon": "chart",
+     "at": "trending"
+    }
+   ],
+   "exit": "gold"
+  },
+  {
+   "type": "callout",
+   "t": "filtered already-0.1",
+   "until": "None of that-0.15",
+   "icon": "layers",
+   "title": "Top 40, filtered",
+   "sub": "for saturation"
+  },
+  {
+   "type": "section",
+   "t": "None of that is guaranteed-0.1",
+   "until": "heavily saturated>",
+   "icon": "shield",
+   "title": "Not guaranteed",
+   "sub": "Saturated products filtered out"
+  },
+  {
+   "type": "endslate",
+   "t": "heavily saturated>+0.3",
+   "kicker": "AI fashion on TikTok",
+   "title": "Follow for more",
+   "sub": "Full video on the channel"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   96,
+   66,
+   1594,
+   897
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 250,
+  "pos": [
+   770,
+   280
+  ],
+  "shape": "circle",
+  "face": [
+   101,
+   101,
+   202
+  ],
+  "ring": false,
+  "glow": "edge",
+  "radius": 125,
+  "states": []
+ },
+ "music": false
+}
