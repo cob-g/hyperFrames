@@ -1,0 +1,231 @@
+{
+ "budName": {
+  "plate": "cards",
+  "r": [
+   193,
+   297,
+   361,
+   329
+  ],
+  "approx": [
+   194,
+   298,
+   360,
+   328
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "budScore": {
+  "plate": "cards",
+  "r": [
+   1352.9,
+   300,
+   1432.4,
+   332.6
+  ],
+  "approx": [
+   1346,
+   296,
+   1438,
+   338
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "interp": {
+  "plate": "cards",
+  "r": [
+   359,
+   532,
+   549,
+   574
+  ],
+  "approx": [
+   354,
+   526,
+   554,
+   580
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "genText": {
+  "plate": "gen",
+  "r": [
+   847,
+   231,
+   1090,
+   265
+  ],
+  "approx": [
+   846,
+   228,
+   1090,
+   264
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "repHead": {
+  "plate": "report",
+  "r": [
+   473,
+   198,
+   1447,
+   267
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "verdictH": {
+  "plate": "report",
+  "r": [
+   471,
+   292,
+   679,
+   318
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "metricsH": {
+  "plate": "report",
+  "r": [
+   471,
+   542,
+   572,
+   568
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "comp": {
+  "plate": "report",
+  "r": [
+   473,
+   797,
+   1447,
+   1137
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "buyer": {
+  "plate": "report",
+  "r": [
+   471,
+   1542,
+   1447,
+   1647
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "works": {
+  "plate": "report",
+  "r": [
+   468,
+   1836,
+   952,
+   2347
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "avoid": {
+  "plate": "report",
+  "r": [
+   960,
+   1836,
+   1450,
+   2347
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "pipe": {
+  "plate": "report",
+  "r": [
+   471,
+   2372,
+   1447,
+   2677
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "risk": {
+  "plate": "report",
+  "r": [
+   471,
+   2701,
+   1447,
+   3007
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "actions": {
+  "plate": "report",
+  "r": [
+   471,
+   3759,
+   1447,
+   4302
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "actionsH": {
+  "plate": "report",
+  "r": [
+   471,
+   3759,
+   594,
+   3784
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "act2": {
+  "plate": "report",
+  "r": [
+   475,
+   3918,
+   1445,
+   4018
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "act3": {
+  "plate": "report",
+  "r": [
+   475,
+   4028,
+   1445,
+   4102
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "disclaimer": {
+  "plate": "report",
+  "r": [
+   471,
+   4355,
+   1447,
+   4439
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

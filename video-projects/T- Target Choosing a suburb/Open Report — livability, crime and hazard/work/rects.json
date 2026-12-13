@@ -1,0 +1,244 @@
+{
+ "livH": {
+  "plate": "report",
+  "r": [
+   469,
+   276,
+   557,
+   300
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "livBars": {
+  "plate": "report",
+  "r": [
+   468,
+   326,
+   1447,
+   559
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "livNote": {
+  "plate": "report",
+  "r": [
+   469,
+   573,
+   849,
+   596
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "crimeH": {
+  "plate": "report",
+  "r": [
+   469,
+   635,
+   531,
+   659
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "suburb100": {
+  "plate": "report",
+  "r": [
+   473,
+   688,
+   705,
+   768
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "national": {
+  "plate": "report",
+  "r": [
+   720,
+   688,
+   952,
+   768
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "vsNational": {
+  "plate": "report",
+  "r": [
+   966,
+   688,
+   1198,
+   768
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "verdict": {
+  "plate": "report",
+  "r": [
+   1212,
+   688,
+   1445,
+   768
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "crimeTable": {
+  "plate": "report",
+  "r": [
+   473,
+   785,
+   1443,
+   1140
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "assessCol": {
+  "plate": "report",
+  "r": [
+   1360,
+   789,
+   1438,
+   1136
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "riskH": {
+  "plate": "report",
+  "r": [
+   469,
+   1209,
+   608,
+   1234
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "flood": {
+  "plate": "report",
+  "r": [
+   473,
+   1264,
+   953,
+   1341
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "bushfire": {
+  "plate": "report",
+  "r": [
+   963,
+   1264,
+   1443,
+   1341
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "riskNote": {
+  "plate": "report",
+  "r": [
+   469,
+   1349,
+   967,
+   1372
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "lifeH": {
+  "plate": "report",
+  "r": [
+   469,
+   1409,
+   554,
+   1435
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "train": {
+  "plate": "report",
+  "r": [
+   473,
+   1465,
+   705,
+   1568
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "trainDist": {
+  "plate": "report",
+  "r": [
+   720,
+   1465,
+   952,
+   1568
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "shop": {
+  "plate": "report",
+  "r": [
+   966,
+   1465,
+   1198,
+   1568
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "beach": {
+  "plate": "report",
+  "r": [
+   1212,
+   1465,
+   1445,
+   1568
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "hospital": {
+  "plate": "report",
+  "r": [
+   473,
+   1586,
+   705,
+   1660
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "slope": {
+  "plate": "report",
+  "r": [
+   720,
+   1586,
+   952,
+   1660
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "steep": {
+  "plate": "report",
+  "r": [
+   966,
+   1586,
+   1198,
+   1660
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

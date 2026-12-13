@@ -1,0 +1,528 @@
+{
+ "duration": 61.95,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 56.35,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 17.6,
+   "dur": 1.2,
+   "label": "[150,500,760,720]",
+   "auto": false,
+   "x": 0,
+   "y": -519,
+   "s": 1.6
+  },
+  {
+   "t": 20.6,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 12.1,
+   "until": 13.75,
+   "r": "budHead"
+  },
+  {
+   "t": 12.6,
+   "until": 13.75,
+   "r": "kielsHead"
+  },
+  {
+   "t": 14.06,
+   "until": 14.8,
+   "r": "budName"
+  },
+  {
+   "t": 14.92,
+   "until": 16.15,
+   "r": "budScore"
+  },
+  {
+   "t": 16.6,
+   "until": 17.5,
+   "r": "budTier"
+  },
+  {
+   "t": 18.2,
+   "until": 20.7,
+   "r": "legend"
+  },
+  {
+   "t": 21.2,
+   "until": 24.15,
+   "r": "mapSuburbs"
+  },
+  {
+   "t": 24.3,
+   "until": 27.1,
+   "r": "legend"
+  },
+  {
+   "t": 27.74,
+   "until": 32.3,
+   "r": "budTier"
+  },
+  {
+   "t": 28.24,
+   "until": 32.3,
+   "r": "kielsTier"
+  },
+  {
+   "t": 33.3,
+   "until": 38.55,
+   "r": "budData"
+  },
+  {
+   "t": 34.5,
+   "until": 38.55,
+   "r": "kielsData"
+  },
+  {
+   "t": 39.2,
+   "until": 40.4,
+   "r": "budMetrics"
+  },
+  {
+   "t": 40.46,
+   "until": 41.4,
+   "r": "budScore"
+  },
+  {
+   "t": 41.44,
+   "until": 44.2,
+   "r": "budBreak"
+  },
+  {
+   "t": 45.2,
+   "until": 46.35,
+   "r": "roseHead"
+  },
+  {
+   "t": 47.04,
+   "until": 48.8,
+   "r": "budHead"
+  },
+  {
+   "t": 49.2,
+   "until": 52,
+   "r": "budButtons"
+  }
+ ],
+ "clicks": [],
+ "captions": [
+  {
+   "t": 1.9,
+   "out": 5.28,
+   "text": "Once your situation profile is set, open Target."
+  },
+  {
+   "t": 5.3,
+   "out": 7.86,
+   "text": "This is where Proptix starts identifying suburbs"
+  },
+  {
+   "t": 7.88,
+   "out": 9.22,
+   "text": "that may suit the strategy"
+  },
+  {
+   "t": 9.24,
+   "out": 11.64,
+   "text": "and search radius you've provided."
+  },
+  {
+   "t": 11.84,
+   "out": 13.7,
+   "text": "You'll see a suburb scoreboard."
+  },
+  {
+   "t": 13.72,
+   "out": 16.08,
+   "text": "Each suburb receives a mark out of 10"
+  },
+  {
+   "t": 16.1,
+   "out": 19.94,
+   "text": "and sits within a tier, from Tier 1 through Tier 4."
+  },
+  {
+   "t": 19.96,
+   "out": 21.68,
+   "text": "These tiers are a way of organising"
+  },
+  {
+   "t": 21.7,
+   "out": 24.16,
+   "text": "opportunity against your current strategy,"
+  },
+  {
+   "t": 24.18,
+   "out": 27.54,
+   "text": "not a universal good suburb or bad suburb label."
+  },
+  {
+   "t": 27.56,
+   "out": 30.38,
+   "text": "A Tier 2 suburb may be a different kind of opportunity"
+  },
+  {
+   "t": 30.4,
+   "out": 32.76,
+   "text": "rather than simply an inferior one."
+  },
+  {
+   "t": 32.78,
+   "out": 35.28,
+   "text": "Notice the data quality label on the suburb cards,"
+  },
+  {
+   "t": 35.3,
+   "out": 38.62,
+   "text": "for example, “Data: medium.” This matters."
+  },
+  {
+   "t": 38.64,
+   "out": 41.2,
+   "text": "Where data is limited, treat the score with care"
+  },
+  {
+   "t": 41.22,
+   "out": 44.26,
+   "text": "and look more closely at the available evidence."
+  },
+  {
+   "t": 44.28,
+   "out": 46.34,
+   "text": "Start by looking at the overall list,"
+  },
+  {
+   "t": 46.36,
+   "out": 48.66,
+   "text": "then choose a suburb that interests you."
+  },
+  {
+   "t": 48.68,
+   "out": 52.14,
+   "text": "You can use the options on its card to explore it further."
+  },
+  {
+   "t": 52.34,
+   "out": 54.66,
+   "text": "Don't make a decision from the scoreboard alone."
+  },
+  {
+   "t": 54.68,
+   "out": 56.26,
+   "text": "Its job is to help you decide"
+  },
+  {
+   "t": 56.28,
+   "out": 59.36,
+   "text": "which suburb deserves closer investigation."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 8.66,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 9.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 11.1,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 12.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.92,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 16.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 18.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 21.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 24.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 33.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 39.2,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 40.46,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 41.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 45.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 49.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 52.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 54.96,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 56.55,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 57.02,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 57.44,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 57.86,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 58.35,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

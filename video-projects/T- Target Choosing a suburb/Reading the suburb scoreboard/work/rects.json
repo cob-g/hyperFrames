@@ -1,0 +1,261 @@
+{
+ "tabT": {
+  "plate": "top",
+  "r": [
+   820.5,
+   15.3,
+   909.8,
+   75.6
+  ],
+  "approx": [
+   812,
+   10,
+   916,
+   80
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "legend": {
+  "plate": "top",
+  "r": [
+   176,
+   540,
+   254,
+   641
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "mapSuburbs": {
+  "plate": "top",
+  "r": [
+   645,
+   530,
+   1105,
+   884
+  ],
+  "approx": [
+   645,
+   530,
+   1105,
+   884
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "budName": {
+  "plate": "c1",
+  "r": [
+   193,
+   102,
+   361,
+   134
+  ],
+  "approx": [
+   194,
+   102,
+   360,
+   132
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "budHead": {
+  "plate": "c1",
+  "r": [
+   194,
+   100,
+   1726,
+   142
+  ],
+  "approx": [
+   194,
+   100,
+   1726,
+   142
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "kielsHead": {
+  "plate": "c1",
+  "r": [
+   194,
+   802,
+   1726,
+   844
+  ],
+  "approx": [
+   194,
+   802,
+   1726,
+   844
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "budTier": {
+  "plate": "c1",
+  "r": [
+   1266,
+   105.0,
+   1338.5,
+   137.4
+  ],
+  "approx": [
+   1260,
+   100,
+   1342,
+   142
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "budScore": {
+  "plate": "c1",
+  "r": [
+   1352.9,
+   105.0,
+   1432.5,
+   137.5
+  ],
+  "approx": [
+   1348,
+   100,
+   1436,
+   142
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "budData": {
+  "plate": "c1",
+  "r": [
+   1447.2,
+   105.0,
+   1581.7,
+   137.5
+  ],
+  "approx": [
+   1442,
+   100,
+   1586,
+   142
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "kielsTier": {
+  "plate": "c1",
+  "r": [
+   1265.7,
+   807.7,
+   1338.5,
+   840
+  ],
+  "approx": [
+   1260,
+   802,
+   1342,
+   844
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "kielsData": {
+  "plate": "c1",
+  "r": [
+   1447.2,
+   807.7,
+   1581,
+   840
+  ],
+  "approx": [
+   1442,
+   802,
+   1586,
+   844
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "budMetrics": {
+  "plate": "c1",
+  "r": [
+   196,
+   148,
+   1726,
+   324
+  ],
+  "approx": [
+   196,
+   148,
+   1726,
+   324
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "budBreak": {
+  "plate": "c1",
+  "r": [
+   192,
+   404,
+   1728,
+   754
+  ],
+  "approx": [
+   192,
+   404,
+   1728,
+   754
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "budButtons": {
+  "plate": "c1",
+  "r": [
+   200,
+   337,
+   778,
+   379
+  ],
+  "approx": [
+   194,
+   332,
+   784,
+   384
+  ],
+  "snap": "box",
+  "contrast": 30,
+  "hug": true,
+  "radius": 6
+ },
+ "roseHead": {
+  "plate": "c2",
+  "r": [
+   194,
+   426,
+   1726,
+   468
+  ],
+  "approx": [
+   194,
+   426,
+   1726,
+   468
+  ],
+  "hug": true,
+  "radius": 10
+ }
+}

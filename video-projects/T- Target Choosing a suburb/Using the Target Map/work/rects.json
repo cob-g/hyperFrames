@@ -1,0 +1,195 @@
+{
+ "mapBox": {
+  "plate": "top",
+  "r": [
+   162,
+   525,
+   1758,
+   942
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "legend": {
+  "plate": "top",
+  "r": [
+   175,
+   538,
+   254,
+   640
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "clustersTop": {
+  "plate": "top",
+  "r": [
+   893,
+   618,
+   1162,
+   940
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "homePin": {
+  "plate": "top",
+  "r": [
+   1095,
+   837,
+   1135,
+   877
+  ],
+  "hug": true,
+  "radius": 20
+ },
+ "clustersZoom": {
+  "plate": "zoom",
+  "r": [
+   928,
+   525,
+   1357,
+   940
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "road": {
+  "plate": "zoom",
+  "r": [
+   834,
+   634,
+   874,
+   668
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "park": {
+  "plate": "zoom",
+  "r": [
+   891,
+   568,
+   1010,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "yandina": {
+  "plate": "zoom",
+  "r": [
+   832,
+   752,
+   896,
+   778
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "adjGroup": {
+  "plate": "zoom",
+  "r": [
+   933,
+   613,
+   1232,
+   912
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "budHead": {
+  "plate": "cards",
+  "r": [
+   194,
+   100,
+   1726,
+   142
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "kielsHead": {
+  "plate": "cards",
+  "r": [
+   194,
+   802,
+   1726,
+   844
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "budScore": {
+  "plate": "cards",
+  "r": [
+   1352.9,
+   105.0,
+   1432.5,
+   137.5
+  ],
+  "approx": [
+   1348,
+   100,
+   1436,
+   142
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "kielsScore": {
+  "plate": "cards",
+  "r": [
+   1353.2,
+   807.7,
+   1432.4,
+   840
+  ],
+  "approx": [
+   1348,
+   802,
+   1436,
+   844
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "budDrive": {
+  "plate": "cards",
+  "r": [
+   1596.2,
+   105.0,
+   1720.2,
+   137.5
+  ],
+  "approx": [
+   1592,
+   100,
+   1724,
+   142
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "kielsDrive": {
+  "plate": "cards",
+  "r": [
+   1596.2,
+   807.7,
+   1720.3,
+   840
+  ],
+  "approx": [
+   1592,
+   802,
+   1724,
+   844
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ }
+}

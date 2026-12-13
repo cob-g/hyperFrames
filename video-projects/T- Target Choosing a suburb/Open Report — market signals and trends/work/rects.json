@@ -1,0 +1,201 @@
+{
+ "realised": {
+  "plate": "report",
+  "r": [
+   473,
+   370,
+   705,
+   444
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "resalesLoss": {
+  "plate": "report",
+  "r": [
+   720,
+   370,
+   952,
+   444
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "newDwell": {
+  "plate": "report",
+  "r": [
+   966,
+   370,
+   1198,
+   444
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "newHouses": {
+  "plate": "report",
+  "r": [
+   1212,
+   370,
+   1445,
+   444
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "investor": {
+  "plate": "report",
+  "r": [
+   473,
+   460,
+   705,
+   535
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "rentalProps": {
+  "plate": "report",
+  "r": [
+   720,
+   460,
+   952,
+   535
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "priceSalary": {
+  "plate": "report",
+  "r": [
+   966,
+   460,
+   1198,
+   535
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "affordZone": {
+  "plate": "report",
+  "r": [
+   1212,
+   460,
+   1445,
+   535
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "forecast": {
+  "plate": "report",
+  "r": [
+   473,
+   550,
+   705,
+   625
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "welfare": {
+  "plate": "report",
+  "r": [
+   720,
+   550,
+   952,
+   625
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "negGearing": {
+  "plate": "report",
+  "r": [
+   966,
+   550,
+   1198,
+   625
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "signalsH": {
+  "plate": "report",
+  "r": [
+   473,
+   316,
+   607,
+   337
+  ],
+  "ringPad": 14
+ },
+ "priceChart": {
+  "plate": "report",
+  "r": [
+   474,
+   727,
+   1442,
+   1108
+  ],
+  "ringPad": 16
+ },
+ "rentChart": {
+  "plate": "report",
+  "r": [
+   474,
+   1225,
+   1442,
+   1606
+  ],
+  "ringPad": 16
+ },
+ "salesH": {
+  "plate": "report",
+  "r": [
+   473,
+   1721,
+   640,
+   1743
+  ],
+  "ringPad": 14
+ },
+ "salesChart": {
+  "plate": "report",
+  "r": [
+   474,
+   1723,
+   1442,
+   2104
+  ],
+  "ringPad": 16
+ },
+ "salesNote": {
+  "plate": "report",
+  "r": [
+   473,
+   2157,
+   1211,
+   2174
+  ],
+  "ringPad": 14
+ },
+ "dlPDF": {
+  "plate": "top",
+  "r": [
+   1267.0,
+   129.0,
+   1443.3,
+   171.0
+  ],
+  "approx": [
+   1262,
+   124,
+   1448,
+   176
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ }
+}

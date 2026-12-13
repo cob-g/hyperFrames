@@ -1,0 +1,373 @@
+{
+ "title": "Interpret Suburb \u2014 the deep read",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "cards",
+  "gen",
+  "report"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 4833
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "What's behind a<br>suburb's <em>headline score</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 66.36,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 4.1,
+    "kicker": "Target \u00b7 Choosing a suburb",
+    "title": "Interpret Suburb: <em>the&nbsp;deep&nbsp;read</em>",
+    "sub": "one of the most valuable features in Target",
+    "subAt": 0.6
+   },
+   {
+    "t": 33.4,
+    "until": 40.15,
+    "kicker": "Before you get excited",
+    "title": "Read <em>What&nbsp;to&nbsp;avoid</em> first",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 35.68,
+      "text": "What to avoid",
+      "tone": "rose"
+     },
+     {
+      "t": 37.24,
+      "text": "Before getting excited about a deal"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 66.2,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Target",
+   "Interpret",
+   "Suburb"
+  ],
+  "fixes": {
+   "target": "Target",
+   "interpret": "Interpret",
+   "suburb.": "Suburb.",
+   "suburb": "Suburb"
+  },
+  "splitAt": [
+   35.36,
+   41.44
+  ]
+ },
+ "recap": {
+  "at": 58.9,
+  "hold": 10.2,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 40,
+  "lines": [
+   "<b>Interpret Suburb</b>: a strategy-specific deep read",
+   "Check <b>what to avoid</b> before getting excited",
+   "<b>Verify</b> the facts: council records, data sources"
+  ],
+  "next": "Next: Open Report \u2014 At a Glance"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "cards",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 4.64,
+   "ring": "budName",
+   "until": 5.95,
+   "_": "Once you've selected a suburb"
+  },
+  {
+   "t": 6.06,
+   "ring": "interp",
+   "until": 7.6,
+   "_": "use this action"
+  },
+  {
+   "t": 7.78,
+   "ring": "budScore",
+   "until": 8.85,
+   "_": "beyond the headline scores"
+  },
+  {
+   "t": 8.95,
+   "click": "interp",
+   "_": "recorded click on Interpret Suburb"
+  },
+  {
+   "t": 9.07,
+   "plate": "gen"
+  },
+  {
+   "t": 9.6,
+   "ring": "genText",
+   "until": 14.85,
+   "_": "a deeper, strategy-specific analysis ... can take a little while to generate"
+  },
+  {
+   "t": 14.96,
+   "plate": "report",
+   "_": "We'll cut that waiting time"
+  },
+  {
+   "t": 15.9,
+   "ring": "repHead",
+   "until": 17.7,
+   "_": "from the finished tutorial (the report)"
+  },
+  {
+   "t": 17.95,
+   "ring": "verdictH",
+   "until": 19.0,
+   "_": "work through the main sections"
+  },
+  {
+   "t": 19.05,
+   "ring": "metricsH",
+   "until": 20.3
+  },
+  {
+   "t": 20.2,
+   "cam": [
+    0,
+    780,
+    1920,
+    1860
+   ],
+   "s": 1,
+   "cy": 1237,
+   "dur": 0.9,
+   "stay": true,
+   "_": "recorded scroll: comparable sales, buyer profile"
+  },
+  {
+   "t": 20.82,
+   "ring": "comp",
+   "until": 23.4,
+   "_": "Comparable property values by bedroom count"
+  },
+  {
+   "t": 23.6,
+   "ring": "buyer",
+   "until": 24.95,
+   "_": "the likely buyer profile"
+  },
+  {
+   "t": 24.6,
+   "cam": [
+    0,
+    1770,
+    1920,
+    2850
+   ],
+   "s": 1,
+   "cy": 2227,
+   "dur": 0.9,
+   "stay": true,
+   "_": "recorded scroll: fit assessment"
+  },
+  {
+   "t": 25.44,
+   "ring": "works",
+   "until": 27.1,
+   "_": "what kinds of properties may work"
+  },
+  {
+   "t": 27.22,
+   "ring": "avoid",
+   "tone": "rose",
+   "until": 28.3,
+   "_": "what to avoid"
+  },
+  {
+   "t": 28.05,
+   "cam": [
+    0,
+    2360,
+    1920,
+    3440
+   ],
+   "s": 1,
+   "cy": 2817,
+   "dur": 0.8,
+   "stay": true,
+   "_": "recorded scroll: pipeline, risk flags"
+  },
+  {
+   "t": 28.5,
+   "ring": "pipe",
+   "until": 29.9,
+   "_": "the development pipeline"
+  },
+  {
+   "t": 29.96,
+   "ring": "risk",
+   "until": 30.95,
+   "_": "risk flags"
+  },
+  {
+   "t": 30.85,
+   "cam": [
+    0,
+    3720,
+    1920,
+    4800
+   ],
+   "s": 1,
+   "cy": 4177,
+   "dur": 0.8,
+   "stay": true,
+   "_": "recorded scroll: next 5 actions"
+  },
+  {
+   "t": 31.26,
+   "ring": "actions",
+   "until": 33.3,
+   "_": "and five suggested next actions"
+  },
+  {
+   "t": 34.2,
+   "cam": [
+    0,
+    1770,
+    1920,
+    2850
+   ],
+   "s": 1,
+   "cy": 2227,
+   "dur": 0.01,
+   "stay": true,
+   "_": "behind the card: back to the fit assessment"
+  },
+  {
+   "t": 40.4,
+   "ring": "avoid",
+   "tone": "rose",
+   "until": 43.75,
+   "_": "what could go wrong or be mismatched for that market"
+  },
+  {
+   "t": 44.3,
+   "cam": [
+    0,
+    3720,
+    1920,
+    4800
+   ],
+   "s": 1,
+   "cy": 4177,
+   "dur": 1.0,
+   "stay": true,
+   "_": "recorded scroll: next actions + disclaimer"
+  },
+  {
+   "t": 44.68,
+   "ring": "actions",
+   "until": 47.6,
+   "_": "bring initial research together"
+  },
+  {
+   "t": 47.9,
+   "ring": "disclaimer",
+   "tone": "amber",
+   "until": 51.1,
+   "_": "does not remove the need to verify important facts"
+  },
+  {
+   "t": 51.78,
+   "ring": "actionsH",
+   "until": 53.4,
+   "_": "recommended next steps"
+  },
+  {
+   "t": 53.5,
+   "ring": "act2",
+   "until": 54.6,
+   "_": "council records (Contact Sunshine Coast Council)"
+  },
+  {
+   "t": 54.68,
+   "ring": "act3",
+   "until": 57.8,
+   "_": "external property data sources (valuer, comparables)"
+  }
+ ]
+}

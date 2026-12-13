@@ -1,0 +1,150 @@
+{
+ "matchA": {
+  "plate": "A",
+  "r": [
+   204,
+   492,
+   569,
+   590
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "condA": {
+  "plate": "A",
+  "r": [
+   966,
+   492,
+   1331,
+   590
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "priceA": {
+  "plate": "A",
+  "r": [
+   1347,
+   400,
+   1710,
+   474
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "bulletsA": {
+  "plate": "A",
+  "r": [
+   204,
+   616,
+   1390,
+   784
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "matchB": {
+  "plate": "B",
+  "r": [
+   204,
+   526,
+   569,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "analyseB": {
+  "plate": "B",
+  "r": [
+   429,
+   195,
+   636,
+   237
+  ],
+  "approx": [
+   426,
+   188,
+   640,
+   242
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "matchC": {
+  "plate": "C",
+  "r": [
+   204,
+   136,
+   569,
+   240
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "analyseC": {
+  "plate": "C",
+  "r": [
+   429,
+   577,
+   636,
+   621
+  ],
+  "approx": [
+   426,
+   572,
+   640,
+   626
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "matchD": {
+  "plate": "D",
+  "r": [
+   204,
+   553,
+   569,
+   654
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "priceD": {
+  "plate": "D",
+  "r": [
+   1347,
+   466,
+   1710,
+   536
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "propRowD": {
+  "plate": "D",
+  "r": [
+   204,
+   466,
+   1710,
+   536
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "bulletsD": {
+  "plate": "D",
+  "r": [
+   204,
+   680,
+   1080,
+   845
+  ],
+  "hug": true,
+  "radius": 10
+ }
+}

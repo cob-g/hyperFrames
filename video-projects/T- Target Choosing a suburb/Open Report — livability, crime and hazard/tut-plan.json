@@ -1,0 +1,333 @@
+{
+ "title": "Open Report \u2014 livability, crime and hazard",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "report"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 2461
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "What's it like to <em>live</em> there,<br>and what are the risks?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 67.8,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 9.6,
+    "kicker": "Target \u00b7 Open Report",
+    "title": "Livability, <em>crime&nbsp;and&nbsp;hazard</em>",
+    "sub": "what it may be like to live in the area",
+    "subAt": 2.66,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 6.54,
+      "text": "Environmental considerations"
+     },
+     {
+      "t": 7.56,
+      "text": "Physical considerations"
+     }
+    ]
+   },
+   {
+    "t": 40.8,
+    "until": 47.4,
+    "kicker": "Flood and bushfire overlays",
+    "title": "Not a <em>property</em> certificate",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 41.56,
+      "text": "Suburb-level indicators only",
+      "tone": "rose"
+     },
+     {
+      "t": 44.55,
+      "text": "Check each site you're serious about",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 67.6,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Open",
+   "Report"
+  ],
+  "fixes": {
+   "Open": "Open",
+   "100,000": "100,000"
+  },
+  "splitAt": [
+   3.2,
+   54.41
+  ]
+ },
+ "recap": {
+  "at": 60.9,
+  "hold": 9.6,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "<b>Livability</b> is benchmarked against the region",
+   "<b>Crime</b> and <b>hazards</b>: suburb-level context",
+   "Overlays aren't certificates: <b>check each site</b>"
+  ],
+  "next": "Next: Open Report \u2014 market signals and trends"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "report",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 10.58,
+   "ring": "livBars",
+   "until": 12.0,
+   "_": "First are the liveability scores"
+  },
+  {
+   "t": 12.48,
+   "ring": "livNote",
+   "until": 14.8,
+   "_": "benchmarked against the surrounding region (Sunshine Coast benchmark)"
+  },
+  {
+   "t": 15.22,
+   "ring": "livNote",
+   "tone": "amber",
+   "until": 19.3,
+   "_": "do not interpret them as rankings against every suburb in Australia"
+  },
+  {
+   "t": 19.4,
+   "cam": [
+    0,
+    600,
+    1920,
+    1680
+   ],
+   "s": 1,
+   "cy": 1057,
+   "dur": 1.0,
+   "stay": true,
+   "_": "recorded scroll: crime"
+  },
+  {
+   "t": 20.56,
+   "ring": "crimeH",
+   "until": 21.8,
+   "_": "Next is the crime section"
+  },
+  {
+   "t": 22.68,
+   "ring": "suburb100",
+   "until": 25.9,
+   "_": "predicted incident rates per 100,000 people"
+  },
+  {
+   "t": 26.0,
+   "ring": "crimeTable",
+   "until": 27.3,
+   "_": "split by category"
+  },
+  {
+   "t": 27.96,
+   "rings": [
+    "national",
+    "vsNational"
+   ],
+   "stagger": 0.35,
+   "until": 29.3,
+   "_": "a national comparison"
+  },
+  {
+   "t": 29.48,
+   "ring": "assessCol",
+   "until": 31.25,
+   "_": "an assessment for each category"
+  },
+  {
+   "t": 32.02,
+   "ring": "verdict",
+   "tone": "amber",
+   "until": 35.6,
+   "_": "context, not a shortcut to a decision about a whole suburb"
+  },
+  {
+   "t": 36.0,
+   "ring": "riskH",
+   "until": 36.5,
+   "_": "flood and bushfire overlays"
+  },
+  {
+   "t": 36.58,
+   "rings": [
+    "flood",
+    "bushfire"
+   ],
+   "stagger": 0.52,
+   "until": 38.6
+  },
+  {
+   "t": 39.1,
+   "ring": "riskNote",
+   "until": 40.75,
+   "_": "suburb-level indicators"
+  },
+  {
+   "t": 41.6,
+   "cam": [
+    0,
+    1360,
+    1920,
+    2440
+   ],
+   "s": 1,
+   "cy": 1817,
+   "dur": 0.01,
+   "stay": true,
+   "_": "behind the card: lifestyle"
+  },
+  {
+   "t": 48.41,
+   "ring": "lifeH",
+   "until": 49.45,
+   "_": "review amenities"
+  },
+  {
+   "t": 49.56,
+   "rings": [
+    "train",
+    "trainDist"
+   ],
+   "stagger": 0.25,
+   "until": 50.4,
+   "_": "transport"
+  },
+  {
+   "t": 50.48,
+   "ring": "shop",
+   "until": 51.05,
+   "_": "shops"
+  },
+  {
+   "t": 51.12,
+   "ring": "hospital",
+   "until": 51.95,
+   "_": "hospitals"
+  },
+  {
+   "t": 52.02,
+   "ring": "beach",
+   "until": 53.1,
+   "_": "and the beach"
+  },
+  {
+   "t": 53.15,
+   "rings": [
+    "trainDist",
+    "hospital",
+    "beach"
+   ],
+   "stagger": 0.2,
+   "until": 54.85,
+   "_": "including the distances shown"
+  },
+  {
+   "t": 54.97,
+   "ring": "slope",
+   "until": 55.5,
+   "_": "slope"
+  },
+  {
+   "t": 55.56,
+   "ring": "steep",
+   "until": 57.35,
+   "_": "the proportion of steep blocks"
+  },
+  {
+   "t": 57.42,
+   "ring": "slope",
+   "tone": "amber",
+   "until": 60.3,
+   "_": "Slope can matter when you assess site costs for a build"
+  }
+ ]
+}

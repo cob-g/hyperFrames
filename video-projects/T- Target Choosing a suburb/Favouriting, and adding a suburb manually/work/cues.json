@@ -1,0 +1,463 @@
+{
+ "duration": 57.38,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 50.18,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 9.16,
+   "until": 11.68,
+   "r": "tip"
+  },
+  {
+   "t": 12.8,
+   "until": 14.23,
+   "r": "favd"
+  },
+  {
+   "t": 14.32,
+   "until": 15.43,
+   "r": "budName"
+  },
+  {
+   "t": 15.82,
+   "until": 16.58,
+   "r": "mySubsBtn"
+  },
+  {
+   "t": 16.96,
+   "until": 18.98,
+   "r": "budRow"
+  },
+  {
+   "t": 20.22,
+   "until": 22.13,
+   "r": "rowSearch"
+  },
+  {
+   "t": 22.24,
+   "until": 23.03,
+   "r": "budRow"
+  },
+  {
+   "t": 23.22,
+   "until": 26.58,
+   "r": "myTitle"
+  },
+  {
+   "t": 27.42,
+   "until": 28.83,
+   "r": "field"
+  },
+  {
+   "t": 29.44,
+   "until": 31.03,
+   "r": "fieldTyped"
+  },
+  {
+   "t": 32.42,
+   "until": 36.33,
+   "r": "tanawha"
+  },
+  {
+   "t": 36.88,
+   "until": 38.23,
+   "r": "budAdded"
+  },
+  {
+   "t": 38.28,
+   "until": 39.43,
+   "r": "tanawha"
+  },
+  {
+   "t": 39.86,
+   "until": 42.08,
+   "r": "budRow"
+  },
+  {
+   "t": 42.18,
+   "until": 44.88,
+   "r": "remove"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 16.3,
+   "r": "mySubsBtn"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.76,
+   "out": 3.72,
+   "text": "After reviewing the Target results,"
+  },
+  {
+   "t": 3.74,
+   "out": 5.1,
+   "text": "you'll want to keep a shortlist"
+  },
+  {
+   "t": 5.12,
+   "out": 8.38,
+   "text": "rather than repeatedly search the entire scoreboard."
+  },
+  {
+   "t": 8.56,
+   "out": 12.24,
+   "text": "Proptix lets you favourite suburbs for exactly that purpose."
+  },
+  {
+   "t": 12.26,
+   "out": 14.22,
+   "text": "Select the favourite control on a suburb"
+  },
+  {
+   "t": 14.24,
+   "out": 15.5,
+   "text": "that you want to track,"
+  },
+  {
+   "t": 15.52,
+   "out": 18.26,
+   "text": "then open your shortlist to see where it appears."
+  },
+  {
+   "t": 18.28,
+   "out": 20,
+   "text": "This is more than a bookmark."
+  },
+  {
+   "t": 20.02,
+   "out": 22.98,
+   "text": "The real estate scan works from suburbs you've favourited,"
+  },
+  {
+   "t": 23,
+   "out": 26.48,
+   "text": "so make sure the areas you want to search are on this list."
+  },
+  {
+   "t": 26.72,
+   "out": 28.6,
+   "text": "You can also add a suburb manually"
+  },
+  {
+   "t": 28.62,
+   "out": 31.02,
+   "text": "by entering its name or postcode."
+  },
+  {
+   "t": 31.04,
+   "out": 33.64,
+   "text": "That is useful if you know a particular market well"
+  },
+  {
+   "t": 33.66,
+   "out": 36.38,
+   "text": "and it wasn't included in your initial suggestions."
+  },
+  {
+   "t": 36.4,
+   "out": 39.5,
+   "text": "Check the suburb details carefully before you add it."
+  },
+  {
+   "t": 39.52,
+   "out": 42.08,
+   "text": "If an area is no longer part of your search,"
+  },
+  {
+   "t": 42.1,
+   "out": 45.22,
+   "text": "remove it from the list to keep the workspace focused."
+  },
+  {
+   "t": 45.24,
+   "out": 46.78,
+   "text": "The goal is a short,"
+  },
+  {
+   "t": 46.8,
+   "out": 50.08,
+   "text": "deliberate group of suburbs you are actively investigating,"
+  },
+  {
+   "t": 50.1,
+   "out": 51.4,
+   "text": "not an ever-growing collection"
+  },
+  {
+   "t": 51.42,
+   "out": 53.86,
+   "text": "of places you may never examine."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 4.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 6.24,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 8.43,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 9.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 15.82,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 16.3,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 16.96,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 22.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 29.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.88,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 38.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 39.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 42.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 45.13,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 46.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 50.38,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 50.85,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 51.27,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 51.69,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 52.18,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

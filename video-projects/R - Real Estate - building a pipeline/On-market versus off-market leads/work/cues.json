@@ -1,0 +1,390 @@
+{
+ "duration": 46.8,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 38,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 9.6,
+   "until": 11.1,
+   "r": "onBtn"
+  },
+  {
+   "t": 11.2,
+   "until": 13.1,
+   "r": "channels"
+  },
+  {
+   "t": 13.4,
+   "until": 16.9,
+   "r": "browse"
+  },
+  {
+   "t": 17.72,
+   "until": 19.7,
+   "r": "offHead"
+  },
+  {
+   "t": 21.16,
+   "until": 22.3,
+   "r": "field"
+  },
+  {
+   "t": 22.4,
+   "until": 24.3,
+   "r": "longHeld"
+  },
+  {
+   "t": 24.36,
+   "until": 26.25,
+   "r": "zoning"
+  },
+  {
+   "t": 26.32,
+   "until": 27.7,
+   "r": "daFatigue"
+  },
+  {
+   "t": 27.78,
+   "until": 30.2,
+   "r": "soon"
+  },
+  {
+   "t": 30.34,
+   "until": 32.8,
+   "r": "listAll"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 17.2,
+   "r": "offBtnOn"
+  },
+  {
+   "t": 20.2,
+   "r": "field"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.78,
+   "out": 4.92,
+   "text": "Real Estate distinguishes between two ideas."
+  },
+  {
+   "t": 5.36,
+   "out": 7.4,
+   "text": "Advertised, on-market listings"
+  },
+  {
+   "t": 7.42,
+   "out": 9.5,
+   "text": "and potential off-market leads."
+  },
+  {
+   "t": 9.52,
+   "out": 11.1,
+   "text": "On-market properties are openly"
+  },
+  {
+   "t": 11.12,
+   "out": 13.12,
+   "text": "advertised through listing channels,"
+  },
+  {
+   "t": 13.14,
+   "out": 15.82,
+   "text": "so buyers can generally review the public information"
+  },
+  {
+   "t": 15.84,
+   "out": 17.62,
+   "text": "and make enquiries."
+  },
+  {
+   "t": 17.64,
+   "out": 19.72,
+   "text": "Off-market research is different."
+  },
+  {
+   "t": 19.74,
+   "out": 21.9,
+   "text": "Proptix shows potential focus areas"
+  },
+  {
+   "t": 21.92,
+   "out": 24.26,
+   "text": "such as long-held owner-occupiers,"
+  },
+  {
+   "t": 24.28,
+   "out": 27.68,
+   "text": "zoning or block advantage and DA fatigue."
+  },
+  {
+   "t": 27.7,
+   "out": 30.24,
+   "text": "Off-market searches are marked as coming soon,"
+  },
+  {
+   "t": 30.26,
+   "out": 33.06,
+   "text": "so these options are not yet available to use."
+  },
+  {
+   "t": 33.08,
+   "out": 35.42,
+   "text": "An off-market signal is not an offer to sell"
+  },
+  {
+   "t": 35.44,
+   "out": 37.96,
+   "text": "and does not mean the owner is motivated."
+  },
+  {
+   "t": 37.98,
+   "out": 40,
+   "text": "You would still need to verify the information"
+  },
+  {
+   "t": 40.02,
+   "out": 43.34,
+   "text": "and decide whether an appropriate approach makes sense."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 6.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 8.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 9.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 9.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 11.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.2,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 17.72,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.2,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 21.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 22.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 24.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.78,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 30.34,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 33,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 34.76,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 35.86,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 38.2,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 38.67,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 39.09,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 39.51,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 40,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

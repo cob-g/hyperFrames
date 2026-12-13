@@ -1,0 +1,1035 @@
+{
+ "duration": 128.74,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 121.44,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 40.7,
+   "dur": 1.2,
+   "label": "rowsAll",
+   "auto": false,
+   "x": -157.97,
+   "y": -410.63,
+   "s": 1.1646
+  },
+  {
+   "t": 48.5,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 96.6,
+   "dur": 1.2,
+   "label": "resale",
+   "auto": false,
+   "x": -268.8,
+   "y": -191,
+   "s": 1.6
+  },
+  {
+   "t": 101.6,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 15.62,
+   "until": 19.55,
+   "r": "median"
+  },
+  {
+   "t": 19.84,
+   "until": 23.55,
+   "r": "iqr"
+  },
+  {
+   "t": 24.08,
+   "until": 27.15,
+   "r": "iqr"
+  },
+  {
+   "t": 27.36,
+   "until": 31.2,
+   "r": "growth"
+  },
+  {
+   "t": 31.5,
+   "until": 35.2,
+   "r": "growth"
+  },
+  {
+   "t": 36.12,
+   "until": 37.2,
+   "r": "bdLabel"
+  },
+  {
+   "t": 37.9,
+   "until": 39.45,
+   "r": "rowsAll"
+  },
+  {
+   "t": 39.54,
+   "until": 40.6,
+   "r": "finalVal"
+  },
+  {
+   "t": 43.22,
+   "until": 44.37,
+   "r": "land"
+  },
+  {
+   "t": 44.32,
+   "until": 45.49,
+   "r": "pop"
+  },
+  {
+   "t": 45.44,
+   "until": 46.43,
+   "r": "price"
+  },
+  {
+   "t": 46.38,
+   "until": 47.56,
+   "r": "market"
+  },
+  {
+   "t": 47.51,
+   "until": 48.4,
+   "r": "hazards"
+  },
+  {
+   "t": 48.89,
+   "until": 50.3,
+   "r": "bdCells"
+  },
+  {
+   "t": 50.41,
+   "until": 51.25,
+   "r": "growth"
+  },
+  {
+   "t": 51.33,
+   "until": 53.9,
+   "r": "iqr"
+  },
+  {
+   "t": 53.97,
+   "until": 54.75,
+   "r": "growth"
+  },
+  {
+   "t": 54.83,
+   "until": 56.3,
+   "r": "iqr"
+  },
+  {
+   "t": 57,
+   "until": 59.1,
+   "r": "iqr"
+  },
+  {
+   "t": 57.3,
+   "until": 59.1,
+   "r": "gross"
+  },
+  {
+   "t": 57.6,
+   "until": 59.1,
+   "r": "growth"
+  },
+  {
+   "t": 59.21,
+   "until": 60.6,
+   "r": "absorb"
+  },
+  {
+   "t": 60.67,
+   "until": 62.5,
+   "r": "openReport"
+  },
+  {
+   "t": 63.05,
+   "until": 66.05,
+   "r": "metrics"
+  },
+  {
+   "t": 67.27,
+   "until": 68.7,
+   "r": "dom"
+  },
+  {
+   "t": 68.65,
+   "until": 69.7,
+   "r": "absorb"
+  },
+  {
+   "t": 69.65,
+   "until": 70.68,
+   "r": "vacancy"
+  },
+  {
+   "t": 70.63,
+   "until": 72.05,
+   "r": "resale"
+  },
+  {
+   "t": 72.17,
+   "until": 76.4,
+   "r": "dom"
+  },
+  {
+   "t": 76.55,
+   "until": 80.3,
+   "r": "absorb"
+  },
+  {
+   "t": 80.45,
+   "until": 83.6,
+   "r": "vacancy"
+  },
+  {
+   "t": 84.05,
+   "until": 86.9,
+   "r": "dom"
+  },
+  {
+   "t": 84.4,
+   "until": 86.9,
+   "r": "absorb"
+  },
+  {
+   "t": 84.75,
+   "until": 86.9,
+   "r": "vacancy"
+  },
+  {
+   "t": 85.1,
+   "until": 86.9,
+   "r": "resale"
+  },
+  {
+   "t": 88.51,
+   "until": 89.05,
+   "r": "absorb"
+  },
+  {
+   "t": 89.11,
+   "until": 90.9,
+   "r": "onMarket"
+  },
+  {
+   "t": 91.1,
+   "until": 94.7,
+   "r": "resale"
+  },
+  {
+   "t": 94.79,
+   "until": 96.55,
+   "r": "resale"
+  },
+  {
+   "t": 96.9,
+   "until": 101.5,
+   "r": "resale"
+  },
+  {
+   "t": 102.22,
+   "until": 103.7,
+   "r": "finalVal"
+  },
+  {
+   "t": 105.82,
+   "until": 108.2,
+   "r": "growth"
+  }
+ ],
+ "clicks": [],
+ "captions": [
+  {
+   "t": 2.62,
+   "out": 3.84,
+   "text": "The Target scoreboard"
+  },
+  {
+   "t": 3.86,
+   "out": 7.16,
+   "text": "uses a series of measurements to describe a suburb."
+  },
+  {
+   "t": 7.18,
+   "out": 10.98,
+   "text": "In this tutorial, we're focusing first on market figures,"
+  },
+  {
+   "t": 11,
+   "out": 13.96,
+   "text": "median sale price, the spread of property prices,"
+  },
+  {
+   "t": 13.98,
+   "out": 15.38,
+   "text": "and capital growth."
+  },
+  {
+   "t": 15.4,
+   "out": 17.1,
+   "text": "The median gives you a starting point"
+  },
+  {
+   "t": 17.12,
+   "out": 19.62,
+   "text": "for the typical sale price in that market."
+  },
+  {
+   "t": 19.64,
+   "out": 21,
+   "text": "The spread of property prices"
+  },
+  {
+   "t": 21.02,
+   "out": 23.68,
+   "text": "shows how much difference there is across prices,"
+  },
+  {
+   "t": 23.7,
+   "out": 24.58,
+   "text": "which can be relevant"
+  },
+  {
+   "t": 24.6,
+   "out": 27.26,
+   "text": "when you're looking for opportunities to add value."
+  },
+  {
+   "t": 27.28,
+   "out": 29.54,
+   "text": "Growth indicates how prices have moved"
+  },
+  {
+   "t": 29.56,
+   "out": 31.24,
+   "text": "over a selected period,"
+  },
+  {
+   "t": 31.26,
+   "out": 33.26,
+   "text": "but growth alone doesn't tell you whether"
+  },
+  {
+   "t": 33.28,
+   "out": 35.62,
+   "text": "an individual purchase will make money."
+  },
+  {
+   "t": 35.64,
+   "out": 37.02,
+   "text": "Look at the scoring breakdown"
+  },
+  {
+   "t": 37.04,
+   "out": 38.32,
+   "text": "and notice how the available"
+  },
+  {
+   "t": 38.34,
+   "out": 40.58,
+   "text": "factors contribute to the total."
+  },
+  {
+   "t": 40.6,
+   "out": 44.22,
+   "text": "In this example, you'll see contributions from land size,"
+  },
+  {
+   "t": 44.24,
+   "out": 48.43,
+   "text": "population, price, market conditions, and hazards."
+  },
+  {
+   "t": 48.45,
+   "out": 49.99,
+   "text": "Look at the numbers together."
+  },
+  {
+   "t": 50.01,
+   "out": 52.87,
+   "text": "Strong growth with a narrow price spread tells a different"
+  },
+  {
+   "t": 52.89,
+   "out": 56.11,
+   "text": "story from strong growth with a wide price spread."
+  },
+  {
+   "t": 56.33,
+   "out": 58.95,
+   "text": "Some figures may appear as “not available,”"
+  },
+  {
+   "t": 58.97,
+   "out": 60.45,
+   "text": "so check the available evidence"
+  },
+  {
+   "t": 60.47,
+   "out": 62.55,
+   "text": "and do further research where needed."
+  },
+  {
+   "t": 62.57,
+   "out": 66.03,
+   "text": "Now let's look at market heat and potential exit conditions."
+  },
+  {
+   "t": 66.05,
+   "out": 70.33,
+   "text": "The key figures are days on market, absorption, vacancy,"
+  },
+  {
+   "t": 70.35,
+   "out": 72.07,
+   "text": "and resales at a loss."
+  },
+  {
+   "t": 72.09,
+   "out": 74.01,
+   "text": "Days on market indicates roughly"
+  },
+  {
+   "t": 74.03,
+   "out": 76.45,
+   "text": "how long listed properties take to sell."
+  },
+  {
+   "t": 76.47,
+   "out": 77.49,
+   "text": "Absorption looks at"
+  },
+  {
+   "t": 77.51,
+   "out": 80.35,
+   "text": "how much available stock the market is taking up."
+  },
+  {
+   "t": 80.37,
+   "out": 83.67,
+   "text": "Vacancy gives us a signal about rental conditions."
+  },
+  {
+   "t": 83.69,
+   "out": 86.51,
+   "text": "None of these numbers should be considered in isolation"
+  },
+  {
+   "t": 86.53,
+   "out": 87.83,
+   "text": "because they describe different"
+  },
+  {
+   "t": 87.85,
+   "out": 90.23,
+   "text": "aspects of demand and supply."
+  },
+  {
+   "t": 90.75,
+   "out": 92.47,
+   "text": "Pay special attention to the share"
+  },
+  {
+   "t": 92.49,
+   "out": 94.69,
+   "text": "of properties resold at a loss"
+  },
+  {
+   "t": 94.71,
+   "out": 96.56,
+   "text": "where that data is available."
+  },
+  {
+   "t": 96.58,
+   "out": 97.94,
+   "text": "This measures the proportion of"
+  },
+  {
+   "t": 97.96,
+   "out": 101.48,
+   "text": "sellers who received less than they previously paid."
+  },
+  {
+   "t": 101.66,
+   "out": 103.68,
+   "text": "It doesn't forecast your outcome,"
+  },
+  {
+   "t": 103.7,
+   "out": 105.18,
+   "text": "but it is a useful reminder"
+  },
+  {
+   "t": 105.2,
+   "out": 108.4,
+   "text": "that not every seller in a growing market makes money."
+  },
+  {
+   "t": 108.42,
+   "out": 111.96,
+   "text": "Taken together, these are important exit indicators:"
+  },
+  {
+   "t": 111.98,
+   "out": 115.22,
+   "text": "how liquid the market may be, what demand looks like,"
+  },
+  {
+   "t": 115.24,
+   "out": 118.44,
+   "text": "and what can happen when a sale doesn't go as planned."
+  },
+  {
+   "t": 118.46,
+   "out": 121.34,
+   "text": "Use them to identify what needs deeper research,"
+  },
+  {
+   "t": 121.36,
+   "out": 122.86,
+   "text": "not to treat the software's score"
+  },
+  {
+   "t": 122.88,
+   "out": 125.16,
+   "text": "as a final buying instruction."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 11.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 12.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 14.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 15.15,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 15.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 19.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 24.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.5,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 36.12,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 37.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 39.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 40.8,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 43.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 44.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 45.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 46.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.51,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 48.6,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 48.89,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 50.41,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 51.33,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 53.97,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 54.83,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 57,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 57.6,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 59.21,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 60.67,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 63.05,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 67.27,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 68.65,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 69.65,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 70.63,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 72.17,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 76.55,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 80.45,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 84.05,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 84.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 84.75,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 85.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 88.51,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 89.11,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 91.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 94.79,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 96.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 96.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 101.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 105.82,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 108.3,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 112.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 113.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 115.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 119.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 121.64,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 122.11,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 122.53,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 122.95,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 123.44,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

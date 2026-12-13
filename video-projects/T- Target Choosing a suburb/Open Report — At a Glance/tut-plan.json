@@ -1,0 +1,277 @@
+{
+ "title": "Open Report \u2014 At a Glance",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "report"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1080
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "Want the <em>numbers</em><br>behind a suburb?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 64.92,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 8.2,
+    "kicker": "Target \u00b7 Choosing a suburb",
+    "title": "Open Report: <em>at&nbsp;a&nbsp;glance</em>",
+    "sub": "another useful option under Target",
+    "subAt": 0.6,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 4.21,
+      "text": "Interpret Suburb: written analysis"
+     },
+     {
+      "t": 7.08,
+      "text": "Open Report: data-led",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "t": 45.0,
+    "until": 52.7,
+    "kicker": "The important skill",
+    "title": "Read the <em>groups</em>, not every number",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 49.38,
+      "text": "What each group is telling you"
+     },
+     {
+      "t": 51.18,
+      "text": "When the evidence is thin",
+      "tone": "rose"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 64.7,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Target",
+   "Open",
+   "Report.",
+   "Interpret",
+   "Suburb",
+   "ICSEA,",
+   "PDF"
+  ],
+  "fixes": {
+   "target": "Target",
+   "report.": "Report.",
+   "interpret": "Interpret",
+   "memorize": "memorise",
+   "recognizing": "recognising",
+   "ICS,": "ICSEA,",
+   "socioeconomic": "socio-economic"
+  },
+  "contextFixes": {
+   "is open": "Open",
+   "interpret suburb": "Suburb",
+   "Interpret suburb": "Suburb"
+  },
+  "splitAt": [
+   8.84,
+   20.34,
+   29.09,
+   33.49,
+   60.92
+  ]
+ },
+ "recap": {
+  "at": 61.2,
+  "hold": 6.4,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Check the <b>confidence</b> field first",
+   "Read each <b>group</b>; watch for <b>thin evidence</b>",
+   "<b>Download the PDF</b> for your research file"
+  ],
+  "next": "Next: Open Report \u2014 livability, crime and hazard"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "report",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 8.84,
+   "ring": "dlPDF",
+   "until": 10.7,
+   "_": "with its own PDF download"
+  },
+  {
+   "t": 12.05,
+   "ring": "confidence",
+   "until": 13.4,
+   "_": "Start at the top, with the confidence field"
+  },
+  {
+   "t": 14.39,
+   "ring": "confidence",
+   "tone": "amber",
+   "until": 17.2,
+   "_": "If the report says low confidence, take it seriously (n/a here)"
+  },
+  {
+   "t": 19.05,
+   "rings": [
+    "median",
+    "priceRange"
+   ],
+   "stagger": 0.4,
+   "until": 22.75,
+   "_": "headline price figures much less reliable"
+  },
+  {
+   "t": 22.9,
+   "cam": [
+    470,
+    310,
+    1450,
+    726
+   ],
+   "stay": true,
+   "_": "the one gentle zoom: the at-a-glance grid's small labels"
+  },
+  {
+   "t": 23.91,
+   "ring": "atGlance",
+   "until": 25.3,
+   "_": "the at-a-glance figures"
+  },
+  {
+   "t": 25.41,
+   "ringsAt": [
+    25.41,
+    26.43,
+    27.64,
+    29.09,
+    31.18,
+    32.38,
+    33.49,
+    34.76,
+    36.41,
+    40.55,
+    41.26,
+    42.41,
+    43.52
+   ],
+   "targets": [
+    "median",
+    "priceRange",
+    "dom",
+    "growth",
+    "yield",
+    "vacancy",
+    "rent",
+    "owner",
+    "icsea",
+    "income",
+    "population",
+    "dwellings",
+    "absorption"
+   ],
+   "until": 44.85,
+   "_": "each figure on its word (education and socio-economic context such as ICSEA: the ICSEA cell)"
+  },
+  {
+   "t": 45.5,
+   "cam": "BASE",
+   "dur": 0.01,
+   "_": "behind the card"
+  },
+  {
+   "t": 54.44,
+   "ring": "grid",
+   "until": 57.75,
+   "_": "the underlying figures, rather than the written interpretation"
+  },
+  {
+   "t": 59.9,
+   "ring": "dlPDF",
+   "until": 61.3,
+   "_": "download the PDF"
+  }
+ ]
+}

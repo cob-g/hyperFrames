@@ -1,0 +1,215 @@
+{
+ "title": "Why your breakdown says Renovation Scoring",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "cards"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1280
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "Why does your breakdown<br>depend on your <em>strategy</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 43.76,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 15.4,
+    "kicker": "Target \u00b7 Strategy-specific scoring",
+    "title": "Why your breakdown says <em>Renovation&nbsp;Scoring</em>",
+    "sub": "Proptix considers your chosen strategy",
+    "subAt": 6.97,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 12.16,
+      "text": "Renovation"
+     },
+     {
+      "t": 13.12,
+      "text": "Subdivision"
+     },
+     {
+      "t": 14.0,
+      "text": "Construction"
+     }
+    ]
+   },
+   {
+    "t": 29.1,
+    "until": 37.9,
+    "kicker": "The best way to use this screen",
+    "title": "Does it match <em>your&nbsp;project</em>?",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 32.98,
+      "text": "The project you actually intend"
+     },
+     {
+      "t": 35.8,
+      "text": "Strategy options: covered elsewhere"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 43.6,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Scoring",
+   "Breakdown.",
+   "Breakdown"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "scores,": "scores"
+  },
+  "splitAt": [
+   26.28
+  ]
+ },
+ "recap": {
+  "at": 38.06,
+  "hold": 8.4,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 40,
+  "lines": [
+   "The breakdown shows the <b>factors</b> behind the score",
+   "Scoring depends on your <b>strategy</b>",
+   "Compare only with the same <b>strategy&nbsp;and&nbsp;assumptions</b>"
+  ]
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 14.9,
+   "plate": "cards",
+   "_": "recorded scroll to the Buderim card (behind the card)"
+  },
+  {
+   "t": 16.82,
+   "ring": "bdLabel",
+   "until": 18.15,
+   "_": "Look at the Scoring Breakdown"
+  },
+  {
+   "t": 18.74,
+   "ring": "rowsAll",
+   "until": 19.95,
+   "_": "the factors contributing"
+  },
+  {
+   "t": 20.02,
+   "ring": "finalVal",
+   "until": 21.3,
+   "_": "to the score you can see"
+  },
+  {
+   "t": 22.6,
+   "ring": "budScore",
+   "until": 23.1,
+   "_": "their score"
+  },
+  {
+   "t": 23.14,
+   "ring": "budName",
+   "until": 24.2,
+   "_": "for the same suburb"
+  },
+  {
+   "t": 24.62,
+   "ring": "budScore",
+   "tone": "amber",
+   "until": 26.2,
+   "_": "you should not compare the two scores"
+  },
+  {
+   "t": 27.52,
+   "ring": "bdLabel",
+   "until": 28.1,
+   "_": "unless you're using the same strategy"
+  },
+  {
+   "t": 28.18,
+   "ring": "rowsAll",
+   "until": 29.15,
+   "_": "and assumptions (each factor's condition)"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "photo_p1": {
+  "plate": "p1",
+  "r": [
+   202,
+   895,
+   668,
+   1186
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "photo_p2": {
+  "plate": "p2",
+  "r": [
+   202,
+   895,
+   668,
+   1186
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "ptype": {
+  "plate": "p1",
+  "r": [
+   204,
+   498,
+   569,
+   580
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "beds": {
+  "plate": "p1",
+  "r": [
+   585,
+   498,
+   949,
+   580
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "land": {
+  "plate": "p1",
+  "r": [
+   966,
+   498,
+   1331,
+   580
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "price": {
+  "plate": "p1",
+  "r": [
+   1347,
+   498,
+   1710,
+   580
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "match": {
+  "plate": "p1",
+  "r": [
+   204,
+   594,
+   569,
+   693
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "cond": {
+  "plate": "p1",
+  "r": [
+   966,
+   594,
+   1331,
+   693
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "assess": {
+  "plate": "p1",
+  "r": [
+   204,
+   720,
+   1388,
+   883
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "summary": {
+  "plate": "p1",
+  "r": [
+   204,
+   416,
+   1524,
+   476
+  ],
+  "ringPad": 10
+ },
+ "street": {
+  "plate": "p1",
+  "r": [
+   353.3,
+   335.0,
+   512.4,
+   377.0
+  ],
+  "approx": [
+   348,
+   332,
+   516,
+   380
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "arrows": {
+  "plate": "p1",
+  "r": [
+   364,
+   1132,
+   508,
+   1172
+  ],
+  "hug": true,
+  "radius": 20
+ },
+ "fav": {
+  "plate": "p1",
+  "r": [
+   204.0,
+   1213.8,
+   348.7,
+   1255.1
+  ],
+  "approx": [
+   200,
+   1208,
+   354,
+   1258
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "analyse": {
+  "plate": "p1",
+  "r": [
+   362,
+   1213,
+   569,
+   1255
+  ],
+  "approx": [
+   358,
+   1208,
+   572,
+   1258
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "card": {
+  "plate": "p1",
+  "r": [
+   192,
+   326,
+   1726,
+   1268
+  ],
+  "ringPad": 12
+ }
+}

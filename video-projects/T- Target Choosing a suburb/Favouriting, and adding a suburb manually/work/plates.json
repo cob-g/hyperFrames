@@ -1,0 +1,17 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [1920, 1080, 0, 0],
+ "plates": {
+  "top": [0.5, 7.8, 1],
+  "cardsraw": [20.0, 30.5, 1],
+  "mys": [93.0, 106.0, 1],
+  "typedraw": [53.0, 60.0, 1],
+  "mysbar": [68.0, 85.0, 1]
+ },
+ "patches": [
+  {"plate": "top", "fill": [1540, 14, 1712, 80], "colorAt": [1525, 46], "why": "account name and avatar"},
+  {"plate": "mys", "fill": [1540, 14, 1712, 80], "colorAt": [1525, 46], "why": "account name and avatar"}
+ ],
+ "upscale": 2,
+ "out": "assets/plates"
+}

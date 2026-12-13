@@ -1,0 +1,15 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [1920, 1080, 0, 0],
+ "plates": {
+  "top": [97.0, 104.5, 1],
+  "cardsraw": [16.5, 29.0, 1],
+  "zoomraw": [44.5, 64.5, 1],
+  "topbar": [80.0, 95.0, 1]
+ },
+ "patches": [
+  {"plate": "top", "fill": [1540, 14, 1712, 80], "colorAt": [1525, 46], "why": "account name and avatar"}
+ ],
+ "upscale": 2,
+ "out": "assets/plates"
+}

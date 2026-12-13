@@ -1,0 +1,168 @@
+{
+ "onBtn": {
+  "plate": "on",
+  "r": [
+   406.1,
+   470.9,
+   610.1,
+   512.7
+  ],
+  "approx": [
+   400,
+   466,
+   614,
+   516
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "offBtnOn": {
+  "plate": "on",
+  "r": [
+   619,
+   471,
+   791,
+   513
+  ],
+  "approx": [
+   614,
+   466,
+   796,
+   516
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "browse": {
+  "plate": "on",
+  "r": [
+   405,
+   552,
+   603,
+   594
+  ],
+  "approx": [
+   400,
+   548,
+   606,
+   598
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "channels": {
+  "plate": "on",
+  "r": [
+   160,
+   282,
+   1250,
+   302
+  ],
+  "ringPad": 12
+ },
+ "offBtn": {
+  "plate": "off",
+  "r": [
+   628.2,
+   435.7,
+   799.7,
+   477.2
+  ],
+  "approx": [
+   622,
+   430,
+   806,
+   482
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "offHead": {
+  "plate": "off",
+  "r": [
+   168,
+   204,
+   498,
+   232
+  ],
+  "ringPad": 12
+ },
+ "soon": {
+  "plate": "off",
+  "r": [
+   168,
+   244,
+   500,
+   268
+  ],
+  "ringPad": 12
+ },
+ "field": {
+  "plate": "open",
+  "r": [
+   414,
+   568,
+   716,
+   610
+  ],
+  "approx": [
+   408,
+   562,
+   722,
+   614
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "longHeld": {
+  "plate": "open",
+  "r": [
+   416,
+   628,
+   712,
+   676
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "zoning": {
+  "plate": "open",
+  "r": [
+   416,
+   684,
+   712,
+   730
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "daFatigue": {
+  "plate": "open",
+  "r": [
+   416,
+   736,
+   712,
+   766
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "listAll": {
+  "plate": "open",
+  "r": [
+   414,
+   620,
+   716,
+   868
+  ],
+  "ringPad": 10
+ }
+}

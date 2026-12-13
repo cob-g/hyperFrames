@@ -1,0 +1,464 @@
+{
+ "duration": 67.16,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 58.36,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "[0,300,1920,1380]",
+   "auto": false,
+   "x": 0,
+   "y": -300,
+   "s": 1
+  },
+  {
+   "t": 42.1,
+   "dur": 0.01,
+   "label": "[0,500,1920,1580]",
+   "auto": false,
+   "x": 0,
+   "y": -500,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 7.2,
+   "until": 11.55,
+   "r": "summary"
+  },
+  {
+   "t": 12.36,
+   "until": 13.35,
+   "r": "photo_p1"
+  },
+  {
+   "t": 13.52,
+   "until": 14.4,
+   "r": "street"
+  },
+  {
+   "t": 14.9,
+   "until": 15.65,
+   "r": "arrows"
+  },
+  {
+   "t": 15.8,
+   "until": 17.2,
+   "r": "photo_p2"
+  },
+  {
+   "t": 19.62,
+   "until": 22.6,
+   "r": "beds"
+  },
+  {
+   "t": 22.74,
+   "until": 23.85,
+   "r": "land"
+  },
+  {
+   "t": 23.99,
+   "until": 25.55,
+   "r": "price"
+  },
+  {
+   "t": 26.17,
+   "until": 30,
+   "r": "assess"
+  },
+  {
+   "t": 30.55,
+   "until": 35.1,
+   "r": "cond"
+  },
+  {
+   "t": 35.98,
+   "until": 41.3,
+   "r": "match"
+  },
+  {
+   "t": 45.95,
+   "until": 47.55,
+   "r": "fav"
+  },
+  {
+   "t": 46.27,
+   "until": 47.55,
+   "r": "analyse"
+  },
+  {
+   "t": 47.77,
+   "until": 51.2,
+   "r": "fav"
+  },
+  {
+   "t": 51.59,
+   "until": 58.3,
+   "r": "analyse"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 15.5,
+   "r": "arrows"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.76,
+   "out": 5.46,
+   "text": "Let's look closely at a result card from a real estate scan."
+  },
+  {
+   "t": 6,
+   "out": 9.44,
+   "text": "A card brings key property information into one place"
+  },
+  {
+   "t": 9.46,
+   "out": 11.82,
+   "text": "so you can quickly compare opportunities."
+  },
+  {
+   "t": 11.84,
+   "out": 14.36,
+   "text": "Start with the property image or street view"
+  },
+  {
+   "t": 14.38,
+   "out": 17.04,
+   "text": "and any additional photographs available."
+  },
+  {
+   "t": 17.26,
+   "out": 19.1,
+   "text": "Then look at the property facts"
+  },
+  {
+   "t": 19.12,
+   "out": 21.375,
+   "text": "including bedrooms, bathrooms,"
+  },
+  {
+   "t": 21.395,
+   "out": 25.715,
+   "text": "car spaces, land area and guide price where provided."
+  },
+  {
+   "t": 25.735,
+   "out": 28.035,
+   "text": "Read the short property specific assessment"
+  },
+  {
+   "t": 28.055,
+   "out": 30.115,
+   "text": "and check the details it provides."
+  },
+  {
+   "t": 30.135,
+   "out": 32.395,
+   "text": "Look for missing information and anything you need"
+  },
+  {
+   "t": 32.415,
+   "out": 35.375,
+   "text": "to verify before assessing the opportunity further."
+  },
+  {
+   "t": 35.395,
+   "out": 38.335,
+   "text": "Notice the match strength percentage beside the result."
+  },
+  {
+   "t": 38.355,
+   "out": 41.435,
+   "text": "It shows how closely the listing aligns with your strategy"
+  },
+  {
+   "t": 41.455,
+   "out": 44.115,
+   "text": "so don't treat it as a profitability score."
+  },
+  {
+   "t": 44.415,
+   "out": 47.675,
+   "text": "Finally, locate the two important actions."
+  },
+  {
+   "t": 47.695,
+   "out": 51.235,
+   "text": "Select Favourite This Deal to keep an eye on a listing"
+  },
+  {
+   "t": 51.255,
+   "out": 55.035,
+   "text": "or select Analyse This Property to open it in Investigation"
+  },
+  {
+   "t": 55.055,
+   "out": 57.375,
+   "text": "when you're ready to assess it more closely."
+  },
+  {
+   "t": 57.395,
+   "out": 61.015,
+   "text": "For now, the aim is simply to read a card confidently"
+  },
+  {
+   "t": 61.035,
+   "out": 63.595,
+   "text": "and recognise what still needs checking."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 5.85,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 7.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 15.5,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 15.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 19.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 22.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.99,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.17,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 30.55,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 35.98,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 41.45,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 42.2,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 42.5,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 44.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 45.95,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 46.27,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.77,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 51.59,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 58.56,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 59.03,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 59.45,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 59.87,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 60.36,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

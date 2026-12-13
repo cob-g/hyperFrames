@@ -1,0 +1,116 @@
+{
+ "suburbDD": {
+  "plate": "page",
+  "r": [
+   406,
+   262,
+   707,
+   304
+  ],
+  "approx": [
+   400,
+   257,
+   712,
+   308
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "shortNote": {
+  "plate": "page",
+  "r": [
+   405,
+   314,
+   1062,
+   331
+  ],
+  "ringPad": 6
+ },
+ "onMarket": {
+  "plate": "page",
+  "r": [
+   406.2,
+   398.9,
+   610.1,
+   440.9
+  ],
+  "approx": [
+   400,
+   394,
+   614,
+   445
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "offMarket": {
+  "plate": "page",
+  "r": [
+   619,
+   399,
+   791,
+   441
+  ],
+  "approx": [
+   614,
+   394,
+   796,
+   445
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "runAgain": {
+  "plate": "page",
+  "r": [
+   406.0,
+   561.7,
+   535.2,
+   603.3
+  ],
+  "approx": [
+   400,
+   557,
+   541,
+   608
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "rankedLine": {
+  "plate": "page",
+  "r": [
+   178,
+   1392,
+   828,
+   1442
+  ],
+  "ringPad": 14
+ },
+ "map": {
+  "plate": "page",
+  "r": [
+   178,
+   836,
+   1737,
+   1326
+  ],
+  "ringPad": 10
+ },
+ "card1Head": {
+  "plate": "page",
+  "r": [
+   204,
+   1590,
+   1530,
+   1702
+  ],
+  "ringPad": 12
+ }
+}

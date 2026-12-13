@@ -1,0 +1,834 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "work/transcript/transcript.json",
+ "words": [
+  {
+   "text": "Sometimes,",
+   "start": 0.2,
+   "end": 0.78,
+   "nucleus": 0.26
+  },
+  {
+   "text": "you'll",
+   "start": 0.8,
+   "end": 0.96,
+   "nucleus": 0.8
+  },
+  {
+   "text": "find",
+   "start": 0.98,
+   "end": 1.18,
+   "nucleus": 1.08
+  },
+  {
+   "text": "a",
+   "start": 1.2,
+   "end": 1.22,
+   "nucleus": 1.2
+  },
+  {
+   "text": "property",
+   "start": 1.26,
+   "end": 1.6,
+   "nucleus": 1.36
+  },
+  {
+   "text": "outside",
+   "start": 1.76,
+   "end": 2.14,
+   "nucleus": 1.76
+  },
+  {
+   "text": "a",
+   "start": 2.16,
+   "end": 2.18,
+   "nucleus": 2.16
+  },
+  {
+   "text": "PropTix",
+   "start": 2.22,
+   "end": 2.6,
+   "nucleus": 2.3
+  },
+  {
+   "text": "scan",
+   "start": 2.7,
+   "end": 3.04,
+   "nucleus": 2.86
+  },
+  {
+   "text": "and",
+   "start": 3.4,
+   "end": 3.5,
+   "nucleus": 3.4
+  },
+  {
+   "text": "want",
+   "start": 3.52,
+   "end": 3.68,
+   "nucleus": 3.58
+  },
+  {
+   "text": "to",
+   "start": 3.72,
+   "end": 3.78,
+   "nucleus": 3.76
+  },
+  {
+   "text": "bring",
+   "start": 3.84,
+   "end": 4.02,
+   "nucleus": 3.92
+  },
+  {
+   "text": "the",
+   "start": 4.04,
+   "end": 4.12,
+   "nucleus": 4.1
+  },
+  {
+   "text": "listing",
+   "start": 4.18,
+   "end": 4.54,
+   "nucleus": 4.22
+  },
+  {
+   "text": "into",
+   "start": 4.62,
+   "end": 4.82,
+   "nucleus": 4.62
+  },
+  {
+   "text": "your",
+   "start": 4.86,
+   "end": 4.96,
+   "nucleus": 4.86
+  },
+  {
+   "text": "pipeline.",
+   "start": 4.98,
+   "end": 5.56,
+   "nucleus": 5.14
+  },
+  {
+   "text": "One",
+   "start": 6.26,
+   "end": 6.38,
+   "nucleus": 6.26
+  },
+  {
+   "text": "option",
+   "start": 6.42,
+   "end": 6.78,
+   "nucleus": 6.42
+  },
+  {
+   "text": "is",
+   "start": 6.94,
+   "end": 7.02,
+   "nucleus": 6.94
+  },
+  {
+   "text": "to",
+   "start": 7.06,
+   "end": 7.14,
+   "nucleus": 7.12
+  },
+  {
+   "text": "save",
+   "start": 7.24,
+   "end": 7.48,
+   "nucleus": 7.32
+  },
+  {
+   "text": "a",
+   "start": 7.5,
+   "end": 7.52,
+   "nucleus": 7.5
+  },
+  {
+   "text": "listing",
+   "start": 7.58,
+   "end": 7.96,
+   "nucleus": 7.64
+  },
+  {
+   "text": "from",
+   "start": 8.0,
+   "end": 8.14,
+   "nucleus": 8.06
+  },
+  {
+   "text": "realestate.com.au",
+   "start": 8.22,
+   "end": 10.04,
+   "nucleus": 8.26
+  },
+  {
+   "text": "as",
+   "start": 10.34,
+   "end": 10.44,
+   "nucleus": 10.34
+  },
+  {
+   "text": "a",
+   "start": 10.48,
+   "end": 10.5,
+   "nucleus": 10.48
+  },
+  {
+   "text": "PDF",
+   "start": 10.54,
+   "end": 11.08,
+   "nucleus": 10.54
+  },
+  {
+   "text": "and",
+   "start": 11.48,
+   "end": 11.58,
+   "nucleus": 11.48
+  },
+  {
+   "text": "choose",
+   "start": 11.62,
+   "end": 11.9,
+   "nucleus": 11.72
+  },
+  {
+   "text": "import",
+   "start": 12.0,
+   "end": 12.46,
+   "nucleus": 12.0
+  },
+  {
+   "text": "from",
+   "start": 12.54,
+   "end": 12.7,
+   "nucleus": 12.62
+  },
+  {
+   "text": "REA",
+   "start": 12.94,
+   "end": 13.14,
+   "nucleus": 13.02
+  },
+  {
+   "text": "PDF.",
+   "start": 13.28,
+   "end": 13.78,
+   "nucleus": 13.28
+  },
+  {
+   "text": "In",
+   "start": 14.28,
+   "end": 14.34,
+   "nucleus": 14.28
+  },
+  {
+   "text": "the",
+   "start": 14.38,
+   "end": 14.46,
+   "nucleus": 14.42
+  },
+  {
+   "text": "import",
+   "start": 14.52,
+   "end": 14.88,
+   "nucleus": 14.52
+  },
+  {
+   "text": "window,",
+   "start": 14.92,
+   "end": 15.26,
+   "nucleus": 14.98
+  },
+  {
+   "text": "select",
+   "start": 15.7,
+   "end": 16.08,
+   "nucleus": 15.74
+  },
+  {
+   "text": "choose",
+   "start": 16.28,
+   "end": 16.7,
+   "nucleus": 16.42
+  },
+  {
+   "text": "PDF",
+   "start": 16.74,
+   "end": 17.22,
+   "nucleus": 16.74
+  },
+  {
+   "text": "file",
+   "start": 17.28,
+   "end": 17.62,
+   "nucleus": 17.48
+  },
+  {
+   "text": "to",
+   "start": 17.66,
+   "end": 17.74,
+   "nucleus": 17.72
+  },
+  {
+   "text": "locate",
+   "start": 17.82,
+   "end": 18.22,
+   "nucleus": 17.88
+  },
+  {
+   "text": "the",
+   "start": 18.24,
+   "end": 18.32,
+   "nucleus": 18.3
+  },
+  {
+   "text": "listing",
+   "start": 18.36,
+   "end": 18.68,
+   "nucleus": 18.4
+  },
+  {
+   "text": "brochure,",
+   "start": 18.7,
+   "end": 19.16,
+   "nucleus": 18.76
+  },
+  {
+   "text": "then",
+   "start": 19.64,
+   "end": 19.84,
+   "nucleus": 19.7
+  },
+  {
+   "text": "choose",
+   "start": 19.98,
+   "end": 20.36,
+   "nucleus": 20.08
+  },
+  {
+   "text": "import.",
+   "start": 20.46,
+   "end": 20.88,
+   "nucleus": 20.46
+  },
+  {
+   "text": "According",
+   "start": 21.96,
+   "end": 22.32,
+   "nucleus": 21.96
+  },
+  {
+   "text": "to",
+   "start": 22.34,
+   "end": 22.4,
+   "nucleus": 22.38
+  },
+  {
+   "text": "PropTix,",
+   "start": 22.46,
+   "end": 22.92,
+   "nucleus": 22.56
+  },
+  {
+   "text": "it",
+   "start": 23.36,
+   "end": 23.42,
+   "nucleus": 23.36
+  },
+  {
+   "text": "will",
+   "start": 23.44,
+   "end": 23.56,
+   "nucleus": 23.46
+  },
+  {
+   "text": "look",
+   "start": 23.58,
+   "end": 23.72,
+   "nucleus": 23.62
+  },
+  {
+   "text": "up",
+   "start": 23.76,
+   "end": 23.84,
+   "nucleus": 23.76
+  },
+  {
+   "text": "the",
+   "start": 23.88,
+   "end": 23.96,
+   "nucleus": 23.94
+  },
+  {
+   "text": "property",
+   "start": 23.98,
+   "end": 24.32,
+   "nucleus": 24.06
+  },
+  {
+   "text": "and",
+   "start": 24.52,
+   "end": 24.62,
+   "nucleus": 24.52
+  },
+  {
+   "text": "add",
+   "start": 24.72,
+   "end": 24.82,
+   "nucleus": 24.72
+  },
+  {
+   "text": "it",
+   "start": 24.86,
+   "end": 24.92,
+   "nucleus": 24.86
+  },
+  {
+   "text": "to",
+   "start": 24.96,
+   "end": 25.02,
+   "nucleus": 25.0
+  },
+  {
+   "text": "your",
+   "start": 25.06,
+   "end": 25.18,
+   "nucleus": 25.06
+  },
+  {
+   "text": "pipeline.",
+   "start": 25.2,
+   "end": 25.74,
+   "nucleus": 25.34
+  },
+  {
+   "text": "In",
+   "start": 26.26,
+   "end": 26.34,
+   "nucleus": 26.26
+  },
+  {
+   "text": "this",
+   "start": 26.36,
+   "end": 26.52,
+   "nucleus": 26.42
+  },
+  {
+   "text": "demonstration,",
+   "start": 26.56,
+   "end": 27.32,
+   "nucleus": 26.62
+  },
+  {
+   "text": "we",
+   "start": 27.72,
+   "end": 27.78,
+   "nucleus": 27.76
+  },
+  {
+   "text": "will",
+   "start": 27.82,
+   "end": 27.96,
+   "nucleus": 27.84
+  },
+  {
+   "text": "show",
+   "start": 28.0,
+   "end": 28.16,
+   "nucleus": 28.06
+  },
+  {
+   "text": "the",
+   "start": 28.2,
+   "end": 28.28,
+   "nucleus": 28.26
+  },
+  {
+   "text": "import",
+   "start": 28.36,
+   "end": 28.68,
+   "nucleus": 28.36
+  },
+  {
+   "text": "window",
+   "start": 28.72,
+   "end": 29.02,
+   "nucleus": 28.78
+  },
+  {
+   "text": "without",
+   "start": 29.16,
+   "end": 29.58,
+   "nucleus": 29.2
+  },
+  {
+   "text": "uploading",
+   "start": 29.64,
+   "end": 30.04,
+   "nucleus": 29.64
+  },
+  {
+   "text": "a",
+   "start": 30.04,
+   "end": 30.06,
+   "nucleus": 30.04
+  },
+  {
+   "text": "file.",
+   "start": 30.12,
+   "end": 30.46,
+   "nucleus": 30.32
+  },
+  {
+   "text": "Check",
+   "start": 31.44,
+   "end": 31.62,
+   "nucleus": 31.52
+  },
+  {
+   "text": "the",
+   "start": 31.66,
+   "end": 31.74,
+   "nucleus": 31.72
+  },
+  {
+   "text": "property",
+   "start": 31.78,
+   "end": 32.08,
+   "nucleus": 31.86
+  },
+  {
+   "text": "address",
+   "start": 32.18,
+   "end": 32.5,
+   "nucleus": 32.18
+  },
+  {
+   "text": "carefully.",
+   "start": 32.56,
+   "end": 33.0,
+   "nucleus": 32.64
+  },
+  {
+   "text": "Check",
+   "start": 33.76,
+   "end": 33.92,
+   "nucleus": 33.84
+  },
+  {
+   "text": "the",
+   "start": 33.98,
+   "end": 34.06,
+   "nucleus": 34.02
+  },
+  {
+   "text": "unit",
+   "start": 34.16,
+   "end": 34.36,
+   "nucleus": 34.16
+  },
+  {
+   "text": "number,",
+   "start": 34.4,
+   "end": 34.68,
+   "nucleus": 34.44
+  },
+  {
+   "text": "street,",
+   "start": 35.04,
+   "end": 35.44,
+   "nucleus": 35.24
+  },
+  {
+   "text": "suburb",
+   "start": 35.8,
+   "end": 36.2,
+   "nucleus": 35.86
+  },
+  {
+   "text": "and",
+   "start": 36.32,
+   "end": 36.44,
+   "nucleus": 36.32
+  },
+  {
+   "text": "state.",
+   "start": 36.52,
+   "end": 36.9,
+   "nucleus": 36.66
+  },
+  {
+   "text": "A",
+   "start": 37.36,
+   "end": 37.38,
+   "nucleus": 37.36
+  },
+  {
+   "text": "similar",
+   "start": 37.48,
+   "end": 37.8,
+   "nucleus": 37.54
+  },
+  {
+   "text": "looking",
+   "start": 37.84,
+   "end": 38.08,
+   "nucleus": 37.86
+  },
+  {
+   "text": "address",
+   "start": 38.14,
+   "end": 38.52,
+   "nucleus": 38.14
+  },
+  {
+   "text": "can",
+   "start": 38.58,
+   "end": 38.7,
+   "nucleus": 38.62
+  },
+  {
+   "text": "refer",
+   "start": 38.74,
+   "end": 39.02,
+   "nucleus": 38.78
+  },
+  {
+   "text": "to",
+   "start": 39.08,
+   "end": 39.14,
+   "nucleus": 39.12
+  },
+  {
+   "text": "a",
+   "start": 39.2,
+   "end": 39.22,
+   "nucleus": 39.2
+  },
+  {
+   "text": "completely",
+   "start": 39.28,
+   "end": 39.88,
+   "nucleus": 39.34
+  },
+  {
+   "text": "different",
+   "start": 39.94,
+   "end": 40.2,
+   "nucleus": 39.98
+  },
+  {
+   "text": "property",
+   "start": 40.22,
+   "end": 40.58,
+   "nucleus": 40.32
+  },
+  {
+   "text": "and",
+   "start": 41.04,
+   "end": 41.14,
+   "nucleus": 41.04
+  },
+  {
+   "text": "the",
+   "start": 41.16,
+   "end": 41.24,
+   "nucleus": 41.2
+  },
+  {
+   "text": "wrong",
+   "start": 41.28,
+   "end": 41.54,
+   "nucleus": 41.38
+  },
+  {
+   "text": "selection",
+   "start": 41.62,
+   "end": 42.1,
+   "nucleus": 41.66
+  },
+  {
+   "text": "can",
+   "start": 42.2,
+   "end": 42.32,
+   "nucleus": 42.24
+  },
+  {
+   "text": "affect",
+   "start": 42.34,
+   "end": 42.64,
+   "nucleus": 42.34
+  },
+  {
+   "text": "all",
+   "start": 42.8,
+   "end": 42.94,
+   "nucleus": 42.8
+  },
+  {
+   "text": "the",
+   "start": 42.96,
+   "end": 43.06,
+   "nucleus": 43.02
+  },
+  {
+   "text": "analysis",
+   "start": 43.08,
+   "end": 43.62,
+   "nucleus": 43.08
+  },
+  {
+   "text": "that",
+   "start": 43.66,
+   "end": 43.76,
+   "nucleus": 43.7
+  },
+  {
+   "text": "follows.",
+   "start": 43.82,
+   "end": 44.28,
+   "nucleus": 43.88
+  },
+  {
+   "text": "You",
+   "start": 44.88,
+   "end": 44.96,
+   "nucleus": 44.88
+  },
+  {
+   "text": "can",
+   "start": 44.98,
+   "end": 45.1,
+   "nucleus": 45.02
+  },
+  {
+   "text": "also",
+   "start": 45.14,
+   "end": 45.36,
+   "nucleus": 45.14
+  },
+  {
+   "text": "use",
+   "start": 45.54,
+   "end": 45.72,
+   "nucleus": 45.54
+  },
+  {
+   "text": "the",
+   "start": 45.76,
+   "end": 45.84,
+   "nucleus": 45.82
+  },
+  {
+   "text": "separate",
+   "start": 45.9,
+   "end": 46.26,
+   "nucleus": 45.98
+  },
+  {
+   "text": "address",
+   "start": 46.32,
+   "end": 46.66,
+   "nucleus": 46.32
+  },
+  {
+   "text": "entry",
+   "start": 46.74,
+   "end": 46.98,
+   "nucleus": 46.74
+  },
+  {
+   "text": "workflow",
+   "start": 47.06,
+   "end": 47.5,
+   "nucleus": 47.12
+  },
+  {
+   "text": "in",
+   "start": 47.56,
+   "end": 47.62,
+   "nucleus": 47.56
+  },
+  {
+   "text": "investigation.",
+   "start": 47.66,
+   "end": 48.44,
+   "nucleus": 47.66
+  },
+  {
+   "text": "The",
+   "start": 48.98,
+   "end": 49.06,
+   "nucleus": 49.04
+  },
+  {
+   "text": "goal",
+   "start": 49.12,
+   "end": 49.4,
+   "nucleus": 49.2
+  },
+  {
+   "text": "is",
+   "start": 49.52,
+   "end": 49.62,
+   "nucleus": 49.52
+  },
+  {
+   "text": "accurate",
+   "start": 49.74,
+   "end": 50.14,
+   "nucleus": 49.74
+  },
+  {
+   "text": "property",
+   "start": 50.16,
+   "end": 50.46,
+   "nucleus": 50.24
+  },
+  {
+   "text": "identification,",
+   "start": 50.56,
+   "end": 51.28,
+   "nucleus": 50.56
+  },
+  {
+   "text": "not",
+   "start": 51.8,
+   "end": 51.96,
+   "nucleus": 51.86
+  },
+  {
+   "text": "just",
+   "start": 52.0,
+   "end": 52.2,
+   "nucleus": 52.06
+  },
+  {
+   "text": "a",
+   "start": 52.24,
+   "end": 52.26,
+   "nucleus": 52.24
+  },
+  {
+   "text": "successful",
+   "start": 52.32,
+   "end": 52.8,
+   "nucleus": 52.36
+  },
+  {
+   "text": "upload",
+   "start": 52.88,
+   "end": 53.18,
+   "nucleus": 52.88
+  },
+  {
+   "text": "message.",
+   "start": 53.22,
+   "end": 53.64,
+   "nucleus": 53.26
+  }
+ ]
+}

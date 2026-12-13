@@ -1,0 +1,248 @@
+{
+ "median": {
+  "plate": "report",
+  "r": [
+   475,
+   372,
+   706,
+   449
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "priceLow": {
+  "plate": "report",
+  "r": [
+   720,
+   372,
+   952,
+   449
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "priceHigh": {
+  "plate": "report",
+  "r": [
+   966,
+   372,
+   1198,
+   449
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "confidence": {
+  "plate": "report",
+  "r": [
+   1212,
+   372,
+   1445,
+   449
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "dom": {
+  "plate": "report",
+  "r": [
+   475,
+   463,
+   706,
+   539
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "g1": {
+  "plate": "report",
+  "r": [
+   720,
+   463,
+   952,
+   539
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "g5": {
+  "plate": "report",
+  "r": [
+   966,
+   463,
+   1198,
+   539
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "yield": {
+  "plate": "report",
+  "r": [
+   1212,
+   463,
+   1445,
+   539
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "vacancy": {
+  "plate": "report",
+  "r": [
+   475,
+   554,
+   706,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "rent": {
+  "plate": "report",
+  "r": [
+   720,
+   554,
+   952,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "owner": {
+  "plate": "report",
+  "r": [
+   966,
+   554,
+   1198,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "icsea": {
+  "plate": "report",
+  "r": [
+   1212,
+   554,
+   1445,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "income": {
+  "plate": "report",
+  "r": [
+   475,
+   645,
+   706,
+   721
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "population": {
+  "plate": "report",
+  "r": [
+   720,
+   645,
+   952,
+   721
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "dwellings": {
+  "plate": "report",
+  "r": [
+   966,
+   645,
+   1198,
+   721
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "absorption": {
+  "plate": "report",
+  "r": [
+   1212,
+   645,
+   1445,
+   721
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "priceRange": {
+  "plate": "report",
+  "r": [
+   720,
+   372,
+   1198,
+   449
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "growth": {
+  "plate": "report",
+  "r": [
+   720,
+   463,
+   1198,
+   539
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "grid": {
+  "plate": "report",
+  "r": [
+   470,
+   366,
+   1450,
+   726
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "dlPDF": {
+  "plate": "report",
+  "r": [
+   1269.1,
+   130,
+   1445.2,
+   172
+  ],
+  "approx": [
+   1264,
+   126,
+   1450,
+   176
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "atGlance": {
+  "plate": "report",
+  "r": [
+   469,
+   317,
+   583,
+   344
+  ],
+  "approx": [
+   471,
+   316,
+   582,
+   346
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ }
+}

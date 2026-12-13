@@ -1,0 +1,243 @@
+{
+ "tip": {
+  "plate": "top",
+  "r": [
+   156,
+   236,
+   1324,
+   265
+  ],
+  "approx": [
+   156,
+   238,
+   1324,
+   264
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "mySubsBtn": {
+  "plate": "top",
+  "r": [
+   309,
+   290,
+   464,
+   338
+  ],
+  "approx": [
+   304,
+   288,
+   470,
+   340
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "favd": {
+  "plate": "cards",
+  "r": [
+   200,
+   262,
+   345,
+   304
+  ],
+  "approx": [
+   194,
+   256,
+   352,
+   308
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "searchRE": {
+  "plate": "cards",
+  "r": [
+   739.1,
+   262,
+   938.1,
+   303.5
+  ],
+  "approx": [
+   732,
+   256,
+   944,
+   308
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "budName": {
+  "plate": "cards",
+  "r": [
+   193,
+   25,
+   361,
+   57
+  ],
+  "approx": [
+   194,
+   26,
+   360,
+   56
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "myTitle": {
+  "plate": "mys",
+  "r": [
+   162,
+   435,
+   326,
+   474
+  ],
+  "approx": [
+   164,
+   434,
+   324,
+   470
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "field": {
+  "plate": "mys",
+  "r": [
+   187,
+   623,
+   401,
+   672
+  ],
+  "approx": [
+   184,
+   620,
+   404,
+   674
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "budRow": {
+  "plate": "mys",
+  "r": [
+   186,
+   737,
+   367,
+   802
+  ],
+  "approx": [
+   188,
+   736,
+   364,
+   800
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "rowSearch": {
+  "plate": "mys",
+  "r": [
+   1402,
+   749,
+   1610,
+   791
+  ],
+  "approx": [
+   1396,
+   744,
+   1616,
+   796
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "remove": {
+  "plate": "mys",
+  "r": [
+   1619,
+   749,
+   1744,
+   791
+  ],
+  "approx": [
+   1612,
+   744,
+   1750,
+   796
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "fieldTyped": {
+  "plate": "typed",
+  "r": [
+   187,
+   623,
+   401,
+   672
+  ],
+  "approx": [
+   184,
+   620,
+   404,
+   674
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "tanawha": {
+  "plate": "typed",
+  "r": [
+   193,
+   686,
+   380,
+   744
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "tanAdd": {
+  "plate": "typed",
+  "r": [
+   306,
+   698,
+   378,
+   732
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "budAdded": {
+  "plate": "typed",
+  "r": [
+   193,
+   836,
+   380,
+   893
+  ],
+  "band": true,
+  "radius": 6
+ }
+}

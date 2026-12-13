@@ -1,0 +1,297 @@
+{
+ "title": "Open Report \u2014 market signals and trends",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "report",
+  "top"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 2839
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "How <em>deep</em> is this market,<br>really?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 65.64,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 7.9,
+    "kicker": "Target \u00b7 Open Report",
+    "title": "Market <em>signals&nbsp;and&nbsp;trends</em>",
+    "sub": "the later sections of Open Report",
+    "subAt": 0.6,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 3.74,
+      "text": "Testing the depth of a market",
+      "tone": "green"
+     },
+     {
+      "t": 6.44,
+      "text": "Not just a headline price",
+      "tone": "rose"
+     }
+    ]
+   },
+   {
+    "t": 27.5,
+    "until": 38.6,
+    "kicker": "Read the volume",
+    "title": "Check the <em>total</em> behind a percentage",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 28.03,
+      "text": "5 resales at a loss out of 20",
+      "tone": "rose"
+     },
+     {
+      "t": 32.95,
+      "text": "5 out of hundreds"
+     },
+     {
+      "t": 35.31,
+      "text": "Volume tells you how much to trust it",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 65.5,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Open",
+   "Report",
+   "Download",
+   "PDF."
+  ],
+  "fixes": {
+   "realized": "realised",
+   "download": "Download"
+  },
+  "splitAt": [
+   30.39,
+   32.59,
+   36.15,
+   44.89
+  ]
+ },
+ "recap": {
+  "at": 58.6,
+  "hold": 9.7,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Check <b>resales at a loss</b> against the total",
+   "The <b>charts</b> show trends and trading volume",
+   "Forecasts are <b>research inputs</b>, not guarantees"
+  ]
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "report",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 8.48,
+   "ring": "signalsH",
+   "until": 9.7,
+   "_": "Here you'll find measures such as"
+  },
+  {
+   "t": 9.84,
+   "ringsAt": [
+    9.84,
+    11.6,
+    15.18,
+    15.94,
+    16.84,
+    18.42,
+    20.74,
+    21.98
+   ],
+   "targets": [
+    "realised",
+    "resalesLoss",
+    "newDwell",
+    "newHouses",
+    "investor",
+    "priceSalary",
+    "affordZone",
+    "forecast"
+   ],
+   "until": 23.5,
+   "_": "realised resale growth, resales at a loss vs total, new dwellings and houses, investor rental share, price to salary, affordability zone, forecast growth"
+  },
+  {
+   "t": 23.94,
+   "ring": "resalesLoss",
+   "tone": "amber",
+   "until": 27.4,
+   "_": "Look at resales at a loss alongside the total (18 of 500)"
+  },
+  {
+   "t": 30.5,
+   "cam": [
+    0,
+    640,
+    1920,
+    1720
+   ],
+   "s": 1,
+   "cy": 1097,
+   "dur": 0.01,
+   "stay": true,
+   "_": "behind the card: the charts"
+  },
+  {
+   "t": 40.07,
+   "ring": "priceChart",
+   "until": 41.3,
+   "_": "median sale price"
+  },
+  {
+   "t": 41.15,
+   "cam": [
+    0,
+    1170,
+    1920,
+    2250
+   ],
+   "s": 1,
+   "cy": 1627,
+   "dur": 0.8,
+   "stay": true,
+   "_": "recorded scroll: rent, number of sales"
+  },
+  {
+   "t": 41.55,
+   "ring": "rentChart",
+   "until": 42.55,
+   "_": "median rent"
+  },
+  {
+   "t": 42.65,
+   "ring": "salesH",
+   "until": 43.85,
+   "_": "and number of sales"
+  },
+  {
+   "t": 43.9,
+   "cam": [
+    0,
+    1670,
+    1920,
+    2750
+   ],
+   "s": 1,
+   "cy": 2127,
+   "dur": 1.0,
+   "stay": true,
+   "_": "recorded scroll: number of sales"
+  },
+  {
+   "t": 45.19,
+   "ring": "salesChart",
+   "until": 48.3,
+   "_": "how price and activity have moved over time"
+  },
+  {
+   "t": 49.07,
+   "ring": "salesNote",
+   "tone": "amber",
+   "until": 52.0,
+   "_": "when a headline figure rests on limited trading (Low numbers mean the price figures above are less reliable)"
+  },
+  {
+   "t": 52.2,
+   "plate": "top",
+   "_": "recorded scroll back up to Download PDF"
+  },
+  {
+   "t": 52.2,
+   "cam": "BASE",
+   "dur": 0.01
+  },
+  {
+   "t": 56.55,
+   "ring": "dlPDF",
+   "until": 58.5,
+   "_": "use Download PDF"
+  }
+ ]
+}

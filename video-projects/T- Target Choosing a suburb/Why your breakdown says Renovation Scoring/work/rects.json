@@ -1,0 +1,107 @@
+{
+ "tgtDesc": {
+  "plate": "top",
+  "r": [
+   154,
+   171,
+   1745,
+   230
+  ],
+  "approx": [
+   154,
+   171,
+   1745,
+   230
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "budName": {
+  "plate": "cards",
+  "r": [
+   193,
+   37,
+   361,
+   69
+  ],
+  "approx": [
+   194,
+   40,
+   358,
+   66
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "budScore": {
+  "plate": "cards",
+  "r": [
+   1352.8,
+   40,
+   1432.4,
+   72.4
+  ],
+  "approx": [
+   1348,
+   36,
+   1436,
+   78
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "hug": true
+ },
+ "bdLabel": {
+  "plate": "cards",
+  "r": [
+   194,
+   340,
+   337,
+   366
+  ],
+  "approx": [
+   196,
+   342,
+   336,
+   364
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "finalVal": {
+  "plate": "cards",
+  "r": [
+   1662,
+   659,
+   1726,
+   686
+  ],
+  "approx": [
+   1660,
+   660,
+   1726,
+   688
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "rowsAll": {
+  "plate": "cards",
+  "r": [
+   194,
+   457,
+   1726,
+   645
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

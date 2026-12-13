@@ -1,0 +1,309 @@
+{
+ "title": "Reading the suburb scoreboard",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "c1",
+  "c2"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1280
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "How do you read the<br><em>suburb scoreboard</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 57.28,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 9.5,
+    "kicker": "Target \u00b7 Choosing a suburb",
+    "title": "Reading the <em>suburb&nbsp;scoreboard</em>",
+    "sub": "Proptix starts identifying suburbs that may suit",
+    "subAt": 4.0,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 7.06,
+      "text": "Your strategy"
+     },
+     {
+      "t": 7.9,
+      "text": "Your search radius"
+     }
+    ]
+   },
+   {
+    "t": 50.6,
+    "until": 54.7,
+    "kicker": "Before you decide",
+    "title": "Not from the <em>scoreboard&nbsp;alone</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 53.36,
+      "text": "Its job: choose which suburb to investigate",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 57.1,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Target.",
+   "Tier",
+   "Data:",
+   "Medium."
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "target.": "Target.",
+   "organizing": "organising",
+   "ten": "10",
+   "one": "1",
+   "four.": "4.",
+   "two": "2",
+   "medium?": "medium.\u201d"
+  },
+  "contextFixes": {
+   "from tier": "Tier",
+   "through tier": "Tier",
+   "A tier": "Tier",
+   "example, data": "\u201cData:"
+  }
+ },
+ "recap": {
+  "at": 54.75,
+  "hold": 5.2,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "Each suburb gets a <b>mark out of 10</b> and a <b>tier</b>",
+   "Check the <b>data quality</b> label",
+   "Use the scoreboard to choose what to <b>investigate</b>"
+  ],
+  "next": "Next: Renovation Scoring"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 10.0,
+   "plate": "c1",
+   "_": "recorded scroll to the suburb cards (the scoreboard)"
+  },
+  {
+   "t": 10.5,
+   "rings": [
+    "budHead",
+    "kielsHead"
+   ],
+   "stagger": 0.5,
+   "until": 12.15,
+   "_": "You'll see a suburb scoreboard"
+  },
+  {
+   "t": 12.46,
+   "ring": "budName",
+   "until": 13.2,
+   "_": "Each suburb"
+  },
+  {
+   "t": 13.32,
+   "ring": "budScore",
+   "until": 14.55,
+   "_": "receives a mark out of 10"
+  },
+  {
+   "t": 15.0,
+   "ring": "budTier",
+   "until": 15.9,
+   "_": "and sits within a tier"
+  },
+  {
+   "t": 15.95,
+   "plate": "top",
+   "_": "from Tier 1 through Tier 4: the map legend"
+  },
+  {
+   "t": 16.0,
+   "cam": [
+    150,
+    500,
+    760,
+    720
+   ],
+   "stay": true,
+   "_": "the one gentle zoom: the legend's small text"
+  },
+  {
+   "t": 16.6,
+   "ring": "legend",
+   "until": 19.1,
+   "_": "Tier 1 through Tier 4"
+  },
+  {
+   "t": 19.0,
+   "cam": "BASE"
+  },
+  {
+   "t": 19.6,
+   "ring": "mapSuburbs",
+   "until": 22.55,
+   "_": "a way of organising opportunity against your current strategy"
+  },
+  {
+   "t": 22.7,
+   "ring": "legend",
+   "until": 25.5,
+   "_": "not a universal good suburb or bad suburb label"
+  },
+  {
+   "t": 25.85,
+   "plate": "c1"
+  },
+  {
+   "t": 26.14,
+   "rings": [
+    "budTier",
+    "kielsTier"
+   ],
+   "stagger": 0.5,
+   "until": 30.7,
+   "_": "A Tier 2 suburb may be a different kind of opportunity"
+  },
+  {
+   "t": 31.7,
+   "rings": [
+    "budData",
+    "kielsData"
+   ],
+   "stagger": 1.2,
+   "until": 36.95,
+   "_": "the data quality label on the suburb cards, for example, Data: medium"
+  },
+  {
+   "t": 37.6,
+   "ring": "budMetrics",
+   "tone": "amber",
+   "until": 38.8,
+   "_": "Where data is limited (n/a)"
+  },
+  {
+   "t": 38.86,
+   "ring": "budScore",
+   "tone": "amber",
+   "until": 39.8,
+   "_": "treat the score with care"
+  },
+  {
+   "t": 39.84,
+   "ring": "budBreak",
+   "until": 42.6,
+   "_": "look more closely at the available evidence"
+  },
+  {
+   "t": 42.9,
+   "plate": "c2",
+   "_": "recorded scroll down the list"
+  },
+  {
+   "t": 43.6,
+   "ring": "roseHead",
+   "until": 44.75,
+   "_": "the overall list"
+  },
+  {
+   "t": 44.85,
+   "plate": "c1",
+   "_": "recorded scroll back"
+  },
+  {
+   "t": 45.44,
+   "ring": "budHead",
+   "until": 47.2,
+   "_": "choose a suburb that interests you"
+  },
+  {
+   "t": 47.6,
+   "ring": "budButtons",
+   "until": 50.4,
+   "_": "the options on its card"
+  }
+ ]
+}
