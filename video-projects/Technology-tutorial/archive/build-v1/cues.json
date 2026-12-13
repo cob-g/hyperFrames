@@ -1,0 +1,1288 @@
+{
+ "duration": 110.05,
+ "offset": 1.6,
+ "heads": [
+  {
+   "t": 1.6,
+   "title": "What does each tab do?"
+  },
+  {
+   "t": 18.1,
+   "title": "Situation"
+  },
+  {
+   "t": 31.35,
+   "title": "Target"
+  },
+  {
+   "t": 42.55,
+   "title": "Real Estate"
+  },
+  {
+   "t": 52.85,
+   "title": "Investigation"
+  },
+  {
+   "t": 66,
+   "title": "Deal Zone"
+  },
+  {
+   "t": 83.65,
+   "title": "Execute"
+  },
+  {
+   "t": 91.05,
+   "title": "Move from left to right"
+  },
+  {
+   "t": 105.35,
+   "title": "Navigating Proptix"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "x": 0,
+   "y": 0,
+   "s": 0.6979
+  },
+  {
+   "t": 2.15,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 19.7,
+   "x": -621.15,
+   "y": 0,
+   "s": 1.7448
+  },
+  {
+   "t": 21.1,
+   "x": -278.11,
+   "y": -659.92,
+   "s": 1.5802
+  },
+  {
+   "t": 25.05,
+   "x": -259.25,
+   "y": -849.78,
+   "s": 1.5618
+  },
+  {
+   "t": 26.9,
+   "x": -769.67,
+   "y": 0,
+   "s": 1.3843
+  },
+  {
+   "t": 31.05,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 33.15,
+   "x": -256.6,
+   "y": 0,
+   "s": 2.0365
+  },
+  {
+   "t": 35.9,
+   "x": -439.25,
+   "y": 0,
+   "s": 1.45
+  },
+  {
+   "t": 39.6,
+   "x": -791.82,
+   "y": -780.27,
+   "s": 1.5227
+  },
+  {
+   "t": 41,
+   "x": -1056.35,
+   "y": -949.05,
+   "s": 1.7706
+  },
+  {
+   "t": 42.4,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 44.55,
+   "x": -510.48,
+   "y": -138.62,
+   "s": 1.7725
+  },
+  {
+   "t": 52.7,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 54.1,
+   "x": 0,
+   "y": -144,
+   "s": 1.5
+  },
+  {
+   "t": 65.7,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 67.2,
+   "x": -203.91,
+   "y": 0,
+   "s": 1.6184
+  },
+  {
+   "t": 75.5,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 78.7,
+   "x": -2025,
+   "y": 0,
+   "s": 2.2
+  },
+  {
+   "t": 83.6,
+   "x": -2018.4,
+   "y": 0,
+   "s": 2.2
+  },
+  {
+   "t": 90.8,
+   "x": -1078.34,
+   "y": 0,
+   "s": 1.5858
+  },
+  {
+   "t": 101.4,
+   "x": 0,
+   "y": 0,
+   "s": 0.6979
+  }
+ ],
+ "rings": [
+  {
+   "t": 4.06,
+   "until": 5.1,
+   "r": "tabS"
+  },
+  {
+   "t": 4.15,
+   "until": 5.1,
+   "r": "tabT"
+  },
+  {
+   "t": 4.24,
+   "until": 5.1,
+   "r": "tabR"
+  },
+  {
+   "t": 4.33,
+   "until": 5.1,
+   "r": "tabI"
+  },
+  {
+   "t": 4.42,
+   "until": 5.1,
+   "r": "tabD"
+  },
+  {
+   "t": 4.51,
+   "until": 5.1,
+   "r": "tabE"
+  },
+  {
+   "t": 7.22,
+   "until": 7.73,
+   "r": "tabS"
+  },
+  {
+   "t": 7.68,
+   "until": 8.23,
+   "r": "tabT"
+  },
+  {
+   "t": 8.18,
+   "until": 8.73,
+   "r": "tabR"
+  },
+  {
+   "t": 8.68,
+   "until": 9.33,
+   "r": "tabI"
+  },
+  {
+   "t": 9.28,
+   "until": 9.83,
+   "r": "tabD"
+  },
+  {
+   "t": 9.78,
+   "until": 10.6,
+   "r": "tabE"
+  },
+  {
+   "t": 13.29,
+   "until": 17.2,
+   "r": "tabS"
+  },
+  {
+   "t": 13.41,
+   "until": 17.2,
+   "r": "tabT"
+  },
+  {
+   "t": 13.53,
+   "until": 17.2,
+   "r": "tabR"
+  },
+  {
+   "t": 13.65,
+   "until": 17.2,
+   "r": "tabI"
+  },
+  {
+   "t": 13.77,
+   "until": 17.2,
+   "r": "tabD"
+  },
+  {
+   "t": 13.89,
+   "until": 17.2,
+   "r": "tabE"
+  },
+  {
+   "t": 18.24,
+   "until": 19.85,
+   "r": "tabS"
+  },
+  {
+   "t": 20.19,
+   "until": 21.2,
+   "r": "stepSitu"
+  },
+  {
+   "t": 22.2,
+   "until": 23.4,
+   "r": "curSit"
+  },
+  {
+   "t": 23.42,
+   "until": 24.1,
+   "r": "rowCap"
+  },
+  {
+   "t": 24.1,
+   "until": 25.15,
+   "r": "rowGoal"
+  },
+  {
+   "t": 25.45,
+   "until": 26.95,
+   "r": "recs"
+  },
+  {
+   "t": 27.35,
+   "until": 28.55,
+   "r": "stepSitu"
+  },
+  {
+   "t": 28.6,
+   "until": 31.05,
+   "r": "stepAfter"
+  },
+  {
+   "t": 31.59,
+   "until": 32.95,
+   "r": "tabT"
+  },
+  {
+   "t": 34.89,
+   "until": 36,
+   "r": "tgtTitle"
+  },
+  {
+   "t": 36.32,
+   "until": 39.6,
+   "r": "tgtDesc2"
+  },
+  {
+   "t": 37.55,
+   "until": 39.6,
+   "r": "tgtDesc3"
+  },
+  {
+   "t": 38.35,
+   "until": 39.6,
+   "r": "tgtDesc1"
+  },
+  {
+   "t": 42.73,
+   "until": 44.55,
+   "r": "tabR"
+  },
+  {
+   "t": 46.59,
+   "until": 50.5,
+   "r": "btnMy"
+  },
+  {
+   "t": 50.57,
+   "until": 52.9,
+   "r": "btnNext"
+  },
+  {
+   "t": 53.04,
+   "until": 54.95,
+   "r": "tabI"
+  },
+  {
+   "t": 55.79,
+   "until": 57.25,
+   "r": "invLead"
+  },
+  {
+   "t": 57.33,
+   "until": 65.7,
+   "r": "invInput"
+  },
+  {
+   "t": 66.25,
+   "until": 67.3,
+   "r": "tabD"
+  },
+  {
+   "t": 71.88,
+   "until": 73.8,
+   "r": "dealText"
+  },
+  {
+   "t": 73.9,
+   "until": 75.55,
+   "r": "dealPipe"
+  },
+  {
+   "t": 76.04,
+   "until": 82.6,
+   "r": "tabD"
+  },
+  {
+   "t": 84.7,
+   "until": 90.2,
+   "r": "tabE"
+  },
+  {
+   "t": 92.82,
+   "until": 94.6,
+   "r": "tabS"
+  },
+  {
+   "t": 93.02,
+   "until": 94.6,
+   "r": "tabT"
+  },
+  {
+   "t": 93.22,
+   "until": 94.6,
+   "r": "tabR"
+  },
+  {
+   "t": 93.42,
+   "until": 94.6,
+   "r": "tabI"
+  },
+  {
+   "t": 93.62,
+   "until": 94.6,
+   "r": "tabD"
+  },
+  {
+   "t": 93.82,
+   "until": 94.6,
+   "r": "tabE"
+  },
+  {
+   "t": 98.2,
+   "until": 101.3,
+   "r": "tabS"
+  },
+  {
+   "t": 98.35,
+   "until": 101.3,
+   "r": "tabT"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.74,
+   "out": 5.1,
+   "text": "Across the top of Proptix, you'll see six tabs."
+  },
+  {
+   "t": 5.12,
+   "out": 10.58,
+   "text": "Together, they spell STRIDE, S-T-R-I-D-E."
+  },
+  {
+   "t": 10.73,
+   "out": 13.19,
+   "text": "This is the framework that gives the platform its order."
+  },
+  {
+   "t": 13.21,
+   "out": 18.14,
+   "text": "Each tab answers a different question as you work towards a property decision."
+  },
+  {
+   "t": 18.16,
+   "out": 20.09,
+   "text": "S is Situation."
+  },
+  {
+   "t": 20.11,
+   "out": 24.83,
+   "text": "This is where Proptix learns about you, your circumstances, resources, goals,"
+  },
+  {
+   "t": 24.85,
+   "out": 27.07,
+   "text": "and the kind of opportunities you're looking for."
+  },
+  {
+   "t": 27.09,
+   "out": 31.37,
+   "text": "It's the starting point, because everything that follows needs that context."
+  },
+  {
+   "t": 31.51,
+   "out": 33.31,
+   "text": "T is Target."
+  },
+  {
+   "t": 33.33,
+   "out": 36.75,
+   "text": "Once your situation is set, you use Target to explore suburbs"
+  },
+  {
+   "t": 36.77,
+   "out": 39.73,
+   "text": "that may suit your profile and chosen strategy."
+  },
+  {
+   "t": 39.75,
+   "out": 42.63,
+   "text": "The question here is, where should I be looking?"
+  },
+  {
+   "t": 42.65,
+   "out": 44.65,
+   "text": "R is Real Estate."
+  },
+  {
+   "t": 44.67,
+   "out": 47.89,
+   "text": "This is where you look for properties in the suburbs you're tracking."
+  },
+  {
+   "t": 47.91,
+   "out": 52.94,
+   "text": "In other words, you've selected your market, now you're finding opportunities within it."
+  },
+  {
+   "t": 52.96,
+   "out": 55.21,
+   "text": "I is Investigation."
+  },
+  {
+   "t": 55.23,
+   "out": 58.49,
+   "text": "Here, you look more closely at an individual property"
+  },
+  {
+   "t": 58.51,
+   "out": 60.81,
+   "text": "and work through the relevant analysis."
+  },
+  {
+   "t": 60.83,
+   "out": 65.77,
+   "text": "This is where you test the numbers rather than simply relying on an appealing listing."
+  },
+  {
+   "t": 66.17,
+   "out": 68.54,
+   "text": "D is Deal Zone."
+  },
+  {
+   "t": 68.56,
+   "out": 71.78,
+   "text": "This is where the process moves towards offer preparation"
+  },
+  {
+   "t": 71.8,
+   "out": 75.58,
+   "text": "once a property has progressed far enough through your pipeline."
+  },
+  {
+   "t": 75.64,
+   "out": 77.98,
+   "text": "Some Deal Zone functions are still being developed,"
+  },
+  {
+   "t": 78,
+   "out": 83.32,
+   "text": "so use the tools currently available rather than assuming every step is live."
+  },
+  {
+   "t": 83.7,
+   "out": 86.66,
+   "text": "Finally, E is Execute."
+  },
+  {
+   "t": 86.68,
+   "out": 88.16,
+   "text": "That part of the platform is coming later,"
+  },
+  {
+   "t": 88.18,
+   "out": 90.56,
+   "text": "so there's nothing you need to do in it right now."
+  },
+  {
+   "t": 91.04,
+   "out": 92.72,
+   "text": "The key idea is simple."
+  },
+  {
+   "t": 92.74,
+   "out": 94.58,
+   "text": "Move from left to right."
+  },
+  {
+   "t": 94.6,
+   "out": 96.56,
+   "text": "You generally can't skip straight to the end"
+  },
+  {
+   "t": 96.58,
+   "out": 101.18,
+   "text": "because the later stages depend on the information you've created earlier."
+  },
+  {
+   "t": 101.34,
+   "out": 105.6,
+   "text": "Once you understand the sequence, navigating Proptix becomes much easier."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 2.27,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 4.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 4.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 4.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 7.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 7.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 8.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 8.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 9.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 9.78,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.29,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.53,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.77,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 18.1,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 18.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 19.82,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 20.19,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.55,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 21.22,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 22.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 24.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 25.17,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 25.45,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.02,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 27.35,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.17,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 31.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 31.59,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.1,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 33.27,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 34.89,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.02,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 36.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 37.55,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 38.35,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 39.72,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 39.83,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 41.12,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 42.55,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 42.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 44.67,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 44.75,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 46.59,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 50.57,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 52.85,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 53.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 53.8,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 54.22,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 55.79,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 57.33,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 60.91,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 65.82,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 66,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 66.25,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 66.85,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 67.32,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 71.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 73.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 75.62,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 75.72,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 78.82,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 83.65,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 84.7,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 86.76,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 90.92,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 91.05,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 92.82,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 93.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 93.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 93.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 93.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 93.82,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 95.5,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 97.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -13,
+   "pan": 0.34
+  },
+  {
+   "t": 98.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 101.52,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 105.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.41
+  },
+  {
+   "t": 105.55,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 106.02,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 106.44,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 106.86,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 107.35,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

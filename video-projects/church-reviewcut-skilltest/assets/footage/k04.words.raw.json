@@ -1,0 +1,25 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.613,
+   "end": 0.923
+  },
+  {
+   "text": "that",
+   "start": 0.923,
+   "end": 1.393
+  },
+  {
+   "text": "is",
+   "start": 1.393,
+   "end": 1.573
+  },
+  {
+   "text": "Ananias.",
+   "start": 1.573,
+   "end": 2.733
+  }
+ ]
+}

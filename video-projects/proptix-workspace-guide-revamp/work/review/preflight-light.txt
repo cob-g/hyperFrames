@@ -1,0 +1,8 @@
+
+[1m◆[0m Preflight: /Users/cob/HyperFrames/video-projects/proptix-workspace-guide-revamp
+  [32m✓[0m [1mroot_dimensions[0m: 1920x1080
+  [32m✓[0m [1mroot_data_start[0m: "0"
+  [32m✓[0m [1mtimeline_registration[0m: window.__timelines["guide"]
+  [32m✓[0m [1mtimeline_content[0m: has .to/.from/.set/.add calls
+
+[32m◇[0m all preflight checks passed

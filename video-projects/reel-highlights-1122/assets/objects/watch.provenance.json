@@ -1,0 +1,31 @@
+{
+  "title": "File:Josias Jolly - Enameled Watch with Flowers - Walters 58148.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Josias_Jolly_-_Enameled_Watch_with_Flowers_-_Walters_58148.jpg",
+  "license": "Public domain",
+  "licenseUrl": null,
+  "kind": "free",
+  "artist": "Attributed to Henri Toutin",
+  "credit": "Walters Art Museum: Home page Info about artwork",
+  "width": 1495,
+  "height": 1799,
+  "download": "https://upload.wikimedia.org/wikipedia/commons/7/74/Josias_Jolly_-_Enameled_Watch_with_Flowers_-_Walters_58148.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "query": "pocket watch",
+  "file": "watch.source.jpg",
+  "sha256": "d0ec9963fc3cd05d863087ff8c1cf1677aad5a860fe8576b82f16c8ad841f996",
+  "retrieved": "2026-12-06",
+  "attributionRequired": false,
+  "cutout": {
+    "file": "watch.png",
+    "tool": "Apple Vision foreground instance mask",
+    "trim": {
+      "coverage": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1090,
+        "h": 1238
+      }
+    },
+    "sha256": "4360fb08067a61b525f21480d9a5704417396f56504ac07d929cc8ccaa1e4e33"
+  }
+}

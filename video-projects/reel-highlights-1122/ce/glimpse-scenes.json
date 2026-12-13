@@ -1,0 +1,22 @@
+{
+ "style": {
+  "posterizeFps": 12
+ },
+ "scenes": [
+  {
+   "id": "submission",
+   "start": 10,
+   "end": 12.767
+  },
+  {
+   "id": "sundalo",
+   "start": 36.567,
+   "end": 39.367
+  },
+  {
+   "id": "mundo",
+   "start": 42.933,
+   "end": 46.267
+  }
+ ]
+}

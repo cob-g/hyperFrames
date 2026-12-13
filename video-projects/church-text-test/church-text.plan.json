@@ -1,0 +1,66 @@
+{
+  "$schema": "church-text-effect plan; see .claude/skills/church-text-effect/references/plan-format.md",
+  "video": {
+    "src": "assets/clip.mp4",
+    "start": 0,
+    "fit": "cover",
+    "position": "50% 50%"
+  },
+  "transcript": "assets/transcript.json",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "style": {
+    "size": 62,
+    "accent": "#d95053",
+    "scrim": 0
+  },
+  "defaults": {
+    "anchor": "lower",
+    "layout": "stack",
+    "exit": "flash"
+  },
+  "phrases": [
+    {
+      "text": "I *tested* 100 plus / Claude Code skills."
+    },
+    {
+      "text": "Most of them, / no *business* / actually needs."
+    },
+    {
+      "text": "They're cool, / but *pointless.*",
+      "ref": "Romans 8:28"
+    },
+    {
+      "text": "But there are *six* / that businesses / actually want.",
+      "hero": "six",
+      "invertAt": 10.1
+    },
+    {
+      "text": "fix *mistakes,* and / make Claude useful / for real work."
+    },
+    {
+      "text": "If you're *building* / with Claude Code,"
+    },
+    {
+      "text": "these are / the only / ones that / *matter.*",
+      "anchor": {
+        "x": 0.62,
+        "y": 0.64,
+        "align": "right"
+      },
+      "leading": "tight"
+    },
+    {
+      "text": "*Comment* skills",
+      "layout": "stairs"
+    },
+    {
+      "text": "the video *breaking* / it all down.",
+      "exit": "color"
+    }
+  ],
+  "title": "church-text test"
+}

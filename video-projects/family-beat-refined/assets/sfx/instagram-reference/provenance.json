@@ -1,0 +1,10 @@
+{
+  "source": "https://www.instagram.com/reel/De-hPVoNKXD/",
+  "creator": "Wake Forest Basketball (@wakembb)",
+  "use": "User requested the same transition sound. Two brief accents were extracted from the supplied reference for the private family video.",
+  "samples": [
+    {"file": "reel-accent-a.wav", "sourceStart": 0.65, "duration": 0.22, "measuredOnset": 0.035, "measuredPeak": 0.105},
+    {"file": "reel-accent-b.wav", "sourceStart": 0.98, "duration": 0.22, "measuredOnset": 0.025, "measuredPeak": 0.095}
+  ],
+  "processing": "High-pass 180 Hz, low-pass 10.5 kHz, short fades; 48 kHz stereo PCM."
+}

@@ -1,0 +1,200 @@
+[
+  {
+    "name": "teaching",
+    "source": "https://edusphere-ai.com",
+    "text": "EduSphereSan Isidro Academy96 sections liveOverviewTeachingRegistrarFinanceStudentsAnalyticsSecurityTeaching · Grade 8 · MathematicsGood morning, Ms. Reyes.Upload lessonLessons this term24AI lessons approved18Average quiz score86%LessonsAI Teacher · teacher-approvedPDFPythagorean Theorem12 pages · Taglish narrationApprovedPDFQuadratic EquationsUnderstanding source · 64%Analyzing…PDFLinear FunctionsUploaded todayDraftEduSphere AI InsightSection 8-B struggled with hypotenuse problems in the last quiz. A guided 3-4-5 example is ready to add.",
+    "bounds": {
+      "x": 440,
+      "y": 453.32342529296875,
+      "width": 1040,
+      "height": 603.7471313476562
+    }
+  },
+  {
+    "name": "ai-teacher",
+    "source": "https://edusphere-ai.com",
+    "text": "GRADE 8 • MATHEMATICSPythagorean TheoremUnderstand the relationship between the sides of a right triangle.AIAI Teacher Mode“Imagine natin na may right triangle. The Pythagorean Theorem helps us relate its three sides…”Can you explain that again in Taglish?Sure. Isipin natin na may right triangle. The longest side is the hypotenuse, and that's the side represented by c.Lesson contextGroundedVoice narrationOnStudent Q&AEnabledQuizReady",
+    "bounds": {
+      "x": 460,
+      "y": 235.28125,
+      "width": 1000,
+      "height": 610
+    }
+  },
+  {
+    "name": "teaching-module",
+    "source": "https://edusphere-ai.com",
+    "text": "Teaching SystemAI-assisted teaching inside the LMS.Lesson upload, AI lesson building, narration, avatar delivery, Q&A, quizzes, feedback, and teacher analytics.128AI lessons92%Completion",
+    "bounds": {
+      "x": 370,
+      "y": 180.90625,
+      "width": 670.4375,
+      "height": 654
+    }
+  },
+  {
+    "name": "registrar",
+    "source": "https://edusphere-ai.com",
+    "text": "RegistrarRecords that stay connected.Enrollment, grades, documents, academic history, and traceable changes.",
+    "bounds": {
+      "x": 1054.4375,
+      "y": 180.90625,
+      "width": 495.5625,
+      "height": 350.375
+    }
+  },
+  {
+    "name": "finance",
+    "source": "https://edusphere-ai.com",
+    "text": "FinanceBilling with school context.Payments, balances, official records, reconciliation, and financial visibility tied to the student journey.",
+    "bounds": {
+      "x": 1054.4375,
+      "y": 545.28125,
+      "width": 495.5625,
+      "height": 350.375
+    }
+  },
+  {
+    "name": "command-center",
+    "source": "https://edusphere-ai.com",
+    "text": "Command CenterSee the school in real time.Enrollment, finance, teaching activity, student performance, and alerts in one executive view.",
+    "bounds": {
+      "x": 370,
+      "y": 760.65625,
+      "width": 670.4375,
+      "height": 320
+    }
+  },
+  {
+    "name": "permissions",
+    "source": "https://edusphere-ai.com",
+    "text": "Role-based accessEveryone sees what their role allows.Registrar, teachers, finance staff, students and parents each get their own view. Permissions follow responsibilities, not convenience.Least privilege by default.PermissionsSan Isidro AcademyRecordsGradesBillingLessonsRegistrarTeacherFinanceStudentTeacher · Grade 8 Mathematics · 3 of 4 areas",
+    "bounds": {
+      "x": 370,
+      "y": 240.09375,
+      "width": 1180,
+      "height": 600
+    }
+  },
+  {
+    "name": "permissions-ui",
+    "source": "https://edusphere-ai.com",
+    "text": "PermissionsSan Isidro AcademyRecordsGradesBillingLessonsRegistrarTeacherFinanceStudentTeacher · Grade 8 Mathematics · 3 of 4 areas",
+    "bounds": {
+      "x": 960,
+      "y": 241.09375,
+      "width": 589,
+      "height": 598
+    }
+  },
+  {
+    "name": "audit",
+    "source": "https://edusphere-ai.com",
+    "text": "Audit trailEvery change has an author and a time.Grades, enrollment, payments and lesson approvals are traceable. When something changes, the school can see who, what and when.Accountability without extra work.ActivityDela Cruz, Ana · 2024-0231Grade updated09:41Quarter 1 · 84 to 88 · Ms. ReyesLesson approved09:12Linear equations · Ms. ReyesPayment recordedYesterdayTuition · Q2 · Finance officeEnrollment confirmedMonGrade 8 · Section B · Registrar",
+    "bounds": {
+      "x": 370,
+      "y": 481.09375,
+      "width": 1180,
+      "height": 600
+    }
+  },
+  {
+    "name": "audit-ui",
+    "source": "https://edusphere-ai.com",
+    "text": "ActivityDela Cruz, Ana · 2024-0231Grade updated09:41Quarter 1 · 84 to 88 · Ms. ReyesLesson approved09:12Linear equations · Ms. ReyesPayment recordedYesterdayTuition · Q2 · Finance officeEnrollment confirmedMonGrade 8 · Section B · Registrar",
+    "bounds": {
+      "x": 371,
+      "y": 482.09375,
+      "width": 589,
+      "height": 598
+    }
+  },
+  {
+    "name": "boundaries",
+    "source": "https://edusphere-ai.com",
+    "text": "Protected school dataOne school's records never reach another's.Each institution runs inside its own boundary. Data is separated by school and governed by access rules the school defines.Boundaries the school controls.InstitutionsIsolated by schoolSan Isidro Academy1,240 students38,910recordsMabini Science HS860 students22,104recordsLumen International540 students14,377recordsNo shared tables. No cross-school queries.",
+    "bounds": {
+      "x": 370,
+      "y": 240.09375,
+      "width": 1180,
+      "height": 600
+    }
+  },
+  {
+    "name": "boundaries-ui",
+    "source": "https://edusphere-ai.com",
+    "text": "InstitutionsIsolated by schoolSan Isidro Academy1,240 students38,910recordsMabini Science HS860 students22,104recordsLumen International540 students14,377recordsNo shared tables. No cross-school queries.",
+    "bounds": {
+      "x": 960,
+      "y": 241.09375,
+      "width": 589,
+      "height": 598
+    }
+  },
+  {
+    "name": "approval",
+    "source": "https://edusphere-ai.com",
+    "text": "Teacher-governed AIAI proposes. The teacher approves.Generated lessons, quizzes and feedback stay in review until a teacher signs off. Nothing reaches students without a human decision.Human judgment stays in charge.Lesson reviewGenerated 2 min agoAI draft · Linear equations · Grade 8NarrationQuiz · 8 itemsFeedbackApproveRequest changesHidden from students until a teacher approves.",
+    "bounds": {
+      "x": 370,
+      "y": 481.09375,
+      "width": 1180,
+      "height": 600
+    }
+  },
+  {
+    "name": "approval-ui",
+    "source": "https://edusphere-ai.com",
+    "text": "Lesson reviewGenerated 2 min agoAI draft · Linear equations · Grade 8NarrationQuiz · 8 itemsFeedbackApproveRequest changesHidden from students until a teacher approves.",
+    "bounds": {
+      "x": 371,
+      "y": 482.09375,
+      "width": 589,
+      "height": 598
+    }
+  },
+  {
+    "name": "workflow-0",
+    "source": "https://edusphere-ai.com",
+    "text": "Start with the teacherFrom lesson to learning.01UploadlessonPDF, PowerPoint, Word, images, video or a lesson plan. EduSphere starts from the teacher's approved material.02AIunderstands03Teacherapproves04Onerecord",
+    "bounds": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 1920,
+      "height": 1090.3125
+    }
+  },
+  {
+    "name": "workflow-1",
+    "source": "https://edusphere-ai.com",
+    "text": "Start with the teacherFrom lesson to learning.01Uploadlesson02AIunderstandsObjectives, concepts, examples, activities, likely questions and assessment opportunities, identified from the source.03Teacherapproves04Onerecord",
+    "bounds": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 1920,
+      "height": 1090.3125
+    }
+  },
+  {
+    "name": "workflow-2",
+    "source": "https://edusphere-ai.com",
+    "text": "Start with the teacherFrom lesson to learning.01Uploadlesson02AIunderstands03TeacherapprovesEdit the script, change the tone, add examples, approve the quiz. Publish only when it is ready.04Onerecord",
+    "bounds": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 1920,
+      "height": 1090.3125
+    }
+  },
+  {
+    "name": "workflow-3",
+    "source": "https://edusphere-ai.com",
+    "text": "Start with the teacherFrom lesson to learning.01Uploadlesson02AIunderstands03Teacherapproves04OnerecordEnrollment, payments, grades, attendance, documents and AI learning data stay on one authorized student context.",
+    "bounds": {
+      "x": 0,
+      "y": 0.28125,
+      "width": 1920,
+      "height": 1090.3125
+    }
+  }
+]

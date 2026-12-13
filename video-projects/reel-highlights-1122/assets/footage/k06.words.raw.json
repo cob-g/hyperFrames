@@ -1,0 +1,75 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "army,",
+   "start": 0.64,
+   "end": 2.08
+  },
+  {
+   "text": "under",
+   "start": 3.49,
+   "end": 4.3
+  },
+  {
+   "text": "command.",
+   "start": 4.3,
+   "end": 4.8
+  },
+  {
+   "text": "Tayo",
+   "start": 5.34,
+   "end": 5.38
+  },
+  {
+   "text": "po",
+   "start": 5.38,
+   "end": 5.67
+  },
+  {
+   "text": "ay",
+   "start": 5.67,
+   "end": 5.96
+  },
+  {
+   "text": "isang",
+   "start": 5.96,
+   "end": 6.69
+  },
+  {
+   "text": "batalyon",
+   "start": 6.69,
+   "end": 7.91
+  },
+  {
+   "text": "ng",
+   "start": 7.91,
+   "end": 8.85
+  },
+  {
+   "text": "mga",
+   "start": 8.85,
+   "end": 9.23
+  },
+  {
+   "text": "sundalo",
+   "start": 9.23,
+   "end": 10.07
+  },
+  {
+   "text": "ng",
+   "start": 10.07,
+   "end": 10.37
+  },
+  {
+   "text": "ating",
+   "start": 10.37,
+   "end": 10.91
+  },
+  {
+   "text": "Panginoon.",
+   "start": 10.91,
+   "end": 12.5
+  }
+ ]
+}

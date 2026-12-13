@@ -1,0 +1,29 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "And",
+   "start": 0.66,
+   "end": 0.78,
+   "nucleus": 0.66
+  },
+  {
+   "text": "that",
+   "start": 0.84,
+   "end": 1.02,
+   "nucleus": 0.9
+  },
+  {
+   "text": "is",
+   "start": 1.2,
+   "end": 1.48,
+   "nucleus": 1.2
+  },
+  {
+   "text": "Ananias.",
+   "start": 2.04,
+   "end": 2.74,
+   "nucleus": 2.04
+  }
+ ]
+}

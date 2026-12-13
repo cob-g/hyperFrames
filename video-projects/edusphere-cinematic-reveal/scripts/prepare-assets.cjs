@@ -1,0 +1,4 @@
+const sharp=require('sharp'),fs=require('fs');(async()=>{for(let n of ['permissions','audit','approval']){let f='assets/ui/'+n+'-ui.png',m=await sharp(f).metadata();await sharp(f).extract({left:Math.round(m.width*.13),top:Math.round(m.height*.16),width:Math.round(m.width*.74),height:Math.round(m.height*.68)}).png().toFile('assets/ui/'+n+'-detail.png')}
+for(let i=0;i<4;i++){let f=`assets/ui/workflow-${i}.png`,m=await sharp(f).metadata();await sharp(f).extract({left:Math.round(m.width*.51),top:Math.round(m.height*.36),width:Math.round(m.width*.28),height:Math.round(m.height*.53)}).png().toFile(`assets/ui/workflow-art-${i}.png`)}
+const fontkit=require('fontkit');for(const f of fs.readdirSync('assets/site-capture/assets/fonts')){let font=fontkit.openSync('assets/site-capture/assets/fonts/'+f);if(font.hasGlyphForCodePoint(65)&&font.hasGlyphForCodePoint(97)){fs.copyFileSync('assets/site-capture/assets/fonts/'+f,'assets/inter.woff2');break}}
+})();

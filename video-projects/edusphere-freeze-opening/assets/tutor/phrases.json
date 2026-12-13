@@ -1,0 +1,52 @@
+[
+  {
+    "id": "tutor-0",
+    "role": "narrator",
+    "voice": "af_bella",
+    "text": "Meet the Adaptive AI Tutor.",
+    "start": 27.09,
+    "end": 29.665,
+    "speechStart": 27.49,
+    "speechEnd": 29.565
+  },
+  {
+    "id": "tutor-1",
+    "role": "student",
+    "voice": "am_adam",
+    "text": "What is the hypotenuse?",
+    "start": 29.965,
+    "end": 32.165,
+    "speechStart": 30.215,
+    "speechEnd": 32.065
+  },
+  {
+    "id": "tutor-2",
+    "role": "tutor",
+    "voice": "af_bella",
+    "text": "The longest side, opposite the right angle. Let's try it together.",
+    "start": 32.515,
+    "end": 37.165,
+    "speechStart": 32.865,
+    "speechEnd": 37.065
+  },
+  {
+    "id": "tutor-3",
+    "role": "narrator",
+    "voice": "af_bella",
+    "text": "Natural voice conversation. Adaptive hints and explanations, grounded in the teacher's materials.",
+    "start": 37.515,
+    "end": 44.515,
+    "speechStart": 37.915,
+    "speechEnd": 44.415
+  },
+  {
+    "id": "tutor-4",
+    "role": "narrator",
+    "voice": "af_bella",
+    "text": "In English, Filipino, or Taglish.",
+    "start": 44.715,
+    "end": 47.59,
+    "speechStart": 45.09,
+    "speechEnd": 47.49
+  }
+]

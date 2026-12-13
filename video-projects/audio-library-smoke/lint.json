@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 0,
+  "infoCount": 1,
+  "findings": [],
+  "filesScanned": 1,
+  "_meta": {
+    "version": "0.7.109",
+    "latestVersion": "0.8.50",
+    "updateAvailable": true
+  }
+}

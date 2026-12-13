@@ -1,0 +1,17 @@
+{
+ "note": "Opening words whose Whisper timestamps fell just before the silence-snapped clip start (confirmed present in each clip's audio via unprompted MLX large-v3 ASR). Input starts are placed strictly before the first raw word so align-clips.py sorts them in spoken order before MMS CTC forced alignment.",
+ "add": [
+  { "clip": "k01", "word": "You", "start": 0.05, "end": 0.15, "why": "heard at start of k01.mov ('You are on assignment.'), Whisper placed it at 489.82 before sourceStart 490.07" },
+  { "clip": "k02", "word": "At", "start": 0.01, "end": 0.05, "why": "heard at start of k02.mov ('At pag may assignment tayo...'), Whisper placed it early at 496.70" },
+  { "clip": "k02", "word": "pag", "start": 0.06, "end": 0.10, "why": "heard at start of k02.mov, Whisper placed it early at 496.70" },
+  { "clip": "k02", "word": "may", "start": 0.11, "end": 0.16, "why": "heard at start of k02.mov, Whisper placed it early at 496.70" },
+  { "clip": "k04", "word": "At", "start": 0.05, "end": 0.15, "why": "heard at start of k04.mov ('At wala pong mission...'), Whisper placed it early at 818.24" },
+  { "clip": "k06", "word": "The", "start": 0.01, "end": 0.10, "why": "heard at start of k06.mov ('The church is an army under command.'), Whisper placed it early at 2903.6" },
+  { "clip": "k06", "word": "church", "start": 0.11, "end": 0.25, "why": "heard at start of k06.mov, Whisper placed it early at 2903.6" },
+  { "clip": "k06", "word": "is", "start": 0.26, "end": 0.40, "why": "heard at start of k06.mov, Whisper placed it early at 2903.6" },
+  { "clip": "k06", "word": "an", "start": 0.41, "end": 0.55, "why": "heard at start of k06.mov, Whisper placed it early at 2903.9" }
+ ],
+ "fixes": [
+  { "clip": "k07", "word": "merong", "start": 3.06, "why": "ct-audit --voice flagged merong +3 frames late; voice energy rises at film 41.92 s (clip 3.06 s)" }
+ ]
+}

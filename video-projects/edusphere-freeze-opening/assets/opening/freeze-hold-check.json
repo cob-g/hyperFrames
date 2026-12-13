@@ -1,0 +1,30 @@
+{
+  "ok": true,
+  "description": "Foreground remains exactly fixed while background changes during the freeze hold",
+  "samples": [
+    {
+      "time": 3.4,
+      "foreground": "matrix(1, 0, 0, 1, 0, 0)",
+      "stage": "none",
+      "background": "matrix(0.44, 0, 0, 0.44, 1100, -65)"
+    },
+    {
+      "time": 3.6,
+      "foreground": "matrix(1, 0, 0, 1, 0, 0)",
+      "stage": "none",
+      "background": "matrix(0.44, 0, 0, 0.44, 1099.91, -64.9946)"
+    },
+    {
+      "time": 4,
+      "foreground": "matrix(1, 0, 0, 1, 0, 0)",
+      "stage": "none",
+      "background": "matrix(0.7446, 0, 0, 0.7446, 501.679, -29.6447)"
+    },
+    {
+      "time": 4.4,
+      "foreground": "matrix(1, 0, 0, 1, 0, 0)",
+      "stage": "none",
+      "background": "matrix(1, 0, 0, 1, 0.0119, -0.0007)"
+    }
+  ]
+}

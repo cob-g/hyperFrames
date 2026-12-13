@@ -1,0 +1,23 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "Submission",
+   "start": 0.72,
+   "end": 1.58,
+   "nucleus": 0.8
+  },
+  {
+   "text": "over",
+   "start": 2.02,
+   "end": 2.44,
+   "nucleus": 2.02
+  },
+  {
+   "text": "hesitation.",
+   "start": 2.94,
+   "end": 3.8,
+   "nucleus": 3.02
+  }
+ ]
+}

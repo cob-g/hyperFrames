@@ -1,0 +1,619 @@
+{
+  "_notes": "Finished vertical reel edit for HPCI North Caloocan 2026-11-22 (Mission Possible Part 12: Mission and Command Responsibility) in the church-editing-style-improve recipe.",
+  "title": "On Assignment: Command Responsibility",
+  "fps": 30,
+  "clips": {
+    "k01": "assets/footage/k01.mov",
+    "k02": "assets/footage/k02.mov",
+    "k03": "assets/footage/k03.mov",
+    "k04": "assets/footage/k04.mov",
+    "k05": "assets/footage/k05.mov",
+    "k06": "assets/footage/k06.mov",
+    "k07": "assets/footage/k07.mov",
+    "k08": "assets/footage/k08.mov",
+    "k09": "assets/footage/k09.mov",
+    "k10": "assets/footage/k10.mov"
+  },
+  "transcripts": {
+    "k01": "assets/footage/k01.words.json",
+    "k02": "assets/footage/k02.words.json",
+    "k03": "assets/footage/k03.words.json",
+    "k04": "assets/footage/k04.words.json",
+    "k05": "assets/footage/k05.words.json",
+    "k06": "assets/footage/k06.words.json",
+    "k07": "assets/footage/k07.words.json",
+    "k08": "assets/footage/k08.words.json",
+    "k09": "assets/footage/k09.words.json",
+    "k10": "assets/footage/k10.words.json"
+  },
+  "brand": {
+    "wordmark": "north.cal",
+    "logo": "assets/brand/northcal-xmas-logo.png",
+    "logoBox": {
+      "x": 66,
+      "y": 1624,
+      "w": 288
+    }
+  },
+  "palette": {
+    "ink": "#210d11",
+    "cream": "#f2f1e5",
+    "gold": "#e4c37d"
+  },
+  "grade": "clean",
+  "captions": false,
+  "layers": [
+    {
+      "id": "lg-floor",
+      "src": "compositions/lg-floor.html",
+      "track": 15
+    },
+    {
+      "id": "xmas-glow",
+      "src": "compositions/xmas-glow.html",
+      "track": 18
+    },
+    {
+      "id": "church-text",
+      "src": "compositions/church-text.html",
+      "track": 20
+    }
+  ],
+  "zoomDur": 0.56,
+  "endHold": 0.6,
+  "shots": [
+    {
+      "clip": "k01",
+      "in": 0.5,
+      "out": 2.6,
+      "scale": 2.05,
+      "zoom": [
+        {
+          "to": 1.12,
+          "at": "assignment",
+          "lead": 14
+        }
+      ]
+    },
+    {
+      "clip": "k02",
+      "in": 0.5,
+      "out": 5.167,
+      "scale": 2
+    },
+    {
+      "clip": "k03",
+      "in": 0.5,
+      "out": 6.5,
+      "scale": 2.25
+    },
+    {
+      "clip": "k04",
+      "in": 0.5,
+      "out": 6.8,
+      "scale": 2.1
+    },
+    {
+      "clip": "k05",
+      "in": 0.5,
+      "out": 8.567,
+      "scale": 2.15
+    },
+    {
+      "clip": "k06",
+      "in": 0.5,
+      "out": 12.733,
+      "scale": 2.3
+    },
+    {
+      "clip": "k07",
+      "in": 0.5,
+      "out": 14.434,
+      "scale": 1.95
+    },
+    {
+      "clip": "k08",
+      "in": 0.5,
+      "out": 8.5,
+      "scale": 2.05,
+      "zoom": [
+        {
+          "to": 1.12,
+          "at": "shepherd",
+          "lead": 14
+        }
+      ]
+    },
+    {
+      "clip": "k09",
+      "in": 0.5,
+      "out": 6.1,
+      "scale": 2.15
+    },
+    {
+      "clip": "k10",
+      "in": 0.5,
+      "out": 5.2,
+      "scale": 2.05
+    }
+  ],
+  "tags": [
+    {
+      "label": "MISSION POSSIBLE",
+      "at": "start",
+      "until": "yung mission"
+    },
+    {
+      "label": "MATTHEW 28:18",
+      "gold": true,
+      "at": "yung mission",
+      "until": "hero"
+    },
+    {
+      "num": "01",
+      "label": "OMISSION",
+      "at": "alam mo",
+      "until": "the church"
+    },
+    {
+      "num": "02",
+      "label": "UNDER COMMAND",
+      "at": "the church",
+      "until": "at hanggat"
+    },
+    {
+      "num": "03",
+      "label": "SENDING ORDER",
+      "at": "at hanggat",
+      "until": "christ never"
+    },
+    {
+      "label": "MATTHEW 28:20",
+      "gold": true,
+      "at": "tapat siya noon",
+      "until": "hero"
+    }
+  ],
+  "heroes": [
+    {
+      "from": "at wala",
+      "to": "mission natin",
+      "dim": "cut",
+      "hit": "mid",
+      "top": 1376,
+      "lines": [
+        {
+          "kind": "rule",
+          "at": "na magbibigay"
+        }
+      ]
+    },
+    {
+      "from": "pero gawin",
+      "to": "end",
+      "dim": "slow",
+      "exit": "end",
+      "lines": []
+    }
+  ],
+  "bed": {
+    "file": "assets/audio/bed-user-1211.wav",
+    "from": 15.7,
+    "gain": -26.0,
+    "highpass": 100,
+    "leanBack": true,
+    "close": {
+      "from": "pero gawin",
+      "until": "tapat",
+      "lowpass": 650,
+      "blend": 2.2,
+      "after": 0.3,
+      "stop": 2.0
+    }
+  },
+  "hit": "assets/audio/impact-bass-1.mp3",
+  "openHit": true,
+  "sfx": [
+    {
+      "file": "assets/audio/whoosh-deep-impact-1143.mp3",
+      "at": "you",
+      "peak": 0.62,
+      "level": -9,
+      "highpass": 140
+    },
+    {
+      "file": "assets/audio/air-zoom-vacuum-2608.mp3",
+      "at": "assignment",
+      "peak": 0.45,
+      "level": -15,
+      "highpass": 200
+    },
+    {
+      "file": "assets/audio/swoosh-3115.mp3",
+      "at": {
+        "caption": "hero",
+        "word": "assignment",
+        "shift": 1
+      },
+      "peak": 0.15,
+      "level": -17,
+      "highpass": 300
+    },
+    {
+      "file": "assets/audio/riser.mp3",
+      "at": "at wala",
+      "shift": -4,
+      "peak": 3.3,
+      "from": 0.6,
+      "len": 2.8,
+      "level": -15,
+      "highpass": 160,
+      "fadeIn": 0.6
+    },
+    {
+      "file": "assets/audio/swoosh-3115.mp3",
+      "at": "alam mo",
+      "shift": -2,
+      "peak": 0.15,
+      "level": -17,
+      "highpass": 300
+    },
+    {
+      "file": "assets/audio/swoosh-3115.mp3",
+      "at": "the church",
+      "shift": -2,
+      "peak": 0.15,
+      "level": -17,
+      "highpass": 300
+    },
+    {
+      "file": "assets/audio/air-zoom-vacuum-2608.mp3",
+      "at": {
+        "caption": "hero",
+        "word": "ginagawa",
+        "shift": 2
+      },
+      "peak": 0.45,
+      "level": -14,
+      "highpass": 200
+    },
+    {
+      "file": "assets/audio/whoosh-cinematic.mp3",
+      "at": "christ never",
+      "shift": -6,
+      "from": 2.9,
+      "len": 1.2,
+      "reverse": true,
+      "level": -16,
+      "highpass": 220,
+      "fadeIn": 0.35
+    },
+    {
+      "file": "assets/audio/air-zoom-vacuum-2608.mp3",
+      "at": "shepherd",
+      "peak": 0.45,
+      "level": -15,
+      "highpass": 200
+    },
+    {
+      "file": "assets/audio/whoosh-cinematic.mp3",
+      "at": {
+        "caption": "card",
+        "shift": 0
+      },
+      "from": 2.9,
+      "len": 1.1,
+      "reverse": true,
+      "level": -15,
+      "highpass": 240,
+      "fadeIn": 0.4
+    },
+    {
+      "file": "assets/audio/whoosh-deep-impact-1143.mp3",
+      "at": {
+        "caption": "card",
+        "shift": 1
+      },
+      "peak": 0.55,
+      "len": 2.3,
+      "level": -6,
+      "highpass": 85,
+      "fadeOut": 0.5
+    },
+    {
+      "file": "assets/audio/impact-bass-1.mp3",
+      "peak": 0.1,
+      "level": 1,
+      "lowpass": 180,
+      "fadeOut": 0.2,
+      "at": {
+        "caption": "card",
+        "shift": 1
+      },
+      "decay": {
+        "start": 0.12,
+        "fade": 1.8,
+        "length": 1.95
+      }
+    }
+  ],
+  "glimpses": [
+    {
+      "id": "submission",
+      "full": true,
+      "from": "kasi hindi",
+      "lead": 4,
+      "blindAngle": -8,
+      "object": {
+        "src": "assets/objects/watch.png",
+        "x": 540,
+        "y": 1230,
+        "w": 520,
+        "rotate": -8,
+        "motion": "settle",
+        "light": {
+          "x": "-25%",
+          "y": "-35%"
+        },
+        "brightness": 0.88
+      },
+      "depth": [
+        {
+          "src": "assets/objects/book.png",
+          "x": 965,
+          "y": 145,
+          "w": 380,
+          "rotate": -22,
+          "blur": 11,
+          "dx": 22,
+          "dy": 0,
+          "dr": 3
+        }
+      ],
+      "words": [
+        {
+          "text": "kasi hindi nga natin alam",
+          "match": "kasi hindi",
+          "role": "small",
+          "x": 540,
+          "y": 420,
+          "size": 52,
+          "sfx": "pop"
+        },
+        {
+          "text": "kailan yung",
+          "match": "kailan yung",
+          "role": "script",
+          "classes": [
+            "ink",
+            "solid"
+          ],
+          "x": 540,
+          "y": 545,
+          "size": 116
+        },
+        {
+          "text": "SUBMISSION",
+          "match": "submission",
+          "role": "hero",
+          "layer": "back",
+          "x": 540,
+          "y": 760,
+          "size": 195,
+          "width": 860,
+          "sfx": "hit"
+        }
+      ],
+      "camera": {
+        "from": 1.4,
+        "to": 1.1,
+        "blur": 30,
+        "duration": 1,
+        "creep": 0.06
+      }
+    },
+    {
+      "id": "sundalo",
+      "full": true,
+      "from": "mga sundalo",
+      "lead": 4,
+      "blindAngle": 9,
+      "object": {
+        "src": "assets/objects/helmet.png",
+        "x": 670,
+        "y": 1285,
+        "w": 580,
+        "rotate": 6,
+        "motion": "slide",
+        "light": {
+          "x": "120%",
+          "y": "-30%"
+        }
+      },
+      "depth": [
+        {
+          "src": "assets/objects/watch.png",
+          "x": 920,
+          "y": 210,
+          "w": 430,
+          "rotate": -18,
+          "blur": 11,
+          "dx": 24,
+          "dy": 0,
+          "dr": -3
+        }
+      ],
+      "stroke": {
+        "type": "line",
+        "d": "M 980 280 C 810 510, 770 730, 840 1000 S 970 1350, 860 1540",
+        "width": 13,
+        "at": 0.3,
+        "duration": 0.8,
+        "layer": "back"
+      },
+      "words": [
+        {
+          "text": "mga",
+          "match": "mga",
+          "role": "small",
+          "anchor": "left",
+          "x": 92,
+          "y": 540,
+          "size": 64,
+          "sfx": "pop"
+        },
+        {
+          "text": "SUNDALO",
+          "match": "sundalo",
+          "role": "hero",
+          "anchor": "left",
+          "x": 84,
+          "y": 740,
+          "size": 235,
+          "width": 820,
+          "sfx": "hit"
+        },
+        {
+          "text": "ng ating Panginoon.",
+          "match": "ng ating",
+          "role": "script",
+          "anchor": "left",
+          "x": 96,
+          "y": 945,
+          "size": 106,
+          "classes": [
+            "ink",
+            "solid"
+          ]
+        }
+      ],
+      "camera": {
+        "from": 1.4,
+        "to": 1.1,
+        "blur": 30,
+        "duration": 1,
+        "creep": 0.06
+      }
+    },
+    {
+      "id": "mundo",
+      "full": true,
+      "from": "bansa",
+      "lead": 4,
+      "to": "mundo",
+      "after": 10,
+      "blindAngle": -7,
+      "object": {
+        "src": "assets/objects/globe.png",
+        "x": 540,
+        "y": 1185,
+        "w": 330,
+        "rotate": -4,
+        "motion": "rise",
+        "light": {
+          "x": "-20%",
+          "y": "-40%"
+        }
+      },
+      "depth": [
+        {
+          "src": "assets/objects/book.png",
+          "x": 90,
+          "y": 145,
+          "w": 380,
+          "rotate": 22,
+          "blur": 12,
+          "dx": -22,
+          "dy": 0,
+          "dr": 3
+        }
+      ],
+      "words": [
+        {
+          "text": "bansa, lugar,",
+          "match": "bansa",
+          "role": "small",
+          "x": 540,
+          "y": 445,
+          "size": 64,
+          "sfx": "pop"
+        },
+        {
+          "text": "sulok sa",
+          "match": "sulok sa",
+          "role": "script",
+          "classes": [
+            "ink",
+            "solid"
+          ],
+          "x": 540,
+          "y": 565,
+          "size": 124
+        },
+        {
+          "text": "MUNDO",
+          "match": "mundo",
+          "role": "hero",
+          "x": 540,
+          "y": 765,
+          "size": 250,
+          "width": 820,
+          "sfx": "hit"
+        }
+      ],
+      "camera": {
+        "from": 1.4,
+        "to": 1.1,
+        "blur": 30,
+        "duration": 1,
+        "creep": 0.08
+      }
+    }
+  ],
+  "glimpseTokens": {
+    "base": "#dfd6ca",
+    "c1": "#f0e8dd",
+    "c2": "#cec2b5",
+    "c3": "#e2d6c7",
+    "c4": "#a8988d",
+    "gold-top": "#cfa352",
+    "gold-bottom": "#3b1b1e",
+    "ink-top": "#573236",
+    "ink-bottom": "#210d11",
+    "font-text": "\"CE Archivo\", sans-serif"
+  },
+  "glimpseStyle": {
+    "vignette": 0.28,
+    "grain": 0.1
+  },
+  "glimpseSfx": {
+    "in": {
+      "file": "assets/audio/air-sweep-2637.mp3",
+      "peak": 0.48,
+      "from": 0.15,
+      "len": 0.72,
+      "level": -9
+    },
+    "out": {
+      "file": "assets/audio/swoosh-3115.mp3",
+      "peak": 0.1,
+      "len": 0.5,
+      "level": -13
+    },
+    "pop": {
+      "file": "assets/audio/pop-3005.mp3",
+      "peak": 0.02,
+      "len": 0.18,
+      "level": -14,
+      "highpass": 120
+    },
+    "hit": {
+      "file": "assets/audio/bass-hit-2299.mp3",
+      "peak": 0.08,
+      "from": 0.03,
+      "len": 0.5,
+      "level": -9,
+      "fadeOut": 0.2
+    }
+  }
+}

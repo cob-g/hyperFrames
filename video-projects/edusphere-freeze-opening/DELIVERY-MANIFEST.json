@@ -1,0 +1,66 @@
+{
+  "project": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor",
+  "duration": 87.866667,
+  "resolution": [
+    3840,
+    2160
+  ],
+  "fps": 30,
+  "files": [
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/renders/edusphere-ai-adaptive-tutor-master-4k.mp4",
+      "bytes": 55935048,
+      "sha256": "e83969e5abeec6e9864e4cd843f52f520bac49afbce9231277d17d994dd7fb6c"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/renders/edusphere-ai-adaptive-tutor-preview-1080p.mp4",
+      "bytes": 7664211,
+      "sha256": "46fecc6a2927abf9772725a7ab2c493f902f87d56ee4a042ede45dd0cdbb86bf"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/index.html",
+      "bytes": 91271,
+      "sha256": "72ff06ad2fd9d9f73a5818b2b67563ecd0f9631ff19065789bfb41618d2d7c7c"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/components.css",
+      "bytes": 8237,
+      "sha256": "f7ab34106233369fdb1201fc8adcd1e1692707e5f18b69086b425451d9607bdd"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/scripts/build-film.cjs",
+      "bytes": 14283,
+      "sha256": "e61596a9f35efaed9eb2210a567e192e574c6baa28ac6ab499904c33d13cdffb"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/assets/narration-48k.wav",
+      "bytes": 12649782,
+      "sha256": "51bc2739c2381473b468360aad8089a303bef1212b0fe0836721f36b401093ff"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/assets/captions.json",
+      "bytes": 30747,
+      "sha256": "9822d2379cb18f273a2b6bba13b4d807c5ecac6dbb0d58d4d217a059352d00e0"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/assets/subtitles.srt",
+      "bytes": 1920,
+      "sha256": "15c8d8be412ebdfa2c5176c009c33034b311606072810a2705194c7697d6a44d"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/assets/tutor/avatar.jpg",
+      "bytes": 47540,
+      "sha256": "b6f088de04baf81277d788e70ce8e9bf69b11ae8a3f2cdf8270460d7b53981f4"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/TUTOR-UPDATE.md",
+      "bytes": 2470,
+      "sha256": "dee12242fc52a4af40bc24655b17c50d48c956ed2baa61c773dad5b558803c73"
+    },
+    {
+      "path": "/Users/cob/HyperFrames/video-projects/edusphere-adaptive-tutor/VERIFY.md",
+      "bytes": 3856,
+      "sha256": "e000bf67600a00847ad8794d7e26f7484c5367624c5cf8aaa39cce17d01f2715"
+    }
+  ]
+}

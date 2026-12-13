@@ -1,0 +1,30 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Pagamit",
+   "start": 0.587,
+   "end": 0.617
+  },
+  {
+   "text": "po",
+   "start": 0.617,
+   "end": 0.857
+  },
+  {
+   "text": "tayo",
+   "start": 0.857,
+   "end": 1.387
+  },
+  {
+   "text": "sa",
+   "start": 1.387,
+   "end": 1.497
+  },
+  {
+   "text": "Panginoon.",
+   "start": 1.497,
+   "end": 2.167
+  }
+ ]
+}

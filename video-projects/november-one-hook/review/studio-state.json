@@ -1,0 +1,278 @@
+[
+  {
+    "requested": 1.25,
+    "frames": [
+      "http://localhost:4577/#project/november-one-hook?v=1&t=1.25&tab=design&rc=0",
+      "http://localhost:4577/api/projects/november-one-hook/preview?__hf_shader_capture_scale=1&__hf_shader_loading=player"
+    ],
+    "state": {
+      "timelineTime": 1.2333333,
+      "duration": 90,
+      "tweenCount": 103,
+      "videos": [
+        {
+          "id": "video-hook-0",
+          "time": 17.108332,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-4",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-5",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-6",
+          "time": 0,
+          "ready": 4
+        }
+      ]
+    }
+  },
+  {
+    "requested": 4.6,
+    "frames": [
+      "http://localhost:4577/#project/november-one-hook?v=1&t=4.6&tab=design&rc=0",
+      "http://localhost:4577/api/projects/november-one-hook/preview?__hf_shader_capture_scale=1&__hf_shader_loading=player&_t=1793658124434"
+    ],
+    "state": {
+      "timelineTime": 4.6,
+      "duration": 90,
+      "tweenCount": 103,
+      "videos": [
+        {
+          "id": "video-hook-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-2",
+          "time": 40.849999,
+          "ready": 1
+        },
+        {
+          "id": "video-hook-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-4",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-5",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-6",
+          "time": 0,
+          "ready": 4
+        }
+      ]
+    }
+  },
+  {
+    "requested": 7.5,
+    "frames": [
+      "http://localhost:4577/#project/november-one-hook?v=1&t=7.5&tab=design&rc=0",
+      "http://localhost:4577/api/projects/november-one-hook/preview?__hf_shader_capture_scale=1&__hf_shader_loading=player"
+    ],
+    "state": {
+      "timelineTime": 7.5,
+      "duration": 90,
+      "tweenCount": 103,
+      "videos": [
+        {
+          "id": "video-hook-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-3",
+          "time": 56.049998,
+          "ready": 1
+        },
+        {
+          "id": "video-main-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-1",
+          "time": 0,
+          "ready": 0
+        },
+        {
+          "id": "video-main-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-4",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-5",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-6",
+          "time": 0,
+          "ready": 0
+        }
+      ]
+    }
+  },
+  {
+    "requested": 46,
+    "frames": [
+      "http://localhost:4577/#project/november-one-hook?v=1&t=46&tab=design&rc=0",
+      "http://localhost:4577/api/projects/november-one-hook/preview?__hf_shader_capture_scale=1&__hf_shader_loading=player"
+    ],
+    "state": {
+      "timelineTime": 46,
+      "duration": 90,
+      "tweenCount": 103,
+      "videos": [
+        {
+          "id": "video-hook-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-hook-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-0",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-1",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-2",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-3",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-4",
+          "time": 43.749999,
+          "ready": 4
+        },
+        {
+          "id": "video-main-5",
+          "time": 0,
+          "ready": 4
+        },
+        {
+          "id": "video-main-6",
+          "time": 0,
+          "ready": 4
+        }
+      ]
+    }
+  }
+]

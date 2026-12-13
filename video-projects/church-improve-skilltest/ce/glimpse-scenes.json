@@ -1,0 +1,22 @@
+{
+ "style": {
+  "posterizeFps": 12
+ },
+ "scenes": [
+  {
+   "id": "extraordinary",
+   "start": 14.8,
+   "end": 18
+  },
+  {
+   "id": "susunod",
+   "start": 33.533,
+   "end": 35.767
+  },
+  {
+   "id": "malayuan",
+   "start": 42.367,
+   "end": 44.367
+  }
+ ]
+}

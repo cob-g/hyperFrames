@@ -1,0 +1,417 @@
+{
+  "duration": 141.5,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Confirm your strategy",
+      "headline": "Your strategy, in *three parts*",
+      "exitAt": 8.35
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 9.1,
+      "kicker": "In this lesson",
+      "headline": "What we'll cover",
+      "exitAt": 20.87
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 22.12,
+      "kicker": "The launch sequence",
+      "headline": "Your path through *Launch*",
+      "exitAt": 35.71
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 36.46,
+      "kicker": "Why it matters",
+      "headline": "Strategy is a *filter*",
+      "exitAt": 52.53
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 53.28,
+      "kicker": "Making support useful",
+      "headline": "Ask the right *question*",
+      "exitAt": 70.71
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 71.46,
+      "kicker": "Your working environment",
+      "headline": "Update your *strategy profile*",
+      "exitAt": 84.39
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 85.14,
+      "kicker": "How to build momentum",
+      "headline": "A steady *weekly* rhythm",
+      "exitAt": 100.2
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 100.95,
+      "kicker": "Where execution happens",
+      "headline": "Orbit is your weekly *hub*",
+      "exitAt": 115.68
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "outro",
+      "start": 116.93,
+      "exitAt": 134.55
+    },
+    {
+      "id": "ch10",
+      "num": 8,
+      "type": "endcard",
+      "start": 135.3,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 4.8,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 5.2,
+      "what": "ch01 headline \"Your strategy, in three parts\""
+    },
+    {
+      "t": 5.55,
+      "what": "ch01-b1 in #ov0"
+    },
+    {
+      "t": 6.29,
+      "what": "ch01-b1 in #ov1"
+    },
+    {
+      "t": 7.09,
+      "what": "ch01-b1 in #ov2"
+    },
+    {
+      "t": 8.35,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 9.95,
+      "what": "ch02 headline \"What we'll cover\""
+    },
+    {
+      "t": 11.95,
+      "what": "ch02-b1 row \"Your numbers\""
+    },
+    {
+      "t": 12.83,
+      "what": "ch02-b1 row \"Your market\""
+    },
+    {
+      "t": 13.85,
+      "what": "ch02-b1 row \"Your first action\""
+    },
+    {
+      "t": 16.38,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 16.83,
+      "what": "ch02-b2 meter \"Starting from zero\""
+    },
+    {
+      "t": 18.45,
+      "what": "ch02-b2 meter \"Building on your profile\""
+    },
+    {
+      "t": 20.87,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 21.47,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 22.82,
+      "what": "ch03 headline \"Your path through Launch\""
+    },
+    {
+      "t": 23.29,
+      "what": "ch03-b1 row \"Welcome to Operator\""
+    },
+    {
+      "t": 25.03,
+      "what": "ch03-b1 row \"Confirm your strategy\""
+    },
+    {
+      "t": 26.59,
+      "what": "ch03-b1 row \"Build your 90-day plan\""
+    },
+    {
+      "t": 28.45,
+      "what": "ch03-b1 row \"How Orbit works\""
+    },
+    {
+      "t": 29.61,
+      "what": "ch03-b1 row \"Activate your first actions\""
+    },
+    {
+      "t": 31.69,
+      "what": "ch03-b2 card \"A waiting room\""
+    },
+    {
+      "t": 35.71,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 37.31,
+      "what": "ch04 headline \"Strategy is a filter\""
+    },
+    {
+      "t": 40.15,
+      "what": "ch04-b1 strike \"More property ideas\""
+    },
+    {
+      "t": 43.14,
+      "what": "ch04-b2 clears the stage"
+    },
+    {
+      "t": 43.59,
+      "what": "ch04-b2 node \"Goal\""
+    },
+    {
+      "t": 44.35,
+      "what": "ch04-b2 node \"Budget\""
+    },
+    {
+      "t": 45.21,
+      "what": "ch04-b2 node \"Market\""
+    },
+    {
+      "t": 46.33,
+      "what": "ch04-b2 focus 0"
+    },
+    {
+      "t": 48.09,
+      "what": "ch04-b2 focus 1"
+    },
+    {
+      "t": 50.53,
+      "what": "ch04-b2 focus 2"
+    },
+    {
+      "t": 51.59,
+      "what": "ch04-b3 callout"
+    },
+    {
+      "t": 51.69,
+      "what": "ch04-b2 complete"
+    },
+    {
+      "t": 52.53,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 54.13,
+      "what": "ch05 headline \"Ask the right question\""
+    },
+    {
+      "t": 54.71,
+      "what": "ch05-b1 card 0"
+    },
+    {
+      "t": 54.96,
+      "what": "ch05-b1 card 1"
+    },
+    {
+      "t": 55.21,
+      "what": "ch05-b1 card 2"
+    },
+    {
+      "t": 57.48,
+      "what": "ch05-b1 focus 0"
+    },
+    {
+      "t": 59.9,
+      "what": "ch05-b1 focus 1"
+    },
+    {
+      "t": 63.14,
+      "what": "ch05-b1 focus 2"
+    },
+    {
+      "t": 65.34,
+      "what": "ch05-b2 card \"“Is this suburb within my budget?”\""
+    },
+    {
+      "t": 66.31,
+      "what": "ch05-b1 focus 0"
+    },
+    {
+      "t": 67.31,
+      "what": "ch05-b3 modal"
+    },
+    {
+      "t": 70.71,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 72.13,
+      "what": "ch06-b1 app"
+    },
+    {
+      "t": 72.31,
+      "what": "ch06 headline \"Update your strategy profile\""
+    },
+    {
+      "t": 74.01,
+      "what": "ch06-b1 nav 1"
+    },
+    {
+      "t": 75.53,
+      "what": "ch06-b1 row 0"
+    },
+    {
+      "t": 77.65,
+      "what": "ch06-b1 row 1"
+    },
+    {
+      "t": 79.31,
+      "what": "ch06-b1 row 2"
+    },
+    {
+      "t": 81.05,
+      "what": "ch06-b1 push in"
+    },
+    {
+      "t": 82.41,
+      "what": "ch06-b1 push out"
+    },
+    {
+      "t": 82.83,
+      "what": "ch06-b2 callout"
+    },
+    {
+      "t": 84.39,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 85.99,
+      "what": "ch07 headline \"A steady weekly rhythm\""
+    },
+    {
+      "t": 89.07,
+      "what": "ch07-b1 node \"Review\""
+    },
+    {
+      "t": 90.55,
+      "what": "ch07-b1 node \"Act\""
+    },
+    {
+      "t": 92.29,
+      "what": "ch07-b1 node \"Ask\""
+    },
+    {
+      "t": 93.89,
+      "what": "ch07-b1 node \"Report\""
+    },
+    {
+      "t": 95.33,
+      "what": "ch07-b2 chart \"A burst, then silence\""
+    },
+    {
+      "t": 95.38,
+      "what": "ch07-b1 complete (green)"
+    },
+    {
+      "t": 98.8,
+      "what": "ch07-b2 chart \"A steady weekly rhythm\""
+    },
+    {
+      "t": 100.2,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 101.66,
+      "what": "ch08-b1 hub"
+    },
+    {
+      "t": 101.8,
+      "what": "ch08 headline \"Orbit is your weekly hub\""
+    },
+    {
+      "t": 107.68,
+      "what": "ch08-b1 satellites collapse"
+    },
+    {
+      "t": 112.56,
+      "what": "ch08-b2 check \"Your question\""
+    },
+    {
+      "t": 113.56,
+      "what": "ch08-b2 check \"Your numbers\""
+    },
+    {
+      "t": 114.64,
+      "what": "ch08-b2 check \"Your next step\""
+    },
+    {
+      "t": 115.68,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 116.43,
+      "what": "cut to navy"
+    },
+    {
+      "t": 116.73,
+      "what": "ch09 outro title"
+    },
+    {
+      "t": 119.6,
+      "what": "ch09 tick 0"
+    },
+    {
+      "t": 121,
+      "what": "ch09 tick 1"
+    },
+    {
+      "t": 122.5,
+      "what": "ch09 tick 2"
+    },
+    {
+      "t": 124.3,
+      "what": "ch09 up next card"
+    },
+    {
+      "t": 127.54,
+      "what": "ch09 closing statement"
+    },
+    {
+      "t": 134.55,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 135.4,
+      "what": "ch10 end card"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "fps": 30,
+  "duration": 42,
+  "states": [
+    {
+      "id": "selfie-photo",
+      "at": 16.533333,
+      "on": "hit"
+    },
+    {
+      "id": "first-game",
+      "at": 17.866667,
+      "on": "hit"
+    },
+    {
+      "id": "laughing-reaction",
+      "at": 18.666667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-game",
+      "at": 28.0,
+      "on": "hit"
+    },
+    {
+      "id": "drop-laugh",
+      "at": 29.333333,
+      "on": "hit"
+    },
+    {
+      "id": "drop-family",
+      "at": 30.133333,
+      "on": "hit"
+    },
+    {
+      "id": "drop-game-close",
+      "at": 31.466667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-smiles",
+      "at": 32.266667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-table",
+      "at": 33.566667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-family-faces",
+      "at": 34.1,
+      "on": "hit"
+    },
+    {
+      "id": "drop-hands",
+      "at": 35.7,
+      "on": "hit"
+    },
+    {
+      "id": "drop-reach",
+      "at": 36.5,
+      "on": "hit"
+    },
+    {
+      "id": "drop-reaction",
+      "at": 37.833333,
+      "on": "hit"
+    },
+    {
+      "id": "drop-child",
+      "at": 38.633333,
+      "on": "hit"
+    },
+    {
+      "id": "group-close",
+      "at": 39.966667,
+      "on": "hit"
+    },
+    {
+      "id": "short-freeze",
+      "at": 34.933333,
+      "on": "tick"
+    }
+  ]
+}

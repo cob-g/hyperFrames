@@ -1,0 +1,23 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "Grace",
+   "start": 0.6,
+   "end": 1.24,
+   "nucleus": 0.82
+  },
+  {
+   "text": "over",
+   "start": 1.64,
+   "end": 2.08,
+   "nucleus": 1.64
+  },
+  {
+   "text": "judgment.",
+   "start": 2.32,
+   "end": 2.96,
+   "nucleus": 2.44
+  }
+ ]
+}

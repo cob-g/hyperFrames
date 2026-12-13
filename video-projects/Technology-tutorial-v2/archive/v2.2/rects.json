@@ -1,0 +1,528 @@
+{
+ "nav": {
+  "plate": "strategy",
+  "r": [
+   680,
+   14,
+   1525,
+   86
+  ]
+ },
+ "tabS": {
+  "plate": "strategy",
+  "r": [
+   696,
+   18,
+   804,
+   80
+  ],
+  "snap": "ink",
+  "like": "tabT",
+  "approx": [
+   702,
+   30,
+   800,
+   72
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabT": {
+  "plate": "target",
+  "r": [
+   819,
+   18,
+   912,
+   80
+  ],
+  "snap": "fill",
+  "approx": [
+   812,
+   14,
+   916,
+   84
+  ],
+  "radius": 8,
+  "hug": true
+ },
+ "tabR": {
+  "plate": "strategy",
+  "r": [
+   928,
+   18,
+   1053,
+   80
+  ],
+  "snap": "ink",
+  "like": "tabT",
+  "approx": [
+   932,
+   30,
+   1046,
+   72
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabI": {
+  "plate": "invest",
+  "r": [
+   1068,
+   18,
+   1201,
+   80
+  ],
+  "snap": "fill",
+  "approx": [
+   1062,
+   14,
+   1206,
+   84
+  ],
+  "radius": 8,
+  "hug": true
+ },
+ "tabD": {
+  "plate": "deal",
+  "r": [
+   1219,
+   18,
+   1393,
+   80
+  ],
+  "snap": "fill",
+  "approx": [
+   1214,
+   14,
+   1400,
+   84
+  ],
+  "radius": 8,
+  "hug": true
+ },
+ "tabE": {
+  "plate": "strategy",
+  "r": [
+   1411,
+   18,
+   1513,
+   80
+  ],
+  "snap": "ink",
+  "like": "tabT",
+  "approx": [
+   1416,
+   30,
+   1510,
+   72
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "stepper": {
+  "plate": "strategy",
+  "r": [
+   166,
+   135,
+   1754,
+   213
+  ]
+ },
+ "stepSitu": {
+  "plate": "strategy",
+  "r": [
+   637,
+   148,
+   783,
+   202
+  ],
+  "snap": "ink",
+  "approx": [
+   636,
+   150,
+   790,
+   198
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "stepAfter": {
+  "plate": "snapshot",
+  "r": [
+   871,
+   148,
+   1522,
+   202
+  ],
+  "snap": "ink",
+  "approx": [
+   866,
+   150,
+   1530,
+   198
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "snapHead": {
+  "plate": "snapshot",
+  "r": [
+   780,
+   240,
+   1140,
+   275
+  ]
+ },
+ "curSit": {
+  "plate": "snapshot",
+  "r": [
+   224,
+   497,
+   463,
+   526
+  ],
+  "snap": "ink",
+  "approx": [
+   214,
+   492,
+   480,
+   530
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "rowTime": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   542,
+   560,
+   578
+  ]
+ },
+ "rowCap": {
+  "plate": "snapshot",
+  "r": [
+   224,
+   595,
+   371,
+   626
+  ],
+  "snap": "ink",
+  "approx": [
+   214,
+   590,
+   560,
+   626
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "rowExp": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   638,
+   560,
+   674
+  ]
+ },
+ "rowConf": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   686,
+   560,
+   722
+  ]
+ },
+ "rowGoal": {
+  "plate": "snapshot",
+  "r": [
+   224,
+   738,
+   354,
+   769
+  ],
+  "snap": "ink",
+  "approx": [
+   214,
+   734,
+   560,
+   770
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "recs": {
+  "plate": "snapshot",
+  "r": [
+   196,
+   825,
+   574,
+   858
+  ],
+  "snap": "ink",
+  "approx": [
+   190,
+   820,
+   700,
+   856
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "stratFit": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   895,
+   1370,
+   975
+  ]
+ },
+ "tgtTitle": {
+  "plate": "target",
+  "r": [
+   159,
+   136,
+   406,
+   169
+  ],
+  "snap": "ink",
+  "approx": [
+   158,
+   130,
+   410,
+   168
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "tgtDesc1": {
+  "plate": "target",
+  "r": [
+   290,
+   178,
+   616,
+   206
+  ],
+  "snap": "ink",
+  "words": true,
+  "approx": [
+   292,
+   178,
+   612,
+   206
+  ],
+  "pad": 4,
+  "hug": true,
+  "radius": 8
+ },
+ "tgtDesc2": {
+  "plate": "target",
+  "r": [
+   724,
+   178,
+   938,
+   205
+  ],
+  "snap": "ink",
+  "words": true,
+  "approx": [
+   728,
+   178,
+   934,
+   206
+  ],
+  "pad": 4,
+  "hug": true,
+  "radius": 8
+ },
+ "tgtDesc3": {
+  "plate": "target",
+  "r": [
+   1009,
+   178,
+   1233,
+   205
+  ],
+  "snap": "ink",
+  "words": true,
+  "approx": [
+   1012,
+   178,
+   1240,
+   206
+  ],
+  "pad": 4,
+  "hug": true,
+  "radius": 8
+ },
+ "btnMy": {
+  "plate": "target",
+  "r": [
+   320,
+   294,
+   478,
+   340
+  ],
+  "snap": "box",
+  "approx": [
+   312,
+   286,
+   486,
+   346
+  ],
+  "radius": 6,
+  "hug": true
+ },
+ "btnNext": {
+  "plate": "target",
+  "r": [
+   747,
+   293,
+   1009,
+   340
+  ],
+  "snap": "box",
+  "approx": [
+   740,
+   286,
+   1016,
+   346
+  ],
+  "radius": 6,
+  "hug": true,
+  "contrast": 14
+ },
+ "map": {
+  "plate": "target",
+  "r": [
+   164,
+   525,
+   1754,
+   940
+  ]
+ },
+ "pins": {
+  "plate": "target",
+  "r": [
+   922,
+   560,
+   1010,
+   770
+  ]
+ },
+ "invTitle": {
+  "plate": "invest",
+  "r": [
+   158,
+   134,
+   316,
+   170
+  ]
+ },
+ "invLead": {
+  "plate": "invest",
+  "r": [
+   178,
+   216,
+   696,
+   247
+  ],
+  "snap": "ink",
+  "approx": [
+   174,
+   214,
+   700,
+   246
+  ],
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "invInput": {
+  "plate": "invest",
+  "r": [
+   184,
+   329,
+   669,
+   376
+  ],
+  "snap": "box",
+  "approx": [
+   176,
+   322,
+   680,
+   386
+  ],
+  "radius": 6,
+  "contrast": 12,
+  "hug": true
+ },
+ "invEmpty": {
+  "plate": "invest",
+  "r": [
+   184,
+   446,
+   560,
+   516
+  ]
+ },
+ "dealCard": {
+  "plate": "deal",
+  "r": [
+   157,
+   139,
+   1761,
+   258
+  ]
+ },
+ "dealPipe": {
+  "plate": "deal",
+  "r": [
+   394,
+   202,
+   719,
+   230
+  ],
+  "snap": "ink",
+  "words": true,
+  "approx": [
+   396,
+   200,
+   716,
+   230
+  ],
+  "pad": 4,
+  "hug": true,
+  "radius": 8
+ },
+ "dealText": {
+  "plate": "deal",
+  "r": [
+   154,
+   134,
+   1764,
+   257
+  ],
+  "snap": "box",
+  "approx": [
+   148,
+   128,
+   1772,
+   268
+  ],
+  "radius": 8,
+  "contrast": 6,
+  "hug": true
+ }
+}

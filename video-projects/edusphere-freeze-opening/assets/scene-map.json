@@ -1,0 +1,140 @@
+[
+  {
+    "id": "opening",
+    "start": 0,
+    "end": 6.625,
+    "cls": "dark opening"
+  },
+  {
+    "id": "reveal",
+    "start": 6.625,
+    "end": 8.89,
+    "cls": "dark reveal"
+  },
+  {
+    "id": "mod0",
+    "start": 8.89,
+    "end": 9.7575,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod1",
+    "start": 9.7575,
+    "end": 10.270000000000001,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod2",
+    "start": 10.270000000000001,
+    "end": 10.92,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod3",
+    "start": 10.92,
+    "end": 11.495000000000001,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod4",
+    "start": 11.495000000000001,
+    "end": 12.955,
+    "cls": "dark module"
+  },
+  {
+    "id": "connected",
+    "start": 12.955,
+    "end": 15.17,
+    "cls": "dark connected"
+  },
+  {
+    "id": "upload",
+    "start": 15.17,
+    "end": 17.06,
+    "cls": "light split"
+  },
+  {
+    "id": "lesson",
+    "start": 17.06,
+    "end": 24.7,
+    "cls": "dark lesson"
+  },
+  {
+    "id": "teacher",
+    "start": 24.7,
+    "end": 27.09,
+    "cls": "light split"
+  },
+  {
+    "id": "adaptive-tutor",
+    "start": 27.09,
+    "end": 47.99,
+    "cls": "dark tutor"
+  },
+  {
+    "id": "journey",
+    "start": 47.99,
+    "end": 56.13,
+    "cls": "dark journey"
+  },
+  {
+    "id": "institution",
+    "start": 56.13,
+    "end": 60.32,
+    "cls": "dark institution"
+  },
+  {
+    "id": "trust10",
+    "start": 60.32,
+    "end": 62.435,
+    "cls": "light split"
+  },
+  {
+    "id": "trust11",
+    "start": 62.435,
+    "end": 64.3,
+    "cls": "light split"
+  },
+  {
+    "id": "trust12",
+    "start": 64.3,
+    "end": 66.85,
+    "cls": "light split"
+  },
+  {
+    "id": "human",
+    "start": 66.85,
+    "end": 69.54,
+    "cls": "light statement"
+  },
+  {
+    "id": "difference",
+    "start": 69.54,
+    "end": 76.28,
+    "cls": "dark difference"
+  },
+  {
+    "id": "finalbrand",
+    "start": 76.28,
+    "end": 78.555,
+    "cls": "dark reveal"
+  },
+  {
+    "id": "one",
+    "start": 78.555,
+    "end": 80.63,
+    "cls": "dark statement"
+  },
+  {
+    "id": "intelligence",
+    "start": 80.63,
+    "end": 82.97,
+    "cls": "dark statement"
+  },
+  {
+    "id": "end",
+    "start": 82.97,
+    "end": 87.86666666666666,
+    "cls": "dark endframe"
+  }
+]

@@ -1,0 +1,51 @@
+{
+ "src": "assets/media/source.mp4",
+ "transcript": "work/transcript-source.json",
+ "hold": 3.0,
+ "segments": [
+  {
+   "label": "proof",
+   "from": "Today, I have done",
+   "to": "brand new account"
+  },
+  {
+   "label": "status",
+   "from": "I'm a silver creator",
+   "to": "hitting gold"
+  },
+  {
+   "label": "all AI",
+   "from": "All through AI content",
+   "to": "15 second videos"
+  },
+  {
+   "label": "realism",
+   "from": "Here's another one that I created",
+   "to": "absolutely incredible",
+   "after": 180
+  },
+  {
+   "label": "prompt",
+   "from": "So film on your phone",
+   "to": "with @character",
+   "after": 290
+  }
+ ],
+ "spell": {
+  "Vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vedora": "Vidorra",
+  "Viddora": "Vidorra"
+ },
+ "merge": [
+  [
+   "at clip one",
+   "@clip1"
+  ],
+  [
+   "at character",
+   "@character"
+  ]
+ ]
+}

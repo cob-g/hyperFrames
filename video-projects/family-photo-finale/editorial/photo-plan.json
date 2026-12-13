@@ -1,0 +1,72 @@
+{
+  "fps": 30,
+  "duration": 45.3,
+  "approvedEdit": "assets/approved-vocal-edit.mp4",
+  "approvedEditEnd": 35.0,
+  "music": "assets/audio/approved-mix.wav",
+  "photos": [
+    {
+      "id": "photo-1",
+      "source": "assets/photos/group-1.jpg",
+      "start": 35.0,
+      "land": 35.0,
+      "end": 36.633333,
+      "transition": "first",
+      "on": "hit"
+    },
+    {
+      "id": "photo-3",
+      "source": "assets/photos/group-3.jpg",
+      "start": 36.433333,
+      "land": 36.633333,
+      "end": 37.933333,
+      "transition": "wipe",
+      "on": "hit"
+    },
+    {
+      "id": "photo-2",
+      "source": "assets/photos/group-2.jpg",
+      "start": 37.733333,
+      "land": 37.933333,
+      "end": 38.733333,
+      "transition": "split",
+      "on": "hit"
+    },
+    {
+      "id": "photo-6",
+      "source": "assets/photos/group-6.jpg",
+      "start": 38.533333,
+      "land": 38.733333,
+      "end": 40.033333,
+      "transition": "diagonal",
+      "on": "hit"
+    },
+    {
+      "id": "photo-4",
+      "source": "assets/photos/group-4.jpg",
+      "start": 39.833333,
+      "land": 40.033333,
+      "end": 41.333333,
+      "transition": "wipe",
+      "on": "hit"
+    },
+    {
+      "id": "photo-5",
+      "source": "assets/photos/group-5.jpg",
+      "start": 41.133333,
+      "land": 41.333333,
+      "end": 42.933333,
+      "transition": "split",
+      "on": "hit"
+    },
+    {
+      "id": "photo-7",
+      "source": "assets/photos/group-7.jpg",
+      "start": 42.733333,
+      "land": 42.933333,
+      "end": 45.3,
+      "transition": "dissolve",
+      "on": "hit"
+    }
+  ]
+}

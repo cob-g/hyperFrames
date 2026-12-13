@@ -1,0 +1,45 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Ananias",
+   "start": 0.62,
+   "end": 1.07
+  },
+  {
+   "text": "knew",
+   "start": 1.07,
+   "end": 1.86
+  },
+  {
+   "text": "Saul's",
+   "start": 1.86,
+   "end": 2.68
+  },
+  {
+   "text": "past,",
+   "start": 2.68,
+   "end": 3.52
+  },
+  {
+   "text": "God",
+   "start": 4.24,
+   "end": 4.24
+  },
+  {
+   "text": "knew",
+   "start": 4.24,
+   "end": 5.04
+  },
+  {
+   "text": "Saul's",
+   "start": 5.04,
+   "end": 5.67
+  },
+  {
+   "text": "future.",
+   "start": 5.67,
+   "end": 6.62
+  }
+ ]
+}

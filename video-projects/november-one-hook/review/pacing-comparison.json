@@ -1,0 +1,86 @@
+{
+  "originalStorySeconds": 90,
+  "retainedStorySeconds": 82.5,
+  "reductionPercent": 8.333333333333334,
+  "hookSeconds": 7.5,
+  "totalSeconds": 90,
+  "originalShotsRetained": 15,
+  "sourcePlaybackRate": 1,
+  "shots": [
+    {
+      "purpose": "SETUP \u2014 one place, everyone together",
+      "oldSeconds": 5.25,
+      "retainedSeconds": 3.75
+    },
+    {
+      "purpose": "SETUP \u2014 hear the caller and understand the game",
+      "oldSeconds": 6.5,
+      "retainedSeconds": 6.5
+    },
+    {
+      "purpose": "DETAIL \u2014 cards, hands, the little things",
+      "oldSeconds": 3.25,
+      "retainedSeconds": 1.5
+    },
+    {
+      "purpose": "BUILD \u2014 the first shared laugh",
+      "oldSeconds": 7.0,
+      "retainedSeconds": 5.75
+    },
+    {
+      "purpose": "BUILD \u2014 keep the game\u2019s back-and-forth",
+      "oldSeconds": 8.5,
+      "retainedSeconds": 8.5
+    },
+    {
+      "purpose": "BUILD \u2014 the wider family joins in",
+      "oldSeconds": 5.5,
+      "retainedSeconds": 4.75
+    },
+    {
+      "purpose": "ANTICIPATION \u2014 everyone stays in the game",
+      "oldSeconds": 3.8333333333333335,
+      "retainedSeconds": 3.8333333333333335
+    },
+    {
+      "purpose": "TURN \u2014 officer approaches, speaks, family responds",
+      "oldSeconds": 14.5,
+      "retainedSeconds": 14.5
+    },
+    {
+      "purpose": "RELEASE \u2014 laughter unfolds on the chorus",
+      "oldSeconds": 8.375,
+      "retainedSeconds": 8.375
+    },
+    {
+      "purpose": "MEMORY \u2014 the child and the game",
+      "oldSeconds": 2.7916666666666665,
+      "retainedSeconds": 2.7916666666666665
+    },
+    {
+      "purpose": "FAMILY \u2014 the girl, the child and the shared reaction",
+      "oldSeconds": 8.375,
+      "retainedSeconds": 7.25
+    },
+    {
+      "purpose": "PAYOFF \u2014 playful group reaction",
+      "oldSeconds": 5.583333333333333,
+      "retainedSeconds": 4.458333333333333
+    },
+    {
+      "purpose": "CLOSING \u2014 the camera finds the family",
+      "oldSeconds": 2.7916666666666665,
+      "retainedSeconds": 2.7916666666666665
+    },
+    {
+      "purpose": "KEEPSAKE \u2014 the people behind the camera",
+      "oldSeconds": 2.7916666666666665,
+      "retainedSeconds": 2.7916666666666665
+    },
+    {
+      "purpose": "KEEPSAKE \u2014 one family photograph",
+      "oldSeconds": 4.958333333333333,
+      "retainedSeconds": 4.958333333333333
+    }
+  ]
+}

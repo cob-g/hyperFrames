@@ -1,0 +1,45 @@
+{
+  "range": {
+    "status": 206,
+    "contentRange": "bytes 0-1023/204645926",
+    "bytes": 1024
+  },
+  "checks": [
+    {
+      "time": 0.904974,
+      "frames": 26,
+      "error": null
+    },
+    {
+      "time": 4.507033,
+      "frames": 48,
+      "error": null
+    },
+    {
+      "time": 7.558438,
+      "frames": 96,
+      "error": null
+    },
+    {
+      "time": 46.057936,
+      "frames": 120,
+      "error": null
+    },
+    {
+      "time": 56.890557,
+      "frames": 173,
+      "error": null
+    },
+    {
+      "time": 83.306436,
+      "frames": 203,
+      "error": null
+    }
+  ],
+  "errors": [],
+  "metadata": {
+    "duration": 90,
+    "width": 1920,
+    "height": 1080
+  }
+}

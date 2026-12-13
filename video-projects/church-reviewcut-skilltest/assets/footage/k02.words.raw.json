@@ -1,0 +1,50 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Pero,",
+   "start": 0.6,
+   "end": 0.86
+  },
+  {
+   "text": "sino",
+   "start": 0.86,
+   "end": 1.36
+  },
+  {
+   "text": "yung",
+   "start": 1.36,
+   "end": 1.83
+  },
+  {
+   "text": "unang",
+   "start": 1.83,
+   "end": 2.46
+  },
+  {
+   "text": "nag-share",
+   "start": 2.46,
+   "end": 3.3
+  },
+  {
+   "text": "ng",
+   "start": 3.3,
+   "end": 3.49
+  },
+  {
+   "text": "Gospel",
+   "start": 3.49,
+   "end": 4.08
+  },
+  {
+   "text": "sa",
+   "start": 4.08,
+   "end": 4.25
+  },
+  {
+   "text": "kanya?",
+   "start": 4.25,
+   "end": 5.04
+  }
+ ]
+}

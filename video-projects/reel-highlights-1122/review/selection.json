@@ -1,0 +1,189 @@
+{
+ "_notes": "Review cut for the 2026-11-22 Sunday service (HPCI North Caloocan). Sermon 'Mission Possible Part 12: Mission and Command Responsibility' (Matthew 28:18-20). Clean bright sanctuary footage (no burned-in lower-third). Each keep is located by its transcript words near a source second and snapped to measured silence.",
+ "title": "On Assignment: Command Responsibility",
+ "sourceNote": "`2026-11-22 09-32-40.mp4`, Sunday service, HPCI North Caloocan. Sermon \"Mission Possible Part 12: Mission and Command Responsibility\" (Matthew 28:18-20), bright-sanctuary portion 00:00-65:24 of the recording.",
+ "source": "assets/footage/service.mp4",
+ "words": "assets/footage/service.words.json",
+ "handle": 0.5,
+ "palette": {
+  "ink": "#1c2024"
+ },
+ "brand": {
+  "wordmark": "north.cal"
+ },
+ "spelling": {
+  "ikram": "i-cram",
+  "misyon": "mission"
+ },
+ "arc": {
+  "hook": "\"You are on assignment.\" — *At pag may assignment tayo, ano po ang ginagawa?*",
+  "context": "We cannot cram God's mission — we don't know when submission is.",
+  "tension": "\"Wala pong mission kung walang authority na magbibigay sa atin ng mission natin.\"",
+  "point-1": "**Omission** (James 4:17): knowing the good you ought to do and not doing it.",
+  "point-2": "**Under Command** (2 Timothy 2:3-4): the church is an army under command — *isang batalyon ng mga sundalo ng ating Panginoon.*",
+  "point-3": "**The Sending Order** (Matthew 28:19-20): as long as any corner of the world hasn't heard God's word, the mission isn't finished.",
+  "payoff": "\"Christ never fails command responsibility. He is the faithful shepherd.\"",
+  "close": "Pure Tagalog faithfulness response: 'Tapat Siya noon, tapat Siya ngayon, at tapat Siya magpakailanman. Pero gawin natin ang lahat ng bagay para maging tapat sa Kanya.'"
+ },
+ "keeps": [
+  {
+   "id": "k01",
+   "role": "hook",
+   "why": "Short punchy setup introducing the 'assignment' motif that closes the reel",
+   "say": "You are on assignment.",
+   "near": 489,
+   "roughStart": 489.82,
+   "roughEnd": 491.86,
+   "sourceStart": 490.067,
+   "sourceEnd": 492.167,
+   "heard": "are on assignment."
+  },
+  {
+   "id": "k02",
+   "role": "hook",
+   "why": "Open-loop Taglish question that makes the viewer lean in",
+   "say": "At pag may assignment tayo, ano po ang ginagawa?",
+   "near": 496,
+   "tail": 0.72,
+   "roughStart": 496.7,
+   "roughEnd": 500.94,
+   "sourceStart": 497,
+   "sourceEnd": 501.667,
+   "heard": "assignment tayo, ano po ang ginagawa?"
+  },
+  {
+   "id": "k03",
+   "role": "context",
+   "why": "Relatable Taglish turn raising urgency: we cannot cram the mission because we don't know when submission is",
+   "say": "Yung mission po natin, hindi po natin pwedeng i-cram. Kasi hindi nga natin alam kailan yung submission.",
+   "near": 553,
+   "roughStart": 553.06,
+   "roughEnd": 558.26,
+   "sourceStart": 552.967,
+   "sourceEnd": 558.967,
+   "heard": "Yung mission po natin, hindi po natin pwedeng i-cram. Kasi hindi nga natin alam kailan yung submission."
+  },
+  {
+   "id": "k04",
+   "role": "tension",
+   "why": "Stand-alone Taglish thesis / stakes (Statement 1): there is no mission without the authority who gives us our mission",
+   "say": "wala pong mission kung walang authority na magbibigay sa atin ng mission natin.",
+   "near": 818,
+   "fixStart": 818.35,
+   "fixEnd": 824.65,
+   "note": "Drops leading 'At' in the 300 ms -87 dB silence before 'wala'; ends in the 550 ms -75 dB silence after 'natin.'",
+   "roughStart": 818.24,
+   "roughEnd": 824.72,
+   "sourceStart": 818.367,
+   "sourceEnd": 824.667,
+   "heard": "wala pong mission kung walang authority na magbibigay sa atin ng mission natin."
+  },
+  {
+   "id": "k05",
+   "role": "point-1",
+   "why": "Point 1 (Omission, James 4:17): knowing what you ought to do and not doing it is the sin of omission",
+   "say": "Alam mo kung ano yung dapat mong gawin, pero hindi mo ginagawa, that is sin of omission.",
+   "near": 2384,
+   "fixEnd": 2392.9,
+   "note": "Includes full 'omission.' (2392.10-2392.55) and cuts cleanly in the 2 s -180 dB silence after it",
+   "roughStart": 2384.9,
+   "roughEnd": 2392.14,
+   "sourceStart": 2384.833,
+   "sourceEnd": 2392.9,
+   "heard": "them. Alam mo kung ano yung dapat mong gawin, pero hindi mo ginagawa, that is sin of omission."
+  },
+  {
+   "id": "k06",
+   "role": "point-2",
+   "why": "Point 2 (Under Command, 2 Timothy 2:3-4): the church is an army under command, a battalion of God's soldiers",
+   "say": "The church is an army, under command. Tayo po ay isang batalyon ng mga sundalo ng ating Panginoon.",
+   "near": 2903,
+   "roughStart": 2903.64,
+   "roughEnd": 2916.2,
+   "sourceStart": 2904.2,
+   "sourceEnd": 2916.433,
+   "heard": "an army, under command. Tayo po ay isang batalyon ng mga sundalo ng ating Panginoon."
+  },
+  {
+   "id": "k07",
+   "role": "point-3",
+   "why": "Point 3 (The Sending Order, Matthew 28:19-20): until every corner of the world hears God's word, our mission is not finished",
+   "say": "At hanggat merong bansa, lugar, sulok sa mundo na hindi pa naaabot ng salita ng Panginoon, hindi pa tapos ang mission nating lahat.",
+   "near": 3393,
+   "tail": 0.55,
+   "roughStart": 3393.48,
+   "roughEnd": 3406.72,
+   "sourceStart": 3393.233,
+   "sourceEnd": 3407.167,
+   "heard": "At hanggat merong bansa, lugar, sulok sa mundo na hindi pa naaabot ng salita ng Panginoon, hindi pa tapos ang mission nating lahat."
+  },
+  {
+   "id": "k08",
+   "role": "payoff",
+   "why": "Payoff / Grace turn: shifts from human weight to Christ's unfailing faithfulness as the shepherd",
+   "say": "Christ never fails command responsibility. He is the faithful shepherd.",
+   "near": 3620,
+   "tail": 0.5,
+   "roughStart": 3620.5,
+   "roughEnd": 3627.86,
+   "sourceStart": 3620.4,
+   "sourceEnd": 3628.4,
+   "heard": "Christ never fails command responsibility. He is the faithful shepherd."
+  },
+  {
+   "id": "k09",
+   "role": "close",
+   "why": "Pure Tagalog echo of Christ's unfailing faithfulness directly after 'faithful shepherd'",
+   "say": "Tapat Siya noon, tapat Siya ngayon, at tapat Siya magpakailanman.",
+   "near": 3650,
+   "sourceStart": 3650.133,
+   "sourceEnd": 3655.733
+  },
+  {
+   "id": "k10",
+   "role": "close",
+   "why": "Tagalog closing commitment turning God's faithfulness into our personal response (closing gold card statement)",
+   "say": "Pero gawin natin ang lahat ng bagay para maging tapat sa Kanya.",
+   "near": 3662,
+   "sourceStart": 3662.433,
+   "sourceEnd": 3667.133
+  }
+ ],
+ "alternates": [
+  {
+   "at": 1413.5,
+   "line": "\"The Great Commission is not [just,] is not a suggestion, it's an order issued under delegated command authority.\" (10.8 s; note brief live self-correction 'is not just, is not')",
+   "could": "k04 (English Great Commission thesis statement)"
+  },
+  {
+   "at": 1256.8,
+   "line": "\"If you want to win your family, that is your mission, that is your assignment, fulfill it. Do it.\" (6 s)",
+   "could": "k05 (personal family-mission application)"
+  },
+  {
+   "at": 2466.3,
+   "line": "\"And if we will neglect it, we omit ourselves to the mission. Tinatanggal natin yung sarili natin sa mission.\" (10 s, Taglish)",
+   "could": "extend or replace k05 (ties omission directly to the mission)"
+  },
+  {
+   "at": 3650.3,
+   "line": "\"Tapat siya noon, tapat siya ngayon, at tapat siya magpakailanman.\" (5 s, Taglish)",
+   "could": "k08 (Taglish faithfulness echo of the worship song)"
+  },
+  {
+   "at": 3697.2,
+   "line": "\"Whoever wants to become great among you, must be your servant. Humility is the power of every leader.\" (10 s)",
+   "could": "k08 (servant-leadership guardrail instead of faithful shepherd)"
+  },
+  {
+   "at": 3799.8,
+   "line": "\"Command responsibility maps onto the biblical pattern that delegated authority creates accountable stewardship.\" (8 s)",
+   "could": "k09 (shorter, tighter summary line before k10)"
+  },
+  {
+   "at": 4439.1,
+   "line": "\"Let's have one more. Lord, one more — one more disciple, Lord, to be part of your kingdom.\" (dark room after Hacksaw Ridge clip, 73:59)",
+   "could": "alternate emotional altar-call closer (note: sanctuary lights were turned off there)"
+  }
+ ]
+}

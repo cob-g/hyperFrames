@@ -1,0 +1,49 @@
+<template id="wm-susunod-template">
+  <div data-composition-id="wm-susunod" data-width="1080" data-height="1920" class="wm-scene" id="wm-susunod-root" style="--wm-blind-angle:9deg;--wm-vignette:0.28;--wm-edge-blur:9px;--wm-grain:0.1">
+    <div class="wm-cam" id="wm-susunod-cam">
+      <div class="wm-bg"><div class="wm-bg-grad"></div><div class="wm-bg-rough"></div><div class="wm-bg-blinds"></div></div>
+      <div class="wm-depth" id="wm-susunod-d1" style="left:-130px;top:9.6px;width:560px;height:440.8px;z-index:2"><div style="rotate:32deg;width:100%;height:100%"><img src="assets/objects/quill.png" alt="" style="filter:grayscale(0.85) brightness(0.8) drop-shadow(18px 26px 22px rgba(0,0,0,0.45)) blur(10px)"></div></div>
+      <svg class="wm-stroke line" viewBox="0 0 1080 1920" style="z-index:5"><defs><linearGradient id="wm-susunod-sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#2b2b2b"/></linearGradient></defs><path id="wm-susunod-stroke" d="M 1000 150 C 760 360, 700 560, 780 820 S 1010 1260, 800 1560" fill="none" stroke="url(#wm-susunod-sg)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="wm-obj" id="wm-susunod-obj" data-light-x="120%" data-light-y="-30%" data-shadow-reach="0.2" data-shadow-strength="0.2" data-tone-angle="165deg" style="left:450px;top:808.58px;width:820px;height:642.84px;z-index:6">
+        <div class="wm-obj-rot" style="rotate:12deg">
+          <div class="wm-obj-shadow" style="opacity:0.65"></div>
+          <div class="wm-obj-body"><img class="wm-obj-img" src="assets/objects/sandals.png" alt="" style="filter:grayscale(0.85) brightness(0.9) contrast(1.08) url(#wm-susunod-inner)"><div class="wm-obj-tone" style="opacity:0.38"></div></div>
+        </div>
+      </div>
+      <div class="wm-word wm-small left" id="susunod-w1" data-fit="900" style="--x:84px;--y:690px;--w:900px;font-size:64px;z-index:7">pero</div>
+      <div class="wm-word wm-hero left" id="susunod-w2" data-fit="760" style="--x:76px;--y:900px;--w:760px;font-size:290px;z-index:7">SUSUNOD</div>
+      <div class="wm-word wm-script left ink solid" id="susunod-w3" data-fit="900" style="--x:110px;--y:1150px;--w:900px;font-size:190px;z-index:7">ako.</div>
+    </div>
+    <div class="wm-post"><div class="wm-vignette"></div><div class="wm-edgeblur"></div><div class="wm-grain" id="wm-susunod-grain"></div></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <filter id="wm-susunod-inner" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+        <feComponentTransfer in="SourceAlpha" result="inverse"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+        <feGaussianBlur in="inverse" stdDeviation="16" result="spread"/>
+        <feComposite in="spread" in2="SourceAlpha" operator="in" result="edge"/>
+        <feFlood flood-color="#000" flood-opacity="0.55"/>
+        <feComposite in2="edge" operator="in" result="shade"/>
+        <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="shade"/></feMerge>
+      </filter>
+    </defs></svg>
+    <script src="assets/gsap.min.js"></script>
+    <script src="wm/wm-kit.js"></script>
+    <script>
+      (function () {
+        var root = document.getElementById("wm-susunod-root");
+        WM.prepare(root);
+        var tl = gsap.timeline({ paused: true });
+        var cam = document.getElementById("wm-susunod-cam");
+        WM.camIntro(tl, cam, 0, {"hold":2.234});
+        WM.objectIn(tl, document.getElementById("wm-susunod-obj"), 0, {"motion":"slide","duration":2.234});
+        WM.drift(tl, document.getElementById("wm-susunod-d1"), 0, 2.234, {"dx":26,"dy":0,"dr":-3});
+        WM.draw(tl, document.getElementById("wm-susunod-stroke"), 0.3, {"duration":0.8,"ease":"power3.out"});
+        WM.pop(tl, document.getElementById("susunod-w1"), 0.12);
+        WM.pop(tl, document.getElementById("susunod-w2"), 0.887);
+        WM.pop(tl, document.getElementById("susunod-w3"), 1.647);
+        WM.grain(tl, document.getElementById("wm-susunod-grain"), 2.234, 118, 12);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["wm-susunod"] = WM.posterize(tl, 2.234, 12);
+      })();
+    </script>
+  </div>
+</template>

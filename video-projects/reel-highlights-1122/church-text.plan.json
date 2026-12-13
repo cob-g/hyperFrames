@@ -1,0 +1,182 @@
+{
+  "_notes": "Box-flash caption layer for On Assignment: Command Responsibility (church-text-effect). sync-captions.mjs sets duration, transcript, and cut/glimpse exits; out is set by hand only for designed moves.",
+  "title": "On Assignment: box-flash captions",
+  "transcript": "ce/words.json",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "duration": 72.2,
+  "style": {
+    "size": 64,
+    "weight": 540,
+    "serifScale": 1.3,
+    "heroScale": 2.6,
+    "serifWeight": 500,
+    "sansFont": "ce/fonts/Archivo-Latin-VF.ttf",
+    "serifFont": "ce/fonts/Fraunces-Italic-Latin-VF.ttf",
+    "ink": "#f2f1e5",
+    "box": "#f2f1e5",
+    "emInk": "#e4c37d",
+    "card": "#e4c37d",
+    "accent": "#210d11",
+    "glow": 0.45,
+    "shadow": "0 2px 12px rgba(8,16,12,0.55)",
+    "maxHold": 2.6
+  },
+  "css": ".ct-w{font-variation-settings:'wdth' 102}.ct-w.ct-em{font-variation-settings:'opsz' 48,'SOFT' 0,'WONK' 0}.ct-hero .ct-w{font-variation-settings:'opsz' 96,'SOFT' 0,'WONK' 0}/* type-stack statements, matching the church editing style's hero voices */.ce-kick .ct-w,.ce-kick .ct-w.ct-em{font-family:'CT Sans',sans-serif;font-style:normal;font-weight:700;font-variation-settings:'wdth' 110;letter-spacing:.07em}.ce-big .ct-w,.ce-big .ct-w.ct-em{font-family:'CT Sans',sans-serif;font-style:normal;font-weight:900;font-variation-settings:'wdth' 100;letter-spacing:-.008em}.ce-read .ct-w{font-family:'CT Serif',serif;font-style:italic;font-weight:500;font-variation-settings:'opsz' 24,'SOFT' 0,'WONK' 0;letter-spacing:-.005em}.ce-cardline .ct-w.ct-card{font-variation-settings:'opsz' 96,'SOFT' 0,'WONK' 0}",
+  "defaults": {
+    "anchor": {
+      "x": 0.5,
+      "y": 0.7,
+      "align": "center",
+      "valign": "middle"
+    },
+    "layout": "stack",
+    "exit": "flash"
+  },
+  "phrases": [
+    {
+      "text": "You are on / *assignment.*",
+      "out": 2.0333,
+      "outFor": "cut"
+    },
+    {
+      "text": "At pag may *assignment* tayo,",
+      "hero": "assignment",
+      "heroAt": 5.8667,
+      "heroUntil": 6.7
+    },
+    {
+      "text": "ano po ang *ginagawa?*",
+      "out": 5.8
+    },
+    {
+      "text": "Yung mission po natin, / hindi po natin pwedeng *i-cram.*",
+      "stack": [
+        {
+          "size": 54,
+          "height": 74
+        },
+        {
+          "size": 54,
+          "height": 74
+        }
+      ],
+      "out": 9.9333,
+      "outFor": "cut"
+    },
+    {
+      "text": "AT WALA PONG MISSION KUNG WALANG / *AUTHORITY* / na magbibigay sa atin ng mission natin.",
+      "highlight": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5677083333333334,
+        "align": "center",
+        "valign": "top"
+      },
+      "stack": [
+        {
+          "class": "ce-kick",
+          "size": 26,
+          "height": 54
+        },
+        {
+          "class": "ce-big",
+          "size": 110,
+          "height": 126
+        },
+        {
+          "class": "ce-read",
+          "size": 40,
+          "height": 74
+        }
+      ],
+      "out": 19,
+      "outFor": "cut"
+    },
+    {
+      "text": "Alam mo kung ano / yung *dapat* mong gawin,"
+    },
+    {
+      "text": "pero hindi mo / *ginagawa,*",
+      "hero": "ginagawa",
+      "out": 23.2,
+      "heroUntil": 24.6333
+    },
+    {
+      "text": "that is sin / of *omission.*",
+      "out": 27.0667,
+      "outFor": "cut"
+    },
+    {
+      "text": "The church is / an *army,*"
+    },
+    {
+      "text": "under *command.*"
+    },
+    {
+      "text": "Tayo po ay / isang *batalyon* ng",
+      "out": 36.5,
+      "outFor": "cut"
+    },
+    {
+      "text": "At hanggat *merong*",
+      "out": 42.8667,
+      "outFor": "cut"
+    },
+    {
+      "text": "na hindi pa naaabot / ng salita ng *Panginoon,*"
+    },
+    {
+      "text": "hindi pa *tapos* / ang mission nating lahat.",
+      "out": 53.2333,
+      "outFor": "cut"
+    },
+    {
+      "text": "*Christ* never fails / command responsibility."
+    },
+    {
+      "text": "He is the / faithful *shepherd.*",
+      "out": 61.2333,
+      "outFor": "cut"
+    },
+    {
+      "text": "Tapat Siya *noon,* / tapat Siya *ngayon,*"
+    },
+    {
+      "text": "at tapat Siya / *magpakailanman.*",
+      "out": 66.8333,
+      "outFor": "cut"
+    },
+    {
+      "text": "PERO GAWIN NATIN ANG LAHAT NG BAGAY / PARA MAGING *TAPAT* SA / [*Kanya.*]",
+      "highlight": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.555,
+        "align": "center",
+        "valign": "top"
+      },
+      "stack": [
+        {
+          "class": "ce-kick",
+          "size": 26,
+          "height": 54
+        },
+        {
+          "class": "ce-big",
+          "size": 68,
+          "height": 94
+        },
+        {
+          "class": "ce-cardline",
+          "size": 132,
+          "height": 176
+        }
+      ],
+      "exit": "cut"
+    }
+  ]
+}

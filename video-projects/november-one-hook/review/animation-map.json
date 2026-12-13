@@ -1,0 +1,1586 @@
+{
+  "duration": 90,
+  "paused": true,
+  "tweens": [
+    {
+      "targets": [
+        "caption-label"
+      ],
+      "at": 0.125,
+      "end": 0.2916667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 0.625,
+      "end": 0.7916667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-real sticker"
+      ],
+      "at": 0.625,
+      "end": 0.875,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo coral"
+      ],
+      "at": 0.625,
+      "end": 0.7083333,
+      "duration": 0.0833333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo coral"
+      ],
+      "at": 0.7083333,
+      "end": 0.9583333,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo teal"
+      ],
+      "at": 0.75,
+      "end": 0.8333333,
+      "duration": 0.0833333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 0.7916667,
+      "end": 0.9583333999999999,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo teal"
+      ],
+      "at": 0.8333333,
+      "end": 1.0833333,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 0.9583333,
+      "end": 1.125,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 2.5,
+      "end": 2.5,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 2.5,
+      "end": 2.875,
+      "duration": 0.375,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-teaser sticker"
+      ],
+      "at": 3.75,
+      "end": 4,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-echo coral"
+      ],
+      "at": 3.8333333,
+      "end": 3.9166666,
+      "duration": 0.0833333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "caption-label"
+      ],
+      "at": 3.875,
+      "end": 4.0416667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-echo coral"
+      ],
+      "at": 3.9166667,
+      "end": 4.125,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-echo teal"
+      ],
+      "at": 3.9166667,
+      "end": 4,
+      "duration": 0.0833333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-echo teal"
+      ],
+      "at": 4,
+      "end": 4.2083333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 5.75,
+      "end": 5.9583333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-caller sticker"
+      ],
+      "at": 5.75,
+      "end": 6,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "scale",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "rays"
+      ],
+      "at": 5.75,
+      "end": 5.9583333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 5.75,
+      "end": 6.0833333,
+      "duration": 0.3333333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 5.78,
+      "end": 5.9883333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo coral"
+      ],
+      "at": 5.8333333,
+      "end": 5.9583333,
+      "duration": 0.125,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo teal"
+      ],
+      "at": 5.9166667,
+      "end": 6.0416667,
+      "duration": 0.125,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo coral"
+      ],
+      "at": 5.9583333,
+      "end": 6.166666599999999,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo teal"
+      ],
+      "at": 6.0416667,
+      "end": 6.25,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person wipe-body"
+      ],
+      "at": 7.25,
+      "end": 7.75,
+      "duration": 0.5,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "scale",
+        "rotation",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "caption-label"
+      ],
+      "at": 7.625,
+      "end": 7.7916667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 11.25,
+      "end": 11.25,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 11.25,
+      "end": 11.5,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 13.9583333,
+      "end": 13.9583333,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 13.9583333,
+      "end": 14.4583333,
+      "duration": 0.5,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 19.25,
+      "end": 19.25,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 19.25,
+      "end": 19.5,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 20.25,
+      "end": 20.4166667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-real sticker"
+      ],
+      "at": 20.25,
+      "end": 20.5,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo coral"
+      ],
+      "at": 20.25,
+      "end": 20.3333333,
+      "duration": 0.0833333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo coral"
+      ],
+      "at": 20.3333333,
+      "end": 20.5833333,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo teal"
+      ],
+      "at": 20.375,
+      "end": 20.4583333,
+      "duration": 0.0833333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 20.4166667,
+      "end": 20.5833334,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person caller-echo teal"
+      ],
+      "at": 20.4583333,
+      "end": 20.7083333,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 20.5833333,
+      "end": 20.75,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 22,
+      "end": 22,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 22,
+      "end": 22.4583333,
+      "duration": 0.4583333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 25,
+      "end": 25,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 25,
+      "end": 25.25,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 29.2916667,
+      "end": 29.2916667,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 29.2916667,
+      "end": 29.8333334,
+      "duration": 0.5416667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 34.4583333,
+      "end": 34.625,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 34.625,
+      "end": 34.7916667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 34.7916667,
+      "end": 34.9583334,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 34.9583333,
+      "end": 35.125,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 37.75,
+      "end": 37.75,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 37.75,
+      "end": 38.1666667,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 38.25,
+      "end": 38.25,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 38.25,
+      "end": 38.5,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 39.2916667,
+      "end": 39.5,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 42.5,
+      "end": 42.5,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 42.5,
+      "end": 43.1666667,
+      "duration": 0.6666667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "meme-title"
+      ],
+      "at": 45.25,
+      "end": 45.4583333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "y",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-center sticker"
+      ],
+      "at": 45.25,
+      "end": 45.5,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-left sticker"
+      ],
+      "at": 45.5833333,
+      "end": 45.8333333,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "scale",
+        "rotation",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-right sticker"
+      ],
+      "at": 45.9166667,
+      "end": 46.1666667,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "scale",
+        "rotation",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "multiply"
+      ],
+      "at": 46,
+      "end": 46.2083333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "rotation",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person officer-center sticker"
+      ],
+      "at": 46.2916667,
+      "end": 46.9583335,
+      "duration": 0.1666667,
+      "repeat": 3,
+      "properties": [
+        "rotation",
+        "repeat",
+        "yoyo",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 47.5833333,
+      "end": 47.5833333,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 47.5833333,
+      "end": 48,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 51.5416667,
+      "end": 51.5416667,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 51.5416667,
+      "end": 51.9583334,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person mini mini-center sticker"
+      ],
+      "at": 55.2916667,
+      "end": 55.5,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person mini mini-left sticker"
+      ],
+      "at": 55.5416667,
+      "end": 55.75,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person mini mini-right sticker"
+      ],
+      "at": 55.7916667,
+      "end": 56,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "y",
+        "rotation",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 56.5416667,
+      "end": 56.75,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-caller sticker"
+      ],
+      "at": 56.5416667,
+      "end": 56.7916667,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "scale",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "rays"
+      ],
+      "at": 56.5416667,
+      "end": 56.75,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 56.5416667,
+      "end": 56.875,
+      "duration": 0.3333333,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 56.5716667,
+      "end": 56.78,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo coral"
+      ],
+      "at": 56.625,
+      "end": 56.75,
+      "duration": 0.125,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo teal"
+      ],
+      "at": 56.7083333,
+      "end": 56.8333333,
+      "duration": 0.125,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "opacity",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo coral"
+      ],
+      "at": 56.75,
+      "end": 56.9583333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person chorus-echo teal"
+      ],
+      "at": 56.8333333,
+      "end": 57.0416666,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 58.625,
+      "end": 58.625,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 58.625,
+      "end": 59,
+      "duration": 0.375,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "reaction-panel panel-0"
+      ],
+      "at": 60.375,
+      "end": 60.5833333,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "scale",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "reaction-panel panel-1"
+      ],
+      "at": 60.5416667,
+      "end": 60.75,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "y",
+        "rotation",
+        "scale",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "reaction-panel panel-2"
+      ],
+      "at": 60.7083333,
+      "end": 60.9166666,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "x",
+        "rotation",
+        "scale",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 63.5,
+      "end": 63.5,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 63.5,
+      "end": 63.9166667,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 67.7083333,
+      "end": 67.91666660000001,
+      "duration": 0.2083333,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 69.7916667,
+      "end": 69.7916667,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 69.7916667,
+      "end": 70.20833339999999,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 71.5416667,
+      "end": 71.70833339999999,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 71.5716667,
+      "end": 71.73833339999999,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "person small-caller sticker"
+      ],
+      "at": 73.2916667,
+      "end": 73.5416667,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "y",
+        "rotation",
+        "scale",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 75.375,
+      "end": 75.375,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 75.375,
+      "end": 75.7916667,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 77.75,
+      "end": 77.9166667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        {}
+      ],
+      "at": 77.875,
+      "end": 78.0416667,
+      "duration": 0.1666667,
+      "repeat": 0,
+      "properties": [
+        "attr",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 79.4583333,
+      "end": 79.4583333,
+      "duration": 0,
+      "repeat": 0,
+      "properties": [
+        "transformOrigin",
+        "overwrite",
+        "delay",
+        "repeat"
+      ]
+    },
+    {
+      "targets": [
+        "camera"
+      ],
+      "at": 79.4583333,
+      "end": 79.7083333,
+      "duration": 0.25,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "startAt",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "photo-card"
+      ],
+      "at": 82.25,
+      "end": 82.6666667,
+      "duration": 0.4166667,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "rotation",
+        "x",
+        "y",
+        "runBackwards",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "photo-card"
+      ],
+      "at": 82.6666667,
+      "end": 84.4166667,
+      "duration": 1.75,
+      "repeat": 0,
+      "properties": [
+        "scale",
+        "rotation",
+        "overwrite",
+        "delay"
+      ]
+    },
+    {
+      "targets": [
+        "fade"
+      ],
+      "at": 89,
+      "end": 90,
+      "duration": 1,
+      "repeat": 0,
+      "properties": [
+        "opacity",
+        "overwrite",
+        "delay"
+      ]
+    }
+  ],
+  "runtimeErrors": [],
+  "failures": []
+}

@@ -1,0 +1,68 @@
+{
+ "series": "PROPTIX WORKSPACE GUIDE",
+ "pill": "GETTING STARTED",
+ "title": [
+  "Welcome to your",
+  "Proptix workspace"
+ ],
+ "desc": "A practical, screen-by-screen guide to getting started, connecting with the community and finding support.",
+ "rings": [
+  "user",
+  "book",
+  "users",
+  "help"
+ ],
+ "features": [
+  {
+   "icon": "user",
+   "title": "Get set up",
+   "line": "Login and your profile"
+  },
+  {
+   "icon": "book",
+   "title": "Learn",
+   "line": "Deal learning pathways"
+  },
+  {
+   "icon": "users",
+   "title": "Connect",
+   "line": "The member community"
+  },
+  {
+   "icon": "help",
+   "title": "Get help",
+   "line": "Sessions and support"
+  }
+ ],
+ "scene": [
+  [
+   "app",
+   0,
+   0,
+   1,
+   0.52
+  ],
+  [
+   "rows",
+   0,
+   0.6,
+   1,
+   0.4
+  ]
+ ],
+ "illustration": "corners",
+ "composition": {
+  "shape": "wide",
+  "title": "YOUR HUB",
+  "underline": true,
+  "rings": "corners",
+  "connector": "elbow",
+  "ringStyle": "outline",
+  "hero": {
+   "shape": "badge",
+   "icon": "home",
+   "at": "br"
+  }
+ },
+ "titleSize": 90
+}

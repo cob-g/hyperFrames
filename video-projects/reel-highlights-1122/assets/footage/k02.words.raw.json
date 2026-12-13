@@ -1,0 +1,35 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "assignment",
+   "start": 0.2,
+   "end": 1.21
+  },
+  {
+   "text": "tayo,",
+   "start": 1.21,
+   "end": 2.06
+  },
+  {
+   "text": "ano",
+   "start": 2.64,
+   "end": 2.74
+  },
+  {
+   "text": "po",
+   "start": 2.74,
+   "end": 3.2
+  },
+  {
+   "text": "ang",
+   "start": 3.2,
+   "end": 3.78
+  },
+  {
+   "text": "ginagawa?",
+   "start": 3.78,
+   "end": 4.44
+  }
+ ]
+}

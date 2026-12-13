@@ -1,0 +1,334 @@
+{
+ "_": "Ryan-skills example plan: the recipe approved on Ryan's first-minute test (video-projects/ryan-test-raw, v8), written for the synthetic demo script (video-projects/ryan-skills-demo). Every time is a spoken phrase from the transcript (see references/plan-format.md). Fields starting with _ are notes.",
+ "title": "Alex - depth style (skill test)",
+ "screen": {
+  "src": "assets/media/screen.mp4"
+ },
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "bubble": {
+  "d": 290,
+  "margin": 40,
+  "shape": "squircle",
+  "face": [
+   640,
+   330,
+   560
+  ]
+ },
+ "captions": {
+  "maxWords": 6,
+  "maxChars": 34,
+  "keywords": [
+   "Nimbus"
+  ]
+ },
+ "beats": [
+  {
+   "_": "cold open: cards push in, the next card lands oversized and blurred under a white streak and pops down; shutter ticks + rumble bed",
+   "type": "hook",
+   "t": 0,
+   "until": "My name-0.04",
+   "clips": [
+    "assets/media/ugc1.mp4",
+    "assets/media/ugc2.mp4",
+    "assets/media/ugc3.mp4",
+    "assets/media/ugc4.mp4"
+   ]
+  },
+  {
+   "_": "gold streak + zip, name letter by letter, four large cards rise past their spot and settle; leaves on the light-leak white flash (default exit)",
+   "type": "title",
+   "t": "My name-0.04",
+   "until": "Today-0.1",
+   "kicker": "AI content creator",
+   "name": "ALEX",
+   "cards": [
+    "assets/media/ugc1.mp4",
+    "assets/media/still1.png",
+    "assets/media/ugc3.mp4",
+    "assets/media/still2.png"
+   ]
+  },
+  {
+   "_": "cut to dark under a streak; count starts on the word before the number; chart reveals left to right; white-flash exit",
+   "type": "counter",
+   "t": "Today",
+   "until": "I'm a level",
+   "kicker": "Today · Nov 26",
+   "prefix": "$",
+   "to": 2000,
+   "countAt": "almost-0.08",
+   "countDur": 1.3,
+   "exit": "flash",
+   "label": {
+    "text": "in sales",
+    "at": "sales"
+   },
+   "pill": {
+    "text": "Brand new store",
+    "at": "brand new store"
+   }
+  },
+  {
+   "_": "overlay card on the dimmed app; the bar fills silently (\"fillSound\": true to hear it)",
+   "type": "progress",
+   "t": "I'm a level",
+   "until": "I don't run",
+   "title": "Level 2 → Level 3",
+   "sub": "Level 2 seller · this store",
+   "from": {
+    "letter": "2",
+    "label": "LEVEL 2"
+   },
+   "to": {
+    "letter": "3",
+    "label": "LEVEL 3"
+   },
+   "fill": [
+    [
+     "I started",
+     0.45,
+     1.2
+    ],
+    [
+     "$50 away",
+     0.9,
+     1.0
+    ]
+   ],
+   "chips": [
+    {
+     "text": "3 weeks in",
+     "at": "3 weeks ago"
+    }
+   ],
+   "flag": {
+    "text": "$50 to go",
+    "at": "$50 away"
+   },
+   "unlock": "level 3"
+  },
+  {
+   "_": "phones rise from below and settle; the X stamps land oversized and snap; hands off to the next takeover by dropping out",
+   "type": "compare",
+   "t": "I don't run",
+   "until": "It is all",
+   "items": [
+    {
+     "label": "Ads",
+     "media": "assets/media/still1.png",
+     "at": "I don't run+0.2",
+     "x": "ads"
+    },
+    {
+     "label": "Cold outreach",
+     "rec": true,
+     "media": "assets/media/ugc2.mp4",
+     "at": "cold",
+     "x": "outreach"
+    }
+   ]
+  },
+  {
+   "_": "gold phone rises, sides swing out from behind it, badge on its word; the slider stage replaces the sides (anchor it on the length line, e.g. \"8 to 15\")",
+   "type": "phones",
+   "t": "It is all",
+   "until": "A little bit",
+   "center": "assets/media/ugc4.mp4",
+   "sides": [
+    "assets/media/ugc1.mp4",
+    "assets/media/ugc2.mp4",
+    "assets/media/still1.png",
+    "assets/media/ugc3.mp4"
+   ],
+   "badge": {
+    "text": "100% organic",
+    "icon": "sparkle",
+    "at": "organic"
+   },
+   "slider": {
+    "at": "organic+0.45",
+    "from": 8,
+    "to": 15,
+    "max": 20
+   }
+  },
+  {
+   "_": "overlay; each tile lands on the role word (at), the company or title sharpens on its own word (labelAt)",
+   "type": "timeline",
+   "t": "A little bit",
+   "until": "In this video",
+   "kicker": "About Alex",
+   "title": "From design to AI",
+   "nodes": [
+    {
+     "icon": "image",
+     "label": "Designer",
+     "sub": "Brand studio",
+     "at": "designer",
+     "chip": {
+      "text": "6 YRS",
+      "at": "6 years"
+     }
+    },
+    {
+     "icon": "layers",
+     "label": "Product",
+     "sub": "Product manager",
+     "at": "product",
+     "labelAt": "manager",
+     "chip": {
+      "text": "2 YRS",
+      "at": "2 years"
+     }
+    },
+    {
+     "icon": "sparkle",
+     "label": "AI builder",
+     "sub": "Where I am now",
+     "at": "build with AI",
+     "gold": true
+    }
+   ]
+  },
+  {
+   "_": "title words resolve from blur over a dim, blurred strip drifting right to left; cards rise past their spot and settle",
+   "type": "chapters",
+   "t": "In this video",
+   "until": "First, open",
+   "kicker": "Alex's",
+   "title": "My *AI content* workflow",
+   "wall": [
+    "assets/media/ugc1.mp4",
+    "assets/media/still1.png",
+    "assets/media/ugc3.mp4",
+    "assets/media/still2.png",
+    "assets/media/ugc4.mp4"
+   ],
+   "cards": [
+    {
+     "icon": "play",
+     "label": "What I build",
+     "at": "what I build"
+    },
+    {
+     "icon": "search",
+     "label": "What I look for",
+     "at": "what I look for"
+    },
+    {
+     "icon": "list",
+     "label": "How to do it",
+     "at": "how to do it"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "app called Nimbus",
+   "until": "Number 1",
+   "icon": "globe",
+   "title": "Nimbus",
+   "sub": "nimbus.app",
+   "pos": [
+    900,
+    120
+   ],
+   "arrowTo": [
+    420,
+    36
+   ]
+  },
+  {
+   "type": "section",
+   "t": "Number 1",
+   "until": "Here's a tip",
+   "n": "01",
+   "icon": "layers",
+   "title": "Templates",
+   "sub": "start from a proven page"
+  },
+  {
+   "type": "tip",
+   "t": "Here's a tip",
+   "until": "Then you hit",
+   "title": "Film the same type of shot",
+   "cols": [
+    "You film",
+    "AI makes"
+   ],
+   "rows": [
+    {
+     "from": "image",
+     "label": "Desk",
+     "at": "Desk for desk"
+    },
+    {
+     "from": "globe",
+     "label": "Street",
+     "at": "Street for street"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "t": "Then you hit",
+   "until": "That one video",
+   "left": {
+    "media": "assets/media/ugc1.mp4",
+    "chip": {
+     "text": "Sent",
+     "at": "send"
+    }
+   },
+   "right": {
+    "media": "assets/media/editor.png",
+    "at": "within"
+   },
+   "timer": {
+    "text": "≈ 2 sec",
+    "at": "2 seconds"
+   },
+   "pill": {
+    "text": "In the editor",
+    "at": "editor"
+   }
+  },
+  {
+   "_": "the money callback: same tick ladder as the opening counter, cash sound on landing",
+   "type": "payoff",
+   "t": "That one video",
+   "until": "Thanks for",
+   "media": "assets/media/ugc4.mp4",
+   "tags": [
+    "Template",
+    "10 sec",
+    "Alex"
+   ],
+   "coins": {
+    "text": "1",
+    "label": "Video",
+    "at": "one video"
+   },
+   "to": 400,
+   "countAt": "$400",
+   "countDur": 1.0,
+   "label": {
+    "text": "in sales",
+    "at": "$400>"
+   },
+   "pill": {
+    "text": "From just one post",
+    "at": "just one post"
+   }
+  }
+ ],
+ "duration": 48,
+ "music": false
+}

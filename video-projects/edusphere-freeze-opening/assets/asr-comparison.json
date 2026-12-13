@@ -1,0 +1,34 @@
+{
+  "expectedWords": 143,
+  "recognizedWords": 143,
+  "differences": [
+    {
+      "operation": "replace",
+      "expected": [
+        "edusphere"
+      ],
+      "recognized": [
+        "edosphere"
+      ]
+    },
+    {
+      "operation": "replace",
+      "expected": [
+        "judgment"
+      ],
+      "recognized": [
+        "judgement"
+      ]
+    },
+    {
+      "operation": "replace",
+      "expected": [
+        "edusphere"
+      ],
+      "recognized": [
+        "edosphere"
+      ]
+    }
+  ],
+  "pass": false
+}

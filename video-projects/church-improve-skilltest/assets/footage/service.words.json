@@ -1,0 +1,575 @@
+{
+ "note": "Source-time words for the 13 kept passages, from reel-highlights-1101 (mlx-whisper per clip, onset-snapped). Only these ranges are transcribed precisely.",
+ "words": [
+  {
+   "text": "Sikat",
+   "start": 2027.61,
+   "end": 2028.08,
+   "clip": "k01"
+  },
+  {
+   "text": "talaga",
+   "start": 2028.08,
+   "end": 2028.48,
+   "clip": "k01"
+  },
+  {
+   "text": "si",
+   "start": 2028.48,
+   "end": 2028.58,
+   "clip": "k01"
+  },
+  {
+   "text": "Apostle",
+   "start": 2028.58,
+   "end": 2029.1,
+   "clip": "k01"
+  },
+  {
+   "text": "Paul.",
+   "start": 2029.1,
+   "end": 2029.32,
+   "clip": "k01"
+  },
+  {
+   "text": "Pero,",
+   "start": 2052.86,
+   "end": 2053.04,
+   "clip": "k02"
+  },
+  {
+   "text": "sino",
+   "start": 2053.16,
+   "end": 2053.7,
+   "clip": "k02"
+  },
+  {
+   "text": "yung",
+   "start": 2053.72,
+   "end": 2054.18,
+   "clip": "k02"
+  },
+  {
+   "text": "unang",
+   "start": 2054.18,
+   "end": 2054.68,
+   "clip": "k02"
+  },
+  {
+   "text": "nag-share",
+   "start": 2054.68,
+   "end": 2055.56,
+   "clip": "k02"
+  },
+  {
+   "text": "ng",
+   "start": 2055.56,
+   "end": 2056.26,
+   "clip": "k02"
+  },
+  {
+   "text": "gospel",
+   "start": 2056.28,
+   "end": 2056.72,
+   "clip": "k02"
+  },
+  {
+   "text": "sa",
+   "start": 2056.72,
+   "end": 2057,
+   "clip": "k02"
+  },
+  {
+   "text": "kanya?",
+   "start": 2057,
+   "end": 2057.3,
+   "clip": "k02"
+  },
+  {
+   "text": "So",
+   "start": 2073.743,
+   "end": 2073.853,
+   "clip": "k03"
+  },
+  {
+   "text": "there",
+   "start": 2073.853,
+   "end": 2074.033,
+   "clip": "k03"
+  },
+  {
+   "text": "was",
+   "start": 2074.033,
+   "end": 2074.313,
+   "clip": "k03"
+  },
+  {
+   "text": "an",
+   "start": 2074.313,
+   "end": 2074.583,
+   "clip": "k03"
+  },
+  {
+   "text": "ordinary",
+   "start": 2074.683,
+   "end": 2075.193,
+   "clip": "k03"
+  },
+  {
+   "text": "disciple",
+   "start": 2075.193,
+   "end": 2075.733,
+   "clip": "k03"
+  },
+  {
+   "text": "that",
+   "start": 2075.733,
+   "end": 2077.153,
+   "clip": "k03"
+  },
+  {
+   "text": "was",
+   "start": 2077.173,
+   "end": 2077.513,
+   "clip": "k03"
+  },
+  {
+   "text": "used",
+   "start": 2077.513,
+   "end": 2077.933,
+   "clip": "k03"
+  },
+  {
+   "text": "by",
+   "start": 2077.933,
+   "end": 2078.293,
+   "clip": "k03"
+  },
+  {
+   "text": "God",
+   "start": 2078.313,
+   "end": 2078.753,
+   "clip": "k03"
+  },
+  {
+   "text": "to",
+   "start": 2078.753,
+   "end": 2080.433,
+   "clip": "k03"
+  },
+  {
+   "text": "win",
+   "start": 2080.453,
+   "end": 2080.713,
+   "clip": "k03"
+  },
+  {
+   "text": "an",
+   "start": 2080.713,
+   "end": 2081.463,
+   "clip": "k03"
+  },
+  {
+   "text": "extraordinary",
+   "start": 2081.483,
+   "end": 2082.213,
+   "clip": "k03"
+  },
+  {
+   "text": "man.",
+   "start": 2082.213,
+   "end": 2083.133,
+   "clip": "k03"
+  },
+  {
+   "text": "And",
+   "start": 2097.897,
+   "end": 2098.007,
+   "clip": "k04"
+  },
+  {
+   "text": "that",
+   "start": 2098.007,
+   "end": 2098.187,
+   "clip": "k04"
+  },
+  {
+   "text": "is",
+   "start": 2098.187,
+   "end": 2098.377,
+   "clip": "k04"
+  },
+  {
+   "text": "Ananias.",
+   "start": 2098.397,
+   "end": 2099.867,
+   "clip": "k04"
+  },
+  {
+   "text": "Ananias",
+   "start": 3696.62,
+   "end": 3697.34,
+   "clip": "k05"
+  },
+  {
+   "text": "knew",
+   "start": 3697.34,
+   "end": 3697.56,
+   "clip": "k05"
+  },
+  {
+   "text": "Saul's",
+   "start": 3697.56,
+   "end": 3698.9,
+   "clip": "k05"
+  },
+  {
+   "text": "past,",
+   "start": 3698.9,
+   "end": 3699.2,
+   "clip": "k05"
+  },
+  {
+   "text": "God",
+   "start": 3699.56,
+   "end": 3700.22,
+   "clip": "k05"
+  },
+  {
+   "text": "knew",
+   "start": 3700.24,
+   "end": 3700.8,
+   "clip": "k05"
+  },
+  {
+   "text": "Saul's",
+   "start": 3700.8,
+   "end": 3701.9,
+   "clip": "k05"
+  },
+  {
+   "text": "future.",
+   "start": 3701.9,
+   "end": 3702.2,
+   "clip": "k05"
+  },
+  {
+   "text": "Submission",
+   "start": 4246.943,
+   "end": 4247.633,
+   "clip": "k06"
+  },
+  {
+   "text": "over",
+   "start": 4247.633,
+   "end": 4248.253,
+   "clip": "k06"
+  },
+  {
+   "text": "hesitation.",
+   "start": 4248.273,
+   "end": 4249.413,
+   "clip": "k06"
+  },
+  {
+   "text": "Sige,",
+   "start": 4263.22,
+   "end": 4263.36,
+   "clip": "k07"
+  },
+  {
+   "text": "Lord,",
+   "start": 4263.36,
+   "end": 4263.58,
+   "clip": "k07"
+  },
+  {
+   "text": "hesitant",
+   "start": 4263.84,
+   "end": 4264.32,
+   "clip": "k07"
+  },
+  {
+   "text": "ako,",
+   "start": 4264.34,
+   "end": 4265.16,
+   "clip": "k07"
+  },
+  {
+   "text": "pero",
+   "start": 4265.32,
+   "end": 4266.15,
+   "clip": "k07"
+  },
+  {
+   "text": "susunod",
+   "start": 4266.17,
+   "end": 4267.57,
+   "clip": "k07"
+  },
+  {
+   "text": "ako.",
+   "start": 4267.72,
+   "end": 4267.82,
+   "clip": "k07"
+  },
+  {
+   "text": "Service",
+   "start": 4298.363,
+   "end": 4298.933,
+   "clip": "k08"
+  },
+  {
+   "text": "over",
+   "start": 4298.933,
+   "end": 4299.503,
+   "clip": "k08"
+  },
+  {
+   "text": "spectatorship.",
+   "start": 4299.523,
+   "end": 4301.553,
+   "clip": "k08"
+  },
+  {
+   "text": "Ito",
+   "start": 4305.41,
+   "end": 4305.54,
+   "clip": "k09"
+  },
+  {
+   "text": "yung",
+   "start": 4305.54,
+   "end": 4305.68,
+   "clip": "k09"
+  },
+  {
+   "text": "tipo",
+   "start": 4305.68,
+   "end": 4305.94,
+   "clip": "k09"
+  },
+  {
+   "text": "na",
+   "start": 4305.94,
+   "end": 4306.2,
+   "clip": "k09"
+  },
+  {
+   "text": "pag",
+   "start": 4306.2,
+   "end": 4306.82,
+   "clip": "k09"
+  },
+  {
+   "text": "nagsaserve",
+   "start": 4306.84,
+   "end": 4307.66,
+   "clip": "k09"
+  },
+  {
+   "text": "ka,",
+   "start": 4307.66,
+   "end": 4307.87,
+   "clip": "k09"
+  },
+  {
+   "text": "hindi",
+   "start": 4307.89,
+   "end": 4308.34,
+   "clip": "k09"
+  },
+  {
+   "text": "sa",
+   "start": 4308.36,
+   "end": 4308.66,
+   "clip": "k09"
+  },
+  {
+   "text": "malayuan.",
+   "start": 4308.66,
+   "end": 4309.28,
+   "clip": "k09"
+  },
+  {
+   "text": "Malapitan.",
+   "start": 4310.41,
+   "end": 4310.92,
+   "clip": "k09"
+  },
+  {
+   "text": "Grace",
+   "start": 4332.707,
+   "end": 4333.187,
+   "clip": "k10"
+  },
+  {
+   "text": "over",
+   "start": 4333.187,
+   "end": 4333.887,
+   "clip": "k10"
+  },
+  {
+   "text": "judgment.",
+   "start": 4333.887,
+   "end": 4334.527,
+   "clip": "k10"
+  },
+  {
+   "text": "He",
+   "start": 4343.597,
+   "end": 4343.647,
+   "clip": "k11"
+  },
+  {
+   "text": "said,",
+   "start": 4343.647,
+   "end": 4343.907,
+   "clip": "k11"
+  },
+  {
+   "text": "Brother",
+   "start": 4343.927,
+   "end": 4344.127,
+   "clip": "k11"
+  },
+  {
+   "text": "Saul.",
+   "start": 4344.147,
+   "end": 4344.727,
+   "clip": "k11"
+  },
+  {
+   "text": "From",
+   "start": 4715.7,
+   "end": 4715.88,
+   "clip": "k12"
+  },
+  {
+   "text": "a",
+   "start": 4715.88,
+   "end": 4716.22,
+   "clip": "k12"
+  },
+  {
+   "text": "persecutor,",
+   "start": 4716.22,
+   "end": 4717.5,
+   "clip": "k12"
+  },
+  {
+   "text": "he",
+   "start": 4717.5,
+   "end": 4717.72,
+   "clip": "k12"
+  },
+  {
+   "text": "became",
+   "start": 4717.72,
+   "end": 4718.02,
+   "clip": "k12"
+  },
+  {
+   "text": "a",
+   "start": 4718.02,
+   "end": 4718.24,
+   "clip": "k12"
+  },
+  {
+   "text": "preacher.",
+   "start": 4718.24,
+   "end": 4718.48,
+   "clip": "k12"
+  },
+  {
+   "text": "Kung",
+   "start": 4802.877,
+   "end": 4802.927,
+   "clip": "k13"
+  },
+  {
+   "text": "feeling",
+   "start": 4802.927,
+   "end": 4803.267,
+   "clip": "k13"
+  },
+  {
+   "text": "mo,",
+   "start": 4803.267,
+   "end": 4803.547,
+   "clip": "k13"
+  },
+  {
+   "text": "you",
+   "start": 4803.647,
+   "end": 4804.267,
+   "clip": "k13"
+  },
+  {
+   "text": "are",
+   "start": 4804.287,
+   "end": 4804.567,
+   "clip": "k13"
+  },
+  {
+   "text": "just",
+   "start": 4804.567,
+   "end": 4804.927,
+   "clip": "k13"
+  },
+  {
+   "text": "an",
+   "start": 4804.927,
+   "end": 4805.107,
+   "clip": "k13"
+  },
+  {
+   "text": "ordinary",
+   "start": 4805.107,
+   "end": 4805.507,
+   "clip": "k13"
+  },
+  {
+   "text": "person.",
+   "start": 4805.507,
+   "end": 4806.107,
+   "clip": "k13"
+  },
+  {
+   "text": "To",
+   "start": 4806.427,
+   "end": 4806.987,
+   "clip": "k13"
+  },
+  {
+   "text": "God,",
+   "start": 4807.007,
+   "end": 4807.267,
+   "clip": "k13"
+  },
+  {
+   "text": "you",
+   "start": 4807.547,
+   "end": 4808.187,
+   "clip": "k13"
+  },
+  {
+   "text": "are",
+   "start": 4808.207,
+   "end": 4808.667,
+   "clip": "k13"
+  },
+  {
+   "text": "beyond",
+   "start": 4808.667,
+   "end": 4809.527,
+   "clip": "k13"
+  },
+  {
+   "text": "ordinary.",
+   "start": 4809.527,
+   "end": 4810.487,
+   "clip": "k13"
+  }
+ ]
+}

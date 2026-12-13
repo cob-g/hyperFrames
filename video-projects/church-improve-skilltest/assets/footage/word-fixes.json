@@ -1,0 +1,20 @@
+{
+ "note": "Hand corrections applied after forced alignment, in clip time. Each one is checked against the voice.",
+ "fixes": [
+  {
+   "clip": "k08",
+   "word": "Service",
+   "start": 0.67,
+   "why": "The aligner put the start on the vowel (0.78). Zero-crossing rate shows the 's' hiss from 0.67 s (after a breath at 0.63); the ct-audit --voice check flagged the box 3 frames late."
+  }
+ ],
+ "add": [
+  {
+   "clip": "k01",
+   "word": "Ang",
+   "start": 0.55,
+   "end": 0.75,
+   "why": "heard by ASR on the clip alone (ang sikat talaga si Apostle Paul.), missing from the transcript"
+  }
+ ]
+}

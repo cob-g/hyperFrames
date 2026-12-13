@@ -1,0 +1,393 @@
+{
+  "version": "beat-refined-v4",
+  "fps": 30,
+  "duration": 42,
+  "canvas": [
+    1280,
+    720
+  ],
+  "story": "Preferred Beat Edit, with a moving establishing view and natural candid audio; music stops for the officer, then restarts immediately at 28 seconds for a short run of beat-synced, unique shots and a single closing group photo.",
+  "source_limit": "All three source videos start at the gathering; no true approach or exterior arrival shot is present.",
+  "officer": {
+    "source": "assets/footage/1780.mp4",
+    "sourceStart": 10.9,
+    "sourceEnd": 18.433333,
+    "start": 20.466667,
+    "end": 28.0,
+    "speechEndEstimate": 18.28,
+    "musicRestart": 28.0
+  },
+  "shots": [
+    {
+      "id": "intro-wide",
+      "start": 0,
+      "land": 0,
+      "end": 3.2,
+      "kind": "video",
+      "source": "assets/intro-wide-v4.mp4",
+      "mediaStart": 0,
+      "transition": "first",
+      "original": {
+        "source": "1779",
+        "start": 12.55,
+        "end": 14.15
+      },
+      "originalRange": {
+        "source": "1779",
+        "start": 12.55,
+        "end": 14.15
+      }
+    },
+    {
+      "id": "intro-moving",
+      "start": 2.9,
+      "land": 3.2,
+      "end": 11.533333,
+      "kind": "video",
+      "source": "assets/intro-moving-v4.mp4",
+      "mediaStart": 0,
+      "transition": "dissolve",
+      "original": {
+        "source": "1778",
+        "start": 0.5,
+        "end": 5.9
+      },
+      "originalRange": {
+        "source": "1778",
+        "start": 0.5,
+        "end": 5.9
+      }
+    },
+    {
+      "id": "candid-happy",
+      "start": 11.5,
+      "land": 11.8,
+      "end": 16.566667,
+      "kind": "video",
+      "source": "assets/footage/1779.mp4",
+      "mediaStart": 14.4,
+      "transition": "dissolve",
+      "originalRange": {
+        "source": "1779",
+        "start": 14.4,
+        "end": 19.466667
+      }
+    },
+    {
+      "id": "selfie-photo",
+      "start": 16.533333,
+      "land": 16.533333,
+      "end": 17.866667,
+      "kind": "photo",
+      "source": "assets/prepared/selfie.jpg",
+      "transition": "tile"
+    },
+    {
+      "id": "first-game",
+      "start": 17.533333,
+      "land": 17.866667,
+      "end": 18.666667,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 39.3,
+      "transition": "wipe",
+      "originalRange": {
+        "source": "1780",
+        "start": 39.3,
+        "end": 40.433334
+      }
+    },
+    {
+      "id": "laughing-reaction",
+      "start": 18.333333,
+      "land": 18.666667,
+      "end": 20.8,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 33.5,
+      "transition": "push",
+      "originalRange": {
+        "source": "1780",
+        "start": 33.5,
+        "end": 35.966667
+      }
+    },
+    {
+      "id": "officer-speech",
+      "start": 20.466667,
+      "land": 20.8,
+      "end": 28.0,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 10.9,
+      "transition": "dissolve",
+      "originalRange": {
+        "source": "1780",
+        "start": 10.9,
+        "end": 18.433333
+      }
+    },
+    {
+      "id": "drop-game",
+      "start": 28.0,
+      "land": 28.0,
+      "end": 29.333333,
+      "kind": "video",
+      "source": "assets/footage/upright-1778-keyed.mp4",
+      "mediaStart": 6.5,
+      "transition": "drop",
+      "originalRange": {
+        "source": "1778",
+        "start": 6.5,
+        "end": 7.833333
+      }
+    },
+    {
+      "id": "drop-laugh",
+      "start": 29.1,
+      "land": 29.333333,
+      "end": 30.133333,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 27.0,
+      "transition": "wipe",
+      "originalRange": {
+        "source": "1780",
+        "start": 27.0,
+        "end": 28.033333
+      }
+    },
+    {
+      "id": "drop-family",
+      "start": 29.9,
+      "land": 30.133333,
+      "end": 31.466667,
+      "kind": "video",
+      "source": "assets/footage/1779.mp4",
+      "mediaStart": 41.0,
+      "transition": "split",
+      "originalRange": {
+        "source": "1779",
+        "start": 41.0,
+        "end": 42.566667
+      }
+    },
+    {
+      "id": "drop-game-close",
+      "start": 31.233333,
+      "land": 31.466667,
+      "end": 32.266667,
+      "kind": "video",
+      "source": "assets/footage/upright-1778-keyed.mp4",
+      "mediaStart": 9.0,
+      "transition": "diagonal",
+      "originalRange": {
+        "source": "1778",
+        "start": 9.0,
+        "end": 10.033334
+      }
+    },
+    {
+      "id": "drop-smiles",
+      "start": 32.033333,
+      "land": 32.266667,
+      "end": 33.566667,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 55.0,
+      "transition": "wipe",
+      "originalRange": {
+        "source": "1780",
+        "start": 55.0,
+        "end": 56.533334
+      }
+    },
+    {
+      "id": "drop-table",
+      "start": 33.333333,
+      "land": 33.566667,
+      "end": 34.1,
+      "kind": "video",
+      "source": "assets/footage/1779.mp4",
+      "mediaStart": 47.5,
+      "transition": "iris",
+      "originalRange": {
+        "source": "1779",
+        "start": 47.5,
+        "end": 48.266667
+      }
+    },
+    {
+      "id": "drop-family-faces",
+      "start": 33.866667,
+      "land": 34.1,
+      "end": 35.7,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 62.0,
+      "transition": "split",
+      "originalRange": {
+        "source": "1780",
+        "start": 62.0,
+        "end": 63.833333
+      }
+    },
+    {
+      "id": "drop-hands",
+      "start": 35.466667,
+      "land": 35.7,
+      "end": 36.5,
+      "kind": "video",
+      "source": "assets/footage/upright-1778-keyed.mp4",
+      "mediaStart": 14.0,
+      "transition": "wipe",
+      "originalRange": {
+        "source": "1778",
+        "start": 14.0,
+        "end": 15.033333
+      }
+    },
+    {
+      "id": "drop-reach",
+      "start": 36.266667,
+      "land": 36.5,
+      "end": 37.833333,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 44.0,
+      "transition": "diagonal",
+      "originalRange": {
+        "source": "1780",
+        "start": 44.0,
+        "end": 45.566666
+      }
+    },
+    {
+      "id": "drop-reaction",
+      "start": 37.6,
+      "land": 37.833333,
+      "end": 38.633333,
+      "kind": "video",
+      "source": "assets/footage/1779.mp4",
+      "mediaStart": 31.0,
+      "transition": "push",
+      "originalRange": {
+        "source": "1779",
+        "start": 31.0,
+        "end": 32.033333
+      }
+    },
+    {
+      "id": "drop-child",
+      "start": 38.4,
+      "land": 38.633333,
+      "end": 39.966667,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 50.0,
+      "transition": "iris",
+      "originalRange": {
+        "source": "1780",
+        "start": 50.0,
+        "end": 51.566667
+      }
+    },
+    {
+      "id": "group-close",
+      "start": 39.733333,
+      "land": 39.966667,
+      "end": 42.0,
+      "kind": "photo",
+      "source": "assets/prepared/group-close.jpg",
+      "transition": "dissolve"
+    }
+  ],
+  "beatStates": [
+    {
+      "id": "selfie-photo",
+      "at": 16.533333,
+      "on": "hit"
+    },
+    {
+      "id": "first-game",
+      "at": 17.866667,
+      "on": "hit"
+    },
+    {
+      "id": "laughing-reaction",
+      "at": 18.666667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-game",
+      "at": 28.0,
+      "on": "hit"
+    },
+    {
+      "id": "drop-laugh",
+      "at": 29.333333,
+      "on": "hit"
+    },
+    {
+      "id": "drop-family",
+      "at": 30.133333,
+      "on": "hit"
+    },
+    {
+      "id": "drop-game-close",
+      "at": 31.466667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-smiles",
+      "at": 32.266667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-table",
+      "at": 33.566667,
+      "on": "hit"
+    },
+    {
+      "id": "drop-family-faces",
+      "at": 34.1,
+      "on": "hit"
+    },
+    {
+      "id": "drop-hands",
+      "at": 35.7,
+      "on": "hit"
+    },
+    {
+      "id": "drop-reach",
+      "at": 36.5,
+      "on": "hit"
+    },
+    {
+      "id": "drop-reaction",
+      "at": 37.833333,
+      "on": "hit"
+    },
+    {
+      "id": "drop-child",
+      "at": 38.633333,
+      "on": "hit"
+    },
+    {
+      "id": "group-close",
+      "at": 39.966667,
+      "on": "hit"
+    },
+    {
+      "id": "short-freeze",
+      "at": 34.933333,
+      "on": "tick"
+    }
+  ],
+  "freeze": {
+    "source": "assets/footage/1780.mp4",
+    "sourceTime": 63.066667,
+    "start": 34.933333,
+    "duration": 0.2
+  }
+}

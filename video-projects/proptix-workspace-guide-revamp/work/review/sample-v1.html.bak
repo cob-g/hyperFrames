@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Proptix workspace guide</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Outfit;src:url(assets/fonts/outfit.woff2)}@font-face{font-family:Inter;src:url(assets/fonts/inter.woff2)}
+*{box-sizing:border-box}body{margin:0;color:white;font-family:Inter,Arial,sans-serif}
+#guide{width:1920px;height:1080px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 78% 38%,#003877,transparent 65%),#001d43}
+section,.cover{position:absolute;inset:0}.cover{width:100%;height:100%;object-fit:cover;z-index:4}
+.brand{position:absolute;left:90px;top:64px;font:600 38px Outfit;display:flex;align-items:center;gap:9px;letter-spacing:-1.2px}.brand::before{content:"";background:url(assets/brand/proptix-mark.png) center/contain no-repeat;width:48px;height:48px;object-fit:contain}
+.tag{font:24px Inter;letter-spacing:4px;text-transform:uppercase;color:#78dfff}.guide-label{position:absolute;right:90px;top:75px}
+#hub .copy{position:absolute;left:90px;top:228px}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Outfit,sans-serif}h1{font-size:86px;letter-spacing:-3px;line-height:1.01}
+#hub h1{margin:20px 0 45px}.dest{font:35px Outfit;display:flex;align-items:center;gap:18px;margin:18px 0;color:#d6eaff}.dot{width:14px;height:14px;background:#35d6ff;border-radius:50%;box-shadow:0 0 13px #00b0f3}
+#screen{position:absolute;left:552px;top:170px;width:1274px;height:740px;overflow:hidden;border:2px solid #80bde0;border-radius:19px;box-shadow:0 35px 80px #00112b99}
+#plate{width:1147px;height:673px;transform:scale(1.11);transform-origin:top left;position:relative}#plate img{width:100%;height:100%}.ring{position:absolute;border:3px solid #008afa;box-shadow:0 0 0 2px white,0 0 14px #00b0f3;border-radius:8px;background:#00b0f314}
+#route h2{position:absolute;top:206px;left:90px;font-size:94px;letter-spacing:-3px}
+.cards{position:absolute;top:405px;left:90px;display:flex;gap:24px}.card{width:417px;height:335px;overflow:hidden;border-radius:18px;border:1px solid #4384b1;background:#092f58}.cardpic{width:100%;height:228px;overflow:hidden;background:#f6f8fa}.cardpic img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}.card:first-child img{object-fit:contain}.card h3{padding:27px 23px;font-size:36px;letter-spacing:-.7px}
+.routebar{position:absolute;top:802px;left:290px;width:1323px;height:3px;background:#4486ac}.fill{height:100%;background:#3bd5ff;transform-origin:left}.stop{position:absolute;top:-10px;width:23px;height:23px;background:#072b58;border:3px solid #49d6ff;border-radius:50%}
+#flip{background:#eff7fc;color:#001d43}.flipcopy{position:absolute;left:92px;top:270px}.flipcopy .tag{color:#005b9b}.flipcopy h2{font-size:145px;letter-spacing:-7px;line-height:1.1}.dialwrap{display:flex;gap:24px;align-items:center;margin-top:56px;font:43px Outfit}.dial{position:relative;width:148px;height:148px;display:grid;place-items:center}.dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}.dial strong{font:62px Outfit}.photo{position:absolute;left:740px;right:0;top:185px;height:650px;border-radius:28px 0 0 28px;overflow:hidden}.photo img{height:100%;width:100%;object-fit:cover}
+#captions{position:absolute;left:0;right:0;bottom:36px;display:grid;place-items:center;z-index:5}.cap{grid-area:1/1;font:34px Inter;padding:15px 32px;border-radius:40px;background:#1a334d;color:white;box-shadow:0 4px 15px #001d4320}
+</style></head><body>
+<div data-hf-id="hf-f9fs" id="guide" data-composition-id="guide" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+<section data-hf-id="hf-a95y" id="hub">
+<div data-hf-id="hf-fl01" class="brand">proptix.ai</div><div data-hf-id="hf-462m" class="guide-label tag">Workspace guide</div>
+<div data-hf-id="hf-bdx3" class="copy"><div data-hf-id="hf-pdlu" class="tag">Orientation</div><h1 data-hf-id="hf-s0zy">Your<br data-hf-id="hf-x5px">workspace</h1>
+<div data-hf-id="hf-32ry" class="dest"><i data-hf-id="hf-6bgx" class="dot"></i>Property research</div><div data-hf-id="hf-6oji" class="dest"><i data-hf-id="hf-0j5x" class="dot"></i>Learning</div><div data-hf-id="hf-jwq1" class="dest"><i data-hf-id="hf-1q30" class="dot"></i>Community</div><div data-hf-id="hf-sivn" class="dest"><i data-hf-id="hf-1brz" class="dot"></i>Support</div></div>
+<div data-hf-id="hf-ccvt" id="screen"><div data-hf-id="hf-oj6b" id="plate"><img data-hf-id="hf-xgw5" src="assets/images/hub-home.png">
+<div data-hf-id="hf-uy98" class="ring" style="left:579px;top:49px;width:84px;height:37px"></div>
+<div data-hf-id="hf-s8lg" class="ring" style="left:64px;top:182px;width:230px;height:161px"></div>
+<div data-hf-id="hf-pw76" class="ring" style="left:64px;top:352px;width:230px;height:133px"></div>
+<div data-hf-id="hf-y7bm" class="ring" style="left:64px;top:492px;width:230px;height:169px"></div>
+<div data-hf-id="hf-ymgd" class="ring" style="left:62px;top:141px;width:236px;height:35px"></div></div></div></section>
+<section data-hf-id="hf-oa74" id="route"><div data-hf-id="hf-86md" class="brand">proptix.ai</div><div data-hf-id="hf-b5pe" class="guide-label tag">Workspace guide</div><h2 data-hf-id="hf-fp1n">Your first four stops</h2><div data-hf-id="hf-5cwd" class="cards">
+<article data-hf-id="hf-75x7" class="card"><div data-hf-id="hf-v6ua" class="cardpic"><img data-hf-id="hf-jani" src="assets/images/th-login.png"></div><h3 data-hf-id="hf-rc7v">First login</h3></article>
+<article data-hf-id="hf-w323" class="card"><div data-hf-id="hf-xl52" class="cardpic"><img data-hf-id="hf-f3zu" src="assets/images/th-7day.png"></div><h3 data-hf-id="hf-jmkp">Learning pathways</h3></article>
+<article data-hf-id="hf-vor2" class="card"><div data-hf-id="hf-xzg3" class="cardpic"><img data-hf-id="hf-1pl9" src="assets/images/th-circle.png"></div><h3 data-hf-id="hf-hdxj">Member community</h3></article>
+<article data-hf-id="hf-vag1" class="card"><div data-hf-id="hf-ydr4" class="cardpic"><img data-hf-id="hf-wx31" src="assets/images/th-orbit.png"></div><h3 data-hf-id="hf-qx8z">Where to get help</h3></article></div>
+<div data-hf-id="hf-oa7a" class="routebar"><div data-hf-id="hf-4qej" class="fill"></div><i data-hf-id="hf-dr4h" class="stop" style="left:0"></i><i data-hf-id="hf-05g4" class="stop" style="left:33.33%"></i><i data-hf-id="hf-6wqw" class="stop" style="left:66.66%"></i><i data-hf-id="hf-js8t" class="stop" style="left:100%"></i></div></section>
+<section data-hf-id="hf-47t4" id="flip"><div data-hf-id="hf-9djg" class="brand">proptix.ai</div><div data-hf-id="hf-iyam" class="flipcopy"><div data-hf-id="hf-dqrw" class="tag">Property challenge</div><h2 data-hf-id="hf-k9xp">Flip90</h2>
+<div data-hf-id="hf-3t1l" class="dialwrap"><div data-hf-id="hf-8buu" class="dial"><svg data-hf-id="hf-wyx9" viewBox="0 0 150 150"><circle data-hf-id="hf-wlqx" cx="75" cy="75" r="67" fill="none" stroke="#cadeed" stroke-width="8" /><circle data-hf-id="hf-mcmn" id="sweep" cx="75" cy="75" r="67" fill="none" stroke="#008afa" stroke-width="8" stroke-dasharray="421" stroke-linecap="round" /></svg><strong data-hf-id="hf-sad7">90</strong></div>days</div></div><div data-hf-id="hf-1pjo" class="photo"><img data-hf-id="hf-qvj8" src="assets/images/flip-house.png"></div></section>
+<img data-hf-id="hf-dijm" class="cover" src="assets/images/cover-still.png"><div data-hf-id="hf-iuvo" id="captions"><div data-hf-id="hf-gal4" id="caption-5" class="clip cap" data-start="3.08" data-duration="1.299" data-track-index="3">This is your central place</div>
+<div data-hf-id="hf-jt79" id="caption-10" class="clip cap" data-start="4.38" data-duration="1.940" data-track-index="3">for property research, learning,</div>
+<div data-hf-id="hf-ictw" id="caption-14" class="clip cap" data-start="6.42" data-duration="1.540" data-track-index="3">community and support.</div>
+<div data-hf-id="hf-g0d9" id="caption-17" class="clip cap" data-start="8.36" data-duration="0.739" data-track-index="3">Rather than trying to</div>
+<div data-hf-id="hf-nn7d" id="caption-21" class="clip cap" data-start="9.1" data-duration="1.560" data-track-index="3">explore everything at once,</div>
+<div data-hf-id="hf-5pkd" id="caption-25" class="clip cap" data-start="10.92" data-duration=".459" data-track-index="3">I'll show you</div>
+<div data-hf-id="hf-iygy" id="caption-28" class="clip cap" data-start="11.38" data-duration="1.419" data-track-index="3">where the important areas are</div>
+<div data-hf-id="hf-46h8" id="caption-33" class="clip cap" data-start="12.80" data-duration="1.10" data-track-index="3">and how to get started.</div>
+<div data-hf-id="hf-ahsc" id="caption-38" class="clip cap" data-start="14.12" data-duration="1.400" data-track-index="5">We'll cover your first login,</div>
+<div data-hf-id="hf-gu54" id="caption-43" class="clip cap" data-start="15.66" data-duration="1.480" data-track-index="5">the deal learning pathways,</div>
+<div data-hf-id="hf-5to9" id="caption-47" class="clip cap" data-start="17.34" data-duration="0.980" data-track-index="5">the member community</div>
+<div data-hf-id="hf-gtft" id="caption-50" class="clip cap" data-start="18.42" data-duration="1.080" data-track-index="5">and where to get help.</div>
+<div data-hf-id="hf-nzzk" id="caption-55" class="clip cap" data-start="19.94" data-duration="1.299" data-track-index="5">By the end, you'll know</div>
+<div data-hf-id="hf-9llg" id="caption-60" class="clip cap" data-start="21.24" data-duration="1.340" data-track-index="5">where to go for your next step.</div>
+<div data-hf-id="hf-8x73" id="caption-67" class="clip cap" data-start="23.0" data-duration="2.020" data-track-index="6">If you're joining Flip90, welcome.</div>
+<div data-hf-id="hf-2972" id="caption-72" class="clip cap" data-start="25.38" data-duration="1.979" data-track-index="6">It's a focused 90-day challenge</div>
+<div data-hf-id="hf-nqh4" id="caption-77" class="clip cap" data-start="27.36" data-duration="0.579" data-track-index="6">built around the</div>
+<div data-hf-id="hf-9jj3" id="caption-80" class="clip cap" data-start="27.94" data-duration="1.900" data-track-index="6">practical stages of a property flip.</div></div>
+<audio data-hf-id="hf-pcex" id="mix" src="assets/audio/mix.wav" data-start="0" data-duration="30" data-track-index="4"></audio></div>
+<script>
+const tl=gsap.timeline({paused:true,defaults:{ease:'power2.out'}});
+tl.to('.cover',{opacity:0,duration:.46},2.91);
+tl.from('#screen',{scale:.84,x:140,y:55,rotationY:-14,transformPerspective:1700,opacity:0,duration:1.22},3.12);
+tl.from('#hub .copy',{x:-33,opacity:0,duration:.65},3.06);
+const destinations=gsap.utils.toArray('.dest'), rings=gsap.utils.toArray('.ring');
+[4.9,5.76,6.42,7.36].forEach((t,i)=>{
+ tl.from(destinations[i],{opacity:0,x:-15,duration:.26},t);
+ tl.from(rings[i],{opacity:0,duration:.15},t);
+ if(i<3)tl.to(rings[i],{opacity:.18,duration:.15},[5.6,6.26,7.20][i]);
+});
+tl.to(rings.slice(0,4),{opacity:.9,duration:.36,stagger:.065},9.62);
+tl.to(rings.slice(0,4),{opacity:0,duration:.26},12.76);
+tl.from(rings[4],{opacity:0,scale:1.1,duration:.23},13.12);
+tl.to('#hub',{opacity:0,scale:1.022,duration:.42},13.83);
+tl.from('#route',{opacity:0,duration:.4},13.98);
+tl.from('#route h2',{y:22,duration:.52},13.98);
+const cards=gsap.utils.toArray('.card');
+[14.70,15.8,17.46,18.7].forEach((t,i)=>tl.from(cards[i],{opacity:0,y:34,duration:.5},t));
+tl.from('.routebar',{opacity:0,duration:.4},19.55);
+tl.from('.fill',{scaleX:0,duration:1.25,ease:'power1.inOut'},20.72);
+tl.to('.stop',{backgroundColor:'#49d6ff',duration:.15,stagger:.39},20.76);
+tl.from('#flip',{y:1080,duration:.6,ease:'power3.inOut'},22.65);
+tl.from('.flipcopy h2',{y:24,opacity:0,duration:.45},23.53);
+tl.from('.dialwrap',{y:18,opacity:0,duration:.46},25.38);
+tl.from('#sweep',{strokeDashoffset:421,duration:1.05,ease:'sine.inOut'},26.6);
+tl.from('.photo img',{scale:1.07,duration:7.15,ease:'sine.out'},22.85);
+tl.to({}, {duration:30},0);
+window.__timelines=window.__timelines || {}; window.__timelines['guide']=tl;
+</script></body></html>

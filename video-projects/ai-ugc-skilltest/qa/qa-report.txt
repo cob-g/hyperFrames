@@ -1,0 +1,41 @@
+
+=== renders/MIDNIGHT_CONVENIENCE_RUN_V4.mp4
+PASS  video h264 1080x1920
+PASS  24/1 fps, 344 frames (plan 344; last frame 343)
+PASS  audio aac 48000 Hz 2 ch
+PASS  no black or frozen intervals
+PASS  decodes without errors
+PASS  loudness -14.2 LUFS (target -14 ±1), peak -3.2 dBFS (<= -1)
+
+=== renders/MIDNIGHT_CONVENIENCE_RUN_CLEAN_V4.mp4
+PASS  video h264 1080x1920
+PASS  24/1 fps, 344 frames (plan 344; last frame 343)
+PASS  audio aac 48000 Hz 2 ch
+PASS  no black or frozen intervals
+PASS  decodes without errors
+PASS  loudness -14.2 LUFS (target -14 ±1), peak -3.2 dBFS (<= -1)
+
+=== trims (renders/MIDNIGHT_CONVENIENCE_RUN_CLEAN_V4.mp4)
+PASS  A1: render 33 = shot1 45 (PSNR 32.8 / 44.0 / 32.6 for src -1/0/+1)
+PASS  A2: render 72 = shot1 116 (PSNR 27.7 / 44.6 / 31.1 for src -1/0/+1)
+PASS  B1: render 100 = shot2 79 (PSNR 30.8 / 44.3 / 27.1 for src -1/0/+1)
+PASS  B2: render 128 = shot2 117 (PSNR 28.5 / 44.4 / 42.5 for src -1/0/+1)
+PASS  B3: render 156 = shot2 170 (PSNR 44.3 / 44.9 / 32.8 for src -1/0/+1)
+PASS  D: render 190 = shot4 58 (PSNR 24.8 / 42.4 / 24.1 for src -1/0/+1)
+PASS  C1: render 285 = shot3 92 (PSNR 25.9 / 43.1 / 29.8 for src -1/0/+1)
+PASS  C2: render 335 = shot3 129 (PSNR 30.1 / 43.9 / 29.8 for src -1/0/+1)
+
+=== flashes
+PASS  A2 flash peaks on frame 56 (Y 130 130 232 203 171)
+PASS  FZ flash peaks on frame 308 (Y 98 98 231 194 154)
+
+=== audio sync
+PASS  encoded audio vs master.wav: best lag 0 samples
+
+=== interactive layers (FULL vs CLEAN; low PSNR = layer present)
+PASS  opening caption visible at 0.5 s
+PASS  fit-check stickers visible at 9.50 s
+PASS  double-tap hearts visible at 13.00 s
+PASS  closing prompt visible on the last frames
+
+ALL PASS. Measured only. A person must still watch and LISTEN (song, flashes, loop seam).

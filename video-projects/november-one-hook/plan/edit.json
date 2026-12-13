@@ -1,0 +1,138 @@
+{
+  "fps": 24,
+  "duration": 90,
+  "hookSeconds": 7.5,
+  "removedStorySeconds": 7.5,
+  "speed": 1,
+  "segments": [
+    {
+      "id": "hook-0",
+      "atFrame": 0,
+      "sourceFrame": 381,
+      "frames": 60,
+      "section": "hook",
+      "purpose": "caller laugh"
+    },
+    {
+      "id": "hook-1",
+      "atFrame": 60,
+      "sourceFrame": 816,
+      "frames": 30,
+      "section": "hook",
+      "purpose": "family reaction"
+    },
+    {
+      "id": "hook-2",
+      "atFrame": 90,
+      "sourceFrame": 960,
+      "frames": 48,
+      "section": "hook",
+      "purpose": "officer teaser"
+    },
+    {
+      "id": "hook-3",
+      "atFrame": 138,
+      "sourceFrame": 1304,
+      "frames": 42,
+      "section": "hook",
+      "purpose": "laughter release"
+    },
+    {
+      "id": "main-0",
+      "atFrame": 180,
+      "sourceFrame": 0,
+      "frames": 90,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    },
+    {
+      "id": "main-1",
+      "atFrame": 270,
+      "sourceFrame": 126,
+      "frames": 192,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    },
+    {
+      "id": "main-2",
+      "atFrame": 462,
+      "sourceFrame": 360,
+      "frames": 138,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    },
+    {
+      "id": "main-3",
+      "atFrame": 600,
+      "sourceFrame": 528,
+      "frames": 318,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    },
+    {
+      "id": "main-4",
+      "atFrame": 918,
+      "sourceFrame": 864,
+      "frames": 882,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    },
+    {
+      "id": "main-5",
+      "atFrame": 1800,
+      "sourceFrame": 1773,
+      "frames": 107,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    },
+    {
+      "id": "main-6",
+      "atFrame": 1907,
+      "sourceFrame": 1907,
+      "frames": 253,
+      "section": "story",
+      "purpose": "retained story at original speed"
+    }
+  ],
+  "cuts": [
+    {
+      "fromFrame": 90,
+      "toFrame": 126,
+      "purpose": "shorten the opening table hold"
+    },
+    {
+      "fromFrame": 318,
+      "toFrame": 360,
+      "purpose": "shorten a detail hold"
+    },
+    {
+      "fromFrame": 498,
+      "toFrame": 528,
+      "purpose": "leave the first laugh sooner"
+    },
+    {
+      "fromFrame": 846,
+      "toFrame": 864,
+      "purpose": "tighten the wide group shot"
+    },
+    {
+      "fromFrame": 1746,
+      "toFrame": 1773,
+      "purpose": "leave the shared reaction sooner"
+    },
+    {
+      "fromFrame": 1880,
+      "toFrame": 1907,
+      "purpose": "tighten the final cheer"
+    }
+  ],
+  "officerOriginal": [
+    39.8333333333,
+    54.3333333333
+  ],
+  "officerNew": [
+    42.0833333333,
+    56.5833333333
+  ],
+  "chorus": 56.5833333333
+}

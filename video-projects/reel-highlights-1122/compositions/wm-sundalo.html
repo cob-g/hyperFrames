@@ -1,0 +1,49 @@
+<template id="wm-sundalo-template">
+  <div data-composition-id="wm-sundalo" data-width="1080" data-height="1920" class="wm-scene" id="wm-sundalo-root" style="--wm-blind-angle:9deg;--wm-vignette:0.28;--wm-edge-blur:9px;--wm-grain:0.1">
+    <div class="wm-cam" id="wm-sundalo-cam">
+      <div class="wm-bg"><div class="wm-bg-grad"></div><div class="wm-bg-rough"></div><div class="wm-bg-blinds"></div></div>
+      <div class="wm-depth" id="wm-sundalo-d1" style="left:705px;top:-34.19px;width:430px;height:488.39px;z-index:2"><div style="rotate:-18deg;width:100%;height:100%"><img src="assets/objects/watch.png" alt="" style="filter:grayscale(0.85) brightness(0.8) drop-shadow(18px 26px 22px rgba(0,0,0,0.45)) blur(11px)"></div></div>
+      <svg class="wm-stroke line" viewBox="0 0 1080 1920" style="z-index:5"><defs><linearGradient id="wm-sundalo-sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#2b2b2b"/></linearGradient></defs><path id="wm-sundalo-stroke" d="M 980 280 C 810 510, 770 730, 840 1000 S 970 1350, 860 1540" fill="none" stroke="url(#wm-sundalo-sg)" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div class="wm-obj" id="wm-sundalo-obj" data-light-x="120%" data-light-y="-30%" data-shadow-reach="0.2" data-shadow-strength="0.2" data-tone-angle="165deg" style="left:380px;top:1021.46px;width:580px;height:527.08px;z-index:6">
+        <div class="wm-obj-rot" style="rotate:6deg">
+          <div class="wm-obj-shadow" style="opacity:0.65"></div>
+          <div class="wm-obj-body"><img class="wm-obj-img" src="assets/objects/helmet.png" alt="" style="filter:grayscale(0.85) brightness(0.9) contrast(1.08) url(#wm-sundalo-inner)"><div class="wm-obj-tone" style="opacity:0.38"></div></div>
+        </div>
+      </div>
+      <div class="wm-word wm-small left" id="sundalo-w1" data-fit="900" style="--x:92px;--y:540px;--w:900px;font-size:64px;z-index:7">mga</div>
+      <div class="wm-word wm-hero left" id="sundalo-w2" data-fit="820" style="--x:84px;--y:740px;--w:820px;font-size:235px;z-index:7">SUNDALO</div>
+      <div class="wm-word wm-script left ink solid" id="sundalo-w3" data-fit="900" style="--x:96px;--y:945px;--w:900px;font-size:106px;z-index:7">ng ating Panginoon.</div>
+    </div>
+    <div class="wm-post"><div class="wm-vignette"></div><div class="wm-edgeblur"></div><div class="wm-grain" id="wm-sundalo-grain"></div></div>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <filter id="wm-sundalo-inner" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+        <feComponentTransfer in="SourceAlpha" result="inverse"><feFuncA type="table" tableValues="1 0"/></feComponentTransfer>
+        <feGaussianBlur in="inverse" stdDeviation="16" result="spread"/>
+        <feComposite in="spread" in2="SourceAlpha" operator="in" result="edge"/>
+        <feFlood flood-color="#000" flood-opacity="0.55"/>
+        <feComposite in2="edge" operator="in" result="shade"/>
+        <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="shade"/></feMerge>
+      </filter>
+    </defs></svg>
+    <script src="assets/gsap.min.js"></script>
+    <script src="wm/wm-kit.js"></script>
+    <script>
+      (function () {
+        var root = document.getElementById("wm-sundalo-root");
+        WM.prepare(root);
+        var tl = gsap.timeline({ paused: true });
+        var cam = document.getElementById("wm-sundalo-cam");
+        WM.camIntro(tl, cam, 0, {"from":1.4,"to":1.1,"blur":30,"duration":1,"creep":0.06,"hold":2.8});
+        WM.objectIn(tl, document.getElementById("wm-sundalo-obj"), 0, {"motion":"slide","duration":2.8});
+        WM.drift(tl, document.getElementById("wm-sundalo-d1"), 0, 2.8, {"dx":24,"dy":0,"dr":-3});
+        WM.draw(tl, document.getElementById("wm-sundalo-stroke"), 0.3, {"duration":0.8,"ease":"power3.out"});
+        WM.pop(tl, document.getElementById("sundalo-w1"), 0.12);
+        WM.pop(tl, document.getElementById("sundalo-w2"), 0.346);
+        WM.pop(tl, document.getElementById("sundalo-w3"), 1.346);
+        WM.grain(tl, document.getElementById("wm-sundalo-grain"), 2.8, 118, 12);
+        window.__timelines = window.__timelines || {};
+        window.__timelines["wm-sundalo"] = WM.posterize(tl, 2.8, 12);
+      })();
+    </script>
+  </div>
+</template>

@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "errors": [],
+  "metrics": {
+    "duration": 87.86666666666666,
+    "retainedWords": 186,
+    "scenes": 23,
+    "averageShotSeconds": 3.8202898550724633,
+    "visualEvents": 23,
+    "maxEventGap": 20.900000000000002,
+    "speakerShare": 0
+  }
+}

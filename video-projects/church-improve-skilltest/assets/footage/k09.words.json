@@ -1,0 +1,71 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "Ito",
+   "start": 0.62,
+   "end": 0.78,
+   "nucleus": 0.62
+  },
+  {
+   "text": "yung",
+   "start": 0.82,
+   "end": 0.96,
+   "nucleus": 0.82
+  },
+  {
+   "text": "tipo",
+   "start": 0.98,
+   "end": 1.28,
+   "nucleus": 1.06
+  },
+  {
+   "text": "na",
+   "start": 1.36,
+   "end": 1.46,
+   "nucleus": 1.44
+  },
+  {
+   "text": "pag",
+   "start": 2.02,
+   "end": 2.18,
+   "nucleus": 2.08
+  },
+  {
+   "text": "nagsaserve",
+   "start": 2.24,
+   "end": 2.94,
+   "nucleus": 2.32
+  },
+  {
+   "text": "ka,",
+   "start": 3.08,
+   "end": 3.2,
+   "nucleus": 3.18
+  },
+  {
+   "text": "hindi",
+   "start": 3.54,
+   "end": 3.76,
+   "nucleus": 3.6
+  },
+  {
+   "text": "sa",
+   "start": 3.84,
+   "end": 3.92,
+   "nucleus": 3.9
+  },
+  {
+   "text": "malayuan.",
+   "start": 3.96,
+   "end": 4.7,
+   "nucleus": 4.02
+  },
+  {
+   "text": "Malapitan.",
+   "start": 5.62,
+   "end": 6.34,
+   "nucleus": 5.68
+  }
+ ]
+}

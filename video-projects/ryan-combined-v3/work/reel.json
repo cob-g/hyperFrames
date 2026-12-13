@@ -1,0 +1,136 @@
+{
+ "src": "work/source.mov",
+ "transcript": "work/transcript-source.json",
+ "pad": 0.07,
+ "maxGap": 5.0,
+ "keepGap": 0.26,
+ "hold": 3.0,
+ "segments": [
+  {
+   "label": "proof (cold open)",
+   "from": "Today, I have done",
+   "to": "15 second videos",
+   "tail": 0.18
+  },
+  {
+   "label": "name",
+   "from": "My name is Ryan",
+   "to": "My name is Ryan",
+   "tail": 0.18
+  },
+  {
+   "label": "story",
+   "from": "So if you're new to the channel",
+   "to": "six to seven months ago",
+   "after": 20,
+   "tail": 0.18
+  },
+  {
+   "label": "agenda",
+   "from": "And in this video, I'm gonna",
+   "to": "exactly what that is",
+   "after": 40,
+   "tail": 0.18
+  },
+  {
+   "label": "vidorra + motion control",
+   "from": "So first, what you wanna do",
+   "to": "of a few videos",
+   "after": 60,
+   "tail": 0.18
+  },
+  {
+   "label": "example (short)",
+   "from": "So cute",
+   "to": "The lip sync is on point",
+   "after": 140,
+   "tail": 0.18
+  },
+  {
+   "label": "background",
+   "from": "And then what I love too about this",
+   "to": "the deodorant, everything",
+   "after": 160,
+   "tail": 0.18
+  },
+  {
+   "label": "my room",
+   "from": "And this, by the way, was in my room",
+   "to": "which is pretty crazy",
+   "after": 180,
+   "tail": 0.18
+  },
+  {
+   "label": "street realism",
+   "from": "Here's another one",
+   "to": "absolutely incredible",
+   "after": 190,
+   "tail": 0.18
+  },
+  {
+   "label": "step 1",
+   "from": "So if I wanted to create a new image",
+   "to": "pick a video from your phone",
+   "after": 215,
+   "tail": 0.18
+  },
+  {
+   "label": "take a video",
+   "from": "Let's take a quick video here",
+   "to": "say use video",
+   "after": 265,
+   "tail": 0.18
+  },
+  {
+   "label": "sent",
+   "from": "Now it says sent",
+   "to": "do with it",
+   "after": 280,
+   "tail": 0.18
+  },
+  {
+   "label": "the prompt",
+   "from": "So film on your phone",
+   "to": "with @character",
+   "after": 300,
+   "tail": 0.18
+  },
+  {
+   "label": "characters",
+   "from": "We're going to get into this in a minute",
+   "to": "going to start generating",
+   "after": 318,
+   "tail": 0.18
+  },
+  {
+   "label": "generated",
+   "from": "Okay, so now that that is done",
+   "to": "her freckle right there",
+   "after": 345,
+   "tail": 0.18
+  },
+  {
+   "label": "wear it",
+   "from": "Okay, so now we're going to say, wear it",
+   "to": "the product that I chose",
+   "after": 370,
+   "tail": 0.18
+  },
+  {
+   "label": "roster",
+   "from": "And by the way, all of your characters are saved",
+   "to": "I think, pretty cool",
+   "after": 400,
+   "tail": 0.18
+  },
+  {
+   "label": "wear it + tip + end",
+   "from": "And then I just choose wear it",
+   "to": "a character that you made",
+   "after": 418,
+   "tail": 0.18
+  }
+ ],
+ "spell": {},
+ "merge": []
+}

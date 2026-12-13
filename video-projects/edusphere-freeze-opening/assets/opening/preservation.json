@@ -1,0 +1,10 @@
+{
+  "assets/narration-48k.wav": true,
+  "assets/captions.json": true,
+  "assets/subtitles.srt": true,
+  "assets/phrases.json": true,
+  "assets/tutor/phrases.json": true,
+  "assets/scene-map.json": true,
+  "later_scene_source_identical": true,
+  "original_css_preserved": true
+}
