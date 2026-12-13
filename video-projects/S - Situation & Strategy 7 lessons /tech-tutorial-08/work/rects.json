@@ -1,0 +1,490 @@
+{
+ "tabT": {
+  "plate": "target",
+  "r": [
+   820,
+   15,
+   910,
+   76
+  ],
+  "approx": [
+   812,
+   10,
+   916,
+   80
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "tabS": {
+  "plate": "snapshot",
+  "r": [
+   695,
+   15,
+   802,
+   76
+  ],
+  "approx": [
+   688,
+   10,
+   808,
+   80
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "tabI": {
+  "plate": "invest",
+  "r": [
+   1070,
+   15,
+   1202,
+   76
+  ],
+  "approx": [
+   1062,
+   10,
+   1208,
+   80
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "tabD": {
+  "plate": "deal",
+  "r": [
+   1221,
+   15,
+   1396,
+   76
+  ],
+  "approx": [
+   1212,
+   10,
+   1402,
+   80
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "tabE": {
+  "plate": "execute",
+  "r": [
+   1414,
+   15,
+   1514,
+   76
+  ],
+  "approx": [
+   1406,
+   10,
+   1520,
+   80
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "tabR": {
+  "plate": "strategy",
+  "r": [
+   930,
+   15,
+   1051,
+   76
+  ],
+  "approx": [
+   932,
+   30,
+   1046,
+   72
+  ],
+  "snap": "ink",
+  "like": "tabT",
+  "radius": 8,
+  "hug": true
+ },
+ "tabsAll": {
+  "plate": "strategy",
+  "r": [
+   690,
+   12,
+   1520,
+   80
+  ],
+  "approx": [
+   690,
+   12,
+   1520,
+   80
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "snapTitle": {
+  "plate": "snapshot",
+  "r": [
+   784,
+   240,
+   1136,
+   277
+  ],
+  "approx": [
+   785,
+   240,
+   1136,
+   275
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "curSit": {
+  "plate": "snapshot",
+  "r": [
+   219,
+   493,
+   464,
+   526
+  ],
+  "approx": [
+   218,
+   494,
+   465,
+   528
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "rowCap": {
+  "plate": "snapshot",
+  "r": [
+   216,
+   588,
+   1699,
+   630
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "rowGoal": {
+  "plate": "snapshot",
+  "r": [
+   216,
+   731,
+   1699,
+   773
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "recsHead": {
+  "plate": "snapshot",
+  "r": [
+   192,
+   823,
+   574,
+   860
+  ],
+  "approx": [
+   194,
+   822,
+   574,
+   858
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "stepSitu": {
+  "plate": "snapshot",
+  "r": [
+   636,
+   145,
+   783,
+   199
+  ],
+  "approx": [
+   636,
+   146,
+   792,
+   198
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "radius": 30,
+  "hug": true
+ },
+ "stepAfter": {
+  "plate": "snapshot",
+  "r": [
+   871,
+   145,
+   1525,
+   199
+  ],
+  "approx": [
+   868,
+   146,
+   1530,
+   198
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "radius": 30,
+  "hug": true
+ },
+ "tgtTitle": {
+  "plate": "target",
+  "r": [
+   153,
+   131,
+   402,
+   168
+  ],
+  "approx": [
+   156,
+   132,
+   402,
+   164
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "tgtDesc": {
+  "plate": "target",
+  "r": [
+   154,
+   171,
+   1745,
+   230
+  ],
+  "approx": [
+   156,
+   172,
+   1745,
+   229
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "btnNext": {
+  "plate": "target",
+  "r": [
+   738,
+   292,
+   1000,
+   339
+  ],
+  "approx": [
+   734,
+   288,
+   1004,
+   342
+  ],
+  "snap": "box",
+  "contrast": 10,
+  "hug": true,
+  "radius": 6
+ },
+ "mapSuburbs": {
+  "plate": "target",
+  "r": [
+   700,
+   548,
+   1112,
+   884
+  ],
+  "approx": [
+   700,
+   548,
+   1112,
+   884
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "invLead": {
+  "plate": "invest",
+  "r": [
+   173,
+   211,
+   698,
+   245
+  ],
+  "approx": [
+   174,
+   212,
+   698,
+   242
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "invInput": {
+  "plate": "invest",
+  "r": [
+   180,
+   327,
+   668,
+   374
+  ],
+  "approx": [
+   176,
+   322,
+   672,
+   378
+  ],
+  "snap": "box",
+  "contrast": 10,
+  "hug": true,
+  "radius": 6
+ },
+ "invEmpty": {
+  "plate": "invest",
+  "r": [
+   180,
+   443,
+   555,
+   517
+  ],
+  "approx": [
+   182,
+   446,
+   552,
+   512
+  ],
+  "snap": "ink",
+  "pad": 10,
+  "hug": true,
+  "radius": 8
+ },
+ "dealCard": {
+  "plate": "deal",
+  "r": [
+   152,
+   131,
+   1768,
+   254
+  ],
+  "approx": [
+   148,
+   127,
+   1772,
+   258
+  ],
+  "snap": "box",
+  "contrast": 8,
+  "hug": true,
+  "radius": 6
+ },
+ "dealLine": {
+  "plate": "deal",
+  "r": [
+   175,
+   195,
+   916,
+   230
+  ],
+  "approx": [
+   176,
+   198,
+   914,
+   226
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "exTitle": {
+  "plate": "execute",
+  "r": [
+   155,
+   132,
+   1076,
+   208
+  ],
+  "approx": [
+   156,
+   134,
+   1074,
+   204
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "hug": true,
+  "radius": 8
+ },
+ "sysBox": {
+  "plate": "execute",
+  "r": [
+   180,
+   378,
+   1740,
+   843
+  ],
+  "approx": [
+   176,
+   374,
+   1744,
+   848
+  ],
+  "snap": "box",
+  "contrast": 10,
+  "hug": true,
+  "radius": 6
+ },
+ "promptBox": {
+  "plate": "execute",
+  "r": [
+   180,
+   895,
+   1740,
+   988
+  ],
+  "approx": [
+   176,
+   890,
+   1744,
+   992
+  ],
+  "snap": "box",
+  "contrast": 10,
+  "hug": true,
+  "radius": 6
+ },
+ "effort": {
+  "plate": "execute",
+  "r": [
+   175,
+   1002,
+   583,
+   1057
+  ],
+  "approx": [
+   176,
+   1004,
+   582,
+   1056
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ }
+}

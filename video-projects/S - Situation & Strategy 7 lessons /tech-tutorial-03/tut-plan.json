@@ -1,0 +1,411 @@
+{
+ "title": "Your situation: five questions",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "q1",
+  "q2",
+  "q3",
+  "q4",
+  "q5",
+  "q5sel",
+  "snapshot",
+  "location"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1553
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Tutorial 03",
+  "question": "What does Proptix need to know about <em>your situation</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 74.56,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 4.6,
+    "kicker": "Tutorial 03 \u00b7 Part 2",
+    "title": "Your real-world <em>situation</em>",
+    "sub": "five questions about where you are today",
+    "subAt": 0.6
+   },
+   {
+    "t": 55.75,
+    "until": 61.2,
+    "kicker": "The capital question",
+    "title": "What you can access <em>today</em>",
+    "sub": "not what you might raise someday",
+    "subAt": 56.03
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 74.35,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Proptix,"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "PropTix,": "Proptix,",
+   "2,": "two,"
+  },
+  "contextFixes": {
+   "select See": "See",
+   "See my": "My",
+   "My property": "Property",
+   "Property operator": "Operator",
+   "Operator summary": "Summary",
+   "select Next,": "Next:",
+   "Next: location": "Location",
+   "In Part": "part"
+  },
+  "splitAt": [
+   11.56,
+   14.08,
+   20.98,
+   32.98,
+   59.26,
+   66.89,
+   71.66
+  ]
+ },
+ "recap": {
+  "at": 74.05,
+  "hold": 4.6,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "<b>Five questions</b> about your real-world situation",
+   "Be <b>realistic</b>: answer for where you are today",
+   "<b>Capital</b>: what you can genuinely access now"
+  ],
+  "next": "Next: Part 3 \u00b7 Location"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "q1",
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 5.32,
+   "ring": "q1Pill",
+   "until": 6.6,
+   "_": "There are five questions"
+  },
+  {
+   "t": 6.76,
+   "ring": "q1Text",
+   "until": 8.3,
+   "_": "how much time you can commit"
+  },
+  {
+   "t": 8.4,
+   "plate": "q2"
+  },
+  {
+   "t": 8.7,
+   "ring": "q2Text",
+   "until": 9.8,
+   "_": "your access to capital"
+  },
+  {
+   "t": 9.85,
+   "plate": "q3"
+  },
+  {
+   "t": 10.1,
+   "ring": "q3Text",
+   "until": 11.4,
+   "_": "your property experience"
+  },
+  {
+   "t": 11.45,
+   "plate": "q4"
+  },
+  {
+   "t": 11.72,
+   "ring": "q4Text",
+   "until": 15.2,
+   "_": "your confidence when speaking with sellers or agents and making offers"
+  },
+  {
+   "t": 15.3,
+   "plate": "q5"
+  },
+  {
+   "t": 15.74,
+   "ring": "q5Text",
+   "until": 17.9,
+   "_": "and your main reason for getting involved in property"
+  },
+  {
+   "t": 18.8,
+   "plate": "q1",
+   "_": "Let's move through the questions"
+  },
+  {
+   "t": 21.08,
+   "rings": [
+    "q1optA",
+    "q1optB",
+    "q1optC",
+    "q1optD"
+   ],
+   "stagger": 0.13,
+   "until": 22.7,
+   "_": "the type of information requested"
+  },
+  {
+   "t": 22.85,
+   "plate": "snapshot",
+   "cam": [
+    0,
+    120,
+    1920,
+    1200
+   ],
+   "s": 1,
+   "dur": 0.01,
+   "stay": true,
+   "_": "Your time and capital matter",
+   "cy": 577
+  },
+  {
+   "t": 23.08,
+   "ring": "rowTime",
+   "until": 26.5,
+   "_": "Your time"
+  },
+  {
+   "t": 23.64,
+   "ring": "rowCap",
+   "until": 26.5,
+   "_": "and capital"
+  },
+  {
+   "t": 26.68,
+   "ring": "recHead",
+   "until": 29.9,
+   "_": "which strategies may be realistic for your circumstances"
+  },
+  {
+   "t": 27.58,
+   "rings": [
+    "timePoor",
+    "expPoor"
+   ],
+   "stagger": 0.15,
+   "until": 29.9
+  },
+  {
+   "t": 30.32,
+   "ring": "rowExp",
+   "until": 34.9,
+   "_": "Your experience"
+  },
+  {
+   "t": 31.36,
+   "ring": "rowConf",
+   "until": 34.9,
+   "_": "confidence"
+  },
+  {
+   "t": 32.18,
+   "ring": "rowGoal",
+   "until": 34.9,
+   "_": "and goals"
+  },
+  {
+   "t": 35.6,
+   "plate": "q3",
+   "cam": "BASE",
+   "dur": 0.01,
+   "_": "Be realistic here"
+  },
+  {
+   "t": 38.56,
+   "ring": "q3optB",
+   "tone": "green",
+   "until": 43.6,
+   "_": "if you've watched property courses but haven't completed a deal ... choose the option that reflects that"
+  },
+  {
+   "t": 43.85,
+   "plate": "snapshot",
+   "cam": [
+    0,
+    120,
+    1920,
+    1200
+   ],
+   "s": 1,
+   "dur": 0.01,
+   "stay": true,
+   "_": "It's a genuine starting point",
+   "cy": 577
+  },
+  {
+   "t": 44.34,
+   "ring": "pillExp",
+   "tone": "green",
+   "until": 47.4,
+   "_": "a genuine starting point (Experience Level: Theory Only)"
+  },
+  {
+   "t": 47.6,
+   "plate": "q2",
+   "cam": "BASE",
+   "dur": 0.01,
+   "_": "Pay particular attention to the capital question"
+  },
+  {
+   "t": 49.16,
+   "ring": "q2Text",
+   "until": 50.7,
+   "_": "the capital question"
+  },
+  {
+   "t": 52.12,
+   "until": 55.6,
+   "_": "the cash, equity or finance you can genuinely access today",
+   "ring": "q2Phrase"
+  },
+  {
+   "t": 61.35,
+   "plate": "q5sel",
+   "_": "Once you've answered all five questions"
+  },
+  {
+   "t": 63.13,
+   "ring": "q5pct",
+   "until": 64.7,
+   "_": "all five questions (100% Complete)"
+  },
+  {
+   "t": 64.9,
+   "plate": "snapshot",
+   "cam": [
+    0,
+    120,
+    1920,
+    1200
+   ],
+   "s": 1,
+   "dur": 0.01,
+   "stay": true,
+   "_": "select See My Property Operator Summary (the button only shows a spinner in the recording) -> the summary",
+   "cy": 577
+  },
+  {
+   "t": 66.36,
+   "ring": "snapTitle",
+   "until": 68.5,
+   "_": "to review your snapshot"
+  },
+  {
+   "t": 68.55,
+   "cam": [
+    0,
+    460,
+    1920,
+    1540
+   ],
+   "s": 1,
+   "stay": true,
+   "_": "scroll to Next: Location"
+  },
+  {
+   "t": 69.75,
+   "ring": "btnNextLoc",
+   "until": 71.0,
+   "_": "select Next: Location"
+  },
+  {
+   "t": 70.95,
+   "click": "btnNextLoc"
+  },
+  {
+   "t": 71.07,
+   "plate": "location",
+   "cam": "BASE",
+   "dur": 0.01
+  },
+  {
+   "t": 72.66,
+   "ring": "homeLabel",
+   "until": 74.0,
+   "_": "your home base"
+  },
+  {
+   "t": 73.52,
+   "ring": "driveHead",
+   "until": 74.0,
+   "_": "and travel range"
+  }
+ ]
+}

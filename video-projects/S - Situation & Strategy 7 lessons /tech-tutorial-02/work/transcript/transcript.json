@@ -1,0 +1,987 @@
+[
+  {
+    "text": "The",
+    "start": 0.02,
+    "end": 0.17
+  },
+  {
+    "text": "first",
+    "start": 0.34,
+    "end": 0.38
+  },
+  {
+    "text": "part",
+    "start": 0.46,
+    "end": 0.59
+  },
+  {
+    "text": "of",
+    "start": 0.72,
+    "end": 0.8
+  },
+  {
+    "text": "your",
+    "start": 0.8,
+    "end": 1.03
+  },
+  {
+    "text": "situation",
+    "start": 1.03,
+    "end": 1.55
+  },
+  {
+    "text": "profile",
+    "start": 1.55,
+    "end": 2
+  },
+  {
+    "text": "is",
+    "start": 2,
+    "end": 2.28
+  },
+  {
+    "text": "the",
+    "start": 2.28,
+    "end": 2.4
+  },
+  {
+    "text": "personality",
+    "start": 2.47,
+    "end": 3.17
+  },
+  {
+    "text": "questionnaire.",
+    "start": 3.17,
+    "end": 4.56
+  },
+  {
+    "text": "You'll",
+    "start": 4.58,
+    "end": 4.88
+  },
+  {
+    "text": "see",
+    "start": 4.9,
+    "end": 5.04
+  },
+  {
+    "text": "30",
+    "start": 5.04,
+    "end": 5.37
+  },
+  {
+    "text": "questions",
+    "start": 5.37,
+    "end": 5.86
+  },
+  {
+    "text": "designed",
+    "start": 5.86,
+    "end": 6.3
+  },
+  {
+    "text": "to",
+    "start": 6.3,
+    "end": 6.37
+  },
+  {
+    "text": "identify",
+    "start": 6.46,
+    "end": 6.87
+  },
+  {
+    "text": "your",
+    "start": 6.92,
+    "end": 7.16
+  },
+  {
+    "text": "property",
+    "start": 7.16,
+    "end": 7.72
+  },
+  {
+    "text": "operator",
+    "start": 7.72,
+    "end": 8.27
+  },
+  {
+    "text": "style,",
+    "start": 8.27,
+    "end": 8.76
+  },
+  {
+    "text": "described",
+    "start": 9.07,
+    "end": 9.18
+  },
+  {
+    "text": "in",
+    "start": 9.18,
+    "end": 9.2
+  },
+  {
+    "text": "PropTix",
+    "start": 9.61,
+    "end": 9.85
+  },
+  {
+    "text": "as",
+    "start": 9.85,
+    "end": 9.87
+  },
+  {
+    "text": "a",
+    "start": 10,
+    "end": 10.09
+  },
+  {
+    "text": "compass",
+    "start": 10.09,
+    "end": 10.67
+  },
+  {
+    "text": "archetype.",
+    "start": 10.67,
+    "end": 11.68
+  },
+  {
+    "text": "You",
+    "start": 11.74,
+    "end": 11.93
+  },
+  {
+    "text": "are",
+    "start": 12.06,
+    "end": 12.11
+  },
+  {
+    "text": "not",
+    "start": 12.18,
+    "end": 12.31
+  },
+  {
+    "text": "being",
+    "start": 12.44,
+    "end": 12.7
+  },
+  {
+    "text": "tested,",
+    "start": 12.7,
+    "end": 13.26
+  },
+  {
+    "text": "and",
+    "start": 13.26,
+    "end": 13.47
+  },
+  {
+    "text": "there",
+    "start": 13.47,
+    "end": 13.82
+  },
+  {
+    "text": "is",
+    "start": 13.82,
+    "end": 13.96
+  },
+  {
+    "text": "no",
+    "start": 13.96,
+    "end": 14.1
+  },
+  {
+    "text": "correct",
+    "start": 14.1,
+    "end": 14.59
+  },
+  {
+    "text": "personality",
+    "start": 14.59,
+    "end": 15.34
+  },
+  {
+    "text": "to",
+    "start": 15.37,
+    "end": 15.44
+  },
+  {
+    "text": "aim",
+    "start": 15.44,
+    "end": 15.71
+  },
+  {
+    "text": "for.",
+    "start": 15.71,
+    "end": 16.16
+  },
+  {
+    "text": "The",
+    "start": 16.18,
+    "end": 16.36
+  },
+  {
+    "text": "purpose",
+    "start": 16.5,
+    "end": 16.76
+  },
+  {
+    "text": "is",
+    "start": 16.88,
+    "end": 16.95
+  },
+  {
+    "text": "to",
+    "start": 16.95,
+    "end": 17.08
+  },
+  {
+    "text": "understand",
+    "start": 17.08,
+    "end": 17.74
+  },
+  {
+    "text": "how",
+    "start": 17.74,
+    "end": 17.94
+  },
+  {
+    "text": "you",
+    "start": 17.94,
+    "end": 18.14
+  },
+  {
+    "text": "prefer",
+    "start": 18.14,
+    "end": 18.54
+  },
+  {
+    "text": "to",
+    "start": 18.54,
+    "end": 18.67
+  },
+  {
+    "text": "make",
+    "start": 18.67,
+    "end": 18.93
+  },
+  {
+    "text": "decisions",
+    "start": 18.93,
+    "end": 19.51
+  },
+  {
+    "text": "and",
+    "start": 19.53,
+    "end": 19.72
+  },
+  {
+    "text": "handle",
+    "start": 19.72,
+    "end": 19.88
+  },
+  {
+    "text": "uncertainty,",
+    "start": 20.67,
+    "end": 21
+  },
+  {
+    "text": "so",
+    "start": 21.02,
+    "end": 21.12
+  },
+  {
+    "text": "the",
+    "start": 21.12,
+    "end": 21.34
+  },
+  {
+    "text": "platform",
+    "start": 21.34,
+    "end": 21.78
+  },
+  {
+    "text": "can",
+    "start": 21.78,
+    "end": 21.96
+  },
+  {
+    "text": "communicate",
+    "start": 21.96,
+    "end": 22.62
+  },
+  {
+    "text": "in",
+    "start": 22.62,
+    "end": 22.74
+  },
+  {
+    "text": "a",
+    "start": 22.74,
+    "end": 22.8
+  },
+  {
+    "text": "way",
+    "start": 22.8,
+    "end": 22.98
+  },
+  {
+    "text": "that",
+    "start": 22.98,
+    "end": 23.2
+  },
+  {
+    "text": "suits",
+    "start": 23.22,
+    "end": 23.51
+  },
+  {
+    "text": "you",
+    "start": 23.52,
+    "end": 23.72
+  },
+  {
+    "text": "and",
+    "start": 23.72,
+    "end": 23.93
+  },
+  {
+    "text": "inform",
+    "start": 23.93,
+    "end": 24.35
+  },
+  {
+    "text": "your",
+    "start": 24.35,
+    "end": 24.62
+  },
+  {
+    "text": "strategy",
+    "start": 24.62,
+    "end": 24.73
+  },
+  {
+    "text": "recommendation.",
+    "start": 25.51,
+    "end": 26.46
+  },
+  {
+    "text": "As",
+    "start": 26.5,
+    "end": 26.59
+  },
+  {
+    "text": "you",
+    "start": 26.59,
+    "end": 26.82
+  },
+  {
+    "text": "move",
+    "start": 26.82,
+    "end": 26.99
+  },
+  {
+    "text": "through",
+    "start": 26.99,
+    "end": 27.39
+  },
+  {
+    "text": "the",
+    "start": 27.39,
+    "end": 27.52
+  },
+  {
+    "text": "questionnaire,",
+    "start": 27.61,
+    "end": 28.42
+  },
+  {
+    "text": "read",
+    "start": 28.42,
+    "end": 28.65
+  },
+  {
+    "text": "each",
+    "start": 28.65,
+    "end": 28.88
+  },
+  {
+    "text": "prompt",
+    "start": 28.88,
+    "end": 29.22
+  },
+  {
+    "text": "and",
+    "start": 29.22,
+    "end": 29.39
+  },
+  {
+    "text": "choose",
+    "start": 29.39,
+    "end": 29.7
+  },
+  {
+    "text": "the",
+    "start": 29.73,
+    "end": 29.9
+  },
+  {
+    "text": "option",
+    "start": 29.9,
+    "end": 30.19
+  },
+  {
+    "text": "that",
+    "start": 30.26,
+    "end": 30.51
+  },
+  {
+    "text": "feels",
+    "start": 30.51,
+    "end": 30.76
+  },
+  {
+    "text": "most",
+    "start": 30.76,
+    "end": 31.1
+  },
+  {
+    "text": "like",
+    "start": 31.1,
+    "end": 31.36
+  },
+  {
+    "text": "you",
+    "start": 31.48,
+    "end": 31.67
+  },
+  {
+    "text": "in",
+    "start": 31.67,
+    "end": 31.8
+  },
+  {
+    "text": "practice.",
+    "start": 31.89,
+    "end": 32.76
+  },
+  {
+    "text": "Don't",
+    "start": 32.78,
+    "end": 33.04
+  },
+  {
+    "text": "spend",
+    "start": 33.1,
+    "end": 33.33
+  },
+  {
+    "text": "time",
+    "start": 33.33,
+    "end": 33.56
+  },
+  {
+    "text": "trying",
+    "start": 33.56,
+    "end": 33.9
+  },
+  {
+    "text": "to",
+    "start": 33.9,
+    "end": 33.94
+  },
+  {
+    "text": "predict",
+    "start": 34.04,
+    "end": 34.38
+  },
+  {
+    "text": "which",
+    "start": 34.45,
+    "end": 34.7
+  },
+  {
+    "text": "response",
+    "start": 34.7,
+    "end": 35.16
+  },
+  {
+    "text": "will",
+    "start": 35.16,
+    "end": 35.38
+  },
+  {
+    "text": "get",
+    "start": 35.47,
+    "end": 35.56
+  },
+  {
+    "text": "the",
+    "start": 35.56,
+    "end": 35.72
+  },
+  {
+    "text": "best",
+    "start": 35.72,
+    "end": 35.96
+  },
+  {
+    "text": "property",
+    "start": 35.96,
+    "end": 36.42
+  },
+  {
+    "text": "strategy.",
+    "start": 36.42,
+    "end": 37.62
+  },
+  {
+    "text": "That",
+    "start": 37.74,
+    "end": 37.91
+  },
+  {
+    "text": "would",
+    "start": 38.06,
+    "end": 38.22
+  },
+  {
+    "text": "defeat",
+    "start": 38.22,
+    "end": 38.56
+  },
+  {
+    "text": "the",
+    "start": 38.56,
+    "end": 38.73
+  },
+  {
+    "text": "purpose.",
+    "start": 38.73,
+    "end": 39.32
+  },
+  {
+    "text": "Once",
+    "start": 39.32,
+    "end": 39.66
+  },
+  {
+    "text": "you've",
+    "start": 39.66,
+    "end": 39.91
+  },
+  {
+    "text": "answered",
+    "start": 40.04,
+    "end": 40.48
+  },
+  {
+    "text": "the",
+    "start": 40.48,
+    "end": 40.67
+  },
+  {
+    "text": "questions,",
+    "start": 40.67,
+    "end": 41.38
+  },
+  {
+    "text": "select",
+    "start": 41.38,
+    "end": 41.72
+  },
+  {
+    "text": "Complete",
+    "start": 41.79,
+    "end": 42.29
+  },
+  {
+    "text": "Assessment.",
+    "start": 42.29,
+    "end": 43.04
+  },
+  {
+    "text": "In",
+    "start": 43.2,
+    "end": 43.32
+  },
+  {
+    "text": "some",
+    "start": 43.52,
+    "end": 43.57
+  },
+  {
+    "text": "cases,",
+    "start": 43.64,
+    "end": 44.11
+  },
+  {
+    "text": "PropTix",
+    "start": 44.11,
+    "end": 44.61
+  },
+  {
+    "text": "may",
+    "start": 44.61,
+    "end": 44.8
+  },
+  {
+    "text": "ask",
+    "start": 44.87,
+    "end": 44.99
+  },
+  {
+    "text": "a",
+    "start": 45.08,
+    "end": 45.12
+  },
+  {
+    "text": "few",
+    "start": 45.12,
+    "end": 45.34
+  },
+  {
+    "text": "additional",
+    "start": 45.34,
+    "end": 46.07
+  },
+  {
+    "text": "tiebreaker",
+    "start": 46.07,
+    "end": 46.8
+  },
+  {
+    "text": "questions",
+    "start": 46.8,
+    "end": 46.91
+  },
+  {
+    "text": "to",
+    "start": 46.91,
+    "end": 47.69
+  },
+  {
+    "text": "help",
+    "start": 47.69,
+    "end": 47.83
+  },
+  {
+    "text": "determine",
+    "start": 47.92,
+    "end": 48.32
+  },
+  {
+    "text": "your",
+    "start": 48.32,
+    "end": 48.42
+  },
+  {
+    "text": "primary",
+    "start": 48.78,
+    "end": 49.25
+  },
+  {
+    "text": "archetype.",
+    "start": 49.25,
+    "end": 50.64
+  },
+  {
+    "text": "When",
+    "start": 50.64,
+    "end": 50.98
+  },
+  {
+    "text": "you",
+    "start": 50.98,
+    "end": 51.11
+  },
+  {
+    "text": "finish,",
+    "start": 51.11,
+    "end": 51.65
+  },
+  {
+    "text": "you'll",
+    "start": 51.65,
+    "end": 52.05
+  },
+  {
+    "text": "see",
+    "start": 52.05,
+    "end": 52.25
+  },
+  {
+    "text": "your",
+    "start": 52.25,
+    "end": 52.45
+  },
+  {
+    "text": "personality",
+    "start": 52.54,
+    "end": 53.26
+  },
+  {
+    "text": "result,",
+    "start": 53.35,
+    "end": 53.82
+  },
+  {
+    "text": "including",
+    "start": 53.82,
+    "end": 54.35
+  },
+  {
+    "text": "your",
+    "start": 54.35,
+    "end": 55.15
+  },
+  {
+    "text": "archetype,",
+    "start": 55.15,
+    "end": 55.46
+  },
+  {
+    "text": "key",
+    "start": 55.46,
+    "end": 55.66
+  },
+  {
+    "text": "traits,",
+    "start": 55.66,
+    "end": 56.32
+  },
+  {
+    "text": "property",
+    "start": 56.66,
+    "end": 56.84
+  },
+  {
+    "text": "investment",
+    "start": 56.84,
+    "end": 57.49
+  },
+  {
+    "text": "strengths,",
+    "start": 57.49,
+    "end": 58.13
+  },
+  {
+    "text": "and",
+    "start": 58.22,
+    "end": 58.39
+  },
+  {
+    "text": "potential",
+    "start": 58.39,
+    "end": 58.94
+  },
+  {
+    "text": "blind",
+    "start": 59.03,
+    "end": 59.28
+  },
+  {
+    "text": "spots.",
+    "start": 59.28,
+    "end": 59.84
+  },
+  {
+    "text": "You",
+    "start": 59.84,
+    "end": 60.18
+  },
+  {
+    "text": "can",
+    "start": 60.18,
+    "end": 60.22
+  },
+  {
+    "text": "also",
+    "start": 60.3,
+    "end": 60.6
+  },
+  {
+    "text": "select",
+    "start": 60.6,
+    "end": 61.01
+  },
+  {
+    "text": "See",
+    "start": 61.12,
+    "end": 61.29
+  },
+  {
+    "text": "my",
+    "start": 61.29,
+    "end": 61.44
+  },
+  {
+    "text": "full",
+    "start": 61.44,
+    "end": 61.65
+  },
+  {
+    "text": "property",
+    "start": 61.74,
+    "end": 62.35
+  },
+  {
+    "text": "operator",
+    "start": 62.35,
+    "end": 62.87
+  },
+  {
+    "text": "report",
+    "start": 62.95,
+    "end": 63.42
+  },
+  {
+    "text": "to",
+    "start": 63.42,
+    "end": 63.56
+  },
+  {
+    "text": "download",
+    "start": 63.56,
+    "end": 63.63
+  },
+  {
+    "text": "your",
+    "start": 64.35,
+    "end": 64.48
+  },
+  {
+    "text": "report.",
+    "start": 64.48,
+    "end": 65.24
+  },
+  {
+    "text": "When",
+    "start": 65.24,
+    "end": 65.58
+  },
+  {
+    "text": "you're",
+    "start": 65.58,
+    "end": 66
+  },
+  {
+    "text": "ready,",
+    "start": 66,
+    "end": 66.53
+  },
+  {
+    "text": "select",
+    "start": 66.53,
+    "end": 66.99
+  },
+  {
+    "text": "Next,",
+    "start": 66.99,
+    "end": 67.44
+  },
+  {
+    "text": "Situation",
+    "start": 67.44,
+    "end": 68.13
+  },
+  {
+    "text": "to",
+    "start": 68.13,
+    "end": 68.27
+  },
+  {
+    "text": "continue.",
+    "start": 68.27,
+    "end": 68.97
+  },
+  {
+    "text": "Your",
+    "start": 68.97,
+    "end": 69.5
+  },
+  {
+    "text": "archetype",
+    "start": 69.5,
+    "end": 69.95
+  },
+  {
+    "text": "may",
+    "start": 69.95,
+    "end": 70.13
+  },
+  {
+    "text": "also",
+    "start": 70.13,
+    "end": 70.33
+  },
+  {
+    "text": "be",
+    "start": 70.44,
+    "end": 70.49
+  },
+  {
+    "text": "reflected",
+    "start": 70.49,
+    "end": 70.97
+  },
+  {
+    "text": "in",
+    "start": 71.06,
+    "end": 71.16
+  },
+  {
+    "text": "your",
+    "start": 71.16,
+    "end": 71.4
+  },
+  {
+    "text": "written",
+    "start": 71.4,
+    "end": 71.78
+  },
+  {
+    "text": "strategy",
+    "start": 71.87,
+    "end": 72.32
+  },
+  {
+    "text": "recommendation,",
+    "start": 72.32,
+    "end": 73.36
+  },
+  {
+    "text": "which",
+    "start": 73.36,
+    "end": 73.44
+  },
+  {
+    "text": "we'll",
+    "start": 73.44,
+    "end": 73.56
+  },
+  {
+    "text": "explore",
+    "start": 73.9,
+    "end": 74.03
+  },
+  {
+    "text": "in",
+    "start": 74.03,
+    "end": 74.15
+  },
+  {
+    "text": "its",
+    "start": 74.29,
+    "end": 74.36
+  },
+  {
+    "text": "own",
+    "start": 74.36,
+    "end": 74.56
+  },
+  {
+    "text": "tutorial.",
+    "start": 74.56,
+    "end": 75.32
+  }
+]

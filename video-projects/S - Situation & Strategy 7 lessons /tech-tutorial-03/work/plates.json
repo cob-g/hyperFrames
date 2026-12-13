@@ -1,0 +1,158 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [
+  1920,
+  1080,
+  0,
+  0
+ ],
+ "plates": {
+  "q1": [
+   1.0,
+   24.0,
+   1
+  ],
+  "q2": [
+   27.5,
+   36.5,
+   1
+  ],
+  "q3": [
+   39.5,
+   48.5,
+   1
+  ],
+  "q4": [
+   51.0,
+   58.5,
+   2
+  ],
+  "q5": [
+   60.5,
+   72.0,
+   1
+  ],
+  "q5sel": [
+   75.0,
+   82.3,
+   2
+  ],
+  "q5low": [
+   84.1,
+   85.4,
+   4
+  ],
+  "snapshot": [
+   86.5,
+   98.0,
+   1
+  ],
+  "location": [
+   101.5,
+   140.0,
+   0.5
+  ]
+ },
+ "patches": [
+  {
+   "plate": "q1",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "q2",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "q3",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "q4",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "q5",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "q5sel",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "location",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  }
+ ],
+ "upscale": 2,
+ "out": "assets/plates"
+}

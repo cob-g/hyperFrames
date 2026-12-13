@@ -1,0 +1,575 @@
+{
+ "duration": 75.8,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 70.8,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 57.35,
+   "dur": 1.2,
+   "label": "[0,345,1920,1425]",
+   "auto": false,
+   "x": 0,
+   "y": -345,
+   "s": 1
+  },
+  {
+   "t": 60,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 8.56,
+   "until": 10.45,
+   "r": "homeHint"
+  },
+  {
+   "t": 10.52,
+   "until": 13.6,
+   "r": "homeInput"
+  },
+  {
+   "t": 14.26,
+   "until": 15.55,
+   "r": "selCard"
+  },
+  {
+   "t": 15.86,
+   "until": 18.5,
+   "r": "driveHead"
+  },
+  {
+   "t": 17.46,
+   "until": 18.5,
+   "r": "driveSub"
+  },
+  {
+   "t": 18.93,
+   "until": 22.2,
+   "r": "chip30"
+  },
+  {
+   "t": 19.5,
+   "until": 22.2,
+   "r": "chip60"
+  },
+  {
+   "t": 20.49,
+   "until": 22.2,
+   "r": "chip120"
+  },
+  {
+   "t": 23.94,
+   "until": 27.2,
+   "r": "pageSub"
+  },
+  {
+   "t": 27.7,
+   "until": 31.8,
+   "r": "stepLoc"
+  },
+  {
+   "t": 28.48,
+   "until": 31.8,
+   "r": "stepStrat"
+  },
+  {
+   "t": 32.32,
+   "until": 35.5,
+   "r": "chip30"
+  },
+  {
+   "t": 35.84,
+   "until": 38.45,
+   "r": "chip120"
+  },
+  {
+   "t": 38.48,
+   "until": 43.1,
+   "r": "chip120"
+  },
+  {
+   "t": 49.38,
+   "until": 53.5,
+   "r": "chip120"
+  },
+  {
+   "t": 54.62,
+   "until": 57.3,
+   "r": "selCard"
+  },
+  {
+   "t": 58.8,
+   "until": 60.1,
+   "r": "btnSave"
+  },
+  {
+   "t": 60.9,
+   "until": 63.2,
+   "r": "stepLoc"
+  },
+  {
+   "t": 65.98,
+   "until": 70.5,
+   "r": "navTarget"
+  }
+ ],
+ "clicks": [],
+ "captions": [
+  {
+   "t": 1.84,
+   "out": 4.02,
+   "text": "Part three sets your project base"
+  },
+  {
+   "t": 4.04,
+   "out": 5.72,
+   "text": "and the area you're willing to travel to"
+  },
+  {
+   "t": 5.74,
+   "out": 7.98,
+   "text": "assess and manage a property."
+  },
+  {
+   "t": 8,
+   "out": 10.42,
+   "text": "Start by searching for a suburb or postcode"
+  },
+  {
+   "t": 10.44,
+   "out": 13.68,
+   "text": "where you live, invest or plan to operate."
+  },
+  {
+   "t": 13.7,
+   "out": 15.56,
+   "text": "Select the appropriate result,"
+  },
+  {
+   "t": 15.58,
+   "out": 17.36,
+   "text": "then choose the maximum driving time"
+  },
+  {
+   "t": 17.38,
+   "out": 18.83,
+   "text": "you're comfortable with."
+  },
+  {
+   "t": 18.85,
+   "out": 22.46,
+   "text": "30, 60 or 120 minutes."
+  },
+  {
+   "t": 22.48,
+   "out": 24.44,
+   "text": "This setting helps Proptix identify"
+  },
+  {
+   "t": 24.46,
+   "out": 27.42,
+   "text": "nearby suburbs within your preferred travel range."
+  },
+  {
+   "t": 27.44,
+   "out": 29.68,
+   "text": "Your location and strategy also help"
+  },
+  {
+   "t": 29.7,
+   "out": 32.1,
+   "text": "inform the suburbs suggested to you."
+  },
+  {
+   "t": 32.12,
+   "out": 33.3,
+   "text": "A shorter travel range"
+  },
+  {
+   "t": 33.32,
+   "out": 35.64,
+   "text": "may give you fewer suburbs to consider."
+  },
+  {
+   "t": 35.66,
+   "out": 38.38,
+   "text": "A longer range can open up more possibilities,"
+  },
+  {
+   "t": 38.4,
+   "out": 41.36,
+   "text": "but it may also mean longer drives for inspections,"
+  },
+  {
+   "t": 41.38,
+   "out": 43.52,
+   "text": "trades and project oversight."
+  },
+  {
+   "t": 43.54,
+   "out": 44.76,
+   "text": "Think practically,"
+  },
+  {
+   "t": 44.78,
+   "out": 47.14,
+   "text": "particularly if your plan involves a renovation"
+  },
+  {
+   "t": 47.16,
+   "out": 49.16,
+   "text": "that needs regular site visits."
+  },
+  {
+   "t": 49.18,
+   "out": 51.58,
+   "text": "A broader search isn't automatically better"
+  },
+  {
+   "t": 51.6,
+   "out": 54.14,
+   "text": "if you can't comfortably manage the distance."
+  },
+  {
+   "t": 54.16,
+   "out": 55.8,
+   "text": "Choose a base and travel range"
+  },
+  {
+   "t": 55.82,
+   "out": 57.86,
+   "text": "that fit your current circumstances,"
+  },
+  {
+   "t": 57.88,
+   "out": 59.96,
+   "text": "then select Save My Base."
+  },
+  {
+   "t": 59.98,
+   "out": 61.5,
+   "text": "You can return to your profile"
+  },
+  {
+   "t": 61.52,
+   "out": 63.38,
+   "text": "and change these settings later."
+  },
+  {
+   "t": 63.4,
+   "out": 66.46,
+   "text": "There's also an Add a suburb manually option in Target"
+  },
+  {
+   "t": 66.48,
+   "out": 68.72,
+   "text": "if you want to evaluate a specific suburb"
+  },
+  {
+   "t": 68.74,
+   "out": 70.78,
+   "text": "that isn't in the recommended list."
+  },
+  {
+   "t": 70.8,
+   "out": 73.32,
+   "text": "We'll cover that in the Target tutorial."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 7.5,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 8.56,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 10.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.26,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 15.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 18.93,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 19.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.49,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.94,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 35.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 38.48,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 43.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 48.95,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 49.38,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 54.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 57.45,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 58.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 60.1,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 60.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 65.98,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 71,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 71.47,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 71.89,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 72.31,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 72.8,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

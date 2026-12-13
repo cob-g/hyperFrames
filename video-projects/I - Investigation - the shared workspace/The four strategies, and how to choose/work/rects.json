@@ -1,0 +1,479 @@
+{
+ "tabRen_top": {
+  "plate": "top",
+  "r": [
+   172,
+   698,
+   269,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   170,
+   692,
+   272,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabNB_top": {
+  "plate": "top",
+  "r": [
+   296,
+   698,
+   504,
+   724
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   294,
+   692,
+   507,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabSub_top": {
+  "plate": "top",
+  "r": [
+   531,
+   698,
+   632,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   529,
+   692,
+   634,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabHyb_top": {
+  "plate": "top",
+  "r": [
+   659,
+   698,
+   722,
+   726
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   656,
+   692,
+   724,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabRen_nb": {
+  "plate": "nb",
+  "r": [
+   172,
+   698,
+   269,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   170,
+   692,
+   272,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabNB_nb": {
+  "plate": "nb",
+  "r": [
+   296,
+   697,
+   504,
+   724
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   294,
+   692,
+   507,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabSub_nb": {
+  "plate": "nb",
+  "r": [
+   531,
+   698,
+   632,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   529,
+   692,
+   634,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabHyb_nb": {
+  "plate": "nb",
+  "r": [
+   659,
+   698,
+   721,
+   726
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   656,
+   692,
+   724,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabRen_sub": {
+  "plate": "sub",
+  "r": [
+   172,
+   698,
+   269,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   170,
+   692,
+   272,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabNB_sub": {
+  "plate": "sub",
+  "r": [
+   296,
+   697,
+   504,
+   724
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   294,
+   692,
+   507,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabSub_sub": {
+  "plate": "sub",
+  "r": [
+   531,
+   698,
+   632,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   529,
+   692,
+   634,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabHyb_sub": {
+  "plate": "sub",
+  "r": [
+   659,
+   698,
+   721,
+   726
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   656,
+   692,
+   724,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabRen_hyb": {
+  "plate": "hyb",
+  "r": [
+   172,
+   698,
+   269,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   170,
+   692,
+   272,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabNB_hyb": {
+  "plate": "hyb",
+  "r": [
+   296,
+   697,
+   504,
+   724
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   294,
+   692,
+   507,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabSub_hyb": {
+  "plate": "hyb",
+  "r": [
+   531,
+   698,
+   632,
+   723
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   529,
+   692,
+   634,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabHyb_hyb": {
+  "plate": "hyb",
+  "r": [
+   659,
+   698,
+   721,
+   726
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   656,
+   692,
+   724,
+   728
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "tabRow": {
+  "plate": "top",
+  "r": [
+   160,
+   688,
+   736,
+   738
+  ],
+  "ringPad": 10
+ },
+ "tabRowH": {
+  "plate": "hyb",
+  "r": [
+   160,
+   688,
+   736,
+   738
+  ],
+  "ringPad": 10
+ },
+ "rowCos": {
+  "plate": "top",
+  "r": [
+   172,
+   809,
+   900,
+   861
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "rowStr": {
+  "plate": "top",
+  "r": [
+   172,
+   874,
+   900,
+   926
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "nbOpts": {
+  "plate": "nb",
+  "r": [
+   189,
+   810,
+   613,
+   930
+  ],
+  "snap": "ink",
+  "ringPad": 14,
+  "approx": [
+   178,
+   812,
+   612,
+   928
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "subNew": {
+  "plate": "sub",
+  "r": [
+   172,
+   809,
+   900,
+   861
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "hybHead": {
+  "plate": "hyb",
+  "r": [
+   173,
+   773,
+   517,
+   801
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   176,
+   772,
+   516,
+   800
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "hybList": {
+  "plate": "hyb",
+  "r": [
+   172,
+   811,
+   448,
+   938
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   176,
+   808,
+   450,
+   936
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "hRen": {
+  "plate": "hyb",
+  "r": [
+   172,
+   807,
+   480,
+   839
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "hSub": {
+  "plate": "hyb",
+  "r": [
+   172,
+   839,
+   480,
+   871
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "hBuild": {
+  "plate": "hyb",
+  "r": [
+   172,
+   872,
+   480,
+   904
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "hSell": {
+  "plate": "hyb",
+  "r": [
+   172,
+   904,
+   480,
+   936
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "hNote": {
+  "plate": "hyb",
+  "r": [
+   174,
+   945,
+   619,
+   969
+  ],
+  "snap": "ink",
+  "ringPad": 12,
+  "approx": [
+   176,
+   946,
+   616,
+   968
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "qPill": {
+  "plate": "q1",
+  "r": [
+   890,
+   452,
+   1050,
+   494
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "approx": [
+   876,
+   450,
+   1064,
+   498
+  ],
+  "hug": true
+ },
+ "profHead": {
+  "plate": "q1",
+  "r": [
+   164,
+   240,
+   583,
+   277
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   162,
+   238,
+   592,
+   276
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "profSub": {
+  "plate": "q1",
+  "r": [
+   165,
+   281,
+   991,
+   311
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   162,
+   280,
+   998,
+   310
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "optA": {
+  "plate": "q1",
+  "r": [
+   208,
+   583,
+   642,
+   662
+  ],
+  "snap": "box",
+  "radius": 8,
+  "approx": [
+   202,
+   577,
+   648,
+   667
+  ],
+  "hug": true
+ },
+ "optB": {
+  "plate": "q1",
+  "r": [
+   208,
+   680,
+   571,
+   759
+  ],
+  "snap": "box",
+  "radius": 8,
+  "approx": [
+   202,
+   675,
+   576,
+   764
+  ],
+  "hug": true
+ },
+ "optC": {
+  "plate": "q1",
+  "r": [
+   208,
+   778,
+   579,
+   857
+  ],
+  "snap": "box",
+  "radius": 8,
+  "approx": [
+   202,
+   772,
+   585,
+   862
+  ],
+  "hug": true
+ },
+ "optD": {
+  "plate": "q1",
+  "r": [
+   208,
+   875,
+   611,
+   954
+  ],
+  "snap": "box",
+  "radius": 8,
+  "approx": [
+   202,
+   870,
+   617,
+   959
+  ],
+  "hug": true
+ },
+ "q5Text": {
+  "plate": "q5",
+  "r": [
+   784,
+   511,
+   1154,
+   547
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   560,
+   508,
+   1380,
+   554
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q12Text": {
+  "plate": "q12",
+  "r": [
+   819,
+   511,
+   1120,
+   552
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   560,
+   508,
+   1380,
+   554
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q19Text": {
+  "plate": "q19",
+  "r": [
+   739,
+   511,
+   1200,
+   552
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   560,
+   508,
+   1380,
+   554
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "progress": {
+  "plate": "q12",
+  "r": [
+   166,
+   362,
+   1773,
+   394
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "optA30": {
+  "plate": "q30",
+  "r": [
+   208,
+   583,
+   473,
+   662
+  ],
+  "snap": "box",
+  "radius": 8,
+  "approx": [
+   202,
+   577,
+   478,
+   667
+  ],
+  "hug": true
+ },
+ "btnComplete": {
+  "plate": "q30sel",
+  "r": [
+   1484,
+   1010,
+   1731,
+   1062
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   1470,
+   1000,
+   1745,
+   1072
+  ],
+  "hug": true
+ },
+ "resTitle": {
+  "plate": "result",
+  "r": [
+   676,
+   240,
+   1247,
+   277
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   672,
+   238,
+   1252,
+   276
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "resE": {
+  "plate": "result",
+  "r": [
+   927,
+   371,
+   996,
+   432
+  ],
+  "snap": "fill",
+  "radius": 40,
+  "approx": [
+   918,
+   362,
+   1004,
+   440
+  ],
+  "hug": true
+ },
+ "resPara": {
+  "plate": "result",
+  "r": [
+   195,
+   448,
+   1728,
+   520
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   192,
+   448,
+   1728,
+   522
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "traitsHead": {
+  "plate": "result",
+  "r": [
+   192,
+   542,
+   348,
+   576
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   192,
+   543,
+   350,
+   574
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "strengthsHead": {
+  "plate": "result",
+  "r": [
+   192,
+   790,
+   534,
+   824
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   192,
+   790,
+   540,
+   820
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "weakHead": {
+  "plate": "result",
+  "r": [
+   192,
+   1037,
+   561,
+   1071
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   192,
+   1036,
+   565,
+   1068
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "btnNext": {
+  "plate": "result",
+  "r": [
+   200,
+   1285,
+   411,
+   1337
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   192,
+   1278,
+   418,
+   1344
+  ],
+  "hug": true
+ },
+ "btnReport": {
+  "plate": "result",
+  "r": [
+   626,
+   1287,
+   1040,
+   1336
+  ],
+  "snap": "box",
+  "radius": 6,
+  "approx": [
+   620,
+   1278,
+   1048,
+   1344
+  ],
+  "hug": true
+ },
+ "stratHead": {
+  "plate": "strategy",
+  "r": [
+   183,
+   412,
+   456,
+   447
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   170,
+   405,
+   560,
+   450
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

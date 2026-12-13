@@ -1,0 +1,595 @@
+{
+ "duration": 70.65,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 65.65,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 17.5,
+   "dur": 0.01,
+   "label": "[0,632,1920,1712]",
+   "auto": false,
+   "x": 0,
+   "y": -632,
+   "s": 1
+  },
+  {
+   "t": 23,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 36.6,
+   "dur": 1.2,
+   "label": "[0,632,1920,1712]",
+   "auto": false,
+   "x": 0,
+   "y": -632,
+   "s": 1
+  },
+  {
+   "t": 57.6,
+   "dur": 0.01,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 61.2,
+   "dur": 1.2,
+   "label": "[0,632,1920,1712]",
+   "auto": false,
+   "x": 0,
+   "y": -632,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 19.73,
+   "until": 20.8,
+   "r": "wReno"
+  },
+  {
+   "t": 20.85,
+   "until": 22.8,
+   "r": "dropdown"
+  },
+  {
+   "t": 23.9,
+   "until": 26.9,
+   "r": "stratHead"
+  },
+  {
+   "t": 27.69,
+   "until": 30.2,
+   "r": "whoBlock"
+  },
+  {
+   "t": 31.27,
+   "until": 32.55,
+   "r": "laneHead"
+  },
+  {
+   "t": 33.17,
+   "until": 34.85,
+   "r": "whyHead"
+  },
+  {
+   "t": 35.39,
+   "until": 36.6,
+   "r": "howHead"
+  },
+  {
+   "t": 37.29,
+   "until": 39.3,
+   "r": "fwdBlock"
+  },
+  {
+   "t": 41.31,
+   "until": 44.2,
+   "r": "wReno"
+  },
+  {
+   "t": 44.39,
+   "until": 49.2,
+   "r": "recPara"
+  },
+  {
+   "t": 59.27,
+   "until": 61.1,
+   "r": "stepP"
+  },
+  {
+   "t": 59.42,
+   "until": 61.1,
+   "r": "stepS"
+  },
+  {
+   "t": 59.57,
+   "until": 61.1,
+   "r": "stepL"
+  },
+  {
+   "t": 64.11,
+   "until": 65.6,
+   "r": "overrideText"
+  },
+  {
+   "t": 64.5,
+   "until": 65.6,
+   "r": "dropdown"
+  }
+ ],
+ "clicks": [],
+ "captions": [
+  {
+   "t": 1.87,
+   "out": 4.33,
+   "text": "After you have supplied your profile details,"
+  },
+  {
+   "t": 4.35,
+   "out": 6.35,
+   "text": "Proptix uses Sage to prepare"
+  },
+  {
+   "t": 6.37,
+   "out": 9.05,
+   "text": "a personalised strategy recommendation."
+  },
+  {
+   "t": 9.07,
+   "out": 10.77,
+   "text": "In this section, the platform"
+  },
+  {
+   "t": 10.79,
+   "out": 13.19,
+   "text": "considers your personality archetype,"
+  },
+  {
+   "t": 13.21,
+   "out": 17.87,
+   "text": "time, capital, experience, confidence and goals,"
+  },
+  {
+   "t": 17.89,
+   "out": 20.75,
+   "text": "then recommends a direction such as renovation,"
+  },
+  {
+   "t": 20.77,
+   "out": 22.95,
+   "text": "subdivision or construction."
+  },
+  {
+   "t": 22.97,
+   "out": 24.83,
+   "text": "Let's look at the report as a whole,"
+  },
+  {
+   "t": 24.85,
+   "out": 26.97,
+   "text": "rather than reading every line."
+  },
+  {
+   "t": 26.99,
+   "out": 30.17,
+   "text": "It starts by describing who you are as an operator."
+  },
+  {
+   "t": 30.19,
+   "out": 32.49,
+   "text": "It then sets out your strategic lane,"
+  },
+  {
+   "t": 32.51,
+   "out": 34.79,
+   "text": "explains why that lane may suit you,"
+  },
+  {
+   "t": 34.81,
+   "out": 36.43,
+   "text": "describes how to approach it"
+  },
+  {
+   "t": 36.45,
+   "out": 39.11,
+   "text": "and finishes with practical next steps."
+  },
+  {
+   "t": 39.35,
+   "out": 42.21,
+   "text": "You may find that a beginner is recommended renovation,"
+  },
+  {
+   "t": 42.23,
+   "out": 44.03,
+   "text": "that's not a lesser result."
+  },
+  {
+   "t": 44.05,
+   "out": 46.39,
+   "text": "It can reflect the smaller number of moving parts"
+  },
+  {
+   "t": 46.41,
+   "out": 49.39,
+   "text": "compared with more complex development approaches."
+  },
+  {
+   "t": 49.57,
+   "out": 52.61,
+   "text": "The recommendation is guidance, not a command."
+  },
+  {
+   "t": 52.63,
+   "out": 55.69,
+   "text": "What matters is understanding the assumptions behind it"
+  },
+  {
+   "t": 55.71,
+   "out": 58.17,
+   "text": "and noticing whether they match what you entered."
+  },
+  {
+   "t": 58.19,
+   "out": 60.93,
+   "text": "If they do not, review your answers."
+  },
+  {
+   "t": 61.17,
+   "out": 64.01,
+   "text": "In the next tutorial, I'll show you the difference between"
+  },
+  {
+   "t": 64.03,
+   "out": 67.75,
+   "text": "overriding your strategy and requesting a reassessment."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 11.91,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 13.29,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 14.07,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 14.99,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 16.15,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 16.99,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 17.6,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 17.9,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 19.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.85,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.1,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 23.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.69,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.27,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 33.17,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 35.39,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 37.29,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 41.31,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 44.39,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 49.45,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 54.29,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 56.81,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 57.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 58,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 59.27,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 59.57,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 61.3,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 64.11,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 64.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 65.85,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 66.32,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 66.74,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 67.16,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 67.65,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

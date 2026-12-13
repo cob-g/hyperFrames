@@ -1,0 +1,278 @@
+{
+ "title": "Home base and travel range",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "page"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1431
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Tutorial 04",
+  "question": "How far should you be willing to <em>travel</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 71.36,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 5.9,
+    "kicker": "Tutorial 04 \u00b7 Part 3",
+    "title": "Your project <em>base</em> and travel&nbsp;range",
+    "sub": "the area you're willing to travel to",
+    "subAt": 2.6
+   },
+   {
+    "t": 41.75,
+    "until": 47.35,
+    "kicker": "Think practically",
+    "title": "Plan for regular <em>site visits</em>",
+    "sub": "particularly for a renovation",
+    "subAt": 43.26
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 71.15,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Proptix,"
+  ],
+  "fixes": {
+   "PropTix": "Proptix"
+  },
+  "contextFixes": {
+   "select save": "Save",
+   "Save my": "My",
+   "My base.": "Base.",
+   "an add": "Add",
+   "Add a": "a",
+   "in target": "Target",
+   "the target": "Target"
+  },
+  "splitAt": [
+   4.22,
+   15.86,
+   22.94,
+   31.8,
+   64.96,
+   67.22
+  ]
+ },
+ "recap": {
+  "at": 69.2,
+  "hold": 4.6,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "Set your <b>home base</b>: a suburb or postcode",
+   "Pick a <b>travel range</b> you can really manage",
+   "Then select <b>Save My Base</b>"
+  ],
+  "next": "Next: Part 4 \u00b7 Strategy"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "page",
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 6.96,
+   "ring": "homeHint",
+   "until": 8.85,
+   "_": "Start by searching for a suburb or postcode"
+  },
+  {
+   "t": 8.92,
+   "ring": "homeInput",
+   "until": 12.0,
+   "_": "where you live, invest or plan to operate (the recording shows the base already set)"
+  },
+  {
+   "t": 12.66,
+   "ring": "selCard",
+   "until": 13.95,
+   "_": "Select the appropriate result (Your selection: Pacific Paradise QLD 4564)"
+  },
+  {
+   "t": 14.26,
+   "ring": "driveHead",
+   "until": 16.9,
+   "_": "then choose the maximum driving time"
+  },
+  {
+   "t": 15.86,
+   "ring": "driveSub",
+   "until": 16.9,
+   "_": "you're comfortable with"
+  },
+  {
+   "t": 17.33,
+   "ring": "chip30",
+   "until": 20.6,
+   "_": "30"
+  },
+  {
+   "t": 17.9,
+   "ring": "chip60",
+   "until": 20.6,
+   "_": "60"
+  },
+  {
+   "t": 18.89,
+   "ring": "chip120",
+   "until": 20.6,
+   "_": "or 120 minutes"
+  },
+  {
+   "t": 22.34,
+   "ring": "pageSub",
+   "until": 25.6,
+   "_": "identify nearby suburbs within your preferred travel range"
+  },
+  {
+   "t": 26.1,
+   "ring": "stepLoc",
+   "until": 30.2,
+   "_": "Your location"
+  },
+  {
+   "t": 26.88,
+   "ring": "stepStrat",
+   "until": 30.2,
+   "_": "and strategy also help inform the suburbs suggested"
+  },
+  {
+   "t": 30.72,
+   "ring": "chip30",
+   "until": 33.9,
+   "_": "A shorter travel range may give you fewer suburbs"
+  },
+  {
+   "t": 34.24,
+   "ring": "chip120",
+   "until": 36.85,
+   "_": "A longer range can open up more possibilities"
+  },
+  {
+   "t": 36.88,
+   "ring": "chip120",
+   "tone": "amber",
+   "until": 41.5,
+   "_": "but it may also mean longer drives for inspections, trades and project oversight"
+  },
+  {
+   "t": 47.78,
+   "ring": "chip120",
+   "tone": "amber",
+   "until": 51.9,
+   "_": "A broader search isn't automatically better if you can't comfortably manage the distance"
+  },
+  {
+   "t": 53.02,
+   "ring": "selCard",
+   "until": 55.7,
+   "_": "Choose a base and travel range that fit your current circumstances"
+  },
+  {
+   "t": 55.75,
+   "cam": [
+    0,
+    345,
+    1920,
+    1425
+   ],
+   "s": 1,
+   "cy": 802,
+   "stay": true,
+   "_": "scroll to Save My Base"
+  },
+  {
+   "t": 57.2,
+   "ring": "btnSave",
+   "until": 58.5,
+   "_": "then select Save My Base (no click in the recording)"
+  },
+  {
+   "t": 58.4,
+   "cam": "BASE",
+   "_": "back up: return to your profile"
+  },
+  {
+   "t": 59.3,
+   "ring": "stepLoc",
+   "until": 61.6,
+   "_": "You can return to your profile and change these settings later"
+  },
+  {
+   "t": 64.38,
+   "ring": "navTarget",
+   "until": 68.9,
+   "_": "an Add a suburb manually option in Target (Target is not in this recording)"
+  }
+ ]
+}

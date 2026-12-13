@@ -1,0 +1,285 @@
+{
+ "title": "Override or reassess",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "page",
+  "open",
+  "situation"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1725
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Tutorial 06",
+  "question": "Override or reassess: which one do <em>you</em> need?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 60.52,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 8.6,
+    "kicker": "Tutorial 06",
+    "title": "Override or <em>reassess</em>?",
+    "sub": "two options that solve different problems",
+    "subAt": 2.82,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 4.52,
+      "text": "Override your strategy"
+     },
+     {
+      "t": 7.94,
+      "text": "Ask Proptix to reassess",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "t": 41.6,
+    "until": 47.75,
+    "kicker": "Think of it this way",
+    "title": "Direction or <em>reset</em>?",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 42.02,
+      "text": "Override: a choice of direction"
+     },
+     {
+      "t": 45.0,
+      "text": "Reassess: a reset for new circumstances",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 60.3,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix"
+  ],
+  "fixes": {
+   "PropTix": "Proptix"
+  },
+  "contextFixes": {},
+  "splitAt": [
+   32.58,
+   43.14,
+   49.88,
+   57.9
+  ]
+ },
+ "recap": {
+  "at": 56.8,
+  "hold": 6.4,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "<b>Override</b>: choose a different direction",
+   "<b>Reassess</b>: when your situation has changed",
+   "No change? An <b>override</b> may fit better"
+  ],
+  "next": "Next: Part 5 \u00b7 Coaching Pact"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "page",
+   "cam": [
+    0,
+    632,
+    1920,
+    1712
+   ],
+   "s": 1,
+   "cy": 1089,
+   "dur": 0,
+   "stay": true,
+   "_": "start framed on the recommendation"
+  },
+  {
+   "t": 11.06,
+   "ring": "recPara",
+   "until": 12.5,
+   "_": "when you understand the recommendation"
+  },
+  {
+   "t": 12.6,
+   "click": "dropdown",
+   "_": "but want to select a different direction (recorded: the selector opens)"
+  },
+  {
+   "t": 12.72,
+   "plate": "open"
+  },
+  {
+   "t": 13.08,
+   "ring": "optList",
+   "until": 14.9,
+   "_": "a different direction"
+  },
+  {
+   "t": 15.6,
+   "ring": "recPara",
+   "until": 17.3,
+   "_": "Your original profile remains in place (Based on your current profile)"
+  },
+  {
+   "t": 18.74,
+   "ring": "optSub",
+   "until": 20.3,
+   "_": "what strategy you want to use"
+  },
+  {
+   "t": 20.6,
+   "ring": "overrideText",
+   "until": 23.9,
+   "_": "rather than asking it to reconsider all your circumstances"
+  },
+  {
+   "t": 24.3,
+   "plate": "page",
+   "_": "A reassessment is different"
+  },
+  {
+   "t": 26.6,
+   "plate": "situation",
+   "cam": "BASE",
+   "dur": 0.01,
+   "_": "Use that when something meaningful has changed (the recording's reassess leads to the Situation snapshot)"
+  },
+  {
+   "t": 27.54,
+   "ring": "sitHead",
+   "until": 29.1,
+   "_": "something meaningful has changed"
+  },
+  {
+   "t": 30.34,
+   "ring": "rowCap",
+   "until": 36.0,
+   "_": "more capital"
+  },
+  {
+   "t": 31.46,
+   "ring": "rowTime",
+   "until": 36.0,
+   "_": "more available time"
+  },
+  {
+   "t": 33.24,
+   "ring": "rowExp",
+   "until": 36.0,
+   "_": "or practical experience"
+  },
+  {
+   "t": 37.62,
+   "ring": "sitHead",
+   "until": 39.5,
+   "_": "Update the relevant information"
+  },
+  {
+   "t": 39.62,
+   "ring": "recHead",
+   "until": 41.5,
+   "_": "so Proptix can recalculate its recommendation"
+  },
+  {
+   "t": 47.0,
+   "plate": "page",
+   "cam": [
+    0,
+    632,
+    1920,
+    1712
+   ],
+   "s": 1,
+   "cy": 1089,
+   "dur": 0.01,
+   "stay": true,
+   "_": "behind the presenter card"
+  },
+  {
+   "t": 48.86,
+   "ring": "dropdown",
+   "until": 51.7,
+   "_": "Follow the options on this screen to see where each action lives"
+  },
+  {
+   "t": 51.9,
+   "cam": "BASE",
+   "_": "If you're uncertain which to choose"
+  },
+  {
+   "t": 55.04,
+   "ring": "stepS",
+   "until": 56.7,
+   "_": "whether your underlying situation has changed"
+  }
+ ]
+}

@@ -1,0 +1,297 @@
+{
+ "title": "Moving a property through the pipeline",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "open"
+ ],
+ "plateDir": "assets/plates",
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix · Investigation",
+  "question": "Is your pipeline showing<br>what <em>really needs attention</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 52.68,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 5.3,
+    "kicker": "Investigation · The shared workspace",
+    "title": "Moving a property <em>through the pipeline</em>",
+    "sub": "a simple way to see what needs attention",
+    "subAt": 3.06
+   },
+   {
+    "t": 40.9,
+    "until": 48.2,
+    "kicker": "Before you move a card",
+    "title": "A <em>real</em> status update",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 44.34,
+      "text": "not to make the pipeline look busy"
+     },
+     {
+      "t": 46.56,
+      "text": "research before advancing",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1762,
+    178
+   ],
+   "d": 144,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 52.51,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Investigation",
+   "Investigation.",
+   "New",
+   "New,",
+   "Making",
+   "Contact",
+   "Contact,",
+   "Made",
+   "Made,",
+   "Made.",
+   "Follow Up",
+   "Follow Up,",
+   "Revisit",
+   "Decision"
+  ],
+  "fixes": {
+   "investigation": "Investigation"
+  },
+  "contextFixes": {
+   "are new.": "New,",
+   "New, Making": "Making",
+   "Making contact,": "Contact,",
+   "Contact, contact": "Contact",
+   "Contact made,": "Made,",
+   "Made, follow-up,": "Follow Up,",
+   "Follow Up, revisit": "Revisit",
+   "and decision": "Decision",
+   "Decision made.": "Made.",
+   "with new": "New",
+   "to making": "Making",
+   "Making contact": "Contact",
+   "and contact": "Contact",
+   "Contact made": "Made",
+   "person. Follow-up": "Follow Up",
+   "while revisit": "Revisit",
+   "conversations. Decision": "Decision",
+   "Decision made": "Made",
+   "of investigation": "Investigation",
+   "next step": "step,"
+  },
+  "splitAt": [
+   24.78,
+   27.8
+  ]
+ },
+ "recap": {
+  "at": 48.4,
+  "hold": 7.0,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Six stages, from <b>New</b> to <b>Decision Made</b>",
+   "Move a card on a <b>real status update</b>",
+   "<b>Research first</b>: the pipeline supports decisions"
+  ]
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 5.6,
+   "ring": "pipeline",
+   "until": 6.45,
+   "_": "The six stages"
+  },
+  {
+   "t": 6.54,
+   "ring": "pNew",
+   "until": 7.15,
+   "_": "new"
+  },
+  {
+   "t": 7.26,
+   "ring": "pMaking",
+   "until": 8.35,
+   "_": "making contact"
+  },
+  {
+   "t": 8.46,
+   "ring": "pContact",
+   "until": 9.55,
+   "_": "contact made"
+  },
+  {
+   "t": 9.68,
+   "ring": "pFollow",
+   "until": 10.45,
+   "_": "follow-up"
+  },
+  {
+   "t": 10.54,
+   "ring": "pRevisit",
+   "until": 11.35,
+   "_": "revisit"
+  },
+  {
+   "t": 11.46,
+   "ring": "pDecision",
+   "until": 12.5,
+   "_": "decision made"
+  },
+  {
+   "t": 13.16,
+   "ring": "pNew",
+   "until": 15.9,
+   "_": "Begin with new when a property first enters"
+  },
+  {
+   "t": 16.56,
+   "ring": "pMaking",
+   "until": 18.55,
+   "_": "Move it to making contact"
+  },
+  {
+   "t": 18.8,
+   "ring": "pContact",
+   "until": 21.7,
+   "_": "contact made once you've spoken"
+  },
+  {
+   "t": 21.9,
+   "ring": "pFollow",
+   "until": 24.65,
+   "_": "Follow-up: an active next step"
+  },
+  {
+   "t": 25.0,
+   "ring": "pRevisit",
+   "until": 28.85,
+   "_": "revisit: longer-term opportunities"
+  },
+  {
+   "t": 28.98,
+   "rings": [
+    "pMaking",
+    "pContact",
+    "pFollow"
+   ],
+   "stagger": 0.15,
+   "until": 30.7,
+   "_": "live conversations"
+  },
+  {
+   "t": 30.98,
+   "ring": "pDecision",
+   "until": 34.6,
+   "_": "Decision made"
+  },
+  {
+   "t": 34.84,
+   "ring": "pNew",
+   "until": 35.4,
+   "_": "Opening a stage"
+  },
+  {
+   "t": 35.4,
+   "click": "pNew"
+  },
+  {
+   "t": 35.52,
+   "plate": "open",
+   "_": "New opened (recorded 45.5 s on)"
+  },
+  {
+   "t": 36.0,
+   "ring": "card",
+   "until": 37.2,
+   "_": "reveals property cards"
+  },
+  {
+   "t": 37.42,
+   "ring": "arrow",
+   "until": 40.8,
+   "_": "an arrow beside a card: an action for moving it forward"
+  }
+ ],
+ "plateSize": {
+  "w": 1920,
+  "h": 1080
+ }
+}

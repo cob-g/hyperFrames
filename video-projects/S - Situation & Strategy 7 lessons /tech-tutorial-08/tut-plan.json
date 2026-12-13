@@ -1,0 +1,478 @@
+{
+ "title": "The Six Tab",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "strategy",
+  "snapshot",
+  "target",
+  "invest",
+  "deal",
+  "execute"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1280
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 The six tabs",
+  "question": "Six tabs across the top.<br>What does <em>each one</em> do?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 94.36,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 5.45,
+    "kicker": "Platform tour",
+    "title": "The six <em>STRIDE</em> tabs",
+    "sub": "across the top of Proptix",
+    "subAt": 0.6
+   },
+   {
+    "t": 82.15,
+    "until": 89.8,
+    "kicker": "The key idea",
+    "title": "Move from <em>left&nbsp;to&nbsp;right</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 84.19,
+      "text": "Situation"
+     },
+     {
+      "t": 84.36,
+      "text": "Target"
+     },
+     {
+      "t": 84.53,
+      "text": "Real Estate"
+     },
+     {
+      "t": 84.7,
+      "text": "Investigation"
+     },
+     {
+      "t": 84.87,
+      "text": "Deal Zone"
+     },
+     {
+      "t": 85.04,
+      "text": "Execute"
+     },
+     {
+      "t": 86.38,
+      "text": "Later steps use what you created earlier",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 94.2,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "STRIDE",
+   "S-T-R-I-D-E.",
+   "Situation.",
+   "Target",
+   "Target.",
+   "Real",
+   "Estate.",
+   "Investigation.",
+   "Deal",
+   "Zone",
+   "Execute.",
+   "Decision",
+   "Made"
+  ],
+  "fixes": {
+   "PropTix,": "Proptix,",
+   "PropTix": "Proptix",
+   "Sis": "S is",
+   "situation.": "Situation.",
+   "Tis": "T is",
+   "target.": "Target.",
+   "target": "Target",
+   "Ris": "R is",
+   "real": "Real",
+   "estate.": "Estate.",
+   "investigation.": "Investigation.",
+   "Dis": "D is",
+   "deal": "Deal",
+   "zone": "Zone",
+   "Eis": "E is",
+   "execute.": "Execute.",
+   "decision-made": "Decision Made",
+   "offer.": "Offer."
+  },
+  "onsets": {
+   "17.98": 17.77,
+   "43.05": 42.87,
+   "52.27": 52.06
+  },
+  "splitAt": [
+   15.54,
+   28.4,
+   76.33,
+   78.8
+  ]
+ },
+ "recap": {
+  "at": 89.95,
+  "hold": 7.1,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "Six tabs spell <b>STRIDE</b>",
+   "Each tab answers a <b>different question</b>",
+   "Move <b>left to right</b>: later steps build on earlier ones"
+  ],
+  "next": "Start with: Situation"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "strategy",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 5.72,
+   "ringsAt": [
+    5.72,
+    6.4,
+    7.18,
+    7.81,
+    8.48,
+    9.07
+   ],
+   "targets": [
+    "tabS",
+    "tabT",
+    "tabR",
+    "tabI",
+    "tabD",
+    "tabE"
+   ],
+   "until": 9.95,
+   "_": "S-T-R-I-D-E spelled (bursts measured with tut-onsets --env)"
+  },
+  {
+   "t": 10.78,
+   "ring": "tabsAll",
+   "until": 13.3,
+   "_": "the framework that gives the platform its order"
+  },
+  {
+   "t": 13.66,
+   "rings": [
+    "tabS",
+    "tabT",
+    "tabR",
+    "tabI",
+    "tabD",
+    "tabE"
+   ],
+   "stagger": 0.15,
+   "until": 17.3,
+   "_": "Each tab answers a different question"
+  },
+  {
+   "t": 17.77,
+   "ring": "tabS",
+   "until": 19.55,
+   "_": "S is Situation"
+  },
+  {
+   "t": 19.7,
+   "click": "stepSitu",
+   "_": "recorded click on the stepper's Situation step"
+  },
+  {
+   "t": 19.82,
+   "plate": "snapshot"
+  },
+  {
+   "t": 20.2,
+   "ring": "snapTitle",
+   "until": 21.9,
+   "_": "Proptix learns about you"
+  },
+  {
+   "t": 22.06,
+   "ring": "curSit",
+   "until": 23.3,
+   "_": "your circumstances"
+  },
+  {
+   "t": 23.38,
+   "ring": "rowCap",
+   "until": 24.45,
+   "_": "resources"
+  },
+  {
+   "t": 24.52,
+   "ring": "rowGoal",
+   "until": 25.2,
+   "_": "goals"
+  },
+  {
+   "t": 25.26,
+   "ring": "recsHead",
+   "until": 27.2,
+   "_": "the kind of opportunities you're looking for"
+  },
+  {
+   "t": 27.66,
+   "ring": "stepSitu",
+   "until": 28.7,
+   "_": "the starting point"
+  },
+  {
+   "t": 28.76,
+   "ring": "stepAfter",
+   "until": 31.0,
+   "_": "everything that follows"
+  },
+  {
+   "t": 31.62,
+   "ring": "tabT",
+   "until": 33.1,
+   "_": "T is Target"
+  },
+  {
+   "t": 32.3,
+   "click": "tabT"
+  },
+  {
+   "t": 32.42,
+   "plate": "target"
+  },
+  {
+   "t": 33.46,
+   "ring": "tabS",
+   "tone": "green",
+   "until": 34.85,
+   "_": "Once your situation is set"
+  },
+  {
+   "t": 35.18,
+   "ring": "tgtTitle",
+   "until": 35.95,
+   "_": "you use Target"
+  },
+  {
+   "t": 36.0,
+   "ring": "tgtDesc",
+   "until": 39.5,
+   "_": "to explore suburbs that may suit your profile and chosen strategy (one ring, no word rings)"
+  },
+  {
+   "t": 40.2,
+   "ring": "mapSuburbs",
+   "until": 42.75,
+   "_": "where should I be looking?"
+  },
+  {
+   "t": 42.87,
+   "ring": "tabR",
+   "until": 44.45,
+   "_": "R is Real Estate"
+  },
+  {
+   "t": 45.62,
+   "ring": "btnNext",
+   "until": 49.35,
+   "_": "finding property opportunities (Next step: Find real estate, greyed)"
+  },
+  {
+   "t": 49.5,
+   "ring": "tabR",
+   "tone": "amber",
+   "until": 51.9,
+   "_": "the tab may not yet be available"
+  },
+  {
+   "t": 52.06,
+   "ring": "tabI",
+   "until": 53.8,
+   "_": "I is Investigation"
+  },
+  {
+   "t": 52.6,
+   "click": "tabI"
+  },
+  {
+   "t": 52.72,
+   "plate": "invest"
+  },
+  {
+   "t": 54.7,
+   "ring": "invLead",
+   "until": 55.85,
+   "_": "look more closely"
+  },
+  {
+   "t": 55.9,
+   "ring": "invInput",
+   "until": 59.3,
+   "_": "an individual property"
+  },
+  {
+   "t": 59.45,
+   "ring": "invEmpty",
+   "until": 63.6,
+   "_": "test the numbers (no property in the recording)"
+  },
+  {
+   "t": 63.9,
+   "ring": "tabD",
+   "until": 65.6,
+   "_": "D is Deal Zone and Offer"
+  },
+  {
+   "t": 64.5,
+   "click": "tabD"
+  },
+  {
+   "t": 64.62,
+   "plate": "deal"
+  },
+  {
+   "t": 66.3,
+   "ring": "dealCard",
+   "until": 69.3,
+   "_": "open the Deal Zone"
+  },
+  {
+   "t": 69.42,
+   "ring": "dealLine",
+   "until": 71.9,
+   "_": "Decision Made stage of your pipeline"
+  },
+  {
+   "t": 72.93,
+   "ring": "tabE",
+   "until": 74.5,
+   "_": "E is Execute"
+  },
+  {
+   "t": 73.4,
+   "click": "tabE"
+  },
+  {
+   "t": 73.52,
+   "plate": "execute"
+  },
+  {
+   "t": 75.3,
+   "ring": "exTitle",
+   "until": 78.2,
+   "_": "a custom research tool"
+  },
+  {
+   "t": 77.9,
+   "cam": [
+    0,
+    190,
+    1920,
+    1270
+   ],
+   "s": 1,
+   "cy": 647,
+   "dur": 1.0,
+   "stay": true,
+   "_": "slide up so the prompt and reasoning options clear the captions"
+  },
+  {
+   "t": 78.95,
+   "ring": "sysBox",
+   "until": 80.05,
+   "_": "with instructions"
+  },
+  {
+   "t": 80.17,
+   "ring": "promptBox",
+   "until": 80.85,
+   "_": "a prompt"
+  },
+  {
+   "t": 80.94,
+   "ring": "effort",
+   "until": 82.3,
+   "_": "and reasoning options"
+  },
+  {
+   "t": 83.0,
+   "cam": "BASE",
+   "dur": 0.01,
+   "_": "behind the key-idea card"
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "duration": 56.59,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 48.64,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 30.9,
+   "dur": 1.2,
+   "label": "[170,770,890,930]",
+   "auto": false,
+   "x": 0,
+   "y": -648,
+   "s": 1.6
+  },
+  {
+   "t": 35.6,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 10,
+   "until": 12.55,
+   "r": "pipeRow"
+  },
+  {
+   "t": 12.76,
+   "until": 13.46,
+   "r": "newChip"
+  },
+  {
+   "t": 13.58,
+   "until": 14.7,
+   "r": "decChip"
+  },
+  {
+   "t": 15.62,
+   "until": 17.1,
+   "r": "addField"
+  },
+  {
+   "t": 17.78,
+   "until": 20.05,
+   "r": "selOpt"
+  },
+  {
+   "t": 21.1,
+   "until": 22,
+   "r": "selectField"
+  },
+  {
+   "t": 23.5,
+   "until": 24.7,
+   "r": "valueHead"
+  },
+  {
+   "t": 24.84,
+   "until": 25.75,
+   "r": "tabRen"
+  },
+  {
+   "t": 25.9,
+   "until": 26.7,
+   "r": "tabNB"
+  },
+  {
+   "t": 26.86,
+   "until": 27.62,
+   "r": "tabSub"
+  },
+  {
+   "t": 27.78,
+   "until": 28.45,
+   "r": "tabHyb"
+  },
+  {
+   "t": 28.58,
+   "until": 30.8,
+   "r": "tabRow"
+  },
+  {
+   "t": 31.54,
+   "until": 33.9,
+   "r": "renoOpts"
+  },
+  {
+   "t": 42.88,
+   "until": 44.9,
+   "r": "invHead"
+  },
+  {
+   "t": 47.18,
+   "until": 48.55,
+   "r": "pipeRow"
+  },
+  {
+   "t": 47.48,
+   "until": 48.55,
+   "r": "selectField"
+  },
+  {
+   "t": 47.78,
+   "until": 48.55,
+   "r": "tabRow"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 17.36,
+   "r": "selectField"
+  },
+  {
+   "t": 20.2,
+   "r": "selOpt"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.76,
+   "out": 4.96,
+   "text": "Welcome to the Investigation Workspace in Proptix."
+  },
+  {
+   "t": 4.98,
+   "out": 7.22,
+   "text": "This is where you move from finding a property"
+  },
+  {
+   "t": 7.24,
+   "out": 9.84,
+   "text": "to deciding how you could create value from it."
+  },
+  {
+   "t": 9.86,
+   "out": 12.42,
+   "text": "Across the top, you'll see your property pipeline,"
+  },
+  {
+   "t": 12.44,
+   "out": 14.76,
+   "text": "from new through to decision made."
+  },
+  {
+   "t": 14.78,
+   "out": 17.6,
+   "text": "Below it, you can add an Australian address or select"
+  },
+  {
+   "t": 17.62,
+   "out": 20.38,
+   "text": "a property you've already started investigating."
+  },
+  {
+   "t": 20.4,
+   "out": 21.96,
+   "text": "Once a property is selected,"
+  },
+  {
+   "t": 21.98,
+   "out": 24.74,
+   "text": "the next important decision is your strategy."
+  },
+  {
+   "t": 24.76,
+   "out": 27.5,
+   "text": "Renovation, new build, subdivision,"
+  },
+  {
+   "t": 27.52,
+   "out": 30.9,
+   "text": "and hybrid are available as separate paths."
+  },
+  {
+   "t": 30.92,
+   "out": 34.04,
+   "text": "Each one changes the kind of project you're considering."
+  },
+  {
+   "t": 34.06,
+   "out": 37.22,
+   "text": "Think of investigation as three connected decisions."
+  },
+  {
+   "t": 37.24,
+   "out": 39.4,
+   "text": "Which property, which strategy,"
+  },
+  {
+   "t": 39.42,
+   "out": 41.6,
+   "text": "and what needs to happen next."
+  },
+  {
+   "t": 41.76,
+   "out": 45,
+   "text": "In this lesson, we're getting familiar with that layout."
+  },
+  {
+   "t": 45.02,
+   "out": 46.76,
+   "text": "The following tutorials will take you"
+  },
+  {
+   "t": 46.78,
+   "out": 48.54,
+   "text": "into each of those decisions,"
+  },
+  {
+   "t": 48.56,
+   "out": 51.16,
+   "text": "so you can use the workspace with a clear purpose"
+  },
+  {
+   "t": 51.18,
+   "out": 53.1,
+   "text": "rather than clicking around."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 6.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 7.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 9.75,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 10,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.76,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 15.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.36,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 17.78,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.2,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 21.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 24.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 25.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.78,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 31.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 35.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 37.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 38.34,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 39.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 41.55,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 42.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.78,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 48.84,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 49.31,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 49.73,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 50.15,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 50.64,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

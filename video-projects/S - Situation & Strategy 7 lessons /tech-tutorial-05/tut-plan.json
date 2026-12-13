@@ -1,0 +1,299 @@
+{
+ "title": "Your strategy recommendation",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "page"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1725
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Tutorial 05",
+  "question": "What does your <em>strategy recommendation</em> tell you?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 65.68,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 16.3,
+    "kicker": "Tutorial 05 \u00b7 Part 4",
+    "title": "Your <em>strategy</em> recommendation",
+    "sub": "prepared by Sage from your profile",
+    "subAt": 2.83,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 10.31,
+      "text": "Personality archetype"
+     },
+     {
+      "t": 11.69,
+      "text": "Time"
+     },
+     {
+      "t": 12.47,
+      "text": "Capital"
+     },
+     {
+      "t": 13.39,
+      "text": "Experience"
+     },
+     {
+      "t": 14.55,
+      "text": "Confidence"
+     },
+     {
+      "t": 15.39,
+      "text": "Goals"
+     }
+    ]
+   },
+   {
+    "t": 47.85,
+    "until": 56.4,
+    "kicker": "Remember",
+    "title": "<em>Guidance</em>, not a&nbsp;command",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 52.69,
+      "text": "Understand the assumptions"
+     },
+     {
+      "t": 55.21,
+      "text": "Check they match what you entered",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 65.5,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Sage"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "personalized": "personalised"
+  },
+  "contextFixes": {},
+  "splitAt": []
+ },
+ "recap": {
+  "at": 64.05,
+  "hold": 4.6,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "Sage turns your profile into a <b>strategy lane</b>",
+   "Read it whole: who, lane, why, how, <b>next steps</b>",
+   "It's <b>guidance</b>: check it matches your answers"
+  ],
+  "next": "Next: override or reassess"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "page",
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 15.9,
+   "cam": [
+    0,
+    632,
+    1920,
+    1712
+   ],
+   "s": 1,
+   "cy": 1089,
+   "stay": true,
+   "_": "framed on the recommendation behind the presenter card",
+   "dur": 0.01
+  },
+  {
+   "t": 18.13,
+   "ring": "wReno",
+   "until": 19.2,
+   "_": "such as renovation"
+  },
+  {
+   "t": 19.25,
+   "ring": "dropdown",
+   "until": 21.2,
+   "_": "subdivision or construction (the strategy selector)"
+  },
+  {
+   "t": 21.4,
+   "cam": "BASE",
+   "_": "Let's look at the report as a whole"
+  },
+  {
+   "t": 22.3,
+   "ring": "stratHead",
+   "until": 25.3,
+   "_": "the report"
+  },
+  {
+   "t": 26.09,
+   "ring": "whoBlock",
+   "until": 28.6,
+   "_": "It starts by describing who you are as an operator"
+  },
+  {
+   "t": 29.67,
+   "ring": "laneHead",
+   "until": 30.95,
+   "_": "your strategic lane"
+  },
+  {
+   "t": 31.57,
+   "ring": "whyHead",
+   "until": 33.25,
+   "_": "explains why that lane may suit you"
+  },
+  {
+   "t": 33.79,
+   "ring": "howHead",
+   "until": 35.0,
+   "_": "describes how to approach it"
+  },
+  {
+   "t": 35.0,
+   "cam": [
+    0,
+    632,
+    1920,
+    1712
+   ],
+   "s": 1,
+   "cy": 1089,
+   "stay": true
+  },
+  {
+   "t": 35.69,
+   "ring": "fwdBlock",
+   "until": 37.7,
+   "_": "and finishes with practical next steps (Forward Intent)"
+  },
+  {
+   "t": 39.71,
+   "ring": "wReno",
+   "until": 42.6,
+   "_": "a beginner is recommended renovation"
+  },
+  {
+   "t": 42.79,
+   "ring": "recPara",
+   "until": 47.6,
+   "_": "It can reflect the smaller number of moving parts"
+  },
+  {
+   "t": 56.0,
+   "cam": "BASE",
+   "_": "back to the top behind the presenter card",
+   "dur": 0.01
+  },
+  {
+   "t": 57.67,
+   "rings": [
+    "stepP",
+    "stepS",
+    "stepL"
+   ],
+   "stagger": 0.15,
+   "until": 59.5,
+   "_": "review your answers"
+  },
+  {
+   "t": 59.6,
+   "cam": [
+    0,
+    632,
+    1920,
+    1712
+   ],
+   "s": 1,
+   "cy": 1089,
+   "stay": true,
+   "_": "In the next tutorial"
+  },
+  {
+   "t": 62.51,
+   "ring": "overrideText",
+   "until": 64.0,
+   "_": "overriding your strategy"
+  },
+  {
+   "t": 62.9,
+   "ring": "dropdown",
+   "until": 64.0
+  }
+ ]
+}
