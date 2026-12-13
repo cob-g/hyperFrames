@@ -1,0 +1,516 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr01/transcript.json",
+ "words": [
+  {
+   "text": "Welcome",
+   "start": 0.47,
+   "end": 0.81,
+   "nucleus": 0.53
+  },
+  {
+   "text": "to",
+   "start": 0.85,
+   "end": 0.91,
+   "nucleus": 0.89
+  },
+  {
+   "text": "the",
+   "start": 0.95,
+   "end": 1.03,
+   "nucleus": 1.01
+  },
+  {
+   "text": "EC",
+   "start": 1.17,
+   "end": 1.37,
+   "nucleus": 1.17
+  },
+  {
+   "text": "operator",
+   "start": 1.61,
+   "end": 2.03,
+   "nucleus": 1.61
+  },
+  {
+   "text": "deal",
+   "start": 2.07,
+   "end": 2.25,
+   "nucleus": 2.13
+  },
+  {
+   "text": "path.",
+   "start": 2.29,
+   "end": 2.65,
+   "nucleus": 2.41
+  },
+  {
+   "text": "In",
+   "start": 3.45,
+   "end": 3.51,
+   "nucleus": 3.45
+  },
+  {
+   "text": "this",
+   "start": 3.53,
+   "end": 3.67,
+   "nucleus": 3.59
+  },
+  {
+   "text": "presentation,",
+   "start": 3.73,
+   "end": 4.37,
+   "nucleus": 3.79
+  },
+  {
+   "text": "we're",
+   "start": 4.53,
+   "end": 4.67,
+   "nucleus": 4.57
+  },
+  {
+   "text": "focusing",
+   "start": 4.69,
+   "end": 5.15,
+   "nucleus": 4.77
+  },
+  {
+   "text": "on",
+   "start": 5.23,
+   "end": 5.33,
+   "nucleus": 5.23
+  },
+  {
+   "text": "fund.",
+   "start": 5.49,
+   "end": 5.85,
+   "nucleus": 5.55
+  },
+  {
+   "text": "This",
+   "start": 6.47,
+   "end": 6.61,
+   "nucleus": 6.53
+  },
+  {
+   "text": "is",
+   "start": 6.65,
+   "end": 6.71,
+   "nucleus": 6.65
+  },
+  {
+   "text": "a",
+   "start": 6.77,
+   "end": 6.79,
+   "nucleus": 6.77
+  },
+  {
+   "text": "practical",
+   "start": 6.85,
+   "end": 7.31,
+   "nucleus": 6.97
+  },
+  {
+   "text": "coaching",
+   "start": 7.35,
+   "end": 7.69,
+   "nucleus": 7.43
+  },
+  {
+   "text": "lesson,",
+   "start": 7.71,
+   "end": 8.01,
+   "nucleus": 7.75
+  },
+  {
+   "text": "so",
+   "start": 8.37,
+   "end": 8.43,
+   "nucleus": 8.41
+  },
+  {
+   "text": "we're",
+   "start": 8.49,
+   "end": 8.63,
+   "nucleus": 8.53
+  },
+  {
+   "text": "not",
+   "start": 8.63,
+   "end": 8.75,
+   "nucleus": 8.67
+  },
+  {
+   "text": "just",
+   "start": 8.79,
+   "end": 8.95,
+   "nucleus": 8.83
+  },
+  {
+   "text": "going",
+   "start": 8.97,
+   "end": 9.15,
+   "nucleus": 9.01
+  },
+  {
+   "text": "to",
+   "start": 9.17,
+   "end": 9.21,
+   "nucleus": 9.19
+  },
+  {
+   "text": "introduce",
+   "start": 9.27,
+   "end": 9.67,
+   "nucleus": 9.27
+  },
+  {
+   "text": "concepts.",
+   "start": 9.69,
+   "end": 10.25,
+   "nucleus": 9.77
+  },
+  {
+   "text": "We're",
+   "start": 10.75,
+   "end": 10.89,
+   "nucleus": 10.79
+  },
+  {
+   "text": "going",
+   "start": 10.89,
+   "end": 11.07,
+   "nucleus": 10.91
+  },
+  {
+   "text": "to",
+   "start": 11.09,
+   "end": 11.15,
+   "nucleus": 11.11
+  },
+  {
+   "text": "work",
+   "start": 11.21,
+   "end": 11.39,
+   "nucleus": 11.27
+  },
+  {
+   "text": "through",
+   "start": 11.47,
+   "end": 11.73,
+   "nucleus": 11.57
+  },
+  {
+   "text": "what",
+   "start": 11.77,
+   "end": 11.91,
+   "nucleus": 11.83
+  },
+  {
+   "text": "you",
+   "start": 11.93,
+   "end": 12.01,
+   "nucleus": 11.93
+  },
+  {
+   "text": "should",
+   "start": 12.05,
+   "end": 12.21,
+   "nucleus": 12.09
+  },
+  {
+   "text": "check,",
+   "start": 12.23,
+   "end": 12.53,
+   "nucleus": 12.35
+  },
+  {
+   "text": "what",
+   "start": 13.07,
+   "end": 13.21,
+   "nucleus": 13.13
+  },
+  {
+   "text": "you",
+   "start": 13.23,
+   "end": 13.31,
+   "nucleus": 13.23
+  },
+  {
+   "text": "should",
+   "start": 13.35,
+   "end": 13.51,
+   "nucleus": 13.39
+  },
+  {
+   "text": "record,",
+   "start": 13.53,
+   "end": 13.99,
+   "nucleus": 13.57
+  },
+  {
+   "text": "and",
+   "start": 14.35,
+   "end": 14.45,
+   "nucleus": 14.35
+  },
+  {
+   "text": "what",
+   "start": 14.51,
+   "end": 14.67,
+   "nucleus": 14.57
+  },
+  {
+   "text": "evidence",
+   "start": 14.77,
+   "end": 15.17,
+   "nucleus": 14.77
+  },
+  {
+   "text": "you'll",
+   "start": 15.19,
+   "end": 15.39,
+   "nucleus": 15.19
+  },
+  {
+   "text": "need",
+   "start": 15.39,
+   "end": 15.61,
+   "nucleus": 15.45
+  },
+  {
+   "text": "to",
+   "start": 15.65,
+   "end": 15.71,
+   "nucleus": 15.69
+  },
+  {
+   "text": "show",
+   "start": 15.77,
+   "end": 15.91,
+   "nucleus": 15.83
+  },
+  {
+   "text": "progress",
+   "start": 15.99,
+   "end": 16.49,
+   "nucleus": 16.13
+  },
+  {
+   "text": "in",
+   "start": 16.59,
+   "end": 16.67,
+   "nucleus": 16.59
+  },
+  {
+   "text": "your",
+   "start": 16.69,
+   "end": 16.81,
+   "nucleus": 16.69
+  },
+  {
+   "text": "PropTICS",
+   "start": 16.83,
+   "end": 17.27,
+   "nucleus": 16.93
+  },
+  {
+   "text": "workspace.",
+   "start": 17.33,
+   "end": 17.95,
+   "nucleus": 17.37
+  },
+  {
+   "text": "The",
+   "start": 18.49,
+   "end": 18.59,
+   "nucleus": 18.57
+  },
+  {
+   "text": "aim",
+   "start": 18.73,
+   "end": 18.95,
+   "nucleus": 18.73
+  },
+  {
+   "text": "is",
+   "start": 19.07,
+   "end": 19.15,
+   "nucleus": 19.07
+  },
+  {
+   "text": "to",
+   "start": 19.19,
+   "end": 19.25,
+   "nucleus": 19.23
+  },
+  {
+   "text": "develop",
+   "start": 19.31,
+   "end": 19.67,
+   "nucleus": 19.35
+  },
+  {
+   "text": "a",
+   "start": 19.75,
+   "end": 19.77,
+   "nucleus": 19.75
+  },
+  {
+   "text": "repeatable",
+   "start": 19.83,
+   "end": 20.45,
+   "nucleus": 19.89
+  },
+  {
+   "text": "decision-making",
+   "start": 20.47,
+   "end": 21.13,
+   "nucleus": 20.53
+  },
+  {
+   "text": "process,",
+   "start": 21.15,
+   "end": 21.65,
+   "nucleus": 21.23
+  },
+  {
+   "text": "not",
+   "start": 22.17,
+   "end": 22.33,
+   "nucleus": 22.25
+  },
+  {
+   "text": "to",
+   "start": 22.39,
+   "end": 22.45,
+   "nucleus": 22.43
+  },
+  {
+   "text": "rush",
+   "start": 22.53,
+   "end": 22.71,
+   "nucleus": 22.57
+  },
+  {
+   "text": "into",
+   "start": 22.75,
+   "end": 22.89,
+   "nucleus": 22.75
+  },
+  {
+   "text": "a",
+   "start": 22.95,
+   "end": 22.97,
+   "nucleus": 22.95
+  },
+  {
+   "text": "property",
+   "start": 23.03,
+   "end": 23.31,
+   "nucleus": 23.11
+  },
+  {
+   "text": "transaction.",
+   "start": 23.37,
+   "end": 23.97,
+   "nucleus": 23.45
+  },
+  {
+   "text": "Keep",
+   "start": 24.63,
+   "end": 24.81,
+   "nucleus": 24.69
+  },
+  {
+   "text": "your",
+   "start": 24.85,
+   "end": 24.95,
+   "nucleus": 24.85
+  },
+  {
+   "text": "current",
+   "start": 24.97,
+   "end": 25.25,
+   "nucleus": 25.03
+  },
+  {
+   "text": "strategy",
+   "start": 25.27,
+   "end": 25.69,
+   "nucleus": 25.41
+  },
+  {
+   "text": "and",
+   "start": 25.89,
+   "end": 25.99,
+   "nucleus": 25.89
+  },
+  {
+   "text": "any",
+   "start": 26.09,
+   "end": 26.23,
+   "nucleus": 26.09
+  },
+  {
+   "text": "live",
+   "start": 26.33,
+   "end": 26.57,
+   "nucleus": 26.47
+  },
+  {
+   "text": "opportunity",
+   "start": 26.59,
+   "end": 27.05,
+   "nucleus": 26.59
+  },
+  {
+   "text": "in",
+   "start": 27.13,
+   "end": 27.19,
+   "nucleus": 27.13
+  },
+  {
+   "text": "mind",
+   "start": 27.23,
+   "end": 27.53,
+   "nucleus": 27.43
+  },
+  {
+   "text": "as",
+   "start": 27.61,
+   "end": 27.69,
+   "nucleus": 27.61
+  },
+  {
+   "text": "we",
+   "start": 27.73,
+   "end": 27.79,
+   "nucleus": 27.77
+  },
+  {
+   "text": "work",
+   "start": 27.87,
+   "end": 28.05,
+   "nucleus": 27.93
+  },
+  {
+   "text": "through",
+   "start": 28.11,
+   "end": 28.27,
+   "nucleus": 28.17
+  },
+  {
+   "text": "the",
+   "start": 28.27,
+   "end": 28.33,
+   "nucleus": 28.31
+  },
+  {
+   "text": "examples.",
+   "start": 28.37,
+   "end": 28.95,
+   "nucleus": 28.37
+  }
+ ]
+}

@@ -1,0 +1,408 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr11/transcript.json",
+ "words": [
+  {
+   "text": "Upload",
+   "start": 0.47,
+   "end": 0.81,
+   "nucleus": 0.47
+  },
+  {
+   "text": "your",
+   "start": 0.85,
+   "end": 0.97,
+   "nucleus": 0.85
+  },
+  {
+   "text": "sources",
+   "start": 1.03,
+   "end": 1.37,
+   "nucleus": 1.09
+  },
+  {
+   "text": "and",
+   "start": 1.41,
+   "end": 1.51,
+   "nucleus": 1.41
+  },
+  {
+   "text": "uses",
+   "start": 1.57,
+   "end": 1.83,
+   "nucleus": 1.57
+  },
+  {
+   "text": "schedule,",
+   "start": 1.89,
+   "end": 2.35,
+   "nucleus": 2.01
+  },
+  {
+   "text": "lender",
+   "start": 2.75,
+   "end": 3.03,
+   "nucleus": 2.83
+  },
+  {
+   "text": "information",
+   "start": 3.09,
+   "end": 3.61,
+   "nucleus": 3.09
+  },
+  {
+   "text": "pack",
+   "start": 3.67,
+   "end": 3.97,
+   "nucleus": 3.77
+  },
+  {
+   "text": "and",
+   "start": 4.07,
+   "end": 4.17,
+   "nucleus": 4.07
+  },
+  {
+   "text": "conditions",
+   "start": 4.21,
+   "end": 4.65,
+   "nucleus": 4.25
+  },
+  {
+   "text": "register.",
+   "start": 4.71,
+   "end": 5.15,
+   "nucleus": 4.75
+  },
+  {
+   "text": "Show",
+   "start": 5.83,
+   "end": 6.01,
+   "nucleus": 5.91
+  },
+  {
+   "text": "the",
+   "start": 6.07,
+   "end": 6.15,
+   "nucleus": 6.13
+  },
+  {
+   "text": "amount",
+   "start": 6.21,
+   "end": 6.55,
+   "nucleus": 6.21
+  },
+  {
+   "text": "and",
+   "start": 6.61,
+   "end": 6.71,
+   "nucleus": 6.61
+  },
+  {
+   "text": "timing",
+   "start": 6.75,
+   "end": 7.17,
+   "nucleus": 6.97
+  },
+  {
+   "text": "of",
+   "start": 7.19,
+   "end": 7.27,
+   "nucleus": 7.19
+  },
+  {
+   "text": "any",
+   "start": 7.39,
+   "end": 7.53,
+   "nucleus": 7.39
+  },
+  {
+   "text": "funding",
+   "start": 7.61,
+   "end": 7.95,
+   "nucleus": 7.69
+  },
+  {
+   "text": "gap",
+   "start": 7.99,
+   "end": 8.23,
+   "nucleus": 8.07
+  },
+  {
+   "text": "and",
+   "start": 8.35,
+   "end": 8.43,
+   "nucleus": 8.35
+  },
+  {
+   "text": "your",
+   "start": 8.45,
+   "end": 8.57,
+   "nucleus": 8.45
+  },
+  {
+   "text": "plan",
+   "start": 8.59,
+   "end": 8.83,
+   "nucleus": 8.71
+  },
+  {
+   "text": "to",
+   "start": 8.89,
+   "end": 8.93,
+   "nucleus": 8.91
+  },
+  {
+   "text": "close",
+   "start": 8.99,
+   "end": 9.29,
+   "nucleus": 9.11
+  },
+  {
+   "text": "it.",
+   "start": 9.33,
+   "end": 9.47,
+   "nucleus": 9.33
+  },
+  {
+   "text": "If",
+   "start": 10.05,
+   "end": 10.13,
+   "nucleus": 10.05
+  },
+  {
+   "text": "approvals",
+   "start": 10.19,
+   "end": 10.63,
+   "nucleus": 10.19
+  },
+  {
+   "text": "are",
+   "start": 10.67,
+   "end": 10.75,
+   "nucleus": 10.67
+  },
+  {
+   "text": "still",
+   "start": 10.77,
+   "end": 10.97,
+   "nucleus": 10.85
+  },
+  {
+   "text": "pending,",
+   "start": 11.01,
+   "end": 11.43,
+   "nucleus": 11.09
+  },
+  {
+   "text": "state",
+   "start": 11.69,
+   "end": 11.93,
+   "nucleus": 11.79
+  },
+  {
+   "text": "that",
+   "start": 11.93,
+   "end": 12.07,
+   "nucleus": 11.99
+  },
+  {
+   "text": "clearly.",
+   "start": 12.13,
+   "end": 12.47,
+   "nucleus": 12.23
+  },
+  {
+   "text": "Use",
+   "start": 13.13,
+   "end": 13.29,
+   "nucleus": 13.13
+  },
+  {
+   "text": "specialist",
+   "start": 13.33,
+   "end": 13.85,
+   "nucleus": 13.47
+  },
+  {
+   "text": "sessions",
+   "start": 13.89,
+   "end": 14.35,
+   "nucleus": 13.95
+  },
+  {
+   "text": "to",
+   "start": 14.39,
+   "end": 14.45,
+   "nucleus": 14.43
+  },
+  {
+   "text": "resolve",
+   "start": 14.51,
+   "end": 14.85,
+   "nucleus": 14.55
+  },
+  {
+   "text": "specific",
+   "start": 14.91,
+   "end": 15.35,
+   "nucleus": 14.99
+  },
+  {
+   "text": "funding",
+   "start": 15.41,
+   "end": 15.73,
+   "nucleus": 15.47
+  },
+  {
+   "text": "questions",
+   "start": 15.75,
+   "end": 16.33,
+   "nucleus": 15.79
+  },
+  {
+   "text": "rather",
+   "start": 16.71,
+   "end": 16.93,
+   "nucleus": 16.75
+  },
+  {
+   "text": "than",
+   "start": 16.95,
+   "end": 17.07,
+   "nucleus": 17.01
+  },
+  {
+   "text": "assuming",
+   "start": 17.11,
+   "end": 17.55,
+   "nucleus": 17.11
+  },
+  {
+   "text": "the",
+   "start": 17.59,
+   "end": 17.67,
+   "nucleus": 17.65
+  },
+  {
+   "text": "right",
+   "start": 17.75,
+   "end": 17.99,
+   "nucleus": 17.87
+  },
+  {
+   "text": "finance",
+   "start": 18.05,
+   "end": 18.47,
+   "nucleus": 18.19
+  },
+  {
+   "text": "structure",
+   "start": 18.49,
+   "end": 18.91,
+   "nucleus": 18.61
+  },
+  {
+   "text": "will",
+   "start": 18.93,
+   "end": 19.05,
+   "nucleus": 18.95
+  },
+  {
+   "text": "appear",
+   "start": 19.07,
+   "end": 19.31,
+   "nucleus": 19.07
+  },
+  {
+   "text": "later.",
+   "start": 19.39,
+   "end": 19.71,
+   "nucleus": 19.45
+  },
+  {
+   "text": "The",
+   "start": 20.83,
+   "end": 20.91,
+   "nucleus": 20.89
+  },
+  {
+   "text": "next",
+   "start": 20.95,
+   "end": 21.21,
+   "nucleus": 21.01
+  },
+  {
+   "text": "stage",
+   "start": 21.23,
+   "end": 21.61,
+   "nucleus": 21.33
+  },
+  {
+   "text": "is",
+   "start": 21.69,
+   "end": 21.79,
+   "nucleus": 21.69
+  },
+  {
+   "text": "Deliver,",
+   "start": 21.85,
+   "end": 22.25,
+   "nucleus": 21.91
+  },
+  {
+   "text": "where",
+   "start": 22.69,
+   "end": 22.83,
+   "nucleus": 22.73
+  },
+  {
+   "text": "budget",
+   "start": 22.89,
+   "end": 23.25,
+   "nucleus": 22.93
+  },
+  {
+   "text": "and",
+   "start": 23.35,
+   "end": 23.45,
+   "nucleus": 23.35
+  },
+  {
+   "text": "timing",
+   "start": 23.49,
+   "end": 23.87,
+   "nucleus": 23.69
+  },
+  {
+   "text": "discipline",
+   "start": 23.89,
+   "end": 24.35,
+   "nucleus": 23.93
+  },
+  {
+   "text": "become",
+   "start": 24.41,
+   "end": 24.69,
+   "nucleus": 24.45
+  },
+  {
+   "text": "a",
+   "start": 24.71,
+   "end": 24.73,
+   "nucleus": 24.71
+  },
+  {
+   "text": "weekly",
+   "start": 24.83,
+   "end": 25.13,
+   "nucleus": 24.89
+  },
+  {
+   "text": "responsibility.",
+   "start": 25.19,
+   "end": 25.91,
+   "nucleus": 25.23
+  }
+ ]
+}

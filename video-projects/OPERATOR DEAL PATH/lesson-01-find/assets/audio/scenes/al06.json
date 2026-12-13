@@ -1,0 +1,552 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr06/transcript.json",
+ "words": [
+  {
+   "text": "A",
+   "start": 0.46,
+   "end": 0.48,
+   "nucleus": 0.46
+  },
+  {
+   "text": "repeatable",
+   "start": 0.54,
+   "end": 1.04,
+   "nucleus": 0.58
+  },
+  {
+   "text": "process",
+   "start": 1.08,
+   "end": 1.6,
+   "nucleus": 1.2
+  },
+  {
+   "text": "beats",
+   "start": 1.7,
+   "end": 1.96,
+   "nucleus": 1.78
+  },
+  {
+   "text": "a",
+   "start": 2.04,
+   "end": 2.06,
+   "nucleus": 2.04
+  },
+  {
+   "text": "burst",
+   "start": 2.2,
+   "end": 2.52,
+   "nucleus": 2.28
+  },
+  {
+   "text": "of",
+   "start": 2.54,
+   "end": 2.6,
+   "nucleus": 2.54
+  },
+  {
+   "text": "enthusiasm",
+   "start": 2.64,
+   "end": 3.32,
+   "nucleus": 2.64
+  },
+  {
+   "text": "on",
+   "start": 3.44,
+   "end": 3.52,
+   "nucleus": 3.44
+  },
+  {
+   "text": "Sunday",
+   "start": 3.6,
+   "end": 3.88,
+   "nucleus": 3.66
+  },
+  {
+   "text": "night.",
+   "start": 3.94,
+   "end": 4.24,
+   "nucleus": 4.12
+  },
+  {
+   "text": "Set",
+   "start": 5.04,
+   "end": 5.18,
+   "nucleus": 5.1
+  },
+  {
+   "text": "aside",
+   "start": 5.22,
+   "end": 5.58,
+   "nucleus": 5.22
+  },
+  {
+   "text": "two",
+   "start": 5.64,
+   "end": 5.84,
+   "nucleus": 5.82
+  },
+  {
+   "text": "sessions",
+   "start": 5.92,
+   "end": 6.36,
+   "nucleus": 6.0
+  },
+  {
+   "text": "each",
+   "start": 6.48,
+   "end": 6.66,
+   "nucleus": 6.48
+  },
+  {
+   "text": "week",
+   "start": 6.72,
+   "end": 6.94,
+   "nucleus": 6.8
+  },
+  {
+   "text": "to",
+   "start": 7.02,
+   "end": 7.08,
+   "nucleus": 7.06
+  },
+  {
+   "text": "review",
+   "start": 7.14,
+   "end": 7.4,
+   "nucleus": 7.18
+  },
+  {
+   "text": "saved",
+   "start": 7.54,
+   "end": 7.86,
+   "nucleus": 7.62
+  },
+  {
+   "text": "searches,",
+   "start": 7.94,
+   "end": 8.46,
+   "nucleus": 8.0
+  },
+  {
+   "text": "agent",
+   "start": 8.86,
+   "end": 9.14,
+   "nucleus": 8.86
+  },
+  {
+   "text": "conversations,",
+   "start": 9.16,
+   "end": 10.02,
+   "nucleus": 9.22
+  },
+  {
+   "text": "listings",
+   "start": 10.34,
+   "end": 10.9,
+   "nucleus": 10.4
+  },
+  {
+   "text": "and",
+   "start": 11.0,
+   "end": 11.12,
+   "nucleus": 11.0
+  },
+  {
+   "text": "other",
+   "start": 11.2,
+   "end": 11.36,
+   "nucleus": 11.2
+  },
+  {
+   "text": "legitimate",
+   "start": 11.4,
+   "end": 11.84,
+   "nucleus": 11.44
+  },
+  {
+   "text": "leads.",
+   "start": 11.86,
+   "end": 12.24,
+   "nucleus": 11.94
+  },
+  {
+   "text": "Tell",
+   "start": 12.72,
+   "end": 12.94,
+   "nucleus": 12.82
+  },
+  {
+   "text": "agents",
+   "start": 13.06,
+   "end": 13.42,
+   "nucleus": 13.06
+  },
+  {
+   "text": "exactly",
+   "start": 13.52,
+   "end": 14.06,
+   "nucleus": 13.52
+  },
+  {
+   "text": "what",
+   "start": 14.12,
+   "end": 14.24,
+   "nucleus": 14.18
+  },
+  {
+   "text": "you",
+   "start": 14.28,
+   "end": 14.38,
+   "nucleus": 14.28
+  },
+  {
+   "text": "seek.",
+   "start": 14.44,
+   "end": 14.7,
+   "nucleus": 14.52
+  },
+  {
+   "text": "For",
+   "start": 15.14,
+   "end": 15.24,
+   "nucleus": 15.18
+  },
+  {
+   "text": "example,",
+   "start": 15.28,
+   "end": 15.82,
+   "nucleus": 15.28
+  },
+  {
+   "text": "a",
+   "start": 16.16,
+   "end": 16.18,
+   "nucleus": 16.16
+  },
+  {
+   "text": "dated",
+   "start": 16.28,
+   "end": 16.58,
+   "nucleus": 16.36
+  },
+  {
+   "text": "family",
+   "start": 16.64,
+   "end": 16.94,
+   "nucleus": 16.72
+  },
+  {
+   "text": "home",
+   "start": 17.02,
+   "end": 17.28,
+   "nucleus": 17.08
+  },
+  {
+   "text": "with",
+   "start": 17.32,
+   "end": 17.44,
+   "nucleus": 17.36
+  },
+  {
+   "text": "workable",
+   "start": 17.5,
+   "end": 17.9,
+   "nucleus": 17.56
+  },
+  {
+   "text": "access,",
+   "start": 17.96,
+   "end": 18.42,
+   "nucleus": 17.96
+  },
+  {
+   "text": "rather",
+   "start": 18.8,
+   "end": 19.06,
+   "nucleus": 18.86
+  },
+  {
+   "text": "than,",
+   "start": 19.1,
+   "end": 19.28,
+   "nucleus": 19.16
+  },
+  {
+   "text": "send",
+   "start": 19.74,
+   "end": 19.94,
+   "nucleus": 19.82
+  },
+  {
+   "text": "me",
+   "start": 19.98,
+   "end": 20.04,
+   "nucleus": 20.02
+  },
+  {
+   "text": "anything",
+   "start": 20.18,
+   "end": 20.54,
+   "nucleus": 20.18
+  },
+  {
+   "text": "under",
+   "start": 20.58,
+   "end": 20.76,
+   "nucleus": 20.58
+  },
+  {
+   "text": "a",
+   "start": 20.8,
+   "end": 20.82,
+   "nucleus": 20.8
+  },
+  {
+   "text": "million.",
+   "start": 20.88,
+   "end": 21.26,
+   "nucleus": 20.94
+  },
+  {
+   "text": "An",
+   "start": 21.7,
+   "end": 21.76,
+   "nucleus": 21.7
+  },
+  {
+   "text": "off-market",
+   "start": 21.88,
+   "end": 22.36,
+   "nucleus": 21.88
+  },
+  {
+   "text": "listing",
+   "start": 22.4,
+   "end": 22.78,
+   "nucleus": 22.46
+  },
+  {
+   "text": "is",
+   "start": 22.86,
+   "end": 22.96,
+   "nucleus": 22.86
+  },
+  {
+   "text": "not",
+   "start": 23.1,
+   "end": 23.28,
+   "nucleus": 23.18
+  },
+  {
+   "text": "necessarily",
+   "start": 23.34,
+   "end": 23.94,
+   "nucleus": 23.38
+  },
+  {
+   "text": "below",
+   "start": 24.0,
+   "end": 24.26,
+   "nucleus": 24.06
+  },
+  {
+   "text": "market",
+   "start": 24.34,
+   "end": 24.62,
+   "nucleus": 24.38
+  },
+  {
+   "text": "value.",
+   "start": 24.66,
+   "end": 25.04,
+   "nucleus": 24.72
+  },
+  {
+   "text": "When",
+   "start": 25.52,
+   "end": 25.64,
+   "nucleus": 25.58
+  },
+  {
+   "text": "a",
+   "start": 25.68,
+   "end": 25.7,
+   "nucleus": 25.68
+  },
+  {
+   "text": "lead",
+   "start": 25.78,
+   "end": 25.96,
+   "nucleus": 25.84
+  },
+  {
+   "text": "arrives,",
+   "start": 26.0,
+   "end": 26.5,
+   "nucleus": 26.0
+  },
+  {
+   "text": "capture",
+   "start": 26.86,
+   "end": 27.22,
+   "nucleus": 26.96
+  },
+  {
+   "text": "it",
+   "start": 27.24,
+   "end": 27.32,
+   "nucleus": 27.24
+  },
+  {
+   "text": "once",
+   "start": 27.44,
+   "end": 27.6,
+   "nucleus": 27.44
+  },
+  {
+   "text": "in",
+   "start": 27.62,
+   "end": 27.68,
+   "nucleus": 27.62
+  },
+  {
+   "text": "your",
+   "start": 27.7,
+   "end": 27.82,
+   "nucleus": 27.7
+  },
+  {
+   "text": "pipeline,",
+   "start": 27.84,
+   "end": 28.38,
+   "nucleus": 28.0
+  },
+  {
+   "text": "assign",
+   "start": 28.74,
+   "end": 29.12,
+   "nucleus": 28.74
+  },
+  {
+   "text": "an",
+   "start": 29.16,
+   "end": 29.22,
+   "nucleus": 29.16
+  },
+  {
+   "text": "owner",
+   "start": 29.3,
+   "end": 29.54,
+   "nucleus": 29.3
+  },
+  {
+   "text": "and",
+   "start": 29.84,
+   "end": 29.94,
+   "nucleus": 29.84
+  },
+  {
+   "text": "put",
+   "start": 29.98,
+   "end": 30.1,
+   "nucleus": 30.02
+  },
+  {
+   "text": "a",
+   "start": 30.14,
+   "end": 30.16,
+   "nucleus": 30.14
+  },
+  {
+   "text": "date",
+   "start": 30.24,
+   "end": 30.5,
+   "nucleus": 30.32
+  },
+  {
+   "text": "next",
+   "start": 30.54,
+   "end": 30.78,
+   "nucleus": 30.6
+  },
+  {
+   "text": "to",
+   "start": 30.8,
+   "end": 30.84,
+   "nucleus": 30.82
+  },
+  {
+   "text": "the",
+   "start": 30.88,
+   "end": 30.96,
+   "nucleus": 30.94
+  },
+  {
+   "text": "next",
+   "start": 30.98,
+   "end": 31.22,
+   "nucleus": 31.04
+  },
+  {
+   "text": "action.",
+   "start": 31.3,
+   "end": 31.62,
+   "nucleus": 31.3
+  },
+  {
+   "text": "The",
+   "start": 32.2,
+   "end": 32.28,
+   "nucleus": 32.26
+  },
+  {
+   "text": "goal",
+   "start": 32.36,
+   "end": 32.62,
+   "nucleus": 32.44
+  },
+  {
+   "text": "is",
+   "start": 32.72,
+   "end": 32.82,
+   "nucleus": 32.72
+  },
+  {
+   "text": "consistent",
+   "start": 32.86,
+   "end": 33.48,
+   "nucleus": 32.92
+  },
+  {
+   "text": "flow",
+   "start": 33.56,
+   "end": 33.82,
+   "nucleus": 33.7
+  },
+  {
+   "text": "with",
+   "start": 33.96,
+   "end": 34.1,
+   "nucleus": 34.0
+  },
+  {
+   "text": "no",
+   "start": 34.24,
+   "end": 34.34,
+   "nucleus": 34.32
+  },
+  {
+   "text": "lost",
+   "start": 34.5,
+   "end": 34.76,
+   "nucleus": 34.58
+  },
+  {
+   "text": "opportunities.",
+   "start": 34.8,
+   "end": 35.5,
+   "nucleus": 34.8
+  }
+ ]
+}

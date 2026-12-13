@@ -1,0 +1,1227 @@
+{
+ "_comment": "Operator Deal Path, Lesson 01: Find. Built with proptix-editing-v5. Cover from cover/cover.json (cover-v2.png).",
+ "title": "Operator Deal Path, Lesson 01: Find",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR DEAL PATH",
+  "label": "Operator Deal Path · Lesson 01",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Deal Clinic"
+  ],
+  "numberGlue": true,
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In this presentation",
+   "headlineAt": "In this presentation",
+   "kicker": "Lesson 01 · Find",
+   "headline": "A practical *coaching* lesson",
+   "beats": [
+    {
+     "type": "rings",
+     "area": [
+      0,
+      30,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Check",
+       "desc": "What to look at",
+       "icon": "search",
+       "at": "what you should check"
+      },
+      {
+       "title": "Record",
+       "desc": "What to write down",
+       "icon": "edit",
+       "at": "what you should record"
+      },
+      {
+       "title": "Evidence",
+       "desc": "Progress in Proptix",
+       "icon": "file",
+       "at": "what evidence you'll need"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "A repeatable decision process",
+       "at": "The aim is to develop",
+       "segments": [
+        {
+         "text": "Check",
+         "hue": "blue",
+         "width": 0.3,
+         "at": "The aim is to develop"
+        },
+        {
+         "text": "Record",
+         "hue": "green",
+         "width": 0.3,
+         "at": "a repeatable"
+        },
+        {
+         "text": "Decide",
+         "hue": "violet",
+         "width": 0.3,
+         "at": "decision-making process"
+        }
+       ]
+      },
+      {
+       "label": "Rushing into a transaction",
+       "at": "not to rush",
+       "strikeAt": "a property transaction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this session",
+   "kicker": "By the end of this session",
+   "headline": "Explain, apply, *record*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Explain the Find decision",
+       "icon": "help",
+       "at": "explain the decision"
+      },
+      {
+       "title": "Apply the checks to an opportunity",
+       "icon": "search",
+       "at": "apply the checks"
+      },
+      {
+       "title": "Produce a clear record",
+       "icon": "file",
+       "at": "produce a clear record"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What do I have evidence for?",
+       "icon": "check",
+       "at": "what do I already have"
+      },
+      {
+       "title": "What am I still assuming?",
+       "icon": "help",
+       "at": "What am I still assuming"
+      },
+      {
+       "title": "What is my next concrete action?",
+       "icon": "arrow",
+       "at": "And what is my next"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you are new to property",
+     "icon": "alert",
+     "text": "New to property projects? Start with a *hypothetical example*."
+    }
+   ]
+  },
+  {
+   "at": "Think of your buy box",
+   "kicker": "Buy box",
+   "headline": "A filter, not a *wish list*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1680,
+      110
+     ],
+     "at": "Think of your buy box",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "What it stops",
+     "title": "Chasing every attractive listing",
+     "strike": {
+      "at": "every attractive listing"
+     }
+    },
+    {
+     "type": "cards",
+     "area": [
+      0,
+      150,
+      1680,
+      140
+     ],
+     "cols": 2,
+     "cardHeight": 140,
+     "style": "accent",
+     "cursor": false,
+     "items": [
+      {
+       "title": "Renovation flip",
+       "desc": "One strategy",
+       "icon": "edit",
+       "hue": "blue",
+       "at": "A renovation flip"
+      },
+      {
+       "title": "Subdivision",
+       "desc": "Not interchangeable",
+       "icon": "layers",
+       "hue": "violet",
+       "at": "and a subdivision"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "Property type",
+       "icon": "home",
+       "hue": "blue",
+       "at": "Write down the property type"
+      },
+      {
+       "title": "Suburb",
+       "icon": "pin",
+       "hue": "green",
+       "at": "suburb"
+      },
+      {
+       "title": "Site characteristics",
+       "icon": "grid",
+       "hue": "violet",
+       "at": "site characteristics"
+      },
+      {
+       "title": "Project capacity",
+       "icon": "users",
+       "hue": "amber",
+       "at": "and project capacity"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "Set an acquisition range",
+     "icon": "money",
+     "kicker": "Acquisition range",
+     "title": "What you can finance and deliver",
+     "lines": [
+      "Not the agent's top price."
+     ],
+     "outlineAt": "not the top price",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "Coaching question",
+     "icon": "help",
+     "text": "Could someone else *reject an unsuitable property* with it?"
+    }
+   ]
+  },
+  {
+   "at": "There are three buckets here",
+   "kicker": "Three buckets",
+   "headline": "Must-have, nice-to-have, *reject*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      140
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "title": "Must-have",
+       "icon": "check",
+       "hue": "green",
+       "at": "must-have",
+       "desc": "Single-level access, block size"
+      },
+      {
+       "title": "Nice-to-have",
+       "icon": "bulb",
+       "hue": "blue",
+       "at": "nice-to-have",
+       "desc": "A corner block"
+      },
+      {
+       "title": "Deal-breaker",
+       "icon": "x",
+       "hue": "rose",
+       "at": "and deal",
+       "desc": "Planning blocks your works"
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "You might require"
+      },
+      {
+       "index": 1,
+       "at": "prefer a corner block"
+      },
+      {
+       "index": 2,
+       "at": "automatically reject"
+      }
+     ],
+     "cardHeight": 140,
+     "style": "accent"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      190,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "3 non-negotiables",
+       "icon": "check",
+       "hue": "green",
+       "at": "write three non-negotiables"
+      },
+      {
+       "text": "2 preferences",
+       "icon": "bulb",
+       "at": "two preferences"
+      },
+      {
+       "text": "3 rejection reasons",
+       "icon": "x",
+       "hue": "rose",
+       "at": "three immediate rejection"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your must-haves should come",
+     "icon": "target",
+     "text": "Must-haves come from *your strategy* and verified requirements.",
+     "aside": {
+      "text": "A new strategy for one house",
+      "at": "Be careful not to invent",
+      "strikeAt": "fall in love"
+     }
+    }
+   ]
+  },
+  {
+   "at": "We want focused research",
+   "kicker": "Suburb research",
+   "headline": "Learn three or four *deeply*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      260
+     ],
+     "at": "We want focused research",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Not this",
+     "title": "Fifty tabs, fifty suburbs",
+     "strike": {
+      "at": "tabs across"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      260
+     ],
+     "at": "Start with three or four",
+     "icon": "pin",
+     "hue": "green",
+     "kicker": "This",
+     "title": "Three or four practical locations",
+     "lines": [
+      "Ones you can learn deeply."
+     ]
+    },
+    {
+     "type": "card",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      110
+     ],
+     "at": "A high median price rise",
+     "icon": "chart",
+     "hue": "amber",
+     "kicker": "Not a deal thesis",
+     "title": "A median price rise on its own",
+     "strike": {
+      "at": "is not a deal thesis"
+     }
+    },
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      150,
+      1680,
+      250
+     ],
+     "items": [
+      {
+       "icon": "money",
+       "label": "Settled sales",
+       "at": "Look at recent settled"
+      },
+      {
+       "icon": "users",
+       "label": "Buyer demand",
+       "at": "buyer demand"
+      },
+      {
+       "icon": "home",
+       "label": "New supply",
+       "at": "new supply"
+      },
+      {
+       "icon": "file",
+       "label": "Planning rules",
+       "at": "planning rules"
+      },
+      {
+       "icon": "check",
+       "label": "Manageable",
+       "at": "whether the project can"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Document why each suburb",
+     "icon": "edit",
+     "text": "Write down *why each suburb* is on the list.",
+     "aside": {
+      "text": "It feels good",
+      "at": "A reason such as",
+      "strikeAt": "is not yet enough"
+     }
+    }
+   ]
+  },
+  {
+   "at": "A repeatable process beats",
+   "kicker": "Sourcing rhythm",
+   "headline": "Rhythm beats *enthusiasm*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1680,
+      110
+     ],
+     "at": "Set aside two sessions",
+     "icon": "calendar",
+     "hue": "blue",
+     "kicker": "Every week",
+     "title": "Two sourcing sessions"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      150,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Saved searches",
+       "icon": "search",
+       "at": "review saved searches"
+      },
+      {
+       "text": "Agent conversations",
+       "icon": "chat",
+       "at": "agent conversations"
+      },
+      {
+       "text": "Listings",
+       "icon": "home",
+       "at": "listings"
+      },
+      {
+       "text": "Legitimate leads",
+       "icon": "link",
+       "at": "other legitimate leads"
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "area": [
+      0,
+      270,
+      1680,
+      140
+     ],
+     "cols": 2,
+     "cardHeight": 140,
+     "style": "accent",
+     "cursor": false,
+     "items": [
+      {
+       "title": "A dated family home, workable access",
+       "desc": "Tell agents exactly",
+       "icon": "check",
+       "hue": "green",
+       "at": "For example a dated"
+      },
+      {
+       "title": "“Anything under a million”",
+       "desc": "Too vague",
+       "icon": "x",
+       "hue": "rose",
+       "at": "rather than send me"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Capture it once in your pipeline",
+       "icon": "layers",
+       "hue": "blue",
+       "at": "capture it once"
+      },
+      {
+       "title": "Assign an owner",
+       "icon": "user",
+       "hue": "violet",
+       "at": "assign an owner"
+      },
+      {
+       "title": "Date the next action",
+       "icon": "calendar",
+       "hue": "green",
+       "at": "put a date next"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The goal is consistent flow",
+     "icon": "refresh",
+     "text": "Consistent flow, *no lost opportunities*."
+    }
+   ]
+  },
+  {
+   "at": "Your first screen should be fast",
+   "kicker": "First screen",
+   "headline": "Fast, on *three things*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Property fit",
+       "desc": "Within the cash you can access?",
+       "icon": "home",
+       "hue": "blue",
+       "at": "Property fit",
+       "tagTo": {
+        "text": "Doesn't advance",
+        "hue": "rose",
+        "at": "it should not advance"
+       }
+      },
+      {
+       "title": "Market evidence",
+       "desc": "Supported by settled sales?",
+       "icon": "chart",
+       "hue": "green",
+       "at": "market evidence",
+       "tagTo": {
+        "text": "Unanswered question",
+        "hue": "amber",
+        "at": "mark that as an unanswered"
+       }
+      },
+      {
+       "title": "Practical execution",
+       "desc": "Approvals and access verified?",
+       "icon": "shield",
+       "hue": "violet",
+       "at": "and practical execution",
+       "tagTo": {
+        "text": "Red flag",
+        "hue": "rose",
+        "at": "make it a red flag"
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "If a site plainly"
+      },
+      {
+       "index": 1,
+       "at": "If the asking price"
+      },
+      {
+       "index": 2,
+       "at": "If the renovation needs"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Passing this screen",
+     "icon": "check",
+     "text": "Passing earns *a closer look*. It never authorises an offer."
+    }
+   ]
+  },
+  {
+   "at": "Let's work the example",
+   "kicker": "Worked example",
+   "headline": "The gap is *not profit*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      270
+     ],
+     "at": "We have an illustrative house",
+     "icon": "home",
+     "hue": "blue",
+     "kicker": "Illustrative example",
+     "title": "A house to renovate",
+     "kv": [
+      [
+       "Asking price",
+       "$820,000"
+      ],
+      [
+       "Renovated comparables",
+       "$1.05m to $1.12m"
+      ]
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      270
+     ],
+     "at": "It is tempting to subtract",
+     "icon": "money",
+     "hue": "rose",
+     "kicker": "Tempting, but wrong",
+     "title": "$1.12m minus $820k = profit",
+     "strike": {
+      "at": "Don't"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      310,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Acquisition",
+       "icon": "file",
+       "at": "acquisition costs"
+      },
+      {
+       "text": "Works",
+       "icon": "edit",
+       "at": "works"
+      },
+      {
+       "text": "Interest",
+       "icon": "money",
+       "at": "interest"
+      },
+      {
+       "text": "Holding",
+       "icon": "clock",
+       "at": "holding"
+      },
+      {
+       "text": "Selling",
+       "icon": "send",
+       "at": "selling costs"
+      },
+      {
+       "text": "Tax",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "potentially tax"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The productive question",
+     "icon": "help",
+     "text": "Ask *what must I verify in Assess?*",
+     "aside": {
+      "text": "How much can I make?",
+      "at": "The productive question",
+      "strikeAt": "how much can I make"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Your pipeline is your operating memory",
+   "kicker": "Your pipeline",
+   "headline": "Your operating *memory*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Your pipeline is your operating memory",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "Deal record",
+       "icon": "home"
+      },
+      {
+       "text": "Notes",
+       "icon": "file"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Leads in pipeline",
+         "value": "3 example leads",
+         "icon": "layers",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Next actions",
+         "value": "2 due this week",
+         "icon": "calendar",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example property 1",
+         "Screened"
+        ],
+        [
+         "Example property 2",
+         "New lead"
+        ],
+        [
+         "Example property 3",
+         "Declined"
+        ]
+       ]
+      },
+      {
+       "title": "Example property 1",
+       "icon": "home",
+       "rows": [
+        [
+         "Address and source",
+         "Example St · agent call"
+        ],
+        [
+         "Asking price",
+         "$820,000"
+        ],
+        [
+         "Intended strategy",
+         "Renovation flip"
+        ],
+        [
+         "Next step",
+         "Request comparables · Fri"
+        ]
+       ]
+      },
+      {
+       "title": "Notes",
+       "icon": "file",
+       "rows": [
+        [
+         "Comparable sales",
+         "3 noted"
+        ],
+        [
+         "Initial risks",
+         "Access, approvals"
+        ],
+        [
+         "Documents",
+         "Listing, floor plan"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 2,
+       "at": "record the address"
+      },
+      {
+       "row": 0,
+       "at": "source",
+       "tag": {
+        "text": "Recorded",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 2,
+       "at": "intended strategy",
+       "tag": {
+        "text": "Strategy",
+        "hue": "blue",
+        "icon": "target"
+       }
+      },
+      {
+       "row": 3,
+       "at": "and next step",
+       "tag": {
+        "text": "Dated",
+        "hue": "green",
+        "icon": "calendar"
+       }
+      },
+      {
+       "nav": 3,
+       "at": "Add comparable sale notes"
+      },
+      {
+       "row": 1,
+       "at": "initial risks",
+       "tag": {
+        "text": "Risks",
+        "hue": "amber",
+        "icon": "alert"
+       }
+      },
+      {
+       "nav": 2,
+       "at": "Before leaving this lesson"
+      },
+      {
+       "row": 1,
+       "at": "update one deal record",
+       "tag": {
+        "text": "Updated",
+        "hue": "green",
+        "icon": "check"
+       }
+      }
+     ],
+     "startView": 1
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "Keep the status accurate",
+     "closeAt": "Before leaving this lesson",
+     "kicker": "Keep the status accurate",
+     "title": "One *honest* status",
+     "chips": [
+      {
+       "text": "New lead",
+       "at": "New lead"
+      },
+      {
+       "text": "Screened",
+       "at": "screened"
+      },
+      {
+       "text": "Assessing",
+       "at": "assessing"
+      },
+      {
+       "text": "Declined",
+       "at": "declined"
+      },
+      {
+       "text": "Progressing",
+       "at": "or progressing"
+      }
+     ],
+     "line": {
+      "text": "No next action? It's just a saved listing.",
+      "at": "An opportunity with no next"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Now it's your turn",
+   "kicker": "Your turn",
+   "headline": "Find three *genuine* leads",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "layers",
+       "label": "Your buy box",
+       "at": "Create your buy box"
+      },
+      {
+       "icon": "pin",
+       "label": "3 or 4 suburbs",
+       "at": "nominate three or four"
+      },
+      {
+       "icon": "home",
+       "label": "3 genuine leads",
+       "at": "find three genuine leads"
+      },
+      {
+       "icon": "x",
+       "label": "Reject two, with reasons",
+       "at": "You may reject two"
+      }
+     ],
+     "complete": {
+      "at": "That is a successful exercise"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      380
+     ],
+     "at": "For the strongest lead",
+     "icon": "bulb",
+     "kicker": "Strongest lead",
+     "title": "A short investment hypothesis",
+     "foot": {
+      "text": "Upload to Proptix",
+      "hue": "green",
+      "icon": "file",
+      "at": "Upload that evidence"
+     },
+     "clear": true
+    },
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What you intend to change",
+       "icon": "edit",
+       "hue": "blue",
+       "at": "What you intend to change"
+      },
+      {
+       "title": "Who would value the result",
+       "icon": "users",
+       "hue": "green",
+       "at": "who would value"
+      },
+      {
+       "title": "What could make it fail",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "which assumptions could"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Bring a specific unanswered",
+     "icon": "chat",
+     "text": "Bring *one specific question* to Deal Clinic.",
+     "aside": {
+      "text": "Is the house good?",
+      "at": "not a vague request",
+      "strikeAt": "whether the house is good"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Before handing this to Assess",
+   "kicker": "Quality check",
+   "headline": "Ready for *Assess*?",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "Can you identify the property?",
+       "icon": "home",
+       "hue": "blue",
+       "at": "Can you identify the property"
+      },
+      {
+       "title": "A credible improvement idea?",
+       "icon": "bulb",
+       "hue": "green",
+       "at": "Is there a credible"
+      },
+      {
+       "title": "Early comparable evidence?",
+       "icon": "chart",
+       "hue": "violet",
+       "at": "Do you have early"
+      },
+      {
+       "title": "Unknowns listed, from pricing to time?",
+       "icon": "help",
+       "hue": "amber",
+       "at": "Have you listed unknowns"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "The purpose of the handover",
+     "icon": "send",
+     "kicker": "The handover",
+     "title": "State what you are testing",
+     "outlineAt": "state what you are testing",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "You are asking whether",
+     "icon": "check",
+     "text": "Does it *deserve deeper work?*",
+     "aside": {
+      "text": "Approval to purchase",
+      "at": "You are not seeking",
+      "strikeAt": "approval to purchase"
+     }
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Your checkpoint is simple",
+   "title": [
+    "Your",
+    "checkpoint."
+   ],
+   "titleAt": "Your checkpoint is simple",
+   "checklist": [
+    {
+     "text": "Acquisition buy box uploaded.",
+     "tickAt": "Upload your acquisition buy box"
+    },
+    {
+     "text": "Three-lead shortlist.",
+     "tickAt": "your three-lead shortlist"
+    },
+    {
+     "text": "One opportunity, with a reason.",
+     "tickAt": "one chosen opportunity"
+    },
+    {
+     "text": "Gaps and next actions recorded.",
+     "tickAt": "record the gap"
+    }
+   ],
+   "closing": {
+    "at": "In coaching",
+    "lines": [
+     "Disciplined rejection counts",
+     "as much as *a promising lead.*"
+    ],
+    "lines2At": "just as much as"
+   },
+   "upNext": {
+    "at": "Your next lesson is",
+    "lesson": "Lesson 02",
+    "title": "Assess",
+    "line": "Stop relying on potential. Start proving the figures.",
+    "cta": "Up next"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Deal Path · Lesson 01 complete",
+   "next": "Next: Lesson 02 · Assess",
+   "hold": 6
+  }
+ ]
+}

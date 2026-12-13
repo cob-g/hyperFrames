@@ -1,0 +1,620 @@
+{
+  "duration": 362.63,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Lesson 05 · Deliver",
+      "headline": "A practical *coaching* lesson",
+      "exitAt": 30.3
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 31.05,
+      "kicker": "By the end of this session",
+      "headline": "Explain, apply, *record*",
+      "exitAt": 61.36
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 62.61,
+      "kicker": "Scope",
+      "headline": "Define *finished*",
+      "exitAt": 90.44
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 91.19,
+      "kicker": "Ready to start",
+      "headline": "Approved and *mobilised*",
+      "exitAt": 119.44
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 120.19,
+      "kicker": "Programme",
+      "headline": "Every task has *dependencies*",
+      "exitAt": 149.28
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 150.03,
+      "kicker": "Cost control",
+      "headline": "Look *forward*",
+      "exitAt": 181.07
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 181.82,
+      "kicker": "Worked example",
+      "headline": "Update the *forecast*",
+      "exitAt": 213.07
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 213.82,
+      "kicker": "Issue register",
+      "headline": "No *invisible* surprises",
+      "exitAt": 245.01
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 245.76,
+      "kicker": "Completion",
+      "headline": "Prepare *before* handover",
+      "exitAt": 275.15
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 275.9,
+      "kicker": "Weekly rhythm",
+      "headline": "Progress, not *busy*",
+      "exitAt": 305.19
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 305.94,
+      "kicker": "Before Exit",
+      "headline": "Ready to *exit*?",
+      "exitAt": 331.07
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "outro",
+      "start": 332.32,
+      "exitAt": 355.68
+    },
+    {
+      "id": "ch13",
+      "num": 11,
+      "type": "endcard",
+      "start": 356.43,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 3.25,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 3.65,
+      "what": "ch01 headline \"A practical coaching lesson\""
+    },
+    {
+      "t": 12.38,
+      "what": "ch01-b1 in #ov0"
+    },
+    {
+      "t": 13.56,
+      "what": "ch01-b1 in #ov1"
+    },
+    {
+      "t": 15,
+      "what": "ch01-b1 in #ov2"
+    },
+    {
+      "t": 18.33,
+      "what": "ch01-b2 clears the stage"
+    },
+    {
+      "t": 18.78,
+      "what": "ch01-b2 meter \"A repeatable decision process\""
+    },
+    {
+      "t": 22.5,
+      "what": "ch01-b2 meter \"Rushing into a transaction\""
+    },
+    {
+      "t": 30.3,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 31.9,
+      "what": "ch02 headline \"Explain, apply, record\""
+    },
+    {
+      "t": 33.64,
+      "what": "ch02-b1 row \"Explain the Deliver decision\""
+    },
+    {
+      "t": 36.76,
+      "what": "ch02-b1 row \"Apply the checks to an opportunity\""
+    },
+    {
+      "t": 41.14,
+      "what": "ch02-b1 row \"Produce a clear record\""
+    },
+    {
+      "t": 49.63,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 50.08,
+      "what": "ch02-b2 row \"What do I have evidence for?\""
+    },
+    {
+      "t": 52.2,
+      "what": "ch02-b2 row \"What am I still assuming?\""
+    },
+    {
+      "t": 53.78,
+      "what": "ch02-b2 row \"What is my next concrete action?\""
+    },
+    {
+      "t": 56.16,
+      "what": "ch02-b3 callout"
+    },
+    {
+      "t": 61.36,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 61.96,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 63.31,
+      "what": "ch03 headline \"Define finished\""
+    },
+    {
+      "t": 66.36,
+      "what": "ch03-b1 chip \"Included?\""
+    },
+    {
+      "t": 68.02,
+      "what": "ch03-b1 chip \"Excluded?\""
+    },
+    {
+      "t": 69.4,
+      "what": "ch03-b1 chip \"What standard?\""
+    },
+    {
+      "t": 70.88,
+      "what": "ch03-b1 chip \"Who approves changes?\""
+    },
+    {
+      "t": 74.74,
+      "what": "ch03-b2 chip \"Drawings\""
+    },
+    {
+      "t": 75.62,
+      "what": "ch03-b2 chip \"Specifications\""
+    },
+    {
+      "t": 76.64,
+      "what": "ch03-b2 chip \"Responsibilities\""
+    },
+    {
+      "t": 77.62,
+      "what": "ch03-b2 chip \"Milestones\""
+    },
+    {
+      "t": 79,
+      "what": "ch03-b3 card \"The builder excludes the driveway; your feasibility includes it\""
+    },
+    {
+      "t": 87.58,
+      "what": "ch03-b4 callout"
+    },
+    {
+      "t": 90.44,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 92.04,
+      "what": "ch04 headline \"Approved and mobilised\""
+    },
+    {
+      "t": 97.22,
+      "what": "ch04-b1 chip \"Permissions\""
+    },
+    {
+      "t": 99.56,
+      "what": "ch04-b1 chip \"Inspections\""
+    },
+    {
+      "t": 100.38,
+      "what": "ch04-b1 chip \"Insurances\""
+    },
+    {
+      "t": 101.58,
+      "what": "ch04-b1 chip \"Written contracts\""
+    },
+    {
+      "t": 102.94,
+      "what": "ch04-b2 chip \"Safety\""
+    },
+    {
+      "t": 104.34,
+      "what": "ch04-b2 chip \"Payment schedules\""
+    },
+    {
+      "t": 105.3,
+      "what": "ch04-b2 chip \"Finance draws\""
+    },
+    {
+      "t": 107.94,
+      "what": "ch04-b3 card \"A verbal quote\""
+    },
+    {
+      "t": 111.06,
+      "what": "ch04-b4 card \"A lender willing to fund\""
+    },
+    {
+      "t": 114.5,
+      "what": "ch04-b5 callout"
+    },
+    {
+      "t": 119.44,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 121.04,
+      "what": "ch05 headline \"Every task has dependencies\""
+    },
+    {
+      "t": 129.56,
+      "what": "ch05-b1 chip \"Critical path\""
+    },
+    {
+      "t": 131.74,
+      "what": "ch05-b1 chip \"Approvals\""
+    },
+    {
+      "t": 132.66,
+      "what": "ch05-b1 chip \"Selections\""
+    },
+    {
+      "t": 133.66,
+      "what": "ch05-b1 chip \"Utilities\""
+    },
+    {
+      "t": 134.34,
+      "what": "ch05-b1 chip \"Subcontractors\""
+    },
+    {
+      "t": 138.18,
+      "what": "ch05-b2 card 0"
+    },
+    {
+      "t": 139.66,
+      "what": "ch05-b2 card 1"
+    },
+    {
+      "t": 140.24,
+      "what": "ch05-b2 card 2"
+    },
+    {
+      "t": 141.68,
+      "what": "ch05-b3 callout"
+    },
+    {
+      "t": 149.28,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 150.88,
+      "what": "ch06 headline \"Look forward\""
+    },
+    {
+      "t": 154.96,
+      "what": "ch06-b1 node \"Original budget\""
+    },
+    {
+      "t": 156.6,
+      "what": "ch06-b1 node \"Committed orders\""
+    },
+    {
+      "t": 157.8,
+      "what": "ch06-b1 node \"Payments made\""
+    },
+    {
+      "t": 158.92,
+      "what": "ch06-b1 node \"Cost to complete\""
+    },
+    {
+      "t": 160.65,
+      "what": "ch06-b1 node \"Contingency left\""
+    },
+    {
+      "t": 162.43,
+      "what": "ch06-b2 card \"Reason, cost, programme impact and approval\""
+    },
+    {
+      "t": 170.71,
+      "what": "ch06-b3 callout"
+    },
+    {
+      "t": 181.07,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 182.67,
+      "what": "ch07 headline \"Update the forecast\""
+    },
+    {
+      "t": 183.41,
+      "what": "ch07-b1 row \"Original forecast profit\""
+    },
+    {
+      "t": 189.69,
+      "what": "ch07-b1 row \"Unforeseen works\""
+    },
+    {
+      "t": 192.53,
+      "what": "ch07-b1 row \"Added holding costs\""
+    },
+    {
+      "t": 194.19,
+      "what": "ch07-b1 row \"Revised forecast\""
+    },
+    {
+      "t": 199.03,
+      "what": "ch07-b2 card \"Update the forecast now\""
+    },
+    {
+      "t": 209.93,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 213.07,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 214.67,
+      "what": "ch08 headline \"No invisible surprises\""
+    },
+    {
+      "t": 218.81,
+      "what": "ch08-b1 app"
+    },
+    {
+      "t": 222.07,
+      "what": "ch08-b1 row 1"
+    },
+    {
+      "t": 224.79,
+      "what": "ch08-b1 row 3"
+    },
+    {
+      "t": 227.91,
+      "what": "ch08-b2 callout"
+    },
+    {
+      "t": 236.73,
+      "what": "ch08-b4 card \"Be specific\""
+    },
+    {
+      "t": 239.48,
+      "what": "ch08-b3 clears the stage"
+    },
+    {
+      "t": 239.93,
+      "what": "ch08-b3 row \"The issue\""
+    },
+    {
+      "t": 240.97,
+      "what": "ch08-b3 row \"The financial impact\""
+    },
+    {
+      "t": 242.45,
+      "what": "ch08-b3 row \"What you've already checked\""
+    },
+    {
+      "t": 243.59,
+      "what": "ch08-b3 row \"The decision you need\""
+    },
+    {
+      "t": 245.01,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 246.61,
+      "what": "ch09 headline \"Prepare before handover\""
+    },
+    {
+      "t": 249.55,
+      "what": "ch09-b1 chip \"Certificates\""
+    },
+    {
+      "t": 251.41,
+      "what": "ch09-b1 chip \"Inspections\""
+    },
+    {
+      "t": 252.59,
+      "what": "ch09-b1 chip \"Defects\""
+    },
+    {
+      "t": 254.31,
+      "what": "ch09-b1 chip \"Manuals\""
+    },
+    {
+      "t": 254.83,
+      "what": "ch09-b1 chip \"Warranties\""
+    },
+    {
+      "t": 256.13,
+      "what": "ch09-b2 chip \"Final accounts\""
+    },
+    {
+      "t": 257.69,
+      "what": "ch09-b2 chip \"Retentions\""
+    },
+    {
+      "t": 258.47,
+      "what": "ch09-b2 chip \"Lender requirements\""
+    },
+    {
+      "t": 264.57,
+      "what": "ch09-b3 chip \"Agent discussions\""
+    },
+    {
+      "t": 265.85,
+      "what": "ch09-b3 chip \"Valuation evidence\""
+    },
+    {
+      "t": 267.05,
+      "what": "ch09-b3 chip \"Market conditions\""
+    },
+    {
+      "t": 268.63,
+      "what": "ch09-b4 callout"
+    },
+    {
+      "t": 275.15,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 276.75,
+      "what": "ch10 headline \"Progress, not busy\""
+    },
+    {
+      "t": 278.43,
+      "what": "ch10-b1 card 0"
+    },
+    {
+      "t": 279.65,
+      "what": "ch10-b1 card 1"
+    },
+    {
+      "t": 280.51,
+      "what": "ch10-b1 card 2"
+    },
+    {
+      "t": 283.31,
+      "what": "ch10-b2 chip \"Milestones completed\""
+    },
+    {
+      "t": 284.85,
+      "what": "ch10-b2 chip \"Forecast to complete\""
+    },
+    {
+      "t": 287.11,
+      "what": "ch10-b2 chip \"Current issue list\""
+    },
+    {
+      "t": 288.65,
+      "what": "ch10-b4 callout"
+    },
+    {
+      "t": 292.63,
+      "what": "ch10-b3 card \"Visibility over time, money and quality\""
+    },
+    {
+      "t": 305.19,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 306.79,
+      "what": "ch11 headline \"Ready to exit?\""
+    },
+    {
+      "t": 307.35,
+      "what": "ch11-b1 row \"Completion and defects\""
+    },
+    {
+      "t": 310.31,
+      "what": "ch11-b1 row \"Certificates\""
+    },
+    {
+      "t": 311.25,
+      "what": "ch11-b1 row \"Commercial reconciliations\""
+    },
+    {
+      "t": 312.75,
+      "what": "ch11-b1 row \"Exit readiness\""
+    },
+    {
+      "t": 314.11,
+      "what": "ch11-b2 card \"A hypothesis\""
+    },
+    {
+      "t": 319.91,
+      "what": "ch11-b3 callout"
+    },
+    {
+      "t": 331.07,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 331.82,
+      "what": "cut to navy"
+    },
+    {
+      "t": 332.12,
+      "what": "ch12 outro title"
+    },
+    {
+      "t": 332.99,
+      "what": "ch12 tick 0"
+    },
+    {
+      "t": 334.25,
+      "what": "ch12 tick 1"
+    },
+    {
+      "t": 336.03,
+      "what": "ch12 tick 2"
+    },
+    {
+      "t": 340.31,
+      "what": "ch12 closing statement"
+    },
+    {
+      "t": 349.83,
+      "what": "ch12 up next card"
+    },
+    {
+      "t": 355.68,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 356.53,
+      "what": "ch13 end card"
+    }
+  ]
+}

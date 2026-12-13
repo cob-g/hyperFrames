@@ -1,0 +1,456 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr04/transcript.json",
+ "words": [
+  {
+   "text": "Revenue,",
+   "start": 0.46,
+   "end": 0.92,
+   "nucleus": 0.52
+  },
+  {
+   "text": "profit",
+   "start": 1.12,
+   "end": 1.56,
+   "nucleus": 1.24
+  },
+  {
+   "text": "and",
+   "start": 1.66,
+   "end": 1.76,
+   "nucleus": 1.66
+  },
+  {
+   "text": "cash",
+   "start": 1.82,
+   "end": 2.14,
+   "nucleus": 1.96
+  },
+  {
+   "text": "back",
+   "start": 2.18,
+   "end": 2.38,
+   "nucleus": 2.24
+  },
+  {
+   "text": "to",
+   "start": 2.42,
+   "end": 2.48,
+   "nucleus": 2.46
+  },
+  {
+   "text": "the",
+   "start": 2.52,
+   "end": 2.58,
+   "nucleus": 2.56
+  },
+  {
+   "text": "investor",
+   "start": 2.62,
+   "end": 3.1,
+   "nucleus": 2.62
+  },
+  {
+   "text": "are",
+   "start": 3.5,
+   "end": 3.62,
+   "nucleus": 3.5
+  },
+  {
+   "text": "different",
+   "start": 3.66,
+   "end": 3.98,
+   "nucleus": 3.72
+  },
+  {
+   "text": "measures.",
+   "start": 4.0,
+   "end": 4.44,
+   "nucleus": 4.06
+  },
+  {
+   "text": "For",
+   "start": 5.16,
+   "end": 5.28,
+   "nucleus": 5.2
+  },
+  {
+   "text": "a",
+   "start": 5.3,
+   "end": 5.32,
+   "nucleus": 5.3
+  },
+  {
+   "text": "sale,",
+   "start": 5.42,
+   "end": 5.8,
+   "nucleus": 5.5
+  },
+  {
+   "text": "begin",
+   "start": 6.2,
+   "end": 6.44,
+   "nucleus": 6.24
+  },
+  {
+   "text": "with",
+   "start": 6.5,
+   "end": 6.62,
+   "nucleus": 6.52
+  },
+  {
+   "text": "gross",
+   "start": 6.66,
+   "end": 6.92,
+   "nucleus": 6.76
+  },
+  {
+   "text": "proceeds",
+   "start": 6.98,
+   "end": 7.6,
+   "nucleus": 7.08
+  },
+  {
+   "text": "and",
+   "start": 7.68,
+   "end": 7.76,
+   "nucleus": 7.68
+  },
+  {
+   "text": "deduct",
+   "start": 7.8,
+   "end": 8.14,
+   "nucleus": 7.82
+  },
+  {
+   "text": "all",
+   "start": 8.3,
+   "end": 8.46,
+   "nucleus": 8.3
+  },
+  {
+   "text": "acquisition,",
+   "start": 8.56,
+   "end": 9.16,
+   "nucleus": 8.56
+  },
+  {
+   "text": "works,",
+   "start": 9.68,
+   "end": 10.14,
+   "nucleus": 9.76
+  },
+  {
+   "text": "finance,",
+   "start": 10.36,
+   "end": 10.98,
+   "nucleus": 10.54
+  },
+  {
+   "text": "holding,",
+   "start": 11.08,
+   "end": 11.56,
+   "nucleus": 11.14
+  },
+  {
+   "text": "selling",
+   "start": 11.92,
+   "end": 12.34,
+   "nucleus": 11.98
+  },
+  {
+   "text": "and",
+   "start": 12.48,
+   "end": 12.58,
+   "nucleus": 12.48
+  },
+  {
+   "text": "other",
+   "start": 12.66,
+   "end": 12.84,
+   "nucleus": 12.66
+  },
+  {
+   "text": "project",
+   "start": 12.88,
+   "end": 13.22,
+   "nucleus": 12.96
+  },
+  {
+   "text": "costs",
+   "start": 13.26,
+   "end": 13.7,
+   "nucleus": 13.36
+  },
+  {
+   "text": "to",
+   "start": 13.78,
+   "end": 13.84,
+   "nucleus": 13.82
+  },
+  {
+   "text": "measure",
+   "start": 13.9,
+   "end": 14.18,
+   "nucleus": 13.96
+  },
+  {
+   "text": "pre-tax",
+   "start": 14.22,
+   "end": 14.72,
+   "nucleus": 14.36
+  },
+  {
+   "text": "project",
+   "start": 14.84,
+   "end": 15.2,
+   "nucleus": 14.92
+  },
+  {
+   "text": "profit.",
+   "start": 15.24,
+   "end": 15.66,
+   "nucleus": 15.32
+  },
+  {
+   "text": "Then",
+   "start": 16.12,
+   "end": 16.34,
+   "nucleus": 16.2
+  },
+  {
+   "text": "separately",
+   "start": 16.56,
+   "end": 16.98,
+   "nucleus": 16.62
+  },
+  {
+   "text": "track",
+   "start": 17.06,
+   "end": 17.3,
+   "nucleus": 17.16
+  },
+  {
+   "text": "the",
+   "start": 17.36,
+   "end": 17.44,
+   "nucleus": 17.42
+  },
+  {
+   "text": "debt",
+   "start": 17.48,
+   "end": 17.64,
+   "nucleus": 17.54
+  },
+  {
+   "text": "paid",
+   "start": 17.68,
+   "end": 17.9,
+   "nucleus": 17.76
+  },
+  {
+   "text": "out,",
+   "start": 17.98,
+   "end": 18.18,
+   "nucleus": 17.98
+  },
+  {
+   "text": "capital",
+   "start": 18.62,
+   "end": 19.02,
+   "nucleus": 18.72
+  },
+  {
+   "text": "originally",
+   "start": 19.12,
+   "end": 19.6,
+   "nucleus": 19.12
+  },
+  {
+   "text": "contributed",
+   "start": 19.64,
+   "end": 20.28,
+   "nucleus": 19.68
+  },
+  {
+   "text": "and",
+   "start": 20.62,
+   "end": 20.72,
+   "nucleus": 20.62
+  },
+  {
+   "text": "distributions",
+   "start": 20.76,
+   "end": 21.44,
+   "nucleus": 20.8
+  },
+  {
+   "text": "made",
+   "start": 21.5,
+   "end": 21.76,
+   "nucleus": 21.58
+  },
+  {
+   "text": "to",
+   "start": 21.8,
+   "end": 21.86,
+   "nucleus": 21.84
+  },
+  {
+   "text": "understand",
+   "start": 21.94,
+   "end": 22.44,
+   "nucleus": 21.94
+  },
+  {
+   "text": "cash",
+   "start": 22.48,
+   "end": 22.76,
+   "nucleus": 22.6
+  },
+  {
+   "text": "movement.",
+   "start": 22.84,
+   "end": 23.22,
+   "nucleus": 22.88
+  },
+  {
+   "text": "Tax",
+   "start": 23.7,
+   "end": 23.98,
+   "nucleus": 23.82
+  },
+  {
+   "text": "and",
+   "start": 24.14,
+   "end": 24.24,
+   "nucleus": 24.14
+  },
+  {
+   "text": "entity",
+   "start": 24.3,
+   "end": 24.58,
+   "nucleus": 24.3
+  },
+  {
+   "text": "treatment",
+   "start": 24.68,
+   "end": 25.1,
+   "nucleus": 24.78
+  },
+  {
+   "text": "need",
+   "start": 25.24,
+   "end": 25.42,
+   "nucleus": 25.3
+  },
+  {
+   "text": "professional",
+   "start": 25.46,
+   "end": 26.02,
+   "nucleus": 25.54
+  },
+  {
+   "text": "advice.",
+   "start": 26.08,
+   "end": 26.58,
+   "nucleus": 26.08
+  },
+  {
+   "text": "The",
+   "start": 27.3,
+   "end": 27.52,
+   "nucleus": 27.5
+  },
+  {
+   "text": "claim",
+   "start": 27.6,
+   "end": 27.88,
+   "nucleus": 27.72
+  },
+  {
+   "text": "and",
+   "start": 27.92,
+   "end": 28.0,
+   "nucleus": 27.92
+  },
+  {
+   "text": "investment",
+   "start": 28.02,
+   "end": 28.48,
+   "nucleus": 28.02
+  },
+  {
+   "text": "has",
+   "start": 28.52,
+   "end": 28.62,
+   "nucleus": 28.54
+  },
+  {
+   "text": "returned",
+   "start": 28.66,
+   "end": 29.06,
+   "nucleus": 28.7
+  },
+  {
+   "text": "a",
+   "start": 29.08,
+   "end": 29.1,
+   "nucleus": 29.08
+  },
+  {
+   "text": "particular",
+   "start": 29.14,
+   "end": 29.66,
+   "nucleus": 29.18
+  },
+  {
+   "text": "percentage",
+   "start": 29.68,
+   "end": 30.28,
+   "nucleus": 29.72
+  },
+  {
+   "text": "without",
+   "start": 30.58,
+   "end": 30.9,
+   "nucleus": 30.62
+  },
+  {
+   "text": "stating",
+   "start": 30.96,
+   "end": 31.36,
+   "nucleus": 31.1
+  },
+  {
+   "text": "how",
+   "start": 31.44,
+   "end": 31.62,
+   "nucleus": 31.52
+  },
+  {
+   "text": "that",
+   "start": 31.66,
+   "end": 31.78,
+   "nucleus": 31.7
+  },
+  {
+   "text": "percentage",
+   "start": 31.82,
+   "end": 32.28,
+   "nucleus": 31.86
+  },
+  {
+   "text": "is",
+   "start": 32.3,
+   "end": 32.38,
+   "nucleus": 32.3
+  },
+  {
+   "text": "calculated.",
+   "start": 32.42,
+   "end": 33.02,
+   "nucleus": 32.5
+  }
+ ]
+}

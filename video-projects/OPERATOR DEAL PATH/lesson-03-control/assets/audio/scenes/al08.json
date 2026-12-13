@@ -1,0 +1,510 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr08/transcript.json",
+ "words": [
+  {
+   "text": "Imagine",
+   "start": 0.46,
+   "end": 0.86,
+   "nucleus": 0.46
+  },
+  {
+   "text": "two",
+   "start": 0.92,
+   "end": 1.1,
+   "nucleus": 1.08
+  },
+  {
+   "text": "offers.",
+   "start": 1.2,
+   "end": 1.58,
+   "nucleus": 1.2
+  },
+  {
+   "text": "Offer",
+   "start": 2.16,
+   "end": 2.38,
+   "nucleus": 2.16
+  },
+  {
+   "text": "A",
+   "start": 2.52,
+   "end": 2.54,
+   "nucleus": 2.52
+  },
+  {
+   "text": "is",
+   "start": 2.86,
+   "end": 2.96,
+   "nucleus": 2.86
+  },
+  {
+   "text": "cheaper,",
+   "start": 3.04,
+   "end": 3.4,
+   "nucleus": 3.14
+  },
+  {
+   "text": "but",
+   "start": 3.6,
+   "end": 3.7,
+   "nucleus": 3.64
+  },
+  {
+   "text": "has",
+   "start": 3.74,
+   "end": 3.88,
+   "nucleus": 3.78
+  },
+  {
+   "text": "very",
+   "start": 3.98,
+   "end": 4.22,
+   "nucleus": 4.06
+  },
+  {
+   "text": "tight",
+   "start": 4.3,
+   "end": 4.6,
+   "nucleus": 4.48
+  },
+  {
+   "text": "settlement",
+   "start": 4.66,
+   "end": 5.0,
+   "nucleus": 4.7
+  },
+  {
+   "text": "timing",
+   "start": 5.04,
+   "end": 5.48,
+   "nucleus": 5.24
+  },
+  {
+   "text": "and",
+   "start": 5.6,
+   "end": 5.7,
+   "nucleus": 5.6
+  },
+  {
+   "text": "limited",
+   "start": 5.8,
+   "end": 6.14,
+   "nucleus": 5.86
+  },
+  {
+   "text": "opportunity",
+   "start": 6.2,
+   "end": 6.72,
+   "nucleus": 6.2
+  },
+  {
+   "text": "to",
+   "start": 6.84,
+   "end": 6.9,
+   "nucleus": 6.88
+  },
+  {
+   "text": "complete",
+   "start": 6.94,
+   "end": 7.32,
+   "nucleus": 6.98
+  },
+  {
+   "text": "due",
+   "start": 7.34,
+   "end": 7.5,
+   "nucleus": 7.42
+  },
+  {
+   "text": "diligence.",
+   "start": 7.52,
+   "end": 8.12,
+   "nucleus": 7.58
+  },
+  {
+   "text": "Offer",
+   "start": 8.74,
+   "end": 8.96,
+   "nucleus": 8.74
+  },
+  {
+   "text": "Bcosts",
+   "start": 9.04,
+   "end": 9.78,
+   "nucleus": 9.54
+  },
+  {
+   "text": "a",
+   "start": 9.8,
+   "end": 9.82,
+   "nucleus": 9.8
+  },
+  {
+   "text": "little",
+   "start": 9.92,
+   "end": 10.14,
+   "nucleus": 9.96
+  },
+  {
+   "text": "more,",
+   "start": 10.2,
+   "end": 10.44,
+   "nucleus": 10.26
+  },
+  {
+   "text": "but",
+   "start": 10.8,
+   "end": 10.92,
+   "nucleus": 10.84
+  },
+  {
+   "text": "may",
+   "start": 10.94,
+   "end": 11.08,
+   "nucleus": 11.0
+  },
+  {
+   "text": "provide",
+   "start": 11.14,
+   "end": 11.5,
+   "nucleus": 11.22
+  },
+  {
+   "text": "enough",
+   "start": 11.52,
+   "end": 11.76,
+   "nucleus": 11.52
+  },
+  {
+   "text": "time",
+   "start": 11.8,
+   "end": 12.08,
+   "nucleus": 11.98
+  },
+  {
+   "text": "to",
+   "start": 12.1,
+   "end": 12.16,
+   "nucleus": 12.14
+  },
+  {
+   "text": "check",
+   "start": 12.22,
+   "end": 12.42,
+   "nucleus": 12.32
+  },
+  {
+   "text": "conditions",
+   "start": 12.46,
+   "end": 13.04,
+   "nucleus": 12.5
+  },
+  {
+   "text": "and",
+   "start": 13.12,
+   "end": 13.22,
+   "nucleus": 13.12
+  },
+  {
+   "text": "finalise",
+   "start": 13.3,
+   "end": 13.8,
+   "nucleus": 13.42
+  },
+  {
+   "text": "funding.",
+   "start": 13.84,
+   "end": 14.24,
+   "nucleus": 13.9
+  },
+  {
+   "text": "Which",
+   "start": 14.82,
+   "end": 15.0,
+   "nucleus": 14.88
+  },
+  {
+   "text": "is",
+   "start": 15.04,
+   "end": 15.12,
+   "nucleus": 15.04
+  },
+  {
+   "text": "actually",
+   "start": 15.22,
+   "end": 15.58,
+   "nucleus": 15.22
+  },
+  {
+   "text": "better?",
+   "start": 15.64,
+   "end": 15.92,
+   "nucleus": 15.7
+  },
+  {
+   "text": "Don't",
+   "start": 16.7,
+   "end": 16.9,
+   "nucleus": 16.74
+  },
+  {
+   "text": "answer",
+   "start": 16.98,
+   "end": 17.22,
+   "nucleus": 16.98
+  },
+  {
+   "text": "on",
+   "start": 17.24,
+   "end": 17.32,
+   "nucleus": 17.24
+  },
+  {
+   "text": "price",
+   "start": 17.36,
+   "end": 17.66,
+   "nucleus": 17.54
+  },
+  {
+   "text": "alone.",
+   "start": 17.68,
+   "end": 18.04,
+   "nucleus": 17.68
+  },
+  {
+   "text": "Model",
+   "start": 18.68,
+   "end": 18.9,
+   "nucleus": 18.74
+  },
+  {
+   "text": "the",
+   "start": 18.94,
+   "end": 19.02,
+   "nucleus": 19.0
+  },
+  {
+   "text": "extra",
+   "start": 19.08,
+   "end": 19.34,
+   "nucleus": 19.08
+  },
+  {
+   "text": "purchase",
+   "start": 19.38,
+   "end": 19.76,
+   "nucleus": 19.46
+  },
+  {
+   "text": "cost",
+   "start": 19.78,
+   "end": 20.1,
+   "nucleus": 19.88
+  },
+  {
+   "text": "against",
+   "start": 20.16,
+   "end": 20.44,
+   "nucleus": 20.16
+  },
+  {
+   "text": "potential",
+   "start": 20.48,
+   "end": 20.9,
+   "nucleus": 20.52
+  },
+  {
+   "text": "bridging",
+   "start": 20.94,
+   "end": 21.28,
+   "nucleus": 21.02
+  },
+  {
+   "text": "costs,",
+   "start": 21.32,
+   "end": 21.78,
+   "nucleus": 21.42
+  },
+  {
+   "text": "lost",
+   "start": 22.12,
+   "end": 22.34,
+   "nucleus": 22.16
+  },
+  {
+   "text": "deposits,",
+   "start": 22.38,
+   "end": 22.96,
+   "nucleus": 22.42
+  },
+  {
+   "text": "delayed",
+   "start": 23.24,
+   "end": 23.64,
+   "nucleus": 23.3
+  },
+  {
+   "text": "works",
+   "start": 23.68,
+   "end": 24.06,
+   "nucleus": 23.76
+  },
+  {
+   "text": "and",
+   "start": 24.18,
+   "end": 24.28,
+   "nucleus": 24.18
+  },
+  {
+   "text": "the",
+   "start": 24.28,
+   "end": 24.36,
+   "nucleus": 24.34
+  },
+  {
+   "text": "risk",
+   "start": 24.42,
+   "end": 24.66,
+   "nucleus": 24.48
+  },
+  {
+   "text": "of",
+   "start": 24.7,
+   "end": 24.76,
+   "nucleus": 24.7
+  },
+  {
+   "text": "not",
+   "start": 24.8,
+   "end": 24.94,
+   "nucleus": 24.84
+  },
+  {
+   "text": "settling.",
+   "start": 25.0,
+   "end": 25.42,
+   "nucleus": 25.06
+  },
+  {
+   "text": "Then",
+   "start": 25.96,
+   "end": 26.1,
+   "nucleus": 26.02
+  },
+  {
+   "text": "ask",
+   "start": 26.22,
+   "end": 26.4,
+   "nucleus": 26.22
+  },
+  {
+   "text": "your",
+   "start": 26.46,
+   "end": 26.58,
+   "nucleus": 26.46
+  },
+  {
+   "text": "legal",
+   "start": 26.62,
+   "end": 26.94,
+   "nucleus": 26.68
+  },
+  {
+   "text": "and",
+   "start": 27.02,
+   "end": 27.12,
+   "nucleus": 27.02
+  },
+  {
+   "text": "finance",
+   "start": 27.18,
+   "end": 27.6,
+   "nucleus": 27.32
+  },
+  {
+   "text": "advisors",
+   "start": 27.62,
+   "end": 28.12,
+   "nucleus": 27.62
+  },
+  {
+   "text": "to",
+   "start": 28.18,
+   "end": 28.24,
+   "nucleus": 28.22
+  },
+  {
+   "text": "review",
+   "start": 28.32,
+   "end": 28.58,
+   "nucleus": 28.36
+  },
+  {
+   "text": "the",
+   "start": 28.62,
+   "end": 28.7,
+   "nucleus": 28.66
+  },
+  {
+   "text": "implications.",
+   "start": 28.74,
+   "end": 29.44,
+   "nucleus": 28.74
+  },
+  {
+   "text": "The",
+   "start": 30.08,
+   "end": 30.16,
+   "nucleus": 30.14
+  },
+  {
+   "text": "cheapest",
+   "start": 30.22,
+   "end": 30.58,
+   "nucleus": 30.3
+  },
+  {
+   "text": "headline",
+   "start": 30.62,
+   "end": 31.06,
+   "nucleus": 30.68
+  },
+  {
+   "text": "can",
+   "start": 31.1,
+   "end": 31.24,
+   "nucleus": 31.16
+  },
+  {
+   "text": "be",
+   "start": 31.26,
+   "end": 31.32,
+   "nucleus": 31.3
+  },
+  {
+   "text": "the",
+   "start": 31.36,
+   "end": 31.44,
+   "nucleus": 31.42
+  },
+  {
+   "text": "more",
+   "start": 31.5,
+   "end": 31.68,
+   "nucleus": 31.56
+  },
+  {
+   "text": "expensive",
+   "start": 31.7,
+   "end": 32.2,
+   "nucleus": 31.7
+  },
+  {
+   "text": "mistake.",
+   "start": 32.22,
+   "end": 32.68,
+   "nucleus": 32.24
+  }
+ ]
+}

@@ -1,0 +1,1014 @@
+{
+ "_comment": "Operator Deal Path, Lesson 04: Fund. Built with proptix-editing-v5. Cover from cover/cover.json (cover-v1.png).",
+ "title": "Operator Deal Path, Lesson 04: Fund",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR DEAL PATH",
+  "label": "Operator Deal Path · Lesson 04",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Deal Clinic"
+  ],
+  "numberGlue": true,
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In this presentation",
+   "headlineAt": "In this presentation",
+   "kicker": "Lesson 04 · Fund",
+   "headline": "A practical *coaching* lesson",
+   "beats": [
+    {
+     "type": "rings",
+     "area": [
+      0,
+      30,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Check",
+       "desc": "What to look at",
+       "icon": "search",
+       "at": "what you should check"
+      },
+      {
+       "title": "Record",
+       "desc": "What to write down",
+       "icon": "edit",
+       "at": "what you should record"
+      },
+      {
+       "title": "Evidence",
+       "desc": "Progress in Proptix",
+       "icon": "file",
+       "at": "what evidence you'll need"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "A repeatable decision process",
+       "at": "The aim is to develop",
+       "segments": [
+        {
+         "text": "Check",
+         "hue": "blue",
+         "width": 0.3,
+         "at": "The aim is to develop"
+        },
+        {
+         "text": "Record",
+         "hue": "green",
+         "width": 0.3,
+         "at": "a repeatable"
+        },
+        {
+         "text": "Decide",
+         "hue": "violet",
+         "width": 0.3,
+         "at": "decision-making process"
+        }
+       ]
+      },
+      {
+       "label": "Rushing into a transaction",
+       "at": "not to rush",
+       "strikeAt": "a property transaction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this session",
+   "kicker": "By the end of this session",
+   "headline": "Explain, apply, *record*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Explain the Fund decision",
+       "icon": "help",
+       "at": "explain the decision"
+      },
+      {
+       "title": "Apply the checks to an opportunity",
+       "icon": "search",
+       "at": "apply the checks"
+      },
+      {
+       "title": "Produce a clear record",
+       "icon": "file",
+       "at": "produce a clear record"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What do I have evidence for?",
+       "icon": "check",
+       "at": "what do I already have"
+      },
+      {
+       "title": "What am I still assuming?",
+       "icon": "help",
+       "at": "What am I still assuming"
+      },
+      {
+       "title": "What is my next concrete action?",
+       "icon": "arrow",
+       "at": "And what is my next"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you are new to property",
+     "icon": "alert",
+     "text": "New to property projects? Start with a *hypothetical example*."
+    }
+   ]
+  },
+  {
+   "at": "Equity is not cash",
+   "kicker": "Cash, not equity",
+   "headline": "Equity is not *cash*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      200
+     ],
+     "at": "A property can have",
+     "icon": "home",
+     "hue": "rose",
+     "kicker": "Not liquid",
+     "title": "Substantial paper equity",
+     "strike": {
+      "at": "lacks the liquidity"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      200
+     ],
+     "at": "and a broker's early",
+     "icon": "chat",
+     "hue": "amber",
+     "kicker": "Not a binding facility",
+     "title": "A broker's early estimate"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      250,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Deposit",
+       "icon": "money",
+       "at": "deposit stamp"
+      },
+      {
+       "text": "Stamp duty",
+       "icon": "file",
+       "at": "stamp duty"
+      },
+      {
+       "text": "Settlement",
+       "icon": "home",
+       "at": "settlement works"
+      },
+      {
+       "text": "Works",
+       "icon": "edit",
+       "at": "works interest"
+      },
+      {
+       "text": "Interest",
+       "icon": "trend",
+       "at": "interest and"
+      },
+      {
+       "text": "Unexpected",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "unexpected expenditure"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your most important number",
+     "icon": "target",
+     "text": "Know your *peak cash shortfall*, not just the loan.",
+     "aside": {
+      "text": "The advertised loan amount",
+      "at": "not the total",
+      "strikeAt": "advertised loan amount"
+     }
+    }
+   ]
+  },
+  {
+   "at": "A sources",
+   "kicker": "Sources and uses",
+   "headline": "Two sides, *matched to dates*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      260
+     ],
+     "at": "Uses are every",
+     "icon": "layers",
+     "hue": "rose",
+     "kicker": "Uses",
+     "title": "Every cash requirement",
+     "lines": [
+      "Purchase, design, approvals, construction,",
+      "holding, finance and exit."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      260
+     ],
+     "at": "Sources are the actual",
+     "icon": "money",
+     "hue": "green",
+     "kicker": "Sources",
+     "title": "Funds that pay them",
+     "lines": [
+      "Your cash, approved borrowing, equity",
+      "release, documented partner money."
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Match the amounts to dates",
+     "icon": "calendar",
+     "text": "Match every amount *to a date*.",
+     "aside": {
+      "text": "Money after the supplier is due",
+      "at": "A funding source that arrives",
+      "strikeAt": "is not a solution"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Lenders evaluate both",
+   "kicker": "Lender requirements",
+   "headline": "Borrower *and* project",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Income and liabilities",
+       "icon": "user",
+       "at": "income and liabilities"
+      },
+      {
+       "text": "Entity",
+       "icon": "users",
+       "at": "entity information"
+      },
+      {
+       "text": "Valuations",
+       "icon": "chart",
+       "at": "valuations"
+      },
+      {
+       "text": "Feasibility",
+       "icon": "file",
+       "at": "completed feasibility"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Planning status",
+       "icon": "flag",
+       "at": "planning status"
+      },
+      {
+       "text": "Fixed-price build",
+       "icon": "edit",
+       "at": "build contracts"
+      },
+      {
+       "text": "Contractor",
+       "icon": "home",
+       "at": "contractor details"
+      },
+      {
+       "text": "Security and guarantees",
+       "icon": "shield",
+       "at": "security and guarantees"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      220,
+      1680,
+      110
+     ],
+     "at": "Do not assume the lender",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Don't assume",
+     "title": "100% of every cost, in one payment",
+     "strike": {
+      "at": "in a single payment"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Ask what is excluded",
+     "icon": "help",
+     "text": "Ask *what's excluded*, when you can draw, and what evidence is needed."
+    }
+   ]
+  },
+  {
+   "at": "Finance cost is more",
+   "kicker": "Finance cost",
+   "headline": "More than *the rate*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Establishment",
+       "icon": "file",
+       "at": "Include establishment"
+      },
+      {
+       "text": "Valuation",
+       "icon": "chart",
+       "at": "valuation"
+      },
+      {
+       "text": "Lender legal",
+       "icon": "shield",
+       "at": "lender legal"
+      },
+      {
+       "text": "Ongoing",
+       "icon": "refresh",
+       "at": "ongoing"
+      },
+      {
+       "text": "Line",
+       "icon": "layers",
+       "at": "line"
+      },
+      {
+       "text": "Exit",
+       "icon": "send",
+       "at": "and exit fees"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      120,
+      1680,
+      110
+     ],
+     "at": "Depending on the facility",
+     "icon": "money",
+     "hue": "blue",
+     "kicker": "Depends on the facility",
+     "title": "Interest on drawn balances, or structured differently"
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      270,
+      1680,
+      110
+     ],
+     "at": "Then add a delay",
+     "icon": "clock",
+     "hue": "amber",
+     "kicker": "Delay scenario",
+     "title": "Three more months: more interest, a later exit"
+    },
+    {
+     "type": "callout",
+     "at": "Refresh the feasibility",
+     "icon": "refresh",
+     "text": "Refresh the feasibility *with genuine terms*.",
+     "aside": {
+      "text": "An optimistic placeholder",
+      "at": "rather than relying",
+      "strikeAt": "optimistic placeholder"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Let's review the simplified gap",
+   "kicker": "Worked example",
+   "headline": "Find the *funding gap*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "Cash uses",
+       "desc": "$1.5 million",
+       "icon": "layers",
+       "hue": "rose",
+       "at": "If the project needs"
+      },
+      {
+       "title": "Operator contribution",
+       "desc": "$250,000",
+       "icon": "user",
+       "hue": "blue",
+       "at": "but the operator can"
+      },
+      {
+       "title": "Potential facility",
+       "desc": "$1.15 million",
+       "icon": "money",
+       "hue": "violet",
+       "at": "and a potential facility"
+      },
+      {
+       "title": "Identified sources",
+       "desc": "$1.4 million",
+       "icon": "check",
+       "hue": "green",
+       "at": "identified sources total"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "That leaves at least",
+     "icon": "alert",
+     "hue": "rose",
+     "kicker": "Uncovered",
+     "title": "At least $100,000",
+     "lines": [
+      "Before buffer and timing.",
+      "Future profit won't pay today's builder."
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The correct response",
+     "icon": "target",
+     "text": "Reduce uses, add *documented capital*, renegotiate or decline."
+    }
+   ]
+  },
+  {
+   "at": "Compare capital options",
+   "kicker": "Capital options",
+   "headline": "Cost, risk and *control*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      230
+     ],
+     "at": "Senior debt might",
+     "icon": "home",
+     "hue": "blue",
+     "kicker": "Senior debt",
+     "title": "May look cheaper",
+     "lines": [
+      "Strict draw conditions, guarantees."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      230
+     ],
+     "at": "Private or joint venture",
+     "icon": "users",
+     "hue": "violet",
+     "kicker": "Private or JV capital",
+     "title": "Helps liquidity",
+     "lines": [
+      "Profit share, governance, priority."
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      280,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Who bears losses?",
+       "icon": "alert",
+       "at": "Ask who bears losses"
+      },
+      {
+       "text": "Who approves variations?",
+       "icon": "edit",
+       "at": "who can approve"
+      },
+      {
+       "text": "When is each paid?",
+       "icon": "calendar",
+       "at": "when each party"
+      },
+      {
+       "text": "More cash needed?",
+       "icon": "money",
+       "at": "what happens if the project"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Have finance",
+     "icon": "shield",
+     "text": "Get *finance, legal and tax advice* before committing."
+    }
+   ]
+  },
+  {
+   "at": "A strong lender pack",
+   "kicker": "Lender pack",
+   "headline": "Easy to *assess*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Borrower",
+       "icon": "user",
+       "at": "summary of the borrower"
+      },
+      {
+       "text": "Property",
+       "icon": "home",
+       "at": "property"
+      },
+      {
+       "text": "Strategy",
+       "icon": "target",
+       "at": "strategy"
+      },
+      {
+       "text": "Funding",
+       "icon": "money",
+       "at": "requested funding"
+      },
+      {
+       "text": "Timeline",
+       "icon": "calendar",
+       "at": "delivery timeline"
+      },
+      {
+       "text": "Exit",
+       "icon": "send",
+       "at": "and exit"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Contract",
+       "icon": "file",
+       "at": "contract details"
+      },
+      {
+       "text": "Feasibility",
+       "icon": "chart",
+       "at": "feasibility"
+      },
+      {
+       "text": "Comparable sales",
+       "icon": "chart",
+       "at": "comparable sales"
+      },
+      {
+       "text": "Scope and quotes",
+       "icon": "edit",
+       "at": "scope"
+      },
+      {
+       "text": "Planning",
+       "icon": "flag",
+       "at": "and planning position"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      220,
+      1680,
+      110
+     ],
+     "at": "Show your equity",
+     "icon": "trend",
+     "hue": "green",
+     "kicker": "Show",
+     "title": "Your equity and the downside scenarios",
+     "lines": [
+      "Versioned, with a register of requests."
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "A lender pack is not",
+     "icon": "file",
+     "text": "Not a sales brochure: *disclose the uncertainties*."
+    }
+   ]
+  },
+  {
+   "at": "Finance approval is a process",
+   "kicker": "Approval",
+   "headline": "A process, not *one call*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "chat",
+       "label": "Feedback",
+       "at": "preliminary feedback"
+      },
+      {
+       "icon": "file",
+       "label": "Conditional offer",
+       "at": "a conditional offer"
+      },
+      {
+       "icon": "check",
+       "label": "Formal approval",
+       "at": "formal approval"
+      },
+      {
+       "icon": "edit",
+       "label": "Documents",
+       "at": "document execution"
+      },
+      {
+       "icon": "flag",
+       "label": "Conditions met",
+       "at": "and conditions to satisfy"
+      }
+     ]
+    },
+    {
+     "type": "app",
+     "clear": true,
+     "at": "Keep each condition",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Conditions",
+       "icon": "check"
+      },
+      {
+       "text": "Milestones",
+       "icon": "calendar"
+      }
+     ],
+     "views": [
+      {
+       "title": "Lender conditions",
+       "icon": "check",
+       "rows": [
+        [
+         "Valuation",
+         "Valuer · example date"
+        ],
+        [
+         "Insurance",
+         "Broker · example date"
+        ],
+        [
+         "Borrower funds",
+         "You · example date"
+        ],
+        [
+         "Approvals",
+         "Planner · example date"
+        ]
+       ]
+      },
+      {
+       "title": "Milestones",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Settlement",
+         "Example date"
+        ]
+       ]
+      }
+     ],
+     "startView": 0,
+     "steps": [
+      {
+       "row": 3,
+       "at": "whether approvals",
+       "tag": {
+        "text": "Outstanding",
+        "hue": "amber",
+        "icon": "clock"
+       }
+      },
+      {
+       "row": 0,
+       "at": "or valuations",
+       "tag": {
+        "text": "Outstanding",
+        "hue": "amber",
+        "icon": "clock"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "A conditional approval",
+     "icon": "alert",
+     "text": "Conditional approval is *not cleared money*."
+    }
+   ]
+  },
+  {
+   "at": "Before Deliver",
+   "kicker": "Delivery-ready?",
+   "headline": "Reconcile *before* Deliver",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "Budget against committed sources",
+       "icon": "layers",
+       "hue": "blue",
+       "at": "reconcile the latest"
+      },
+      {
+       "title": "Contingency and approvals",
+       "icon": "shield",
+       "hue": "green",
+       "at": "Confirm contingency"
+      },
+      {
+       "title": "Draw conditions, payment authority",
+       "icon": "money",
+       "hue": "violet",
+       "at": "draw conditions"
+      },
+      {
+       "title": "Who coordinates lender requests",
+       "icon": "user",
+       "hue": "amber",
+       "at": "and the person coordinating"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "If you cannot pay",
+     "icon": "alert",
+     "hue": "rose",
+     "kicker": "Can't pay a committed invoice?",
+     "title": "Not delivery-ready yet"
+    },
+    {
+     "type": "callout",
+     "at": "Document the funding position",
+     "icon": "edit",
+     "text": "Document the funding position and *solve that first*."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Upload your",
+   "title": [
+    "Your",
+    "checkpoint."
+   ],
+   "titleAt": "Upload your",
+   "checklist": [
+    {
+     "text": "Sources-and-uses schedule.",
+     "tickAt": "Upload your"
+    },
+    {
+     "text": "Lender information pack.",
+     "tickAt": "lender information pack"
+    },
+    {
+     "text": "Conditions register.",
+     "tickAt": "and conditions register"
+    },
+    {
+     "text": "The gap, and your plan to close it.",
+     "tickAt": "Show the amount"
+    }
+   ],
+   "closing": {
+    "at": "If approvals are still",
+    "lines": [
+     "Pending approvals? Say so clearly.",
+     "Resolve *specific funding questions* now."
+    ],
+    "lines2At": "Use specialist sessions"
+   },
+   "upNext": {
+    "at": "The next stage is Deliver",
+    "lesson": "Lesson 05",
+    "title": "Deliver",
+    "line": "Budget and timing discipline, every week.",
+    "cta": "Up next"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Deal Path · Lesson 04 complete",
+   "next": "Next: Lesson 05 · Deliver",
+   "hold": 6
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "fixed": [],
+ "gaps": [
+  {
+   "after": "examples.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    31.58,
+    32.98
+   ]
+  },
+  {
+   "after": "money.",
+   "why": "chapter break",
+   "was": 1.19,
+   "now": 1.4,
+   "gap": [
+    61.88,
+    63.28
+   ]
+  },
+  {
+   "after": "met.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    100.38,
+    101.78
+   ]
+  },
+  {
+   "after": "before.",
+   "why": "chapter break",
+   "was": 1.11,
+   "now": 1.4,
+   "gap": [
+    133.7,
+    135.1
+   ]
+  },
+  {
+   "after": "permitted.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    168.16,
+    169.56
+   ]
+  },
+  {
+   "after": "restriction.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    201.48,
+    202.88
+   ]
+  },
+  {
+   "after": "process.",
+   "why": "chapter break",
+   "was": 1.02,
+   "now": 1.4,
+   "gap": [
+    234.98,
+    236.38
+   ]
+  },
+  {
+   "after": "mistake.",
+   "why": "chapter break",
+   "was": 0.99,
+   "now": 1.4,
+   "gap": [
+    268.6,
+    270.0
+   ]
+  },
+  {
+   "after": "commitment.",
+   "why": "pause",
+   "was": 0.54,
+   "now": 1.4,
+   "gap": [
+    302.345,
+    303.745
+   ]
+  },
+  {
+   "after": "them.",
+   "why": "chapter break",
+   "was": 2.62,
+   "now": 1.4,
+   "gap": [
+    332.265,
+    333.665
+   ]
+  }
+ ],
+ "duration": 361.885
+}

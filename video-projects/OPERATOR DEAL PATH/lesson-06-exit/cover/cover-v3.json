@@ -1,0 +1,34 @@
+{
+ "series": "OPERATOR DEAL PATH",
+ "pill": "LESSON 06",
+ "title": [
+  "Exit",
+  "and Review"
+ ],
+ "desc": "Test your exit on current evidence, reconcile the real result, close the record and feed the lessons into your next buy box.",
+ "features": [
+  {
+   "icon": "send",
+   "title": "Exit route",
+   "line": "Sell, hold or refinance"
+  },
+  {
+   "icon": "money",
+   "title": "Reconcile",
+   "line": "Profit is not cash"
+  },
+  {
+   "icon": "file",
+   "title": "Close the record",
+   "line": "Actuals, not estimates"
+  },
+  {
+   "icon": "refresh",
+   "title": "The loop",
+   "line": "Back to Find, sharper"
+  }
+ ],
+ "titleSize": 100,
+ "illustration": "corners",
+ "scene": "exit"
+}

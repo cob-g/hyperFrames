@@ -1,0 +1,119 @@
+{
+ "fixed": [
+  "then",
+  "18,000"
+ ],
+ "gaps": [
+  {
+   "after": "examples.",
+   "why": "chapter break",
+   "was": 1.22,
+   "now": 1.4,
+   "gap": [
+    30.0,
+    31.4
+   ]
+  },
+  {
+   "after": "money.",
+   "why": "pause",
+   "was": 0.88,
+   "now": 1.4,
+   "gap": [
+    61.06,
+    62.46
+   ]
+  },
+  {
+   "after": "start.",
+   "why": "chapter break",
+   "was": 1.08,
+   "now": 1.4,
+   "gap": [
+    90.14,
+    91.54
+   ]
+  },
+  {
+   "after": "item.",
+   "why": "pause",
+   "was": 0.56,
+   "now": 1.4,
+   "gap": [
+    119.14,
+    120.54
+   ]
+  },
+  {
+   "after": "it.",
+   "why": "chapter break",
+   "was": 1.07,
+   "now": 1.4,
+   "gap": [
+    148.98,
+    150.38
+   ]
+  },
+  {
+   "after": "buffer.",
+   "why": "pause",
+   "was": 0.74,
+   "now": 1.4,
+   "gap": [
+    180.77,
+    182.17
+   ]
+  },
+  {
+   "after": "changes.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    212.77,
+    214.17
+   ]
+  },
+  {
+   "after": "need.",
+   "why": "pause",
+   "was": 0.6,
+   "now": 1.4,
+   "gap": [
+    244.71,
+    246.11
+   ]
+  },
+  {
+   "after": "matter.",
+   "why": "chapter break",
+   "was": 1.61,
+   "now": 1.4,
+   "gap": [
+    274.85,
+    276.25
+   ]
+  },
+  {
+   "after": "busy.",
+   "why": "pause",
+   "was": 0.82,
+   "now": 1.4,
+   "gap": [
+    304.89,
+    306.29
+   ]
+  },
+  {
+   "after": "open.",
+   "why": "chapter break",
+   "was": 2.94,
+   "now": 1.4,
+   "gap": [
+    330.77,
+    332.17
+   ]
+  }
+ ],
+ "duration": 355.03
+}

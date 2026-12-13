@@ -1,0 +1,6184 @@
+{
+ "words": [
+  {
+   "text": "Welcome",
+   "start": 3.67,
+   "end": 4.01,
+   "scene": 1
+  },
+  {
+   "text": "to",
+   "start": 4.05,
+   "end": 4.11,
+   "scene": 1
+  },
+  {
+   "text": "the",
+   "start": 4.17,
+   "end": 4.23,
+   "scene": 1
+  },
+  {
+   "text": "EC",
+   "start": 4.37,
+   "end": 4.57,
+   "scene": 1
+  },
+  {
+   "text": "operator",
+   "start": 4.81,
+   "end": 5.25,
+   "scene": 1
+  },
+  {
+   "text": "deal",
+   "start": 5.31,
+   "end": 5.49,
+   "scene": 1
+  },
+  {
+   "text": "path.",
+   "start": 5.55,
+   "end": 5.91,
+   "scene": 1
+  },
+  {
+   "text": "In",
+   "start": 6.51,
+   "end": 6.57,
+   "scene": 1
+  },
+  {
+   "text": "this",
+   "start": 6.59,
+   "end": 6.73,
+   "scene": 1
+  },
+  {
+   "text": "presentation,",
+   "start": 6.77,
+   "end": 7.45,
+   "scene": 1
+  },
+  {
+   "text": "we're",
+   "start": 7.55,
+   "end": 7.71,
+   "scene": 1
+  },
+  {
+   "text": "focusing",
+   "start": 7.71,
+   "end": 8.21,
+   "scene": 1
+  },
+  {
+   "text": "on",
+   "start": 8.31,
+   "end": 8.41,
+   "scene": 1
+  },
+  {
+   "text": "FIND.",
+   "start": 8.55,
+   "end": 9.01,
+   "scene": 1
+  },
+  {
+   "text": "This",
+   "start": 9.43,
+   "end": 9.55,
+   "scene": 1
+  },
+  {
+   "text": "is",
+   "start": 9.59,
+   "end": 9.67,
+   "scene": 1
+  },
+  {
+   "text": "a",
+   "start": 9.71,
+   "end": 9.73,
+   "scene": 1
+  },
+  {
+   "text": "practical",
+   "start": 9.79,
+   "end": 10.23,
+   "scene": 1
+  },
+  {
+   "text": "coaching",
+   "start": 10.27,
+   "end": 10.63,
+   "scene": 1
+  },
+  {
+   "text": "lesson,",
+   "start": 10.67,
+   "end": 10.99,
+   "scene": 1
+  },
+  {
+   "text": "so",
+   "start": 11.33,
+   "end": 11.39,
+   "scene": 1
+  },
+  {
+   "text": "we're",
+   "start": 11.43,
+   "end": 11.57,
+   "scene": 1
+  },
+  {
+   "text": "not",
+   "start": 11.57,
+   "end": 11.69,
+   "scene": 1
+  },
+  {
+   "text": "just",
+   "start": 11.71,
+   "end": 11.87,
+   "scene": 1
+  },
+  {
+   "text": "going",
+   "start": 11.89,
+   "end": 12.09,
+   "scene": 1
+  },
+  {
+   "text": "to",
+   "start": 12.11,
+   "end": 12.15,
+   "scene": 1
+  },
+  {
+   "text": "introduce",
+   "start": 12.21,
+   "end": 12.61,
+   "scene": 1
+  },
+  {
+   "text": "concepts.",
+   "start": 12.63,
+   "end": 13.25,
+   "scene": 1
+  },
+  {
+   "text": "We're",
+   "start": 13.79,
+   "end": 13.93,
+   "scene": 1
+  },
+  {
+   "text": "going",
+   "start": 13.93,
+   "end": 14.13,
+   "scene": 1
+  },
+  {
+   "text": "to",
+   "start": 14.17,
+   "end": 14.21,
+   "scene": 1
+  },
+  {
+   "text": "work",
+   "start": 14.29,
+   "end": 14.49,
+   "scene": 1
+  },
+  {
+   "text": "through",
+   "start": 14.55,
+   "end": 14.81,
+   "scene": 1
+  },
+  {
+   "text": "what",
+   "start": 14.85,
+   "end": 14.99,
+   "scene": 1
+  },
+  {
+   "text": "you",
+   "start": 15.03,
+   "end": 15.11,
+   "scene": 1
+  },
+  {
+   "text": "should",
+   "start": 15.15,
+   "end": 15.33,
+   "scene": 1
+  },
+  {
+   "text": "check,",
+   "start": 15.37,
+   "end": 15.69,
+   "scene": 1
+  },
+  {
+   "text": "what",
+   "start": 16.17,
+   "end": 16.29,
+   "scene": 1
+  },
+  {
+   "text": "you",
+   "start": 16.33,
+   "end": 16.41,
+   "scene": 1
+  },
+  {
+   "text": "should",
+   "start": 16.43,
+   "end": 16.59,
+   "scene": 1
+  },
+  {
+   "text": "record,",
+   "start": 16.61,
+   "end": 17.19,
+   "scene": 1
+  },
+  {
+   "text": "and",
+   "start": 17.55,
+   "end": 17.65,
+   "scene": 1
+  },
+  {
+   "text": "what",
+   "start": 17.69,
+   "end": 17.83,
+   "scene": 1
+  },
+  {
+   "text": "evidence",
+   "start": 17.93,
+   "end": 18.33,
+   "scene": 1
+  },
+  {
+   "text": "you'll",
+   "start": 18.35,
+   "end": 18.51,
+   "scene": 1
+  },
+  {
+   "text": "need",
+   "start": 18.51,
+   "end": 18.75,
+   "scene": 1
+  },
+  {
+   "text": "to",
+   "start": 18.81,
+   "end": 18.87,
+   "scene": 1
+  },
+  {
+   "text": "show",
+   "start": 18.91,
+   "end": 19.07,
+   "scene": 1
+  },
+  {
+   "text": "progress",
+   "start": 19.15,
+   "end": 19.73,
+   "scene": 1
+  },
+  {
+   "text": "in",
+   "start": 19.85,
+   "end": 19.93,
+   "scene": 1
+  },
+  {
+   "text": "your",
+   "start": 19.95,
+   "end": 20.07,
+   "scene": 1
+  },
+  {
+   "text": "PropTICS",
+   "start": 20.09,
+   "end": 20.53,
+   "scene": 1
+  },
+  {
+   "text": "workspace.",
+   "start": 20.57,
+   "end": 21.21,
+   "scene": 1
+  },
+  {
+   "text": "The",
+   "start": 21.75,
+   "end": 21.83,
+   "scene": 1
+  },
+  {
+   "text": "aim",
+   "start": 21.97,
+   "end": 22.15,
+   "scene": 1
+  },
+  {
+   "text": "is",
+   "start": 22.23,
+   "end": 22.31,
+   "scene": 1
+  },
+  {
+   "text": "to",
+   "start": 22.35,
+   "end": 22.41,
+   "scene": 1
+  },
+  {
+   "text": "develop",
+   "start": 22.45,
+   "end": 22.81,
+   "scene": 1
+  },
+  {
+   "text": "a",
+   "start": 22.91,
+   "end": 22.93,
+   "scene": 1
+  },
+  {
+   "text": "repeatable",
+   "start": 22.99,
+   "end": 23.55,
+   "scene": 1
+  },
+  {
+   "text": "decision-making",
+   "start": 23.59,
+   "end": 24.29,
+   "scene": 1
+  },
+  {
+   "text": "process,",
+   "start": 24.33,
+   "end": 24.81,
+   "scene": 1
+  },
+  {
+   "text": "not",
+   "start": 25.29,
+   "end": 25.45,
+   "scene": 1
+  },
+  {
+   "text": "to",
+   "start": 25.49,
+   "end": 25.55,
+   "scene": 1
+  },
+  {
+   "text": "rush",
+   "start": 25.63,
+   "end": 25.85,
+   "scene": 1
+  },
+  {
+   "text": "into",
+   "start": 25.89,
+   "end": 26.03,
+   "scene": 1
+  },
+  {
+   "text": "a",
+   "start": 26.09,
+   "end": 26.11,
+   "scene": 1
+  },
+  {
+   "text": "property",
+   "start": 26.17,
+   "end": 26.47,
+   "scene": 1
+  },
+  {
+   "text": "transaction.",
+   "start": 26.53,
+   "end": 27.17,
+   "scene": 1
+  },
+  {
+   "text": "Keep",
+   "start": 27.69,
+   "end": 27.87,
+   "scene": 1
+  },
+  {
+   "text": "your",
+   "start": 27.91,
+   "end": 28.03,
+   "scene": 1
+  },
+  {
+   "text": "current",
+   "start": 28.05,
+   "end": 28.33,
+   "scene": 1
+  },
+  {
+   "text": "strategy",
+   "start": 28.37,
+   "end": 28.81,
+   "scene": 1
+  },
+  {
+   "text": "and",
+   "start": 28.99,
+   "end": 29.11,
+   "scene": 1
+  },
+  {
+   "text": "any",
+   "start": 29.23,
+   "end": 29.37,
+   "scene": 1
+  },
+  {
+   "text": "live",
+   "start": 29.47,
+   "end": 29.71,
+   "scene": 1
+  },
+  {
+   "text": "opportunity",
+   "start": 29.73,
+   "end": 30.21,
+   "scene": 1
+  },
+  {
+   "text": "in",
+   "start": 30.29,
+   "end": 30.35,
+   "scene": 1
+  },
+  {
+   "text": "mind",
+   "start": 30.39,
+   "end": 30.71,
+   "scene": 1
+  },
+  {
+   "text": "as",
+   "start": 30.81,
+   "end": 30.91,
+   "scene": 1
+  },
+  {
+   "text": "we",
+   "start": 30.93,
+   "end": 31.01,
+   "scene": 1
+  },
+  {
+   "text": "work",
+   "start": 31.07,
+   "end": 31.27,
+   "scene": 1
+  },
+  {
+   "text": "through",
+   "start": 31.31,
+   "end": 31.49,
+   "scene": 1
+  },
+  {
+   "text": "the",
+   "start": 31.49,
+   "end": 31.57,
+   "scene": 1
+  },
+  {
+   "text": "examples.",
+   "start": 31.61,
+   "end": 32.19,
+   "scene": 1
+  },
+  {
+   "text": "By",
+   "start": 33.35,
+   "end": 33.45,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 33.49,
+   "end": 33.57,
+   "scene": 2
+  },
+  {
+   "text": "end",
+   "start": 33.67,
+   "end": 33.79,
+   "scene": 2
+  },
+  {
+   "text": "of",
+   "start": 33.83,
+   "end": 33.89,
+   "scene": 2
+  },
+  {
+   "text": "this",
+   "start": 33.93,
+   "end": 34.05,
+   "scene": 2
+  },
+  {
+   "text": "session,",
+   "start": 34.11,
+   "end": 34.47,
+   "scene": 2
+  },
+  {
+   "text": "I",
+   "start": 35.01,
+   "end": 35.03,
+   "scene": 2
+  },
+  {
+   "text": "want",
+   "start": 35.07,
+   "end": 35.23,
+   "scene": 2
+  },
+  {
+   "text": "you",
+   "start": 35.25,
+   "end": 35.33,
+   "scene": 2
+  },
+  {
+   "text": "to",
+   "start": 35.35,
+   "end": 35.41,
+   "scene": 2
+  },
+  {
+   "text": "be",
+   "start": 35.45,
+   "end": 35.51,
+   "scene": 2
+  },
+  {
+   "text": "able",
+   "start": 35.57,
+   "end": 35.77,
+   "scene": 2
+  },
+  {
+   "text": "to",
+   "start": 35.79,
+   "end": 35.85,
+   "scene": 2
+  },
+  {
+   "text": "explain",
+   "start": 35.93,
+   "end": 36.39,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 36.43,
+   "end": 36.49,
+   "scene": 2
+  },
+  {
+   "text": "decision",
+   "start": 36.53,
+   "end": 36.93,
+   "scene": 2
+  },
+  {
+   "text": "that",
+   "start": 36.97,
+   "end": 37.07,
+   "scene": 2
+  },
+  {
+   "text": "belongs",
+   "start": 37.11,
+   "end": 37.53,
+   "scene": 2
+  },
+  {
+   "text": "in",
+   "start": 37.55,
+   "end": 37.61,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 37.63,
+   "end": 37.71,
+   "scene": 2
+  },
+  {
+   "text": "find",
+   "start": 37.75,
+   "end": 38.03,
+   "scene": 2
+  },
+  {
+   "text": "stage,",
+   "start": 38.09,
+   "end": 38.53,
+   "scene": 2
+  },
+  {
+   "text": "apply",
+   "start": 39.03,
+   "end": 39.31,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 39.37,
+   "end": 39.43,
+   "scene": 2
+  },
+  {
+   "text": "checks",
+   "start": 39.49,
+   "end": 39.77,
+   "scene": 2
+  },
+  {
+   "text": "shown",
+   "start": 39.87,
+   "end": 40.11,
+   "scene": 2
+  },
+  {
+   "text": "in",
+   "start": 40.15,
+   "end": 40.21,
+   "scene": 2
+  },
+  {
+   "text": "these",
+   "start": 40.23,
+   "end": 40.45,
+   "scene": 2
+  },
+  {
+   "text": "slides",
+   "start": 40.47,
+   "end": 40.89,
+   "scene": 2
+  },
+  {
+   "text": "to",
+   "start": 40.93,
+   "end": 40.99,
+   "scene": 2
+  },
+  {
+   "text": "a",
+   "start": 41.07,
+   "end": 41.09,
+   "scene": 2
+  },
+  {
+   "text": "real",
+   "start": 41.21,
+   "end": 41.49,
+   "scene": 2
+  },
+  {
+   "text": "or",
+   "start": 41.59,
+   "end": 41.65,
+   "scene": 2
+  },
+  {
+   "text": "sample",
+   "start": 41.75,
+   "end": 42.07,
+   "scene": 2
+  },
+  {
+   "text": "opportunity,",
+   "start": 42.11,
+   "end": 42.63,
+   "scene": 2
+  },
+  {
+   "text": "and",
+   "start": 43.15,
+   "end": 43.25,
+   "scene": 2
+  },
+  {
+   "text": "produce",
+   "start": 43.27,
+   "end": 43.61,
+   "scene": 2
+  },
+  {
+   "text": "a",
+   "start": 43.67,
+   "end": 43.69,
+   "scene": 2
+  },
+  {
+   "text": "clear",
+   "start": 43.77,
+   "end": 44.11,
+   "scene": 2
+  },
+  {
+   "text": "record",
+   "start": 44.17,
+   "end": 44.51,
+   "scene": 2
+  },
+  {
+   "text": "of",
+   "start": 44.55,
+   "end": 44.61,
+   "scene": 2
+  },
+  {
+   "text": "your",
+   "start": 44.63,
+   "end": 44.77,
+   "scene": 2
+  },
+  {
+   "text": "work.",
+   "start": 44.79,
+   "end": 45.13,
+   "scene": 2
+  },
+  {
+   "text": "The",
+   "start": 45.69,
+   "end": 45.77,
+   "scene": 2
+  },
+  {
+   "text": "learning",
+   "start": 45.85,
+   "end": 46.15,
+   "scene": 2
+  },
+  {
+   "text": "outcomes",
+   "start": 46.21,
+   "end": 46.61,
+   "scene": 2
+  },
+  {
+   "text": "on",
+   "start": 46.65,
+   "end": 46.73,
+   "scene": 2
+  },
+  {
+   "text": "screen",
+   "start": 46.81,
+   "end": 47.13,
+   "scene": 2
+  },
+  {
+   "text": "are",
+   "start": 47.23,
+   "end": 47.31,
+   "scene": 2
+  },
+  {
+   "text": "the",
+   "start": 47.31,
+   "end": 47.39,
+   "scene": 2
+  },
+  {
+   "text": "standard",
+   "start": 47.47,
+   "end": 47.91,
+   "scene": 2
+  },
+  {
+   "text": "we're",
+   "start": 47.93,
+   "end": 48.05,
+   "scene": 2
+  },
+  {
+   "text": "working",
+   "start": 48.07,
+   "end": 48.39,
+   "scene": 2
+  },
+  {
+   "text": "towards.",
+   "start": 48.43,
+   "end": 48.89,
+   "scene": 2
+  },
+  {
+   "text": "As",
+   "start": 49.61,
+   "end": 49.73,
+   "scene": 2
+  },
+  {
+   "text": "we",
+   "start": 49.79,
+   "end": 49.85,
+   "scene": 2
+  },
+  {
+   "text": "go,",
+   "start": 49.93,
+   "end": 50.01,
+   "scene": 2
+  },
+  {
+   "text": "ask",
+   "start": 50.51,
+   "end": 50.73,
+   "scene": 2
+  },
+  {
+   "text": "yourself,",
+   "start": 50.77,
+   "end": 51.21,
+   "scene": 2
+  },
+  {
+   "text": "what",
+   "start": 51.75,
+   "end": 51.89,
+   "scene": 2
+  },
+  {
+   "text": "do",
+   "start": 51.93,
+   "end": 51.99,
+   "scene": 2
+  },
+  {
+   "text": "I",
+   "start": 52.13,
+   "end": 52.15,
+   "scene": 2
+  },
+  {
+   "text": "already",
+   "start": 52.27,
+   "end": 52.55,
+   "scene": 2
+  },
+  {
+   "text": "have",
+   "start": 52.63,
+   "end": 52.81,
+   "scene": 2
+  },
+  {
+   "text": "evidence",
+   "start": 52.89,
+   "end": 53.29,
+   "scene": 2
+  },
+  {
+   "text": "for?",
+   "start": 53.33,
+   "end": 53.55,
+   "scene": 2
+  },
+  {
+   "text": "What",
+   "start": 54.07,
+   "end": 54.21,
+   "scene": 2
+  },
+  {
+   "text": "am",
+   "start": 54.23,
+   "end": 54.31,
+   "scene": 2
+  },
+  {
+   "text": "I",
+   "start": 54.39,
+   "end": 54.41,
+   "scene": 2
+  },
+  {
+   "text": "still",
+   "start": 54.49,
+   "end": 54.69,
+   "scene": 2
+  },
+  {
+   "text": "assuming?",
+   "start": 54.73,
+   "end": 55.27,
+   "scene": 2
+  },
+  {
+   "text": "And",
+   "start": 55.73,
+   "end": 55.85,
+   "scene": 2
+  },
+  {
+   "text": "what",
+   "start": 55.89,
+   "end": 56.03,
+   "scene": 2
+  },
+  {
+   "text": "is",
+   "start": 56.07,
+   "end": 56.15,
+   "scene": 2
+  },
+  {
+   "text": "my",
+   "start": 56.19,
+   "end": 56.31,
+   "scene": 2
+  },
+  {
+   "text": "next",
+   "start": 56.39,
+   "end": 56.71,
+   "scene": 2
+  },
+  {
+   "text": "concrete",
+   "start": 56.77,
+   "end": 57.25,
+   "scene": 2
+  },
+  {
+   "text": "action?",
+   "start": 57.31,
+   "end": 57.67,
+   "scene": 2
+  },
+  {
+   "text": "If",
+   "start": 58.27,
+   "end": 58.35,
+   "scene": 2
+  },
+  {
+   "text": "you",
+   "start": 58.41,
+   "end": 58.51,
+   "scene": 2
+  },
+  {
+   "text": "are",
+   "start": 58.57,
+   "end": 58.67,
+   "scene": 2
+  },
+  {
+   "text": "new",
+   "start": 58.71,
+   "end": 58.85,
+   "scene": 2
+  },
+  {
+   "text": "to",
+   "start": 58.91,
+   "end": 58.97,
+   "scene": 2
+  },
+  {
+   "text": "property",
+   "start": 59.03,
+   "end": 59.35,
+   "scene": 2
+  },
+  {
+   "text": "projects,",
+   "start": 59.41,
+   "end": 59.99,
+   "scene": 2
+  },
+  {
+   "text": "work",
+   "start": 60.35,
+   "end": 60.55,
+   "scene": 2
+  },
+  {
+   "text": "on",
+   "start": 60.61,
+   "end": 60.67,
+   "scene": 2
+  },
+  {
+   "text": "a",
+   "start": 60.69,
+   "end": 60.71,
+   "scene": 2
+  },
+  {
+   "text": "hypothetical",
+   "start": 60.81,
+   "end": 61.47,
+   "scene": 2
+  },
+  {
+   "text": "example",
+   "start": 61.51,
+   "end": 62.01,
+   "scene": 2
+  },
+  {
+   "text": "before",
+   "start": 62.07,
+   "end": 62.41,
+   "scene": 2
+  },
+  {
+   "text": "using",
+   "start": 62.47,
+   "end": 62.73,
+   "scene": 2
+  },
+  {
+   "text": "real",
+   "start": 62.79,
+   "end": 63.01,
+   "scene": 2
+  },
+  {
+   "text": "money.",
+   "start": 63.05,
+   "end": 63.29,
+   "scene": 2
+  },
+  {
+   "text": "Think",
+   "start": 64.47,
+   "end": 64.65,
+   "scene": 3
+  },
+  {
+   "text": "of",
+   "start": 64.67,
+   "end": 64.73,
+   "scene": 3
+  },
+  {
+   "text": "your",
+   "start": 64.77,
+   "end": 64.87,
+   "scene": 3
+  },
+  {
+   "text": "buy",
+   "start": 64.89,
+   "end": 65.05,
+   "scene": 3
+  },
+  {
+   "text": "box",
+   "start": 65.11,
+   "end": 65.31,
+   "scene": 3
+  },
+  {
+   "text": "as",
+   "start": 65.45,
+   "end": 65.51,
+   "scene": 3
+  },
+  {
+   "text": "the",
+   "start": 65.55,
+   "end": 65.63,
+   "scene": 3
+  },
+  {
+   "text": "filter",
+   "start": 65.69,
+   "end": 65.99,
+   "scene": 3
+  },
+  {
+   "text": "that",
+   "start": 66.01,
+   "end": 66.11,
+   "scene": 3
+  },
+  {
+   "text": "keeps",
+   "start": 66.15,
+   "end": 66.39,
+   "scene": 3
+  },
+  {
+   "text": "you",
+   "start": 66.41,
+   "end": 66.49,
+   "scene": 3
+  },
+  {
+   "text": "from",
+   "start": 66.51,
+   "end": 66.63,
+   "scene": 3
+  },
+  {
+   "text": "chasing",
+   "start": 66.69,
+   "end": 67.07,
+   "scene": 3
+  },
+  {
+   "text": "every",
+   "start": 67.25,
+   "end": 67.53,
+   "scene": 3
+  },
+  {
+   "text": "attractive",
+   "start": 67.65,
+   "end": 68.13,
+   "scene": 3
+  },
+  {
+   "text": "listing.",
+   "start": 68.15,
+   "end": 68.53,
+   "scene": 3
+  },
+  {
+   "text": "A",
+   "start": 69.05,
+   "end": 69.07,
+   "scene": 3
+  },
+  {
+   "text": "renovation",
+   "start": 69.15,
+   "end": 69.63,
+   "scene": 3
+  },
+  {
+   "text": "flip",
+   "start": 69.71,
+   "end": 69.93,
+   "scene": 3
+  },
+  {
+   "text": "and",
+   "start": 70.03,
+   "end": 70.11,
+   "scene": 3
+  },
+  {
+   "text": "a",
+   "start": 70.13,
+   "end": 70.15,
+   "scene": 3
+  },
+  {
+   "text": "subdivision",
+   "start": 70.21,
+   "end": 70.75,
+   "scene": 3
+  },
+  {
+   "text": "are",
+   "start": 70.85,
+   "end": 70.97,
+   "scene": 3
+  },
+  {
+   "text": "not",
+   "start": 71.03,
+   "end": 71.23,
+   "scene": 3
+  },
+  {
+   "text": "interchangeable",
+   "start": 71.33,
+   "end": 71.93,
+   "scene": 3
+  },
+  {
+   "text": "strategies.",
+   "start": 71.95,
+   "end": 72.55,
+   "scene": 3
+  },
+  {
+   "text": "If",
+   "start": 73.13,
+   "end": 73.21,
+   "scene": 3
+  },
+  {
+   "text": "your",
+   "start": 73.25,
+   "end": 73.37,
+   "scene": 3
+  },
+  {
+   "text": "90",
+   "start": 73.58,
+   "end": 73.85,
+   "scene": 3
+  },
+  {
+   "text": "day",
+   "start": 73.79,
+   "end": 73.93,
+   "scene": 3
+  },
+  {
+   "text": "goal",
+   "start": 73.99,
+   "end": 74.25,
+   "scene": 3
+  },
+  {
+   "text": "is",
+   "start": 74.33,
+   "end": 74.41,
+   "scene": 3
+  },
+  {
+   "text": "to",
+   "start": 74.43,
+   "end": 74.49,
+   "scene": 3
+  },
+  {
+   "text": "identify",
+   "start": 74.61,
+   "end": 75.15,
+   "scene": 3
+  },
+  {
+   "text": "a",
+   "start": 75.23,
+   "end": 75.25,
+   "scene": 3
+  },
+  {
+   "text": "feasible",
+   "start": 75.39,
+   "end": 75.83,
+   "scene": 3
+  },
+  {
+   "text": "renovation,",
+   "start": 75.89,
+   "end": 76.47,
+   "scene": 3
+  },
+  {
+   "text": "a",
+   "start": 76.91,
+   "end": 76.93,
+   "scene": 3
+  },
+  {
+   "text": "large",
+   "start": 77.07,
+   "end": 77.41,
+   "scene": 3
+  },
+  {
+   "text": "development",
+   "start": 77.45,
+   "end": 77.89,
+   "scene": 3
+  },
+  {
+   "text": "site",
+   "start": 77.97,
+   "end": 78.23,
+   "scene": 3
+  },
+  {
+   "text": "may",
+   "start": 78.25,
+   "end": 78.37,
+   "scene": 3
+  },
+  {
+   "text": "be",
+   "start": 78.41,
+   "end": 78.47,
+   "scene": 3
+  },
+  {
+   "text": "interesting",
+   "start": 78.59,
+   "end": 79.13,
+   "scene": 3
+  },
+  {
+   "text": "but",
+   "start": 79.25,
+   "end": 79.37,
+   "scene": 3
+  },
+  {
+   "text": "irrelevant.",
+   "start": 79.39,
+   "end": 79.91,
+   "scene": 3
+  },
+  {
+   "text": "Set",
+   "start": 80.49,
+   "end": 80.63,
+   "scene": 3
+  },
+  {
+   "text": "an",
+   "start": 80.67,
+   "end": 80.75,
+   "scene": 3
+  },
+  {
+   "text": "acquisition",
+   "start": 80.79,
+   "end": 81.29,
+   "scene": 3
+  },
+  {
+   "text": "range",
+   "start": 81.37,
+   "end": 81.65,
+   "scene": 3
+  },
+  {
+   "text": "based",
+   "start": 81.69,
+   "end": 81.95,
+   "scene": 3
+  },
+  {
+   "text": "on",
+   "start": 81.97,
+   "end": 82.05,
+   "scene": 3
+  },
+  {
+   "text": "what",
+   "start": 82.11,
+   "end": 82.25,
+   "scene": 3
+  },
+  {
+   "text": "you",
+   "start": 82.27,
+   "end": 82.35,
+   "scene": 3
+  },
+  {
+   "text": "can",
+   "start": 82.39,
+   "end": 82.51,
+   "scene": 3
+  },
+  {
+   "text": "finance",
+   "start": 82.57,
+   "end": 83.09,
+   "scene": 3
+  },
+  {
+   "text": "and",
+   "start": 83.13,
+   "end": 83.21,
+   "scene": 3
+  },
+  {
+   "text": "deliver,",
+   "start": 83.25,
+   "end": 83.59,
+   "scene": 3
+  },
+  {
+   "text": "not",
+   "start": 84.09,
+   "end": 84.25,
+   "scene": 3
+  },
+  {
+   "text": "the",
+   "start": 84.27,
+   "end": 84.35,
+   "scene": 3
+  },
+  {
+   "text": "top",
+   "start": 84.39,
+   "end": 84.59,
+   "scene": 3
+  },
+  {
+   "text": "price",
+   "start": 84.65,
+   "end": 84.97,
+   "scene": 3
+  },
+  {
+   "text": "an",
+   "start": 84.99,
+   "end": 85.05,
+   "scene": 3
+  },
+  {
+   "text": "agent",
+   "start": 85.15,
+   "end": 85.41,
+   "scene": 3
+  },
+  {
+   "text": "tells",
+   "start": 85.45,
+   "end": 85.67,
+   "scene": 3
+  },
+  {
+   "text": "you",
+   "start": 85.71,
+   "end": 85.79,
+   "scene": 3
+  },
+  {
+   "text": "is",
+   "start": 85.83,
+   "end": 85.89,
+   "scene": 3
+  },
+  {
+   "text": "achievable.",
+   "start": 85.93,
+   "end": 86.45,
+   "scene": 3
+  },
+  {
+   "text": "Write",
+   "start": 87.57,
+   "end": 87.81,
+   "scene": 3
+  },
+  {
+   "text": "down",
+   "start": 87.85,
+   "end": 87.99,
+   "scene": 3
+  },
+  {
+   "text": "the",
+   "start": 88.01,
+   "end": 88.09,
+   "scene": 3
+  },
+  {
+   "text": "property",
+   "start": 88.13,
+   "end": 88.43,
+   "scene": 3
+  },
+  {
+   "text": "type,",
+   "start": 88.51,
+   "end": 88.87,
+   "scene": 3
+  },
+  {
+   "text": "suburb,",
+   "start": 89.21,
+   "end": 89.65,
+   "scene": 3
+  },
+  {
+   "text": "site",
+   "start": 90.05,
+   "end": 90.29,
+   "scene": 3
+  },
+  {
+   "text": "characteristics,",
+   "start": 90.29,
+   "end": 91.15,
+   "scene": 3
+  },
+  {
+   "text": "and",
+   "start": 91.29,
+   "end": 91.39,
+   "scene": 3
+  },
+  {
+   "text": "project",
+   "start": 91.43,
+   "end": 91.77,
+   "scene": 3
+  },
+  {
+   "text": "capacity.",
+   "start": 91.79,
+   "end": 92.25,
+   "scene": 3
+  },
+  {
+   "text": "Coaching",
+   "start": 92.75,
+   "end": 93.11,
+   "scene": 3
+  },
+  {
+   "text": "question,",
+   "start": 93.13,
+   "end": 93.55,
+   "scene": 3
+  },
+  {
+   "text": "could",
+   "start": 94.59,
+   "end": 94.73,
+   "scene": 3
+  },
+  {
+   "text": "another",
+   "start": 94.75,
+   "end": 95.03,
+   "scene": 3
+  },
+  {
+   "text": "person",
+   "start": 95.07,
+   "end": 95.41,
+   "scene": 3
+  },
+  {
+   "text": "read",
+   "start": 95.49,
+   "end": 95.69,
+   "scene": 3
+  },
+  {
+   "text": "your",
+   "start": 95.75,
+   "end": 95.85,
+   "scene": 3
+  },
+  {
+   "text": "criteria",
+   "start": 95.87,
+   "end": 96.45,
+   "scene": 3
+  },
+  {
+   "text": "and",
+   "start": 96.61,
+   "end": 96.69,
+   "scene": 3
+  },
+  {
+   "text": "confidently",
+   "start": 96.75,
+   "end": 97.33,
+   "scene": 3
+  },
+  {
+   "text": "reject",
+   "start": 97.39,
+   "end": 97.79,
+   "scene": 3
+  },
+  {
+   "text": "an",
+   "start": 97.83,
+   "end": 97.91,
+   "scene": 3
+  },
+  {
+   "text": "unsuitable",
+   "start": 97.99,
+   "end": 98.55,
+   "scene": 3
+  },
+  {
+   "text": "property?",
+   "start": 98.57,
+   "end": 98.91,
+   "scene": 3
+  },
+  {
+   "text": "If",
+   "start": 99.51,
+   "end": 99.59,
+   "scene": 3
+  },
+  {
+   "text": "not,",
+   "start": 99.67,
+   "end": 99.95,
+   "scene": 3
+  },
+  {
+   "text": "tighten",
+   "start": 100.15,
+   "end": 100.49,
+   "scene": 3
+  },
+  {
+   "text": "it.",
+   "start": 100.53,
+   "end": 100.65,
+   "scene": 3
+  },
+  {
+   "text": "There",
+   "start": 101.61,
+   "end": 101.75,
+   "scene": 4
+  },
+  {
+   "text": "are",
+   "start": 101.77,
+   "end": 101.87,
+   "scene": 4
+  },
+  {
+   "text": "three",
+   "start": 101.93,
+   "end": 102.17,
+   "scene": 4
+  },
+  {
+   "text": "buckets",
+   "start": 102.23,
+   "end": 102.55,
+   "scene": 4
+  },
+  {
+   "text": "here,",
+   "start": 102.59,
+   "end": 102.79,
+   "scene": 4
+  },
+  {
+   "text": "must-have,",
+   "start": 103.25,
+   "end": 103.85,
+   "scene": 4
+  },
+  {
+   "text": "nice-to-have,",
+   "start": 104.11,
+   "end": 104.83,
+   "scene": 4
+  },
+  {
+   "text": "and",
+   "start": 105.05,
+   "end": 105.15,
+   "scene": 4
+  },
+  {
+   "text": "deal",
+   "start": 105.19,
+   "end": 105.37,
+   "scene": 4
+  },
+  {
+   "text": "breakers.",
+   "start": 105.41,
+   "end": 105.85,
+   "scene": 4
+  },
+  {
+   "text": "Let's",
+   "start": 106.39,
+   "end": 106.57,
+   "scene": 4
+  },
+  {
+   "text": "make",
+   "start": 106.63,
+   "end": 106.77,
+   "scene": 4
+  },
+  {
+   "text": "that",
+   "start": 106.79,
+   "end": 106.93,
+   "scene": 4
+  },
+  {
+   "text": "tangible.",
+   "start": 106.97,
+   "end": 107.43,
+   "scene": 4
+  },
+  {
+   "text": "You",
+   "start": 107.99,
+   "end": 108.09,
+   "scene": 4
+  },
+  {
+   "text": "might",
+   "start": 108.09,
+   "end": 108.27,
+   "scene": 4
+  },
+  {
+   "text": "require",
+   "start": 108.29,
+   "end": 108.63,
+   "scene": 4
+  },
+  {
+   "text": "single-level",
+   "start": 108.75,
+   "end": 109.27,
+   "scene": 4
+  },
+  {
+   "text": "access",
+   "start": 109.37,
+   "end": 109.83,
+   "scene": 4
+  },
+  {
+   "text": "and",
+   "start": 109.91,
+   "end": 109.99,
+   "scene": 4
+  },
+  {
+   "text": "a",
+   "start": 110.01,
+   "end": 110.03,
+   "scene": 4
+  },
+  {
+   "text": "certain",
+   "start": 110.13,
+   "end": 110.39,
+   "scene": 4
+  },
+  {
+   "text": "block",
+   "start": 110.43,
+   "end": 110.67,
+   "scene": 4
+  },
+  {
+   "text": "size,",
+   "start": 110.73,
+   "end": 111.19,
+   "scene": 4
+  },
+  {
+   "text": "prefer",
+   "start": 111.51,
+   "end": 111.81,
+   "scene": 4
+  },
+  {
+   "text": "a",
+   "start": 111.85,
+   "end": 111.87,
+   "scene": 4
+  },
+  {
+   "text": "corner",
+   "start": 111.93,
+   "end": 112.23,
+   "scene": 4
+  },
+  {
+   "text": "block,",
+   "start": 112.25,
+   "end": 112.55,
+   "scene": 4
+  },
+  {
+   "text": "and",
+   "start": 112.91,
+   "end": 113.01,
+   "scene": 4
+  },
+  {
+   "text": "automatically",
+   "start": 113.13,
+   "end": 113.69,
+   "scene": 4
+  },
+  {
+   "text": "reject",
+   "start": 113.73,
+   "end": 114.05,
+   "scene": 4
+  },
+  {
+   "text": "a",
+   "start": 114.09,
+   "end": 114.11,
+   "scene": 4
+  },
+  {
+   "text": "property",
+   "start": 114.17,
+   "end": 114.51,
+   "scene": 4
+  },
+  {
+   "text": "with",
+   "start": 114.61,
+   "end": 114.73,
+   "scene": 4
+  },
+  {
+   "text": "a",
+   "start": 114.75,
+   "end": 114.77,
+   "scene": 4
+  },
+  {
+   "text": "planning",
+   "start": 114.81,
+   "end": 115.19,
+   "scene": 4
+  },
+  {
+   "text": "restriction",
+   "start": 115.23,
+   "end": 115.71,
+   "scene": 4
+  },
+  {
+   "text": "that",
+   "start": 115.75,
+   "end": 115.87,
+   "scene": 4
+  },
+  {
+   "text": "prevents",
+   "start": 115.89,
+   "end": 116.27,
+   "scene": 4
+  },
+  {
+   "text": "your",
+   "start": 116.29,
+   "end": 116.41,
+   "scene": 4
+  },
+  {
+   "text": "intended",
+   "start": 116.43,
+   "end": 116.85,
+   "scene": 4
+  },
+  {
+   "text": "works.",
+   "start": 116.91,
+   "end": 117.29,
+   "scene": 4
+  },
+  {
+   "text": "Your",
+   "start": 117.91,
+   "end": 118.03,
+   "scene": 4
+  },
+  {
+   "text": "must-haves",
+   "start": 118.07,
+   "end": 118.71,
+   "scene": 4
+  },
+  {
+   "text": "should",
+   "start": 118.83,
+   "end": 118.99,
+   "scene": 4
+  },
+  {
+   "text": "come",
+   "start": 119.01,
+   "end": 119.21,
+   "scene": 4
+  },
+  {
+   "text": "from",
+   "start": 119.23,
+   "end": 119.35,
+   "scene": 4
+  },
+  {
+   "text": "your",
+   "start": 119.37,
+   "end": 119.49,
+   "scene": 4
+  },
+  {
+   "text": "chosen",
+   "start": 119.55,
+   "end": 119.91,
+   "scene": 4
+  },
+  {
+   "text": "strategy",
+   "start": 119.97,
+   "end": 120.41,
+   "scene": 4
+  },
+  {
+   "text": "and",
+   "start": 120.63,
+   "end": 120.73,
+   "scene": 4
+  },
+  {
+   "text": "verified",
+   "start": 120.79,
+   "end": 121.25,
+   "scene": 4
+  },
+  {
+   "text": "requirements.",
+   "start": 121.29,
+   "end": 121.93,
+   "scene": 4
+  },
+  {
+   "text": "Be",
+   "start": 122.65,
+   "end": 122.71,
+   "scene": 4
+  },
+  {
+   "text": "careful",
+   "start": 122.79,
+   "end": 123.17,
+   "scene": 4
+  },
+  {
+   "text": "not",
+   "start": 123.21,
+   "end": 123.35,
+   "scene": 4
+  },
+  {
+   "text": "to",
+   "start": 123.39,
+   "end": 123.45,
+   "scene": 4
+  },
+  {
+   "text": "invent",
+   "start": 123.51,
+   "end": 123.85,
+   "scene": 4
+  },
+  {
+   "text": "a",
+   "start": 123.91,
+   "end": 123.93,
+   "scene": 4
+  },
+  {
+   "text": "completely",
+   "start": 123.97,
+   "end": 124.51,
+   "scene": 4
+  },
+  {
+   "text": "new",
+   "start": 124.57,
+   "end": 124.69,
+   "scene": 4
+  },
+  {
+   "text": "strategy,",
+   "start": 124.75,
+   "end": 125.19,
+   "scene": 4
+  },
+  {
+   "text": "because",
+   "start": 125.59,
+   "end": 125.81,
+   "scene": 4
+  },
+  {
+   "text": "you",
+   "start": 125.81,
+   "end": 125.89,
+   "scene": 4
+  },
+  {
+   "text": "fall",
+   "start": 125.97,
+   "end": 126.19,
+   "scene": 4
+  },
+  {
+   "text": "in",
+   "start": 126.23,
+   "end": 126.29,
+   "scene": 4
+  },
+  {
+   "text": "love",
+   "start": 126.33,
+   "end": 126.51,
+   "scene": 4
+  },
+  {
+   "text": "with",
+   "start": 126.51,
+   "end": 126.63,
+   "scene": 4
+  },
+  {
+   "text": "a",
+   "start": 126.65,
+   "end": 126.67,
+   "scene": 4
+  },
+  {
+   "text": "house.",
+   "start": 126.73,
+   "end": 127.13,
+   "scene": 4
+  },
+  {
+   "text": "Watch",
+   "start": 127.67,
+   "end": 128.03,
+   "scene": 4
+  },
+  {
+   "text": "the",
+   "start": 128.03,
+   "end": 128.09,
+   "scene": 4
+  },
+  {
+   "text": "video",
+   "start": 128.13,
+   "end": 128.39,
+   "scene": 4
+  },
+  {
+   "text": "and",
+   "start": 128.83,
+   "end": 128.93,
+   "scene": 4
+  },
+  {
+   "text": "write",
+   "start": 128.93,
+   "end": 129.19,
+   "scene": 4
+  },
+  {
+   "text": "three",
+   "start": 129.27,
+   "end": 129.53,
+   "scene": 4
+  },
+  {
+   "text": "non-negotiables,",
+   "start": 129.63,
+   "end": 130.47,
+   "scene": 4
+  },
+  {
+   "text": "two",
+   "start": 130.85,
+   "end": 131.05,
+   "scene": 4
+  },
+  {
+   "text": "preferences,",
+   "start": 131.09,
+   "end": 131.77,
+   "scene": 4
+  },
+  {
+   "text": "and",
+   "start": 132.09,
+   "end": 132.19,
+   "scene": 4
+  },
+  {
+   "text": "three",
+   "start": 132.31,
+   "end": 132.57,
+   "scene": 4
+  },
+  {
+   "text": "immediate",
+   "start": 132.69,
+   "end": 133.21,
+   "scene": 4
+  },
+  {
+   "text": "rejection",
+   "start": 133.21,
+   "end": 133.65,
+   "scene": 4
+  },
+  {
+   "text": "reasons.",
+   "start": 133.69,
+   "end": 134.15,
+   "scene": 4
+  },
+  {
+   "text": "We",
+   "start": 135.17,
+   "end": 135.27,
+   "scene": 5
+  },
+  {
+   "text": "want",
+   "start": 135.37,
+   "end": 135.57,
+   "scene": 5
+  },
+  {
+   "text": "focused",
+   "start": 135.75,
+   "end": 136.19,
+   "scene": 5
+  },
+  {
+   "text": "research,",
+   "start": 136.25,
+   "end": 136.79,
+   "scene": 5
+  },
+  {
+   "text": "not",
+   "start": 137.17,
+   "end": 137.37,
+   "scene": 5
+  },
+  {
+   "text": "50",
+   "start": 137.55,
+   "end": 137.86,
+   "scene": 5
+  },
+  {
+   "text": "tabs",
+   "start": 137.85,
+   "end": 138.23,
+   "scene": 5
+  },
+  {
+   "text": "across",
+   "start": 138.27,
+   "end": 138.57,
+   "scene": 5
+  },
+  {
+   "text": "50",
+   "start": 138.71,
+   "end": 139.15,
+   "scene": 5
+  },
+  {
+   "text": "suburbs.",
+   "start": 139.03,
+   "end": 139.55,
+   "scene": 5
+  },
+  {
+   "text": "Start",
+   "start": 140.11,
+   "end": 140.41,
+   "scene": 5
+  },
+  {
+   "text": "with",
+   "start": 140.45,
+   "end": 140.59,
+   "scene": 5
+  },
+  {
+   "text": "three",
+   "start": 140.67,
+   "end": 140.93,
+   "scene": 5
+  },
+  {
+   "text": "or",
+   "start": 141.05,
+   "end": 141.13,
+   "scene": 5
+  },
+  {
+   "text": "four",
+   "start": 141.21,
+   "end": 141.43,
+   "scene": 5
+  },
+  {
+   "text": "practical",
+   "start": 141.51,
+   "end": 142.01,
+   "scene": 5
+  },
+  {
+   "text": "locations",
+   "start": 142.07,
+   "end": 142.69,
+   "scene": 5
+  },
+  {
+   "text": "you",
+   "start": 142.73,
+   "end": 142.83,
+   "scene": 5
+  },
+  {
+   "text": "can",
+   "start": 142.85,
+   "end": 142.97,
+   "scene": 5
+  },
+  {
+   "text": "learn",
+   "start": 143.03,
+   "end": 143.23,
+   "scene": 5
+  },
+  {
+   "text": "deeply.",
+   "start": 143.29,
+   "end": 143.63,
+   "scene": 5
+  },
+  {
+   "text": "A",
+   "start": 144.39,
+   "end": 144.41,
+   "scene": 5
+  },
+  {
+   "text": "high",
+   "start": 144.51,
+   "end": 144.81,
+   "scene": 5
+  },
+  {
+   "text": "median",
+   "start": 144.85,
+   "end": 145.19,
+   "scene": 5
+  },
+  {
+   "text": "price",
+   "start": 145.25,
+   "end": 145.55,
+   "scene": 5
+  },
+  {
+   "text": "rise",
+   "start": 145.59,
+   "end": 145.85,
+   "scene": 5
+  },
+  {
+   "text": "on",
+   "start": 145.91,
+   "end": 145.97,
+   "scene": 5
+  },
+  {
+   "text": "its",
+   "start": 146.01,
+   "end": 146.13,
+   "scene": 5
+  },
+  {
+   "text": "own",
+   "start": 146.23,
+   "end": 146.47,
+   "scene": 5
+  },
+  {
+   "text": "is",
+   "start": 146.65,
+   "end": 146.75,
+   "scene": 5
+  },
+  {
+   "text": "not",
+   "start": 146.87,
+   "end": 147.05,
+   "scene": 5
+  },
+  {
+   "text": "a",
+   "start": 147.09,
+   "end": 147.11,
+   "scene": 5
+  },
+  {
+   "text": "deal",
+   "start": 147.17,
+   "end": 147.35,
+   "scene": 5
+  },
+  {
+   "text": "thesis.",
+   "start": 147.41,
+   "end": 147.85,
+   "scene": 5
+  },
+  {
+   "text": "Look",
+   "start": 148.39,
+   "end": 148.55,
+   "scene": 5
+  },
+  {
+   "text": "at",
+   "start": 148.59,
+   "end": 148.67,
+   "scene": 5
+  },
+  {
+   "text": "recent",
+   "start": 148.75,
+   "end": 149.13,
+   "scene": 5
+  },
+  {
+   "text": "settled",
+   "start": 149.19,
+   "end": 149.49,
+   "scene": 5
+  },
+  {
+   "text": "transactions,",
+   "start": 149.51,
+   "end": 150.33,
+   "scene": 5
+  },
+  {
+   "text": "buyer",
+   "start": 150.73,
+   "end": 151.03,
+   "scene": 5
+  },
+  {
+   "text": "demand",
+   "start": 151.05,
+   "end": 151.45,
+   "scene": 5
+  },
+  {
+   "text": "for",
+   "start": 151.49,
+   "end": 151.57,
+   "scene": 5
+  },
+  {
+   "text": "the",
+   "start": 151.59,
+   "end": 151.65,
+   "scene": 5
+  },
+  {
+   "text": "finished",
+   "start": 151.69,
+   "end": 151.99,
+   "scene": 5
+  },
+  {
+   "text": "product,",
+   "start": 152.03,
+   "end": 152.49,
+   "scene": 5
+  },
+  {
+   "text": "new",
+   "start": 152.87,
+   "end": 153.01,
+   "scene": 5
+  },
+  {
+   "text": "supply,",
+   "start": 153.09,
+   "end": 153.61,
+   "scene": 5
+  },
+  {
+   "text": "planning",
+   "start": 154.03,
+   "end": 154.43,
+   "scene": 5
+  },
+  {
+   "text": "rules",
+   "start": 154.49,
+   "end": 154.83,
+   "scene": 5
+  },
+  {
+   "text": "and",
+   "start": 154.93,
+   "end": 155.03,
+   "scene": 5
+  },
+  {
+   "text": "whether",
+   "start": 155.07,
+   "end": 155.27,
+   "scene": 5
+  },
+  {
+   "text": "the",
+   "start": 155.29,
+   "end": 155.37,
+   "scene": 5
+  },
+  {
+   "text": "project",
+   "start": 155.41,
+   "end": 155.83,
+   "scene": 5
+  },
+  {
+   "text": "can",
+   "start": 155.91,
+   "end": 156.03,
+   "scene": 5
+  },
+  {
+   "text": "realistically",
+   "start": 156.13,
+   "end": 156.77,
+   "scene": 5
+  },
+  {
+   "text": "be",
+   "start": 156.79,
+   "end": 156.87,
+   "scene": 5
+  },
+  {
+   "text": "managed.",
+   "start": 156.93,
+   "end": 157.43,
+   "scene": 5
+  },
+  {
+   "text": "If",
+   "start": 157.97,
+   "end": 158.05,
+   "scene": 5
+  },
+  {
+   "text": "you",
+   "start": 158.07,
+   "end": 158.17,
+   "scene": 5
+  },
+  {
+   "text": "don't",
+   "start": 158.19,
+   "end": 158.39,
+   "scene": 5
+  },
+  {
+   "text": "know",
+   "start": 158.41,
+   "end": 158.53,
+   "scene": 5
+  },
+  {
+   "text": "how",
+   "start": 158.63,
+   "end": 158.79,
+   "scene": 5
+  },
+  {
+   "text": "long",
+   "start": 158.85,
+   "end": 159.05,
+   "scene": 5
+  },
+  {
+   "text": "similar",
+   "start": 159.17,
+   "end": 159.49,
+   "scene": 5
+  },
+  {
+   "text": "finished",
+   "start": 159.53,
+   "end": 159.81,
+   "scene": 5
+  },
+  {
+   "text": "properties",
+   "start": 159.83,
+   "end": 160.23,
+   "scene": 5
+  },
+  {
+   "text": "take",
+   "start": 160.29,
+   "end": 160.49,
+   "scene": 5
+  },
+  {
+   "text": "to",
+   "start": 160.51,
+   "end": 160.57,
+   "scene": 5
+  },
+  {
+   "text": "sell,",
+   "start": 160.67,
+   "end": 160.97,
+   "scene": 5
+  },
+  {
+   "text": "that",
+   "start": 161.41,
+   "end": 161.63,
+   "scene": 5
+  },
+  {
+   "text": "is",
+   "start": 161.71,
+   "end": 161.79,
+   "scene": 5
+  },
+  {
+   "text": "a",
+   "start": 161.83,
+   "end": 161.85,
+   "scene": 5
+  },
+  {
+   "text": "research",
+   "start": 161.93,
+   "end": 162.33,
+   "scene": 5
+  },
+  {
+   "text": "gap.",
+   "start": 162.39,
+   "end": 162.61,
+   "scene": 5
+  },
+  {
+   "text": "Document",
+   "start": 163.61,
+   "end": 164.03,
+   "scene": 5
+  },
+  {
+   "text": "why",
+   "start": 164.07,
+   "end": 164.23,
+   "scene": 5
+  },
+  {
+   "text": "each",
+   "start": 164.39,
+   "end": 164.57,
+   "scene": 5
+  },
+  {
+   "text": "suburb",
+   "start": 164.65,
+   "end": 165.03,
+   "scene": 5
+  },
+  {
+   "text": "belongs",
+   "start": 165.07,
+   "end": 165.43,
+   "scene": 5
+  },
+  {
+   "text": "on",
+   "start": 165.49,
+   "end": 165.55,
+   "scene": 5
+  },
+  {
+   "text": "the",
+   "start": 165.57,
+   "end": 165.65,
+   "scene": 5
+  },
+  {
+   "text": "list.",
+   "start": 165.69,
+   "end": 166.05,
+   "scene": 5
+  },
+  {
+   "text": "A",
+   "start": 166.53,
+   "end": 166.55,
+   "scene": 5
+  },
+  {
+   "text": "reason",
+   "start": 166.63,
+   "end": 166.95,
+   "scene": 5
+  },
+  {
+   "text": "such",
+   "start": 167.07,
+   "end": 167.29,
+   "scene": 5
+  },
+  {
+   "text": "as",
+   "start": 167.37,
+   "end": 167.53,
+   "scene": 5
+  },
+  {
+   "text": "it",
+   "start": 167.77,
+   "end": 167.85,
+   "scene": 5
+  },
+  {
+   "text": "feels",
+   "start": 167.95,
+   "end": 168.23,
+   "scene": 5
+  },
+  {
+   "text": "good",
+   "start": 168.29,
+   "end": 168.51,
+   "scene": 5
+  },
+  {
+   "text": "is",
+   "start": 168.71,
+   "end": 168.81,
+   "scene": 5
+  },
+  {
+   "text": "not",
+   "start": 168.89,
+   "end": 169.03,
+   "scene": 5
+  },
+  {
+   "text": "yet",
+   "start": 169.07,
+   "end": 169.21,
+   "scene": 5
+  },
+  {
+   "text": "enough.",
+   "start": 169.25,
+   "end": 169.57,
+   "scene": 5
+  },
+  {
+   "text": "A",
+   "start": 170.99,
+   "end": 171.01,
+   "scene": 6
+  },
+  {
+   "text": "repeatable",
+   "start": 171.07,
+   "end": 171.57,
+   "scene": 6
+  },
+  {
+   "text": "process",
+   "start": 171.61,
+   "end": 172.13,
+   "scene": 6
+  },
+  {
+   "text": "beats",
+   "start": 172.23,
+   "end": 172.49,
+   "scene": 6
+  },
+  {
+   "text": "a",
+   "start": 172.57,
+   "end": 172.59,
+   "scene": 6
+  },
+  {
+   "text": "burst",
+   "start": 172.73,
+   "end": 173.05,
+   "scene": 6
+  },
+  {
+   "text": "of",
+   "start": 173.07,
+   "end": 173.13,
+   "scene": 6
+  },
+  {
+   "text": "enthusiasm",
+   "start": 173.17,
+   "end": 173.85,
+   "scene": 6
+  },
+  {
+   "text": "on",
+   "start": 173.97,
+   "end": 174.05,
+   "scene": 6
+  },
+  {
+   "text": "Sunday",
+   "start": 174.13,
+   "end": 174.41,
+   "scene": 6
+  },
+  {
+   "text": "night.",
+   "start": 174.47,
+   "end": 174.77,
+   "scene": 6
+  },
+  {
+   "text": "Set",
+   "start": 175.57,
+   "end": 175.71,
+   "scene": 6
+  },
+  {
+   "text": "aside",
+   "start": 175.75,
+   "end": 176.11,
+   "scene": 6
+  },
+  {
+   "text": "two",
+   "start": 176.17,
+   "end": 176.37,
+   "scene": 6
+  },
+  {
+   "text": "sessions",
+   "start": 176.45,
+   "end": 176.89,
+   "scene": 6
+  },
+  {
+   "text": "each",
+   "start": 177.01,
+   "end": 177.19,
+   "scene": 6
+  },
+  {
+   "text": "week",
+   "start": 177.25,
+   "end": 177.47,
+   "scene": 6
+  },
+  {
+   "text": "to",
+   "start": 177.55,
+   "end": 177.61,
+   "scene": 6
+  },
+  {
+   "text": "review",
+   "start": 177.67,
+   "end": 177.93,
+   "scene": 6
+  },
+  {
+   "text": "saved",
+   "start": 178.07,
+   "end": 178.39,
+   "scene": 6
+  },
+  {
+   "text": "searches,",
+   "start": 178.47,
+   "end": 178.99,
+   "scene": 6
+  },
+  {
+   "text": "agent",
+   "start": 179.39,
+   "end": 179.67,
+   "scene": 6
+  },
+  {
+   "text": "conversations,",
+   "start": 179.69,
+   "end": 180.55,
+   "scene": 6
+  },
+  {
+   "text": "listings",
+   "start": 180.87,
+   "end": 181.43,
+   "scene": 6
+  },
+  {
+   "text": "and",
+   "start": 181.53,
+   "end": 181.65,
+   "scene": 6
+  },
+  {
+   "text": "other",
+   "start": 181.73,
+   "end": 181.89,
+   "scene": 6
+  },
+  {
+   "text": "legitimate",
+   "start": 181.93,
+   "end": 182.37,
+   "scene": 6
+  },
+  {
+   "text": "leads.",
+   "start": 182.39,
+   "end": 182.77,
+   "scene": 6
+  },
+  {
+   "text": "Tell",
+   "start": 183.25,
+   "end": 183.47,
+   "scene": 6
+  },
+  {
+   "text": "agents",
+   "start": 183.59,
+   "end": 183.95,
+   "scene": 6
+  },
+  {
+   "text": "exactly",
+   "start": 184.05,
+   "end": 184.59,
+   "scene": 6
+  },
+  {
+   "text": "what",
+   "start": 184.65,
+   "end": 184.77,
+   "scene": 6
+  },
+  {
+   "text": "you",
+   "start": 184.81,
+   "end": 184.91,
+   "scene": 6
+  },
+  {
+   "text": "seek.",
+   "start": 184.97,
+   "end": 185.23,
+   "scene": 6
+  },
+  {
+   "text": "For",
+   "start": 185.67,
+   "end": 185.77,
+   "scene": 6
+  },
+  {
+   "text": "example,",
+   "start": 185.81,
+   "end": 186.35,
+   "scene": 6
+  },
+  {
+   "text": "a",
+   "start": 186.69,
+   "end": 186.71,
+   "scene": 6
+  },
+  {
+   "text": "dated",
+   "start": 186.81,
+   "end": 187.11,
+   "scene": 6
+  },
+  {
+   "text": "family",
+   "start": 187.17,
+   "end": 187.47,
+   "scene": 6
+  },
+  {
+   "text": "home",
+   "start": 187.55,
+   "end": 187.81,
+   "scene": 6
+  },
+  {
+   "text": "with",
+   "start": 187.85,
+   "end": 187.97,
+   "scene": 6
+  },
+  {
+   "text": "workable",
+   "start": 188.03,
+   "end": 188.43,
+   "scene": 6
+  },
+  {
+   "text": "access,",
+   "start": 188.49,
+   "end": 188.95,
+   "scene": 6
+  },
+  {
+   "text": "rather",
+   "start": 189.33,
+   "end": 189.59,
+   "scene": 6
+  },
+  {
+   "text": "than,",
+   "start": 189.63,
+   "end": 189.81,
+   "scene": 6
+  },
+  {
+   "text": "send",
+   "start": 190.27,
+   "end": 190.47,
+   "scene": 6
+  },
+  {
+   "text": "me",
+   "start": 190.51,
+   "end": 190.57,
+   "scene": 6
+  },
+  {
+   "text": "anything",
+   "start": 190.71,
+   "end": 191.07,
+   "scene": 6
+  },
+  {
+   "text": "under",
+   "start": 191.11,
+   "end": 191.29,
+   "scene": 6
+  },
+  {
+   "text": "a",
+   "start": 191.33,
+   "end": 191.35,
+   "scene": 6
+  },
+  {
+   "text": "million.",
+   "start": 191.41,
+   "end": 191.79,
+   "scene": 6
+  },
+  {
+   "text": "An",
+   "start": 192.23,
+   "end": 192.29,
+   "scene": 6
+  },
+  {
+   "text": "off-market",
+   "start": 192.41,
+   "end": 192.89,
+   "scene": 6
+  },
+  {
+   "text": "listing",
+   "start": 192.93,
+   "end": 193.31,
+   "scene": 6
+  },
+  {
+   "text": "is",
+   "start": 193.39,
+   "end": 193.49,
+   "scene": 6
+  },
+  {
+   "text": "not",
+   "start": 193.63,
+   "end": 193.81,
+   "scene": 6
+  },
+  {
+   "text": "necessarily",
+   "start": 193.87,
+   "end": 194.47,
+   "scene": 6
+  },
+  {
+   "text": "below",
+   "start": 194.53,
+   "end": 194.79,
+   "scene": 6
+  },
+  {
+   "text": "market",
+   "start": 194.87,
+   "end": 195.15,
+   "scene": 6
+  },
+  {
+   "text": "value.",
+   "start": 195.19,
+   "end": 195.57,
+   "scene": 6
+  },
+  {
+   "text": "When",
+   "start": 196.05,
+   "end": 196.17,
+   "scene": 6
+  },
+  {
+   "text": "a",
+   "start": 196.21,
+   "end": 196.23,
+   "scene": 6
+  },
+  {
+   "text": "lead",
+   "start": 196.31,
+   "end": 196.49,
+   "scene": 6
+  },
+  {
+   "text": "arrives,",
+   "start": 196.53,
+   "end": 197.03,
+   "scene": 6
+  },
+  {
+   "text": "capture",
+   "start": 197.39,
+   "end": 197.75,
+   "scene": 6
+  },
+  {
+   "text": "it",
+   "start": 197.77,
+   "end": 197.85,
+   "scene": 6
+  },
+  {
+   "text": "once",
+   "start": 197.97,
+   "end": 198.13,
+   "scene": 6
+  },
+  {
+   "text": "in",
+   "start": 198.15,
+   "end": 198.21,
+   "scene": 6
+  },
+  {
+   "text": "your",
+   "start": 198.23,
+   "end": 198.35,
+   "scene": 6
+  },
+  {
+   "text": "pipeline,",
+   "start": 198.37,
+   "end": 198.91,
+   "scene": 6
+  },
+  {
+   "text": "assign",
+   "start": 199.27,
+   "end": 199.65,
+   "scene": 6
+  },
+  {
+   "text": "an",
+   "start": 199.69,
+   "end": 199.75,
+   "scene": 6
+  },
+  {
+   "text": "owner",
+   "start": 199.83,
+   "end": 200.07,
+   "scene": 6
+  },
+  {
+   "text": "and",
+   "start": 200.37,
+   "end": 200.47,
+   "scene": 6
+  },
+  {
+   "text": "put",
+   "start": 200.51,
+   "end": 200.63,
+   "scene": 6
+  },
+  {
+   "text": "a",
+   "start": 200.67,
+   "end": 200.69,
+   "scene": 6
+  },
+  {
+   "text": "date",
+   "start": 200.77,
+   "end": 201.03,
+   "scene": 6
+  },
+  {
+   "text": "next",
+   "start": 201.07,
+   "end": 201.31,
+   "scene": 6
+  },
+  {
+   "text": "to",
+   "start": 201.33,
+   "end": 201.37,
+   "scene": 6
+  },
+  {
+   "text": "the",
+   "start": 201.41,
+   "end": 201.49,
+   "scene": 6
+  },
+  {
+   "text": "next",
+   "start": 201.51,
+   "end": 201.75,
+   "scene": 6
+  },
+  {
+   "text": "action.",
+   "start": 201.83,
+   "end": 202.15,
+   "scene": 6
+  },
+  {
+   "text": "The",
+   "start": 202.73,
+   "end": 202.81,
+   "scene": 6
+  },
+  {
+   "text": "goal",
+   "start": 202.89,
+   "end": 203.15,
+   "scene": 6
+  },
+  {
+   "text": "is",
+   "start": 203.25,
+   "end": 203.35,
+   "scene": 6
+  },
+  {
+   "text": "consistent",
+   "start": 203.39,
+   "end": 204.01,
+   "scene": 6
+  },
+  {
+   "text": "flow",
+   "start": 204.09,
+   "end": 204.35,
+   "scene": 6
+  },
+  {
+   "text": "with",
+   "start": 204.49,
+   "end": 204.63,
+   "scene": 6
+  },
+  {
+   "text": "no",
+   "start": 204.77,
+   "end": 204.87,
+   "scene": 6
+  },
+  {
+   "text": "lost",
+   "start": 205.03,
+   "end": 205.29,
+   "scene": 6
+  },
+  {
+   "text": "opportunities.",
+   "start": 205.33,
+   "end": 206.03,
+   "scene": 6
+  },
+  {
+   "text": "Your",
+   "start": 206.96,
+   "end": 207.08,
+   "scene": 7
+  },
+  {
+   "text": "first",
+   "start": 207.14,
+   "end": 207.42,
+   "scene": 7
+  },
+  {
+   "text": "screen",
+   "start": 207.44,
+   "end": 207.8,
+   "scene": 7
+  },
+  {
+   "text": "should",
+   "start": 208.02,
+   "end": 208.18,
+   "scene": 7
+  },
+  {
+   "text": "be",
+   "start": 208.2,
+   "end": 208.24,
+   "scene": 7
+  },
+  {
+   "text": "fast.",
+   "start": 208.34,
+   "end": 208.8,
+   "scene": 7
+  },
+  {
+   "text": "Check",
+   "start": 209.22,
+   "end": 209.44,
+   "scene": 7
+  },
+  {
+   "text": "three",
+   "start": 209.58,
+   "end": 209.8,
+   "scene": 7
+  },
+  {
+   "text": "things.",
+   "start": 209.88,
+   "end": 210.28,
+   "scene": 7
+  },
+  {
+   "text": "Property",
+   "start": 210.72,
+   "end": 211.02,
+   "scene": 7
+  },
+  {
+   "text": "fit,",
+   "start": 211.12,
+   "end": 211.36,
+   "scene": 7
+  },
+  {
+   "text": "market",
+   "start": 211.88,
+   "end": 212.22,
+   "scene": 7
+  },
+  {
+   "text": "evidence,",
+   "start": 212.28,
+   "end": 212.74,
+   "scene": 7
+  },
+  {
+   "text": "and",
+   "start": 212.86,
+   "end": 212.96,
+   "scene": 7
+  },
+  {
+   "text": "practical",
+   "start": 213.02,
+   "end": 213.48,
+   "scene": 7
+  },
+  {
+   "text": "execution.",
+   "start": 213.56,
+   "end": 214.18,
+   "scene": 7
+  },
+  {
+   "text": "If",
+   "start": 214.86,
+   "end": 214.94,
+   "scene": 7
+  },
+  {
+   "text": "a",
+   "start": 214.98,
+   "end": 215.0,
+   "scene": 7
+  },
+  {
+   "text": "site",
+   "start": 215.08,
+   "end": 215.36,
+   "scene": 7
+  },
+  {
+   "text": "plainly",
+   "start": 215.38,
+   "end": 215.78,
+   "scene": 7
+  },
+  {
+   "text": "needs",
+   "start": 215.84,
+   "end": 216.08,
+   "scene": 7
+  },
+  {
+   "text": "more",
+   "start": 216.14,
+   "end": 216.3,
+   "scene": 7
+  },
+  {
+   "text": "cash",
+   "start": 216.34,
+   "end": 216.68,
+   "scene": 7
+  },
+  {
+   "text": "than",
+   "start": 216.72,
+   "end": 216.84,
+   "scene": 7
+  },
+  {
+   "text": "you",
+   "start": 216.86,
+   "end": 216.94,
+   "scene": 7
+  },
+  {
+   "text": "have",
+   "start": 216.98,
+   "end": 217.12,
+   "scene": 7
+  },
+  {
+   "text": "access",
+   "start": 217.18,
+   "end": 217.54,
+   "scene": 7
+  },
+  {
+   "text": "to,",
+   "start": 217.6,
+   "end": 217.7,
+   "scene": 7
+  },
+  {
+   "text": "it",
+   "start": 218.22,
+   "end": 218.3,
+   "scene": 7
+  },
+  {
+   "text": "should",
+   "start": 218.32,
+   "end": 218.48,
+   "scene": 7
+  },
+  {
+   "text": "not",
+   "start": 218.52,
+   "end": 218.66,
+   "scene": 7
+  },
+  {
+   "text": "advance",
+   "start": 218.7,
+   "end": 219.16,
+   "scene": 7
+  },
+  {
+   "text": "because",
+   "start": 219.2,
+   "end": 219.42,
+   "scene": 7
+  },
+  {
+   "text": "the",
+   "start": 219.44,
+   "end": 219.52,
+   "scene": 7
+  },
+  {
+   "text": "photos",
+   "start": 219.56,
+   "end": 219.9,
+   "scene": 7
+  },
+  {
+   "text": "are",
+   "start": 219.92,
+   "end": 220.02,
+   "scene": 7
+  },
+  {
+   "text": "attractive.",
+   "start": 220.02,
+   "end": 220.62,
+   "scene": 7
+  },
+  {
+   "text": "If",
+   "start": 221.16,
+   "end": 221.24,
+   "scene": 7
+  },
+  {
+   "text": "the",
+   "start": 221.28,
+   "end": 221.36,
+   "scene": 7
+  },
+  {
+   "text": "asking",
+   "start": 221.46,
+   "end": 221.78,
+   "scene": 7
+  },
+  {
+   "text": "price",
+   "start": 221.8,
+   "end": 222.08,
+   "scene": 7
+  },
+  {
+   "text": "has",
+   "start": 222.1,
+   "end": 222.26,
+   "scene": 7
+  },
+  {
+   "text": "no",
+   "start": 222.4,
+   "end": 222.5,
+   "scene": 7
+  },
+  {
+   "text": "support",
+   "start": 222.66,
+   "end": 223.04,
+   "scene": 7
+  },
+  {
+   "text": "from",
+   "start": 223.08,
+   "end": 223.22,
+   "scene": 7
+  },
+  {
+   "text": "settled",
+   "start": 223.34,
+   "end": 223.62,
+   "scene": 7
+  },
+  {
+   "text": "comparable",
+   "start": 223.68,
+   "end": 224.08,
+   "scene": 7
+  },
+  {
+   "text": "sales,",
+   "start": 224.14,
+   "end": 224.56,
+   "scene": 7
+  },
+  {
+   "text": "mark",
+   "start": 224.98,
+   "end": 225.22,
+   "scene": 7
+  },
+  {
+   "text": "that",
+   "start": 225.28,
+   "end": 225.48,
+   "scene": 7
+  },
+  {
+   "text": "as",
+   "start": 225.56,
+   "end": 225.64,
+   "scene": 7
+  },
+  {
+   "text": "an",
+   "start": 225.66,
+   "end": 225.74,
+   "scene": 7
+  },
+  {
+   "text": "unanswered",
+   "start": 225.82,
+   "end": 226.26,
+   "scene": 7
+  },
+  {
+   "text": "question.",
+   "start": 226.3,
+   "end": 226.72,
+   "scene": 7
+  },
+  {
+   "text": "If",
+   "start": 227.22,
+   "end": 227.3,
+   "scene": 7
+  },
+  {
+   "text": "the",
+   "start": 227.32,
+   "end": 227.4,
+   "scene": 7
+  },
+  {
+   "text": "renovation",
+   "start": 227.44,
+   "end": 227.96,
+   "scene": 7
+  },
+  {
+   "text": "needs",
+   "start": 228.02,
+   "end": 228.22,
+   "scene": 7
+  },
+  {
+   "text": "approvals",
+   "start": 228.26,
+   "end": 228.84,
+   "scene": 7
+  },
+  {
+   "text": "or",
+   "start": 228.94,
+   "end": 229.02,
+   "scene": 7
+  },
+  {
+   "text": "access",
+   "start": 229.12,
+   "end": 229.5,
+   "scene": 7
+  },
+  {
+   "text": "that",
+   "start": 229.56,
+   "end": 229.66,
+   "scene": 7
+  },
+  {
+   "text": "you",
+   "start": 229.68,
+   "end": 229.74,
+   "scene": 7
+  },
+  {
+   "text": "haven't",
+   "start": 229.78,
+   "end": 230.02,
+   "scene": 7
+  },
+  {
+   "text": "verified,",
+   "start": 230.06,
+   "end": 230.62,
+   "scene": 7
+  },
+  {
+   "text": "make",
+   "start": 231.02,
+   "end": 231.2,
+   "scene": 7
+  },
+  {
+   "text": "it",
+   "start": 231.22,
+   "end": 231.28,
+   "scene": 7
+  },
+  {
+   "text": "a",
+   "start": 231.3,
+   "end": 231.32,
+   "scene": 7
+  },
+  {
+   "text": "red",
+   "start": 231.38,
+   "end": 231.54,
+   "scene": 7
+  },
+  {
+   "text": "flag,",
+   "start": 231.6,
+   "end": 231.98,
+   "scene": 7
+  },
+  {
+   "text": "not",
+   "start": 232.44,
+   "end": 232.6,
+   "scene": 7
+  },
+  {
+   "text": "a",
+   "start": 232.62,
+   "end": 232.64,
+   "scene": 7
+  },
+  {
+   "text": "confident",
+   "start": 232.7,
+   "end": 233.1,
+   "scene": 7
+  },
+  {
+   "text": "assumption.",
+   "start": 233.12,
+   "end": 233.56,
+   "scene": 7
+  },
+  {
+   "text": "Passing",
+   "start": 234.1,
+   "end": 234.5,
+   "scene": 7
+  },
+  {
+   "text": "this",
+   "start": 234.52,
+   "end": 234.66,
+   "scene": 7
+  },
+  {
+   "text": "screen",
+   "start": 234.7,
+   "end": 235.06,
+   "scene": 7
+  },
+  {
+   "text": "simply",
+   "start": 235.2,
+   "end": 235.48,
+   "scene": 7
+  },
+  {
+   "text": "earns",
+   "start": 235.6,
+   "end": 235.82,
+   "scene": 7
+  },
+  {
+   "text": "the",
+   "start": 235.84,
+   "end": 235.92,
+   "scene": 7
+  },
+  {
+   "text": "property",
+   "start": 235.96,
+   "end": 236.3,
+   "scene": 7
+  },
+  {
+   "text": "a",
+   "start": 236.4,
+   "end": 236.42,
+   "scene": 7
+  },
+  {
+   "text": "closer",
+   "start": 236.52,
+   "end": 236.9,
+   "scene": 7
+  },
+  {
+   "text": "look.",
+   "start": 236.94,
+   "end": 237.16,
+   "scene": 7
+  },
+  {
+   "text": "It",
+   "start": 237.62,
+   "end": 237.72,
+   "scene": 7
+  },
+  {
+   "text": "never",
+   "start": 237.88,
+   "end": 238.16,
+   "scene": 7
+  },
+  {
+   "text": "authorizes",
+   "start": 238.26,
+   "end": 238.84,
+   "scene": 7
+  },
+  {
+   "text": "an",
+   "start": 238.88,
+   "end": 238.94,
+   "scene": 7
+  },
+  {
+   "text": "offer.",
+   "start": 238.98,
+   "end": 239.22,
+   "scene": 7
+  },
+  {
+   "text": "Let's",
+   "start": 240.52,
+   "end": 240.7,
+   "scene": 8
+  },
+  {
+   "text": "work",
+   "start": 240.74,
+   "end": 240.9,
+   "scene": 8
+  },
+  {
+   "text": "the",
+   "start": 240.92,
+   "end": 241.0,
+   "scene": 8
+  },
+  {
+   "text": "example.",
+   "start": 241.04,
+   "end": 241.5,
+   "scene": 8
+  },
+  {
+   "text": "We",
+   "start": 241.96,
+   "end": 242.02,
+   "scene": 8
+  },
+  {
+   "text": "have",
+   "start": 242.08,
+   "end": 242.22,
+   "scene": 8
+  },
+  {
+   "text": "an",
+   "start": 242.24,
+   "end": 242.32,
+   "scene": 8
+  },
+  {
+   "text": "illustrative",
+   "start": 242.38,
+   "end": 242.86,
+   "scene": 8
+  },
+  {
+   "text": "house",
+   "start": 242.88,
+   "end": 243.24,
+   "scene": 8
+  },
+  {
+   "text": "at",
+   "start": 243.32,
+   "end": 243.4,
+   "scene": 8
+  },
+  {
+   "text": "$820,000",
+   "start": 244.0,
+   "end": 245.59,
+   "scene": 8
+  },
+  {
+   "text": "and",
+   "start": 245.58,
+   "end": 245.68,
+   "scene": 8
+  },
+  {
+   "text": "renovated",
+   "start": 245.74,
+   "end": 246.24,
+   "scene": 8
+  },
+  {
+   "text": "comparables",
+   "start": 246.28,
+   "end": 246.96,
+   "scene": 8
+  },
+  {
+   "text": "that",
+   "start": 247.0,
+   "end": 247.12,
+   "scene": 8
+  },
+  {
+   "text": "might",
+   "start": 247.16,
+   "end": 247.36,
+   "scene": 8
+  },
+  {
+   "text": "point",
+   "start": 247.4,
+   "end": 247.64,
+   "scene": 8
+  },
+  {
+   "text": "to",
+   "start": 247.68,
+   "end": 247.76,
+   "scene": 8
+  },
+  {
+   "text": "roughly",
+   "start": 247.82,
+   "end": 248.16,
+   "scene": 8
+  },
+  {
+   "text": "$1.05",
+   "start": 248.48,
+   "end": 249.62,
+   "scene": 8
+  },
+  {
+   "text": "to",
+   "start": 249.84,
+   "end": 249.92,
+   "scene": 8
+  },
+  {
+   "text": "$1.12",
+   "start": 249.8,
+   "end": 250.91,
+   "scene": 8
+  },
+  {
+   "text": "million.",
+   "start": 251.0,
+   "end": 251.36,
+   "scene": 8
+  },
+  {
+   "text": "It",
+   "start": 251.9,
+   "end": 251.98,
+   "scene": 8
+  },
+  {
+   "text": "is",
+   "start": 252.0,
+   "end": 252.08,
+   "scene": 8
+  },
+  {
+   "text": "tempting",
+   "start": 252.18,
+   "end": 252.62,
+   "scene": 8
+  },
+  {
+   "text": "to",
+   "start": 252.66,
+   "end": 252.72,
+   "scene": 8
+  },
+  {
+   "text": "subtract",
+   "start": 252.8,
+   "end": 253.24,
+   "scene": 8
+  },
+  {
+   "text": "purchase",
+   "start": 253.3,
+   "end": 253.68,
+   "scene": 8
+  },
+  {
+   "text": "price",
+   "start": 253.72,
+   "end": 254.02,
+   "scene": 8
+  },
+  {
+   "text": "from",
+   "start": 254.04,
+   "end": 254.16,
+   "scene": 8
+  },
+  {
+   "text": "the",
+   "start": 254.18,
+   "end": 254.26,
+   "scene": 8
+  },
+  {
+   "text": "upper",
+   "start": 254.36,
+   "end": 254.58,
+   "scene": 8
+  },
+  {
+   "text": "end",
+   "start": 254.7,
+   "end": 254.94,
+   "scene": 8
+  },
+  {
+   "text": "and",
+   "start": 255.06,
+   "end": 255.16,
+   "scene": 8
+  },
+  {
+   "text": "call",
+   "start": 255.2,
+   "end": 255.4,
+   "scene": 8
+  },
+  {
+   "text": "the",
+   "start": 255.42,
+   "end": 255.5,
+   "scene": 8
+  },
+  {
+   "text": "difference",
+   "start": 255.54,
+   "end": 255.94,
+   "scene": 8
+  },
+  {
+   "text": "profit.",
+   "start": 255.98,
+   "end": 256.4,
+   "scene": 8
+  },
+  {
+   "text": "Don't.",
+   "start": 257.08,
+   "end": 257.36,
+   "scene": 8
+  },
+  {
+   "text": "From",
+   "start": 258.08,
+   "end": 258.22,
+   "scene": 8
+  },
+  {
+   "text": "that",
+   "start": 258.26,
+   "end": 258.42,
+   "scene": 8
+  },
+  {
+   "text": "difference,",
+   "start": 258.48,
+   "end": 258.96,
+   "scene": 8
+  },
+  {
+   "text": "you",
+   "start": 259.0,
+   "end": 259.1,
+   "scene": 8
+  },
+  {
+   "text": "must",
+   "start": 259.12,
+   "end": 259.32,
+   "scene": 8
+  },
+  {
+   "text": "still",
+   "start": 259.38,
+   "end": 259.6,
+   "scene": 8
+  },
+  {
+   "text": "pay",
+   "start": 259.66,
+   "end": 259.84,
+   "scene": 8
+  },
+  {
+   "text": "acquisition",
+   "start": 259.94,
+   "end": 260.44,
+   "scene": 8
+  },
+  {
+   "text": "costs,",
+   "start": 260.5,
+   "end": 260.98,
+   "scene": 8
+  },
+  {
+   "text": "works,",
+   "start": 261.4,
+   "end": 261.84,
+   "scene": 8
+  },
+  {
+   "text": "interest,",
+   "start": 262.22,
+   "end": 262.72,
+   "scene": 8
+  },
+  {
+   "text": "holding,",
+   "start": 263.06,
+   "end": 263.52,
+   "scene": 8
+  },
+  {
+   "text": "selling",
+   "start": 263.92,
+   "end": 264.22,
+   "scene": 8
+  },
+  {
+   "text": "costs,",
+   "start": 264.26,
+   "end": 264.7,
+   "scene": 8
+  },
+  {
+   "text": "and",
+   "start": 264.8,
+   "end": 264.9,
+   "scene": 8
+  },
+  {
+   "text": "potentially",
+   "start": 264.92,
+   "end": 265.4,
+   "scene": 8
+  },
+  {
+   "text": "tax.",
+   "start": 265.46,
+   "end": 265.76,
+   "scene": 8
+  },
+  {
+   "text": "You",
+   "start": 266.24,
+   "end": 266.34,
+   "scene": 8
+  },
+  {
+   "text": "also",
+   "start": 266.38,
+   "end": 266.58,
+   "scene": 8
+  },
+  {
+   "text": "need",
+   "start": 266.66,
+   "end": 266.8,
+   "scene": 8
+  },
+  {
+   "text": "condition",
+   "start": 266.84,
+   "end": 267.24,
+   "scene": 8
+  },
+  {
+   "text": "checks",
+   "start": 267.32,
+   "end": 267.66,
+   "scene": 8
+  },
+  {
+   "text": "and",
+   "start": 267.76,
+   "end": 267.86,
+   "scene": 8
+  },
+  {
+   "text": "evidence",
+   "start": 267.94,
+   "end": 268.34,
+   "scene": 8
+  },
+  {
+   "text": "that",
+   "start": 268.34,
+   "end": 268.44,
+   "scene": 8
+  },
+  {
+   "text": "your",
+   "start": 268.48,
+   "end": 268.6,
+   "scene": 8
+  },
+  {
+   "text": "proposed",
+   "start": 268.62,
+   "end": 269.08,
+   "scene": 8
+  },
+  {
+   "text": "improvements",
+   "start": 269.12,
+   "end": 269.68,
+   "scene": 8
+  },
+  {
+   "text": "suit",
+   "start": 269.78,
+   "end": 269.94,
+   "scene": 8
+  },
+  {
+   "text": "the",
+   "start": 269.98,
+   "end": 270.06,
+   "scene": 8
+  },
+  {
+   "text": "market.",
+   "start": 270.08,
+   "end": 270.46,
+   "scene": 8
+  },
+  {
+   "text": "The",
+   "start": 271.34,
+   "end": 271.42,
+   "scene": 8
+  },
+  {
+   "text": "productive",
+   "start": 271.46,
+   "end": 271.94,
+   "scene": 8
+  },
+  {
+   "text": "question",
+   "start": 271.96,
+   "end": 272.38,
+   "scene": 8
+  },
+  {
+   "text": "isn't",
+   "start": 272.5,
+   "end": 272.8,
+   "scene": 8
+  },
+  {
+   "text": "how",
+   "start": 273.2,
+   "end": 273.34,
+   "scene": 8
+  },
+  {
+   "text": "much",
+   "start": 273.4,
+   "end": 273.58,
+   "scene": 8
+  },
+  {
+   "text": "can",
+   "start": 273.62,
+   "end": 273.74,
+   "scene": 8
+  },
+  {
+   "text": "I",
+   "start": 273.82,
+   "end": 273.84,
+   "scene": 8
+  },
+  {
+   "text": "make,",
+   "start": 273.9,
+   "end": 274.26,
+   "scene": 8
+  },
+  {
+   "text": "yet,",
+   "start": 274.44,
+   "end": 274.74,
+   "scene": 8
+  },
+  {
+   "text": "it's",
+   "start": 275.18,
+   "end": 275.36,
+   "scene": 8
+  },
+  {
+   "text": "what",
+   "start": 275.78,
+   "end": 275.96,
+   "scene": 8
+  },
+  {
+   "text": "must",
+   "start": 276.0,
+   "end": 276.22,
+   "scene": 8
+  },
+  {
+   "text": "I",
+   "start": 276.32,
+   "end": 276.34,
+   "scene": 8
+  },
+  {
+   "text": "verify",
+   "start": 276.42,
+   "end": 276.92,
+   "scene": 8
+  },
+  {
+   "text": "and",
+   "start": 277.02,
+   "end": 277.1,
+   "scene": 8
+  },
+  {
+   "text": "assess.",
+   "start": 277.12,
+   "end": 277.58,
+   "scene": 8
+  },
+  {
+   "text": "Your",
+   "start": 278.87,
+   "end": 278.99,
+   "scene": 9
+  },
+  {
+   "text": "pipeline",
+   "start": 279.01,
+   "end": 279.59,
+   "scene": 9
+  },
+  {
+   "text": "is",
+   "start": 279.65,
+   "end": 279.73,
+   "scene": 9
+  },
+  {
+   "text": "your",
+   "start": 279.75,
+   "end": 279.87,
+   "scene": 9
+  },
+  {
+   "text": "operating",
+   "start": 279.95,
+   "end": 280.37,
+   "scene": 9
+  },
+  {
+   "text": "memory.",
+   "start": 280.41,
+   "end": 280.71,
+   "scene": 9
+  },
+  {
+   "text": "At",
+   "start": 281.45,
+   "end": 281.55,
+   "scene": 9
+  },
+  {
+   "text": "a",
+   "start": 281.57,
+   "end": 281.59,
+   "scene": 9
+  },
+  {
+   "text": "minimum",
+   "start": 281.67,
+   "end": 282.05,
+   "scene": 9
+  },
+  {
+   "text": "record",
+   "start": 282.35,
+   "end": 282.69,
+   "scene": 9
+  },
+  {
+   "text": "the",
+   "start": 282.73,
+   "end": 282.81,
+   "scene": 9
+  },
+  {
+   "text": "address,",
+   "start": 282.89,
+   "end": 283.37,
+   "scene": 9
+  },
+  {
+   "text": "source,",
+   "start": 283.71,
+   "end": 284.13,
+   "scene": 9
+  },
+  {
+   "text": "asking",
+   "start": 284.53,
+   "end": 284.89,
+   "scene": 9
+  },
+  {
+   "text": "price,",
+   "start": 284.91,
+   "end": 285.33,
+   "scene": 9
+  },
+  {
+   "text": "intended",
+   "start": 285.61,
+   "end": 286.03,
+   "scene": 9
+  },
+  {
+   "text": "strategy,",
+   "start": 286.07,
+   "end": 286.51,
+   "scene": 9
+  },
+  {
+   "text": "date",
+   "start": 286.99,
+   "end": 287.21,
+   "scene": 9
+  },
+  {
+   "text": "found",
+   "start": 287.25,
+   "end": 287.63,
+   "scene": 9
+  },
+  {
+   "text": "and",
+   "start": 287.73,
+   "end": 287.83,
+   "scene": 9
+  },
+  {
+   "text": "next",
+   "start": 287.87,
+   "end": 288.13,
+   "scene": 9
+  },
+  {
+   "text": "step.",
+   "start": 288.15,
+   "end": 288.41,
+   "scene": 9
+  },
+  {
+   "text": "Add",
+   "start": 289.05,
+   "end": 289.21,
+   "scene": 9
+  },
+  {
+   "text": "comparable",
+   "start": 289.27,
+   "end": 289.77,
+   "scene": 9
+  },
+  {
+   "text": "sale",
+   "start": 289.81,
+   "end": 290.05,
+   "scene": 9
+  },
+  {
+   "text": "notes,",
+   "start": 290.09,
+   "end": 290.43,
+   "scene": 9
+  },
+  {
+   "text": "initial",
+   "start": 290.77,
+   "end": 291.11,
+   "scene": 9
+  },
+  {
+   "text": "risks",
+   "start": 291.17,
+   "end": 291.55,
+   "scene": 9
+  },
+  {
+   "text": "and",
+   "start": 291.67,
+   "end": 291.77,
+   "scene": 9
+  },
+  {
+   "text": "any",
+   "start": 291.91,
+   "end": 292.05,
+   "scene": 9
+  },
+  {
+   "text": "documents",
+   "start": 292.13,
+   "end": 292.59,
+   "scene": 9
+  },
+  {
+   "text": "you",
+   "start": 292.61,
+   "end": 292.71,
+   "scene": 9
+  },
+  {
+   "text": "already",
+   "start": 292.75,
+   "end": 293.01,
+   "scene": 9
+  },
+  {
+   "text": "have.",
+   "start": 293.07,
+   "end": 293.37,
+   "scene": 9
+  },
+  {
+   "text": "Keep",
+   "start": 293.95,
+   "end": 294.13,
+   "scene": 9
+  },
+  {
+   "text": "the",
+   "start": 294.17,
+   "end": 294.25,
+   "scene": 9
+  },
+  {
+   "text": "status",
+   "start": 294.29,
+   "end": 294.61,
+   "scene": 9
+  },
+  {
+   "text": "accurate.",
+   "start": 294.73,
+   "end": 295.25,
+   "scene": 9
+  },
+  {
+   "text": "New",
+   "start": 295.65,
+   "end": 295.79,
+   "scene": 9
+  },
+  {
+   "text": "lead,",
+   "start": 295.87,
+   "end": 296.19,
+   "scene": 9
+  },
+  {
+   "text": "screened,",
+   "start": 296.53,
+   "end": 297.05,
+   "scene": 9
+  },
+  {
+   "text": "assessing,",
+   "start": 297.31,
+   "end": 297.87,
+   "scene": 9
+  },
+  {
+   "text": "declined",
+   "start": 298.23,
+   "end": 298.85,
+   "scene": 9
+  },
+  {
+   "text": "or",
+   "start": 298.97,
+   "end": 299.03,
+   "scene": 9
+  },
+  {
+   "text": "progressing.",
+   "start": 299.07,
+   "end": 299.65,
+   "scene": 9
+  },
+  {
+   "text": "An",
+   "start": 300.71,
+   "end": 300.79,
+   "scene": 9
+  },
+  {
+   "text": "opportunity",
+   "start": 300.83,
+   "end": 301.35,
+   "scene": 9
+  },
+  {
+   "text": "with",
+   "start": 301.41,
+   "end": 301.55,
+   "scene": 9
+  },
+  {
+   "text": "no",
+   "start": 301.63,
+   "end": 301.71,
+   "scene": 9
+  },
+  {
+   "text": "next",
+   "start": 301.85,
+   "end": 302.11,
+   "scene": 9
+  },
+  {
+   "text": "action",
+   "start": 302.19,
+   "end": 302.55,
+   "scene": 9
+  },
+  {
+   "text": "is",
+   "start": 302.69,
+   "end": 302.77,
+   "scene": 9
+  },
+  {
+   "text": "often",
+   "start": 302.85,
+   "end": 303.11,
+   "scene": 9
+  },
+  {
+   "text": "just",
+   "start": 303.17,
+   "end": 303.37,
+   "scene": 9
+  },
+  {
+   "text": "a",
+   "start": 303.43,
+   "end": 303.45,
+   "scene": 9
+  },
+  {
+   "text": "saved",
+   "start": 303.55,
+   "end": 303.85,
+   "scene": 9
+  },
+  {
+   "text": "listing.",
+   "start": 303.91,
+   "end": 304.31,
+   "scene": 9
+  },
+  {
+   "text": "Before",
+   "start": 304.79,
+   "end": 305.13,
+   "scene": 9
+  },
+  {
+   "text": "leaving",
+   "start": 305.17,
+   "end": 305.45,
+   "scene": 9
+  },
+  {
+   "text": "this",
+   "start": 305.47,
+   "end": 305.61,
+   "scene": 9
+  },
+  {
+   "text": "lesson",
+   "start": 305.65,
+   "end": 306.01,
+   "scene": 9
+  },
+  {
+   "text": "open",
+   "start": 306.47,
+   "end": 306.71,
+   "scene": 9
+  },
+  {
+   "text": "your",
+   "start": 306.75,
+   "end": 306.87,
+   "scene": 9
+  },
+  {
+   "text": "workspace",
+   "start": 306.89,
+   "end": 307.53,
+   "scene": 9
+  },
+  {
+   "text": "and",
+   "start": 307.59,
+   "end": 307.69,
+   "scene": 9
+  },
+  {
+   "text": "update",
+   "start": 307.77,
+   "end": 308.15,
+   "scene": 9
+  },
+  {
+   "text": "one",
+   "start": 308.33,
+   "end": 308.51,
+   "scene": 9
+  },
+  {
+   "text": "deal",
+   "start": 308.57,
+   "end": 308.75,
+   "scene": 9
+  },
+  {
+   "text": "record",
+   "start": 308.81,
+   "end": 309.21,
+   "scene": 9
+  },
+  {
+   "text": "so",
+   "start": 309.53,
+   "end": 309.59,
+   "scene": 9
+  },
+  {
+   "text": "that",
+   "start": 309.65,
+   "end": 309.77,
+   "scene": 9
+  },
+  {
+   "text": "another",
+   "start": 309.81,
+   "end": 310.11,
+   "scene": 9
+  },
+  {
+   "text": "team",
+   "start": 310.17,
+   "end": 310.37,
+   "scene": 9
+  },
+  {
+   "text": "member",
+   "start": 310.43,
+   "end": 310.69,
+   "scene": 9
+  },
+  {
+   "text": "could",
+   "start": 310.75,
+   "end": 310.89,
+   "scene": 9
+  },
+  {
+   "text": "understand",
+   "start": 310.93,
+   "end": 311.45,
+   "scene": 9
+  },
+  {
+   "text": "its",
+   "start": 311.49,
+   "end": 311.59,
+   "scene": 9
+  },
+  {
+   "text": "current",
+   "start": 311.63,
+   "end": 311.93,
+   "scene": 9
+  },
+  {
+   "text": "position",
+   "start": 311.95,
+   "end": 312.41,
+   "scene": 9
+  },
+  {
+   "text": "without",
+   "start": 312.57,
+   "end": 312.89,
+   "scene": 9
+  },
+  {
+   "text": "phoning",
+   "start": 312.95,
+   "end": 313.27,
+   "scene": 9
+  },
+  {
+   "text": "you.",
+   "start": 313.31,
+   "end": 313.43,
+   "scene": 9
+  },
+  {
+   "text": "Now",
+   "start": 314.88,
+   "end": 315.0,
+   "scene": 10
+  },
+  {
+   "text": "it's",
+   "start": 315.06,
+   "end": 315.18,
+   "scene": 10
+  },
+  {
+   "text": "your",
+   "start": 315.22,
+   "end": 315.36,
+   "scene": 10
+  },
+  {
+   "text": "turn.",
+   "start": 315.38,
+   "end": 315.62,
+   "scene": 10
+  },
+  {
+   "text": "Create",
+   "start": 316.06,
+   "end": 316.4,
+   "scene": 10
+  },
+  {
+   "text": "your",
+   "start": 316.4,
+   "end": 316.52,
+   "scene": 10
+  },
+  {
+   "text": "buy",
+   "start": 316.54,
+   "end": 316.7,
+   "scene": 10
+  },
+  {
+   "text": "box,",
+   "start": 316.76,
+   "end": 316.98,
+   "scene": 10
+  },
+  {
+   "text": "nominate",
+   "start": 317.5,
+   "end": 317.92,
+   "scene": 10
+  },
+  {
+   "text": "three",
+   "start": 318.0,
+   "end": 318.28,
+   "scene": 10
+  },
+  {
+   "text": "or",
+   "start": 318.42,
+   "end": 318.48,
+   "scene": 10
+  },
+  {
+   "text": "four",
+   "start": 318.52,
+   "end": 318.7,
+   "scene": 10
+  },
+  {
+   "text": "suburbs,",
+   "start": 318.78,
+   "end": 319.3,
+   "scene": 10
+  },
+  {
+   "text": "and",
+   "start": 319.6,
+   "end": 319.7,
+   "scene": 10
+  },
+  {
+   "text": "find",
+   "start": 319.74,
+   "end": 319.98,
+   "scene": 10
+  },
+  {
+   "text": "three",
+   "start": 320.1,
+   "end": 320.4,
+   "scene": 10
+  },
+  {
+   "text": "genuine",
+   "start": 320.52,
+   "end": 320.94,
+   "scene": 10
+  },
+  {
+   "text": "leads.",
+   "start": 320.98,
+   "end": 321.34,
+   "scene": 10
+  },
+  {
+   "text": "You",
+   "start": 321.84,
+   "end": 321.92,
+   "scene": 10
+  },
+  {
+   "text": "may",
+   "start": 321.94,
+   "end": 322.06,
+   "scene": 10
+  },
+  {
+   "text": "reject",
+   "start": 322.12,
+   "end": 322.46,
+   "scene": 10
+  },
+  {
+   "text": "two",
+   "start": 322.5,
+   "end": 322.62,
+   "scene": 10
+  },
+  {
+   "text": "of",
+   "start": 322.66,
+   "end": 322.74,
+   "scene": 10
+  },
+  {
+   "text": "them.",
+   "start": 322.76,
+   "end": 322.92,
+   "scene": 10
+  },
+  {
+   "text": "That",
+   "start": 323.48,
+   "end": 323.64,
+   "scene": 10
+  },
+  {
+   "text": "is",
+   "start": 323.68,
+   "end": 323.74,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 323.8,
+   "end": 323.82,
+   "scene": 10
+  },
+  {
+   "text": "successful",
+   "start": 323.88,
+   "end": 324.34,
+   "scene": 10
+  },
+  {
+   "text": "exercise",
+   "start": 324.4,
+   "end": 325.0,
+   "scene": 10
+  },
+  {
+   "text": "if",
+   "start": 325.04,
+   "end": 325.12,
+   "scene": 10
+  },
+  {
+   "text": "your",
+   "start": 325.16,
+   "end": 325.26,
+   "scene": 10
+  },
+  {
+   "text": "reasons",
+   "start": 325.3,
+   "end": 325.62,
+   "scene": 10
+  },
+  {
+   "text": "are",
+   "start": 325.66,
+   "end": 325.74,
+   "scene": 10
+  },
+  {
+   "text": "sound.",
+   "start": 325.78,
+   "end": 326.16,
+   "scene": 10
+  },
+  {
+   "text": "For",
+   "start": 326.66,
+   "end": 326.76,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 326.76,
+   "end": 326.84,
+   "scene": 10
+  },
+  {
+   "text": "strongest",
+   "start": 326.88,
+   "end": 327.32,
+   "scene": 10
+  },
+  {
+   "text": "lead,",
+   "start": 327.38,
+   "end": 327.68,
+   "scene": 10
+  },
+  {
+   "text": "write",
+   "start": 328.0,
+   "end": 328.22,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 328.24,
+   "end": 328.26,
+   "scene": 10
+  },
+  {
+   "text": "short",
+   "start": 328.36,
+   "end": 328.58,
+   "scene": 10
+  },
+  {
+   "text": "investment",
+   "start": 328.64,
+   "end": 329.08,
+   "scene": 10
+  },
+  {
+   "text": "hypothesis.",
+   "start": 329.1,
+   "end": 329.76,
+   "scene": 10
+  },
+  {
+   "text": "What",
+   "start": 330.36,
+   "end": 330.5,
+   "scene": 10
+  },
+  {
+   "text": "you",
+   "start": 330.54,
+   "end": 330.62,
+   "scene": 10
+  },
+  {
+   "text": "intend",
+   "start": 330.68,
+   "end": 330.98,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 331.02,
+   "end": 331.06,
+   "scene": 10
+  },
+  {
+   "text": "change,",
+   "start": 331.14,
+   "end": 331.64,
+   "scene": 10
+  },
+  {
+   "text": "who",
+   "start": 332.02,
+   "end": 332.12,
+   "scene": 10
+  },
+  {
+   "text": "would",
+   "start": 332.22,
+   "end": 332.36,
+   "scene": 10
+  },
+  {
+   "text": "value",
+   "start": 332.4,
+   "end": 332.7,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 332.72,
+   "end": 332.78,
+   "scene": 10
+  },
+  {
+   "text": "finished",
+   "start": 332.82,
+   "end": 333.12,
+   "scene": 10
+  },
+  {
+   "text": "property,",
+   "start": 333.14,
+   "end": 333.5,
+   "scene": 10
+  },
+  {
+   "text": "and",
+   "start": 333.98,
+   "end": 334.08,
+   "scene": 10
+  },
+  {
+   "text": "which",
+   "start": 334.12,
+   "end": 334.28,
+   "scene": 10
+  },
+  {
+   "text": "assumptions",
+   "start": 334.32,
+   "end": 334.88,
+   "scene": 10
+  },
+  {
+   "text": "could",
+   "start": 334.92,
+   "end": 335.06,
+   "scene": 10
+  },
+  {
+   "text": "make",
+   "start": 335.08,
+   "end": 335.26,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 335.28,
+   "end": 335.36,
+   "scene": 10
+  },
+  {
+   "text": "deal",
+   "start": 335.38,
+   "end": 335.58,
+   "scene": 10
+  },
+  {
+   "text": "fail.",
+   "start": 335.68,
+   "end": 336.0,
+   "scene": 10
+  },
+  {
+   "text": "Upload",
+   "start": 336.74,
+   "end": 337.1,
+   "scene": 10
+  },
+  {
+   "text": "that",
+   "start": 337.12,
+   "end": 337.26,
+   "scene": 10
+  },
+  {
+   "text": "evidence",
+   "start": 337.34,
+   "end": 337.76,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 337.8,
+   "end": 337.86,
+   "scene": 10
+  },
+  {
+   "text": "PropTix.",
+   "start": 337.92,
+   "end": 338.4,
+   "scene": 10
+  },
+  {
+   "text": "Bring",
+   "start": 338.98,
+   "end": 339.18,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 339.2,
+   "end": 339.22,
+   "scene": 10
+  },
+  {
+   "text": "specific",
+   "start": 339.28,
+   "end": 339.84,
+   "scene": 10
+  },
+  {
+   "text": "unanswered",
+   "start": 339.96,
+   "end": 340.4,
+   "scene": 10
+  },
+  {
+   "text": "question",
+   "start": 340.44,
+   "end": 340.84,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 340.9,
+   "end": 340.96,
+   "scene": 10
+  },
+  {
+   "text": "Deal",
+   "start": 341.02,
+   "end": 341.2,
+   "scene": 10
+  },
+  {
+   "text": "Clinic,",
+   "start": 341.26,
+   "end": 341.6,
+   "scene": 10
+  },
+  {
+   "text": "not",
+   "start": 342.1,
+   "end": 342.24,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 342.26,
+   "end": 342.28,
+   "scene": 10
+  },
+  {
+   "text": "vague",
+   "start": 342.38,
+   "end": 342.66,
+   "scene": 10
+  },
+  {
+   "text": "request",
+   "start": 342.68,
+   "end": 343.1,
+   "scene": 10
+  },
+  {
+   "text": "for",
+   "start": 343.14,
+   "end": 343.24,
+   "scene": 10
+  },
+  {
+   "text": "somebody",
+   "start": 343.26,
+   "end": 343.54,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 343.62,
+   "end": 343.68,
+   "scene": 10
+  },
+  {
+   "text": "tell",
+   "start": 343.74,
+   "end": 343.94,
+   "scene": 10
+  },
+  {
+   "text": "you",
+   "start": 343.98,
+   "end": 344.08,
+   "scene": 10
+  },
+  {
+   "text": "whether",
+   "start": 344.12,
+   "end": 344.3,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 344.34,
+   "end": 344.42,
+   "scene": 10
+  },
+  {
+   "text": "house",
+   "start": 344.46,
+   "end": 344.7,
+   "scene": 10
+  },
+  {
+   "text": "is",
+   "start": 344.74,
+   "end": 344.82,
+   "scene": 10
+  },
+  {
+   "text": "good.",
+   "start": 344.88,
+   "end": 345.12,
+   "scene": 10
+  },
+  {
+   "text": "Before",
+   "start": 345.56,
+   "end": 345.86,
+   "scene": 10
+  },
+  {
+   "text": "handing",
+   "start": 345.88,
+   "end": 346.2,
+   "scene": 10
+  },
+  {
+   "text": "this",
+   "start": 346.2,
+   "end": 346.34,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 346.38,
+   "end": 346.44,
+   "scene": 10
+  },
+  {
+   "text": "Assess,",
+   "start": 346.52,
+   "end": 346.98,
+   "scene": 10
+  },
+  {
+   "text": "give",
+   "start": 347.38,
+   "end": 347.54,
+   "scene": 10
+  },
+  {
+   "text": "yourself",
+   "start": 347.54,
+   "end": 347.86,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 347.92,
+   "end": 347.94,
+   "scene": 10
+  },
+  {
+   "text": "quality",
+   "start": 348.0,
+   "end": 348.32,
+   "scene": 10
+  },
+  {
+   "text": "check.",
+   "start": 348.4,
+   "end": 348.66,
+   "scene": 10
+  },
+  {
+   "text": "Can",
+   "start": 348.98,
+   "end": 349.1,
+   "scene": 10
+  },
+  {
+   "text": "you",
+   "start": 349.12,
+   "end": 349.2,
+   "scene": 10
+  },
+  {
+   "text": "identify",
+   "start": 349.28,
+   "end": 349.68,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 349.72,
+   "end": 349.8,
+   "scene": 10
+  },
+  {
+   "text": "property?",
+   "start": 349.82,
+   "end": 350.14,
+   "scene": 10
+  },
+  {
+   "text": "Is",
+   "start": 350.72,
+   "end": 350.78,
+   "scene": 10
+  },
+  {
+   "text": "there",
+   "start": 350.8,
+   "end": 350.94,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 350.98,
+   "end": 351.0,
+   "scene": 10
+  },
+  {
+   "text": "credible",
+   "start": 351.06,
+   "end": 351.46,
+   "scene": 10
+  },
+  {
+   "text": "improvement",
+   "start": 351.48,
+   "end": 352.06,
+   "scene": 10
+  },
+  {
+   "text": "or",
+   "start": 352.12,
+   "end": 352.2,
+   "scene": 10
+  },
+  {
+   "text": "value",
+   "start": 352.24,
+   "end": 352.54,
+   "scene": 10
+  },
+  {
+   "text": "creation",
+   "start": 352.56,
+   "end": 352.98,
+   "scene": 10
+  },
+  {
+   "text": "idea?",
+   "start": 353.1,
+   "end": 353.32,
+   "scene": 10
+  },
+  {
+   "text": "Do",
+   "start": 354.26,
+   "end": 354.32,
+   "scene": 10
+  },
+  {
+   "text": "you",
+   "start": 354.36,
+   "end": 354.46,
+   "scene": 10
+  },
+  {
+   "text": "have",
+   "start": 354.48,
+   "end": 354.64,
+   "scene": 10
+  },
+  {
+   "text": "early",
+   "start": 354.74,
+   "end": 355.0,
+   "scene": 10
+  },
+  {
+   "text": "comparable",
+   "start": 355.06,
+   "end": 355.58,
+   "scene": 10
+  },
+  {
+   "text": "evidence",
+   "start": 355.66,
+   "end": 356.06,
+   "scene": 10
+  },
+  {
+   "text": "rather",
+   "start": 356.12,
+   "end": 356.34,
+   "scene": 10
+  },
+  {
+   "text": "than",
+   "start": 356.36,
+   "end": 356.46,
+   "scene": 10
+  },
+  {
+   "text": "a",
+   "start": 356.5,
+   "end": 356.52,
+   "scene": 10
+  },
+  {
+   "text": "guess?",
+   "start": 356.58,
+   "end": 356.94,
+   "scene": 10
+  },
+  {
+   "text": "Have",
+   "start": 357.62,
+   "end": 357.76,
+   "scene": 10
+  },
+  {
+   "text": "you",
+   "start": 357.76,
+   "end": 357.84,
+   "scene": 10
+  },
+  {
+   "text": "listed",
+   "start": 357.88,
+   "end": 358.18,
+   "scene": 10
+  },
+  {
+   "text": "unknowns",
+   "start": 358.26,
+   "end": 358.78,
+   "scene": 10
+  },
+  {
+   "text": "for",
+   "start": 358.84,
+   "end": 358.94,
+   "scene": 10
+  },
+  {
+   "text": "pricing,",
+   "start": 358.98,
+   "end": 359.5,
+   "scene": 10
+  },
+  {
+   "text": "planning,",
+   "start": 359.7,
+   "end": 360.16,
+   "scene": 10
+  },
+  {
+   "text": "construction,",
+   "start": 360.34,
+   "end": 360.98,
+   "scene": 10
+  },
+  {
+   "text": "finance",
+   "start": 361.22,
+   "end": 361.72,
+   "scene": 10
+  },
+  {
+   "text": "and",
+   "start": 361.74,
+   "end": 361.84,
+   "scene": 10
+  },
+  {
+   "text": "time?",
+   "start": 361.88,
+   "end": 362.22,
+   "scene": 10
+  },
+  {
+   "text": "The",
+   "start": 362.7,
+   "end": 362.78,
+   "scene": 10
+  },
+  {
+   "text": "purpose",
+   "start": 362.8,
+   "end": 363.14,
+   "scene": 10
+  },
+  {
+   "text": "of",
+   "start": 363.16,
+   "end": 363.22,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 363.26,
+   "end": 363.32,
+   "scene": 10
+  },
+  {
+   "text": "handover",
+   "start": 363.36,
+   "end": 363.88,
+   "scene": 10
+  },
+  {
+   "text": "is",
+   "start": 364.0,
+   "end": 364.08,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 364.12,
+   "end": 364.18,
+   "scene": 10
+  },
+  {
+   "text": "state",
+   "start": 364.3,
+   "end": 364.66,
+   "scene": 10
+  },
+  {
+   "text": "what",
+   "start": 364.7,
+   "end": 364.82,
+   "scene": 10
+  },
+  {
+   "text": "you",
+   "start": 364.86,
+   "end": 364.94,
+   "scene": 10
+  },
+  {
+   "text": "are",
+   "start": 364.98,
+   "end": 365.08,
+   "scene": 10
+  },
+  {
+   "text": "testing.",
+   "start": 365.1,
+   "end": 365.54,
+   "scene": 10
+  },
+  {
+   "text": "You",
+   "start": 366.06,
+   "end": 366.12,
+   "scene": 10
+  },
+  {
+   "text": "are",
+   "start": 366.16,
+   "end": 366.28,
+   "scene": 10
+  },
+  {
+   "text": "not",
+   "start": 366.34,
+   "end": 366.52,
+   "scene": 10
+  },
+  {
+   "text": "seeking",
+   "start": 366.62,
+   "end": 366.9,
+   "scene": 10
+  },
+  {
+   "text": "approval",
+   "start": 366.92,
+   "end": 367.26,
+   "scene": 10
+  },
+  {
+   "text": "to",
+   "start": 367.3,
+   "end": 367.36,
+   "scene": 10
+  },
+  {
+   "text": "purchase.",
+   "start": 367.42,
+   "end": 367.92,
+   "scene": 10
+  },
+  {
+   "text": "You",
+   "start": 368.36,
+   "end": 368.44,
+   "scene": 10
+  },
+  {
+   "text": "are",
+   "start": 368.48,
+   "end": 368.58,
+   "scene": 10
+  },
+  {
+   "text": "asking",
+   "start": 368.64,
+   "end": 369.0,
+   "scene": 10
+  },
+  {
+   "text": "whether",
+   "start": 369.04,
+   "end": 369.22,
+   "scene": 10
+  },
+  {
+   "text": "the",
+   "start": 369.24,
+   "end": 369.32,
+   "scene": 10
+  },
+  {
+   "text": "opportunity",
+   "start": 369.38,
+   "end": 369.92,
+   "scene": 10
+  },
+  {
+   "text": "deserves",
+   "start": 370.0,
+   "end": 370.44,
+   "scene": 10
+  },
+  {
+   "text": "deeper",
+   "start": 370.5,
+   "end": 370.76,
+   "scene": 10
+  },
+  {
+   "text": "work.",
+   "start": 370.8,
+   "end": 371.08,
+   "scene": 10
+  },
+  {
+   "text": "Your",
+   "start": 372.2,
+   "end": 372.3,
+   "scene": 11
+  },
+  {
+   "text": "checkpoint",
+   "start": 372.34,
+   "end": 372.8,
+   "scene": 11
+  },
+  {
+   "text": "is",
+   "start": 372.88,
+   "end": 372.96,
+   "scene": 11
+  },
+  {
+   "text": "simple.",
+   "start": 373.04,
+   "end": 373.38,
+   "scene": 11
+  },
+  {
+   "text": "Upload",
+   "start": 373.88,
+   "end": 374.24,
+   "scene": 11
+  },
+  {
+   "text": "your",
+   "start": 374.26,
+   "end": 374.36,
+   "scene": 11
+  },
+  {
+   "text": "acquisition",
+   "start": 374.4,
+   "end": 374.9,
+   "scene": 11
+  },
+  {
+   "text": "buy",
+   "start": 374.94,
+   "end": 375.12,
+   "scene": 11
+  },
+  {
+   "text": "box,",
+   "start": 375.16,
+   "end": 375.42,
+   "scene": 11
+  },
+  {
+   "text": "your",
+   "start": 375.84,
+   "end": 375.96,
+   "scene": 11
+  },
+  {
+   "text": "three-lead",
+   "start": 376.02,
+   "end": 376.46,
+   "scene": 11
+  },
+  {
+   "text": "shortlist",
+   "start": 376.54,
+   "end": 377.06,
+   "scene": 11
+  },
+  {
+   "text": "and",
+   "start": 377.18,
+   "end": 377.28,
+   "scene": 11
+  },
+  {
+   "text": "one",
+   "start": 377.42,
+   "end": 377.58,
+   "scene": 11
+  },
+  {
+   "text": "chosen",
+   "start": 377.62,
+   "end": 377.94,
+   "scene": 11
+  },
+  {
+   "text": "opportunity",
+   "start": 378.0,
+   "end": 378.54,
+   "scene": 11
+  },
+  {
+   "text": "with",
+   "start": 378.64,
+   "end": 378.76,
+   "scene": 11
+  },
+  {
+   "text": "a",
+   "start": 378.78,
+   "end": 378.8,
+   "scene": 11
+  },
+  {
+   "text": "clearly",
+   "start": 378.88,
+   "end": 379.3,
+   "scene": 11
+  },
+  {
+   "text": "stated",
+   "start": 379.4,
+   "end": 379.74,
+   "scene": 11
+  },
+  {
+   "text": "reason",
+   "start": 379.78,
+   "end": 380.06,
+   "scene": 11
+  },
+  {
+   "text": "for",
+   "start": 380.12,
+   "end": 380.22,
+   "scene": 11
+  },
+  {
+   "text": "investigating",
+   "start": 380.26,
+   "end": 380.9,
+   "scene": 11
+  },
+  {
+   "text": "it.",
+   "start": 380.94,
+   "end": 381.02,
+   "scene": 11
+  },
+  {
+   "text": "If",
+   "start": 382.04,
+   "end": 382.12,
+   "scene": 11
+  },
+  {
+   "text": "your",
+   "start": 382.14,
+   "end": 382.26,
+   "scene": 11
+  },
+  {
+   "text": "evidence",
+   "start": 382.3,
+   "end": 382.68,
+   "scene": 11
+  },
+  {
+   "text": "is",
+   "start": 382.7,
+   "end": 382.78,
+   "scene": 11
+  },
+  {
+   "text": "incomplete,",
+   "start": 382.84,
+   "end": 383.5,
+   "scene": 11
+  },
+  {
+   "text": "record",
+   "start": 383.82,
+   "end": 384.18,
+   "scene": 11
+  },
+  {
+   "text": "the",
+   "start": 384.2,
+   "end": 384.28,
+   "scene": 11
+  },
+  {
+   "text": "gap",
+   "start": 384.32,
+   "end": 384.58,
+   "scene": 11
+  },
+  {
+   "text": "and",
+   "start": 384.78,
+   "end": 384.86,
+   "scene": 11
+  },
+  {
+   "text": "the",
+   "start": 384.86,
+   "end": 384.94,
+   "scene": 11
+  },
+  {
+   "text": "next",
+   "start": 384.96,
+   "end": 385.2,
+   "scene": 11
+  },
+  {
+   "text": "action.",
+   "start": 385.28,
+   "end": 385.6,
+   "scene": 11
+  },
+  {
+   "text": "In",
+   "start": 386.12,
+   "end": 386.18,
+   "scene": 11
+  },
+  {
+   "text": "coaching,",
+   "start": 386.24,
+   "end": 386.74,
+   "scene": 11
+  },
+  {
+   "text": "we",
+   "start": 387.1,
+   "end": 387.18,
+   "scene": 11
+  },
+  {
+   "text": "reward",
+   "start": 387.26,
+   "end": 387.62,
+   "scene": 11
+  },
+  {
+   "text": "disciplined",
+   "start": 387.68,
+   "end": 388.12,
+   "scene": 11
+  },
+  {
+   "text": "rejection",
+   "start": 388.14,
+   "end": 388.64,
+   "scene": 11
+  },
+  {
+   "text": "just",
+   "start": 388.8,
+   "end": 389.06,
+   "scene": 11
+  },
+  {
+   "text": "as",
+   "start": 389.1,
+   "end": 389.18,
+   "scene": 11
+  },
+  {
+   "text": "much",
+   "start": 389.22,
+   "end": 389.46,
+   "scene": 11
+  },
+  {
+   "text": "as",
+   "start": 389.52,
+   "end": 389.6,
+   "scene": 11
+  },
+  {
+   "text": "a",
+   "start": 389.64,
+   "end": 389.66,
+   "scene": 11
+  },
+  {
+   "text": "promising",
+   "start": 389.72,
+   "end": 390.16,
+   "scene": 11
+  },
+  {
+   "text": "lead.",
+   "start": 390.2,
+   "end": 390.48,
+   "scene": 11
+  },
+  {
+   "text": "Your",
+   "start": 391.48,
+   "end": 391.6,
+   "scene": 11
+  },
+  {
+   "text": "next",
+   "start": 391.62,
+   "end": 391.86,
+   "scene": 11
+  },
+  {
+   "text": "lesson",
+   "start": 391.9,
+   "end": 392.2,
+   "scene": 11
+  },
+  {
+   "text": "is",
+   "start": 392.34,
+   "end": 392.42,
+   "scene": 11
+  },
+  {
+   "text": "assess,",
+   "start": 392.5,
+   "end": 392.98,
+   "scene": 11
+  },
+  {
+   "text": "where",
+   "start": 393.42,
+   "end": 393.54,
+   "scene": 11
+  },
+  {
+   "text": "we",
+   "start": 393.56,
+   "end": 393.6,
+   "scene": 11
+  },
+  {
+   "text": "stop",
+   "start": 393.68,
+   "end": 393.9,
+   "scene": 11
+  },
+  {
+   "text": "relying",
+   "start": 393.96,
+   "end": 394.32,
+   "scene": 11
+  },
+  {
+   "text": "on",
+   "start": 394.34,
+   "end": 394.4,
+   "scene": 11
+  },
+  {
+   "text": "potential",
+   "start": 394.44,
+   "end": 394.96,
+   "scene": 11
+  },
+  {
+   "text": "and",
+   "start": 395.32,
+   "end": 395.4,
+   "scene": 11
+  },
+  {
+   "text": "start",
+   "start": 395.46,
+   "end": 395.7,
+   "scene": 11
+  },
+  {
+   "text": "proving",
+   "start": 395.76,
+   "end": 396.08,
+   "scene": 11
+  },
+  {
+   "text": "the",
+   "start": 396.08,
+   "end": 396.16,
+   "scene": 11
+  },
+  {
+   "text": "figures.",
+   "start": 396.2,
+   "end": 396.6,
+   "scene": 11
+  }
+ ]
+}

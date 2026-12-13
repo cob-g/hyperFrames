@@ -1,0 +1,12 @@
+{
+ "layout": "dealpath",
+ "series": "OPERATOR DEAL PATH",
+ "pill": "DELIVER",
+ "title": [
+  "Deliver the",
+  "Project"
+ ],
+ "white": 1,
+ "desc": "Run the programme weekly, control cost forward and keep every issue visible.",
+ "scene": "deliver"
+}

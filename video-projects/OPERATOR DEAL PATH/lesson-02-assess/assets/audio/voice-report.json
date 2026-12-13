@@ -1,0 +1,136 @@
+{
+ "fixed": [
+  "million",
+  "gives",
+  "by",
+  "on",
+  "Increase",
+  "Add",
+  "and",
+  "you",
+  "get"
+ ],
+ "gaps": [
+  {
+   "after": "path.",
+   "why": "land \"In this presentation\" at 3.45 s",
+   "was": 0.64,
+   "now": 0.81,
+   "gap": [
+    2.64,
+    3.45
+   ]
+  },
+  {
+   "after": "examples.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    29.79,
+    31.19
+   ]
+  },
+  {
+   "after": "money.",
+   "why": "pause",
+   "was": 0.98,
+   "now": 1.4,
+   "gap": [
+    59.65,
+    61.05
+   ]
+  },
+  {
+   "after": "on.",
+   "why": "chapter break",
+   "was": 1.03,
+   "now": 1.4,
+   "gap": [
+    90.29,
+    91.69
+   ]
+  },
+  {
+   "after": "confidence.",
+   "why": "chapter break",
+   "was": 1.17,
+   "now": 1.4,
+   "gap": [
+    122.61,
+    124.01
+   ]
+  },
+  {
+   "after": "defensible?",
+   "why": "chapter break",
+   "was": 1.44,
+   "now": 1.4,
+   "gap": [
+    158.85,
+    160.25
+   ]
+  },
+  {
+   "after": "profit.",
+   "why": "chapter break",
+   "was": 1.16,
+   "now": 1.4,
+   "gap": [
+    199.97,
+    201.37
+   ]
+  },
+  {
+   "after": "error.",
+   "why": "chapter break",
+   "was": 1.08,
+   "now": 1.4,
+   "gap": [
+    236.21,
+    237.61
+   ]
+  },
+  {
+   "after": "assumptions.",
+   "why": "chapter break",
+   "was": 1.1,
+   "now": 1.4,
+   "gap": [
+    269.77,
+    271.17
+   ]
+  },
+  {
+   "after": "question.",
+   "why": "chapter break",
+   "was": 1.21,
+   "now": 1.4,
+   "gap": [
+    304.53,
+    305.93
+   ]
+  },
+  {
+   "after": "together.",
+   "why": "pause",
+   "was": 0.9,
+   "now": 1.4,
+   "gap": [
+    336.255,
+    337.655
+   ]
+  },
+  {
+   "after": "deals.",
+   "why": "chapter break",
+   "was": 1.12,
+   "now": 1.4,
+   "gap": [
+    366.315,
+    367.715
+   ]
+  }
+ ],
+ "duration": 392.835
+}

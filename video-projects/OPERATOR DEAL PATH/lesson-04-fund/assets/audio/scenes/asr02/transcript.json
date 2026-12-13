@@ -1,0 +1,472 @@
+[
+  {
+    "text": "By",
+    "start": 0.14,
+    "end": 0.15
+  },
+  {
+    "text": "the",
+    "start": 0.15,
+    "end": 0.35
+  },
+  {
+    "text": "end",
+    "start": 0.48,
+    "end": 0.56
+  },
+  {
+    "text": "of",
+    "start": 0.56,
+    "end": 0.7
+  },
+  {
+    "text": "this",
+    "start": 0.7,
+    "end": 0.98
+  },
+  {
+    "text": "session,",
+    "start": 0.98,
+    "end": 1.69
+  },
+  {
+    "text": "I",
+    "start": 2,
+    "end": 2.02
+  },
+  {
+    "text": "want",
+    "start": 2.02,
+    "end": 2.25
+  },
+  {
+    "text": "you",
+    "start": 2.28,
+    "end": 2.39
+  },
+  {
+    "text": "to",
+    "start": 2.46,
+    "end": 2.49
+  },
+  {
+    "text": "be",
+    "start": 2.53,
+    "end": 2.64
+  },
+  {
+    "text": "able",
+    "start": 2.64,
+    "end": 2.85
+  },
+  {
+    "text": "to",
+    "start": 2.96,
+    "end": 3
+  },
+  {
+    "text": "explain",
+    "start": 3,
+    "end": 3.52
+  },
+  {
+    "text": "the",
+    "start": 3.52,
+    "end": 3.62
+  },
+  {
+    "text": "decision",
+    "start": 3.62,
+    "end": 4.08
+  },
+  {
+    "text": "that",
+    "start": 4.08,
+    "end": 4.2
+  },
+  {
+    "text": "belongs",
+    "start": 4.29,
+    "end": 4.68
+  },
+  {
+    "text": "in",
+    "start": 4.68,
+    "end": 4.77
+  },
+  {
+    "text": "the",
+    "start": 4.77,
+    "end": 4.9
+  },
+  {
+    "text": "fund",
+    "start": 4.99,
+    "end": 5.12
+  },
+  {
+    "text": "stage,",
+    "start": 5.12,
+    "end": 5.46
+  },
+  {
+    "text": "apply",
+    "start": 5.46,
+    "end": 6.03
+  },
+  {
+    "text": "the",
+    "start": 6.03,
+    "end": 6.11
+  },
+  {
+    "text": "checks",
+    "start": 6.36,
+    "end": 6.59
+  },
+  {
+    "text": "shown",
+    "start": 6.63,
+    "end": 7.01
+  },
+  {
+    "text": "in",
+    "start": 7.01,
+    "end": 7.17
+  },
+  {
+    "text": "these",
+    "start": 7.17,
+    "end": 7.57
+  },
+  {
+    "text": "slides",
+    "start": 7.88,
+    "end": 8.07
+  },
+  {
+    "text": "to",
+    "start": 8.07,
+    "end": 8.23
+  },
+  {
+    "text": "a",
+    "start": 8.23,
+    "end": 8.27
+  },
+  {
+    "text": "real",
+    "start": 8.34,
+    "end": 8.63
+  },
+  {
+    "text": "or",
+    "start": 8.63,
+    "end": 8.73
+  },
+  {
+    "text": "sample",
+    "start": 8.84,
+    "end": 9.32
+  },
+  {
+    "text": "opportunity,",
+    "start": 9.32,
+    "end": 10.25
+  },
+  {
+    "text": "and",
+    "start": 10.25,
+    "end": 10.42
+  },
+  {
+    "text": "produce",
+    "start": 10.42,
+    "end": 10.77
+  },
+  {
+    "text": "a",
+    "start": 10.77,
+    "end": 10.87
+  },
+  {
+    "text": "clear",
+    "start": 10.87,
+    "end": 11.08
+  },
+  {
+    "text": "record",
+    "start": 11.21,
+    "end": 11.49
+  },
+  {
+    "text": "of",
+    "start": 11.49,
+    "end": 11.6
+  },
+  {
+    "text": "your",
+    "start": 11.6,
+    "end": 11.82
+  },
+  {
+    "text": "work.",
+    "start": 12.03,
+    "end": 12.26
+  },
+  {
+    "text": "The",
+    "start": 12.26,
+    "end": 12.64
+  },
+  {
+    "text": "learning",
+    "start": 12.64,
+    "end": 13.02
+  },
+  {
+    "text": "outcomes",
+    "start": 13.02,
+    "end": 13.49
+  },
+  {
+    "text": "on",
+    "start": 13.49,
+    "end": 13.62
+  },
+  {
+    "text": "screen",
+    "start": 13.62,
+    "end": 14.01
+  },
+  {
+    "text": "are",
+    "start": 14.01,
+    "end": 14.2
+  },
+  {
+    "text": "the",
+    "start": 14.2,
+    "end": 14.24
+  },
+  {
+    "text": "standard",
+    "start": 14.54,
+    "end": 14.91
+  },
+  {
+    "text": "we're",
+    "start": 14.91,
+    "end": 15.23
+  },
+  {
+    "text": "working",
+    "start": 15.23,
+    "end": 15.57
+  },
+  {
+    "text": "towards.",
+    "start": 15.85,
+    "end": 16.27
+  },
+  {
+    "text": "As",
+    "start": 16.27,
+    "end": 16.7
+  },
+  {
+    "text": "we",
+    "start": 16.7,
+    "end": 17.13
+  },
+  {
+    "text": "go,",
+    "start": 17.13,
+    "end": 17.44
+  },
+  {
+    "text": "ask",
+    "start": 17.46,
+    "end": 17.85
+  },
+  {
+    "text": "yourself,",
+    "start": 17.85,
+    "end": 19.1
+  },
+  {
+    "text": "what",
+    "start": 19.1,
+    "end": 19.34
+  },
+  {
+    "text": "do",
+    "start": 19.34,
+    "end": 19.46
+  },
+  {
+    "text": "I",
+    "start": 19.46,
+    "end": 19.52
+  },
+  {
+    "text": "already",
+    "start": 19.52,
+    "end": 19.95
+  },
+  {
+    "text": "have",
+    "start": 19.95,
+    "end": 20.18
+  },
+  {
+    "text": "evidence",
+    "start": 20.29,
+    "end": 20.68
+  },
+  {
+    "text": "for,",
+    "start": 20.68,
+    "end": 21.04
+  },
+  {
+    "text": "what",
+    "start": 21.04,
+    "end": 21.41
+  },
+  {
+    "text": "am",
+    "start": 21.41,
+    "end": 21.59
+  },
+  {
+    "text": "I",
+    "start": 21.59,
+    "end": 21.66
+  },
+  {
+    "text": "still",
+    "start": 21.68,
+    "end": 22.14
+  },
+  {
+    "text": "assuming,",
+    "start": 22.14,
+    "end": 22.91
+  },
+  {
+    "text": "and",
+    "start": 22.91,
+    "end": 22.94
+  },
+  {
+    "text": "what",
+    "start": 23.13,
+    "end": 23.23
+  },
+  {
+    "text": "is",
+    "start": 23.3,
+    "end": 23.39
+  },
+  {
+    "text": "my",
+    "start": 23.39,
+    "end": 23.54
+  },
+  {
+    "text": "next",
+    "start": 23.54,
+    "end": 23.79
+  },
+  {
+    "text": "concrete",
+    "start": 24.04,
+    "end": 24.44
+  },
+  {
+    "text": "action?",
+    "start": 24.44,
+    "end": 25.14
+  },
+  {
+    "text": "If",
+    "start": 25.14,
+    "end": 25.29
+  },
+  {
+    "text": "you",
+    "start": 25.29,
+    "end": 25.49
+  },
+  {
+    "text": "are",
+    "start": 25.62,
+    "end": 25.7
+  },
+  {
+    "text": "new",
+    "start": 25.7,
+    "end": 25.91
+  },
+  {
+    "text": "to",
+    "start": 25.91,
+    "end": 26.05
+  },
+  {
+    "text": "property",
+    "start": 26.05,
+    "end": 26.61
+  },
+  {
+    "text": "projects,",
+    "start": 26.61,
+    "end": 27.3
+  },
+  {
+    "text": "work",
+    "start": 27.3,
+    "end": 27.52
+  },
+  {
+    "text": "on",
+    "start": 27.6,
+    "end": 27.72
+  },
+  {
+    "text": "a",
+    "start": 27.72,
+    "end": 27.79
+  },
+  {
+    "text": "hypothetical",
+    "start": 27.79,
+    "end": 28.63
+  },
+  {
+    "text": "example",
+    "start": 28.63,
+    "end": 29.07
+  },
+  {
+    "text": "before",
+    "start": 29.12,
+    "end": 29.54
+  },
+  {
+    "text": "using",
+    "start": 29.54,
+    "end": 29.89
+  },
+  {
+    "text": "real",
+    "start": 29.89,
+    "end": 30.17
+  },
+  {
+    "text": "money.",
+    "start": 30.17,
+    "end": 30.56
+  }
+]
