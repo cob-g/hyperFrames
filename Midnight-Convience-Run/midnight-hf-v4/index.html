@@ -1,0 +1,367 @@
+<!doctype html>
+<html
+  lang="en"
+  data-resolution="portrait"
+  data-composition-variables='[
+    {"id":"showText","type":"boolean","label":"Show text overlay","default":true}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Figtree";
+        src: url("assets/fonts/Figtree-Variable-latin.woff2") format("woff2");
+        font-weight: 300 900;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Apple Color Emoji";
+        src: local("Apple Color Emoji");
+      }
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #000;
+      }
+
+      /* ---- picture: every segment sits in a non-timed wrapper the timeline can move ---- */
+      .wrap {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        z-index: 1;
+        transform-origin: 50% 42%;
+      }
+      .wrap video,
+      .wrap img {
+        position: absolute;
+        inset: 0;
+        width: 1080px;
+        height: 1920px;
+        object-fit: cover;
+      }
+
+      /* ---- flash blocks (registry: editorial-flash-overlay) ---- */
+      .flash-host {
+        position: absolute;
+        inset: 0;
+        z-index: 8;
+        pointer-events: none;
+      }
+
+      /* ---- the one native-style caption, held the whole video like the reference ---- */
+      .caption {
+        position: absolute;
+        inset: 0;
+        z-index: 6;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        width: 100%;
+        height: 100%;
+        padding: 250px 90px 0;
+        box-sizing: border-box;
+      }
+      .caption-text {
+        font-family: "Figtree", "Apple Color Emoji", sans-serif;
+        font-weight: 500;
+        font-size: 52px;
+        line-height: 1.2;
+        letter-spacing: -0.005em;
+        color: #f7f2ea;
+        text-align: center;
+        text-transform: lowercase;
+        max-width: 900px;
+        text-shadow:
+          0 1px 2px rgba(10, 8, 12, 0.7),
+          0 2px 10px rgba(10, 8, 12, 0.55),
+          0 0 26px rgba(10, 8, 12, 0.5),
+          0 0 48px rgba(10, 8, 12, 0.35);
+      }
+      /* ---- fit-check stickers: native "text with background" style ---- */
+      .fit {
+        position: absolute;
+        inset: 0;
+        z-index: 6;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        justify-content: flex-start;
+        gap: 16px;
+        width: 100%;
+        height: 100%;
+        padding: 930px 150px 0 64px; /* right edge at x 930: clear of the platform action rail */
+        box-sizing: border-box;
+      }
+      .fit-title {
+        font-family: "Figtree", sans-serif;
+        font-weight: 600;
+        font-size: 40px;
+        letter-spacing: 0.01em;
+        color: #f7f2ea;
+        text-shadow: 0 1px 2px rgba(10, 8, 12, 0.7), 0 0 22px rgba(10, 8, 12, 0.55);
+        margin: 0 6px 4px 0;
+      }
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 14px;
+        padding: 12px 26px 12px 14px;
+        border-radius: 999px;
+        background: rgba(247, 242, 234, 0.95);
+        color: #1c1214;
+        font-family: "Figtree", "Apple Color Emoji", sans-serif;
+        font-weight: 600;
+        font-size: 36px;
+        line-height: 1;
+        box-shadow: 0 6px 22px rgba(10, 8, 12, 0.35);
+        transform-origin: 100% 50%;
+      }
+      .tick {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        background: #5a1626;
+        color: #f7f2ea;
+        font-size: 26px;
+        font-weight: 700;
+      }
+
+      /* ---- double-tap hearts ---- */
+      .likes {
+        position: absolute;
+        inset: 0;
+        z-index: 9;
+        pointer-events: none;
+      }
+      .heart {
+        position: absolute;
+        width: 280px;
+        height: 258px;
+        left: 500px;
+        top: 930px;
+        fill: #ff2d55;
+        filter: drop-shadow(0 8px 24px rgba(10, 8, 12, 0.45));
+        transform-origin: 50% 60%;
+      }
+      .heart.small {
+        width: 120px;
+        height: 110px;
+      }
+      #h2 { left: 380px; top: 1150px; }
+      #h3 { left: 790px; top: 880px; }
+      .point {
+        display: inline-block;
+      }
+
+      /* clean version (--variables '{"showText":false}'): the runtime owns .clip visibility */
+      .no-text .caption-text,
+      .no-text .fit,
+      .no-text .likes {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="14.333333"
+      data-fps="24"
+      data-width="1080"
+      data-height="1920"
+    >
+      <!-- V4: ends on frame 343 (the look-back smile). Grid: beat = 14 frames (0.5833 s), bar = 56 frames. Frame-exact; see EDL.md -->
+
+      <!-- A1  0.000-2.333  shot 1 src frames 12-67: she walks out of the store -->
+      <div class="wrap" id="w-a1">
+        <video id="a1" src="assets/video/shot1_coffee_run.mp4" data-start="0" data-duration="2.333333"
+          data-media-start="0.5" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- A2  2.333-3.500  shot 1 src 100-127: jacket adjust + smile   [FLASH = the drop] -->
+      <div class="wrap" id="w-a2">
+        <video id="a2" src="assets/video/shot1_coffee_run.mp4" data-start="2.333333" data-duration="1.166667"
+          data-media-start="4.166667" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- B1  3.500-4.667  shot 2 src 63-90: end of the sip   [ZOOM-WHIP: new location] -->
+      <div class="wrap" id="w-b1">
+        <video id="b1" src="assets/video/shot2_casual_pose.mp4" data-start="3.5" data-duration="1.166666"
+          data-media-start="2.625" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- B2  4.667-5.833  shot 2 src 101-128: hair touch   [jump cut + punch] -->
+      <div class="wrap" id="w-b2">
+        <video id="b2" src="assets/video/shot2_casual_pose.mp4" data-start="4.666666" data-duration="1.166667"
+          data-media-start="4.208333" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- B3  5.833-7.000  shot 2 src 154-181: smile to camera   [jump cut + punch] -->
+      <div class="wrap" id="w-b3">
+        <video id="b3" src="assets/video/shot2_casual_pose.mp4" data-start="5.833333" data-duration="1.166667"
+          data-media-start="6.416667" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- D   7.000-10.500  shot 4 src 36-119: smile, hand on the jacket, then the camera tilts down
+           over jacket, cup and jeans   [ZOOM-WHIP in; slow detail push; exits on the VERTICAL WHIP] -->
+      <div class="wrap" id="w-d">
+        <video id="d" src="assets/video/shot4_outfit_details.mp4" data-start="7" data-duration="3.5"
+          data-media-start="1.5" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- C1  10.500-12.833  shot 3 src 59-114: walks off, turns, looks back   [VERTICAL WHIP: the tilt continues
+           down into her back - burgundy front matches burgundy back] -->
+      <div class="wrap" id="w-c1">
+        <video id="c1" src="assets/video/shot3_look_back.mp4" data-start="10.5" data-duration="2.333333"
+          data-media-start="2.458333" data-track-index="0" muted playsinline></video>
+      </div>
+      <!-- FZ  12.833-13.417  still of shot 3 src frame 115: the "photo"   [FLASH + freeze] -->
+      <div class="wrap" id="w-fz">
+        <img id="fz" class="clip" src="assets/stills/shot3_freeze_f115.png" alt="" data-start="12.833333"
+          data-duration="0.583333" data-track-index="0" />
+      </div>
+      <!-- C2  13.417-14.333  shot 3 src 116-137: the look-back smile holds; last frame 343 (src 137) -->
+      <div class="wrap" id="w-c2">
+        <video id="c2" src="assets/video/shot3_look_back.mp4" data-start="13.416666" data-duration="0.916667"
+          data-media-start="4.833333" data-track-index="0" muted playsinline></video>
+      </div>
+
+      <!-- soundtrack: original song (scripts/make-song.mjs) + shutter/whoosh/pop SFX + per-segment ambience -->
+      <audio id="mix" src="assets/audio/master.wav" data-start="0" data-duration="14.333333"
+        data-track-index="2" data-volume="1"></audio>
+
+      <!-- flashes: registry block editorial-flash-overlay, namespaced per instance (compositions/flash-*.html).
+           Its hit is at 0.58 s and the white wash peaks one frame later, so the host starts 0.6217 s (0.58 + 1 frame) before the cut: the peak hides the cut -->
+      <div id="flash-drop" class="flash-host" data-composition-id="flash-drop"
+        data-composition-src="compositions/flash-drop.html"
+        data-start="1.711667" data-duration="1" data-track-index="4" data-width="1080" data-height="1920"></div>
+      <div id="flash-freeze" class="flash-host" data-composition-id="flash-freeze"
+        data-composition-src="compositions/flash-freeze.html"
+        data-start="12.211667" data-duration="1" data-track-index="5" data-width="1080" data-height="1920"></div>
+
+      <!-- caption: held over shots 1-2; it leaves under the whip into Shot 4, whose tilt-down
+           passes her face through the caption band (y 250-315) -->
+      <div id="cap" class="clip caption" data-start="0" data-duration="7" data-track-index="3">
+        <div class="caption-text" id="cap-text">pov: midnight coffee run ☕</div>
+      </div>
+
+      <!-- ===== interactive layers (V4) ===== -->
+      <!-- fit check: four stickers tick in on the beats of the beat-switch bar (Shot 4), right column (the cup rides up the left side), leave with the vertical whip -->
+      <div id="fit" class="clip fit" data-start="7" data-duration="3.5" data-track-index="6">
+        <div class="fit-title" id="fit-title">fit check</div>
+        <div class="pill" id="p1"><span class="tick">✓</span><span>burgundy bomber</span></div>
+        <div class="pill" id="p2"><span class="tick">✓</span><span>white tee</span></div>
+        <div class="pill" id="p3"><span class="tick">✓</span><span>light-wash denim</span></div>
+        <div class="pill" id="p4"><span class="tick">✓</span><span>iced coffee ☕</span></div>
+      </div>
+
+      <!-- double-tap like on the "photo" freeze -->
+      <div id="likes" class="clip likes" data-start="12.875" data-duration="0.958333" data-track-index="7">
+        <svg class="heart" id="h1" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C 20 66, 0 48, 0 27 C 0 11, 12 0, 27 0 C 37 0, 45 6, 50 14 C 55 6, 63 0, 73 0 C 88 0, 100 11, 100 27 C 100 48, 80 66, 50 90 Z"/></svg>
+        <svg class="heart small" id="h2" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C 20 66, 0 48, 0 27 C 0 11, 12 0, 27 0 C 37 0, 45 6, 50 14 C 55 6, 63 0, 73 0 C 88 0, 100 11, 100 27 C 100 48, 80 66, 50 90 Z"/></svg>
+        <svg class="heart small" id="h3" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 90 C 20 66, 0 48, 0 27 C 0 11, 12 0, 27 0 C 37 0, 45 6, 50 14 C 55 6, 63 0, 73 0 C 88 0, 100 11, 100 27 C 100 48, 80 66, 50 90 Z"/></svg>
+      </div>
+
+      <!-- closing comment prompt: bookends the opening caption, held to the last frame -->
+      <div id="ask" class="clip caption" data-start="12.875" data-duration="1.458333" data-track-index="8">
+        <div class="caption-text" id="ask-text">rate the fit 1–10 <span class="point" id="point">👇</span></div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const overrides = window.__hfVariables || {};
+      const declared = (window.__hyperframes && window.__hyperframes.getVariables && window.__hyperframes.getVariables()) || {};
+      const showText = "showText" in overrides ? overrides.showText !== false : declared.showText !== false;
+      if (showText === false) document.getElementById("root").classList.add("no-text");
+
+      const F = 1 / 24;
+      const tl = gsap.timeline({ paused: true });
+
+      // caption: on screen from the first frames, like a native text sticker
+      tl.fromTo("#cap-text", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power1.out" }, 0);
+
+      // A1: tiny settle so frame 1 already moves
+      tl.fromTo("#w-a1", { scale: 1.04 }, { scale: 1, duration: 1.2, ease: "power2.out" }, 0);
+
+      // ---- DROP at 2.3333 (flash block peaks here) ----
+      const DROP = 56 * F;
+      tl.to("#w-a1", { scale: 1.035, duration: 0.12, ease: "power3.in" }, DROP - 0.12);
+      tl.fromTo("#w-a2", { scale: 1.1 }, { scale: 1, duration: 0.42, ease: "power3.out" }, DROP);
+
+      // ---- ZOOM-WHIP into the storefront lean at 3.5 ----
+      function whip(outSel, inSel, at, dir) {
+        tl.fromTo(outSel, { scale: 1, x: 0, filter: "blur(0px)" },
+          { scale: 1.16, x: -70 * dir, filter: "blur(14px)", duration: 4 * F, ease: "power3.in" }, at - 4 * F);
+        tl.fromTo(inSel, { scale: 1.16, x: 70 * dir, filter: "blur(14px)" },
+          { scale: 1, x: 0, filter: "blur(0px)", duration: 5 * F, ease: "power3.out" }, at);
+      }
+      whip("#w-a2", "#w-b1", 84 * F, 1);
+
+      // ---- jump cuts inside the lean: small punch-in on the beat ----
+      tl.fromTo("#w-b2", { scale: 1.07 }, { scale: 1, duration: 0.3, ease: "power3.out" }, 112 * F);
+      tl.fromTo("#w-b3", { scale: 1.07 }, { scale: 1, duration: 0.3, ease: "power3.out" }, 140 * F);
+
+      // ---- ZOOM-WHIP into Shot 4 (outfit details) at 7.0, opposite direction; the caption leaves inside the blur ----
+      whip("#w-b3", "#w-d", 168 * F, -1);
+      tl.to("#cap-text", { opacity: 0, duration: 4 * F, ease: "power2.in" }, 168 * F - 4 * F);
+      tl.set("#cap-text", { opacity: 0 }, 168 * F);
+
+      // ---- Shot 4: the camera's own tilt-down carries the shot; a slow push-in builds into the exit ----
+      tl.fromTo("#w-d", { scale: 1 }, { scale: 1.06, duration: (248 - 196) * F, ease: "sine.in", immediateRender: false }, 196 * F);
+
+      // ---- VERTICAL WHIP at 10.5: the tilt keeps falling, picture streaks up, Shot 3 arrives from below ----
+      const VW = 252 * F;
+      tl.fromTo("#w-d", { y: 0, scale: 1.06, filter: "blur(0px)" },
+        { y: -170, scale: 1.16, filter: "blur(16px)", duration: 4 * F, ease: "power3.in", immediateRender: false }, VW - 4 * F);
+      tl.fromTo("#w-c1", { y: 170, scale: 1.16, filter: "blur(16px)" },
+        { y: 0, scale: 1, filter: "blur(0px)", duration: 6 * F, ease: "power3.out" }, VW);
+
+      // ---- FIT CHECK stickers: title after the whip, one pill per beat (7.583 / 8.167 / 8.750 / 9.333) ----
+      tl.fromTo("#fit-title", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.25, ease: "power2.out" }, 172 * F);
+      [["#p1", 182], ["#p2", 196], ["#p3", 210], ["#p4", 224]].forEach(([sel, f]) => {
+        tl.fromTo(sel, { opacity: 0, scale: 0.55, x: 24 }, { opacity: 1, scale: 1, x: 0, duration: 0.28, ease: "back.out(2.2)" }, f * F);
+        tl.fromTo(sel + " .tick", { scale: 0, rotation: -40 }, { scale: 1, rotation: 0, duration: 0.22, ease: "back.out(3)" }, f * F + 0.06);
+      });
+      // they leave with the vertical whip, streaking up like the picture
+      tl.fromTo("#fit", { y: 0, opacity: 1, filter: "blur(0px)" },
+        { y: -170, opacity: 0, filter: "blur(10px)", duration: 4 * F, ease: "power3.in", immediateRender: false }, VW - 4 * F);
+      tl.set("#fit", { opacity: 0 }, VW);
+
+      // ---- FREEZE at 12.8333: flash block peaks, the frame holds and leans in like a snapped photo ----
+      const FZ = 308 * F, RESUME = 322 * F;
+      tl.fromTo("#w-fz", { scale: 1.0 }, { scale: 1.05, duration: RESUME - FZ, ease: "sine.out" }, FZ);
+      // motion resumes from the same framing and settles back
+      tl.fromTo("#w-c2", { scale: 1.05 }, { scale: 1, duration: 0.5, ease: "power2.inOut" }, RESUME);
+
+      // ---- DOUBLE-TAP hearts as the flash recovers (12.875) ----
+      const HT = 309 * F;
+      tl.fromTo("#h1", { scale: 0, rotation: -14, opacity: 1 }, { scale: 1.18, rotation: -8, duration: 0.14, ease: "back.out(2.5)" }, HT);
+      tl.to("#h1", { scale: 1, duration: 0.1, ease: "power2.out" }, HT + 0.14);
+      tl.to("#h1", { y: -150, scale: 0.85, opacity: 0, duration: 0.45, ease: "power2.in" }, HT + 0.45);
+      [["#h2", 2, 12], ["#h3", 4, -16]].forEach(([sel, d, rot]) => {
+        tl.fromTo(sel, { scale: 0, rotation: rot, opacity: 1 }, { scale: 1, duration: 0.16, ease: "back.out(2.5)" }, HT + d * F);
+        tl.to(sel, { y: -190, opacity: 0, duration: 0.55, ease: "power1.in" }, HT + 0.3 + d * F);
+      });
+
+      // ---- closing prompt: in as the flash clears, the 👇 nudges twice ----
+      tl.fromTo("#ask-text", { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.22, ease: "power2.out" }, 12.9);
+      tl.fromTo("#point", { y: 0 }, { y: 10, duration: 0.18, ease: "sine.inOut", yoyo: true, repeat: 3 }, 13.3);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

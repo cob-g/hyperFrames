@@ -1,0 +1,284 @@
+{
+  "source": "WhatsApp Video 2026-11-29 at 05.09.14.mp4",
+  "creator": null,
+  "duration": 6.7,
+  "fps": 30,
+  "width": 576,
+  "height": 1024,
+  "pictureArea": {
+    "width": 576,
+    "height": 1024,
+    "x": 0,
+    "y": 0,
+    "aspect": 0.563,
+    "letterboxed": false
+  },
+  "hardCuts": [
+    3.167,
+    4.767
+  ],
+  "visualEvents": [
+    {
+      "frame": 9,
+      "t": 0.3,
+      "change": 0.044
+    },
+    {
+      "frame": 13,
+      "t": 0.433,
+      "change": 0.041
+    },
+    {
+      "frame": 18,
+      "t": 0.6,
+      "change": 0.043
+    },
+    {
+      "frame": 22,
+      "t": 0.733,
+      "change": 0.047
+    },
+    {
+      "frame": 30,
+      "t": 1,
+      "change": 0.063
+    },
+    {
+      "frame": 40,
+      "t": 1.333,
+      "change": 0.048
+    },
+    {
+      "frame": 50,
+      "t": 1.667,
+      "change": 0.044
+    },
+    {
+      "frame": 54,
+      "t": 1.8,
+      "change": 0.042
+    },
+    {
+      "frame": 77,
+      "t": 2.567,
+      "change": 0.048
+    },
+    {
+      "frame": 81,
+      "t": 2.7,
+      "change": 0.053
+    },
+    {
+      "frame": 86,
+      "t": 2.867,
+      "change": 0.043
+    },
+    {
+      "frame": 90,
+      "t": 3,
+      "change": 0.057
+    },
+    {
+      "frame": 95,
+      "t": 3.167,
+      "change": 0.188
+    },
+    {
+      "frame": 143,
+      "t": 4.767,
+      "change": 0.136
+    }
+  ],
+  "pace": {
+    "events": 14,
+    "secondsPerEvent": 0.48
+  },
+  "tone": [
+    {
+      "t": 0,
+      "luma": 0.46,
+      "sat": 0.06
+    },
+    {
+      "t": 0.5,
+      "luma": 0.47,
+      "sat": 0.07
+    },
+    {
+      "t": 1,
+      "luma": 0.47,
+      "sat": 0.07
+    },
+    {
+      "t": 1.5,
+      "luma": 0.47,
+      "sat": 0.07
+    },
+    {
+      "t": 2,
+      "luma": 0.45,
+      "sat": 0.08
+    },
+    {
+      "t": 2.5,
+      "luma": 0.45,
+      "sat": 0.08
+    },
+    {
+      "t": 3,
+      "luma": 0.44,
+      "sat": 0.14
+    },
+    {
+      "t": 3.5,
+      "luma": 0.44,
+      "sat": 0.15
+    },
+    {
+      "t": 4,
+      "luma": 0.44,
+      "sat": 0.15
+    },
+    {
+      "t": 4.5,
+      "luma": 0.44,
+      "sat": 0.14
+    },
+    {
+      "t": 5,
+      "luma": 0.45,
+      "sat": 0.15
+    },
+    {
+      "t": 5.5,
+      "luma": 0.45,
+      "sat": 0.15
+    },
+    {
+      "t": 6,
+      "luma": 0.44,
+      "sat": 0.15
+    }
+  ],
+  "audio": {
+    "source": "WhatsApp Video 2026-11-29 at 05.09.14.mp4",
+    "duration": 6.639,
+    "fps": 30,
+    "analysis": {
+      "sampleRate": 22050,
+      "window": 1024,
+      "hop": 256,
+      "minGap": 0.1,
+      "sensitivity": 1,
+      "note": "Signal analysis only; confirm by listening."
+    },
+    "loudestFrameDb": -1,
+    "hits": [
+      {
+        "t": 0.289,
+        "frame": 9,
+        "kind": "tick",
+        "strength": 0.29,
+        "peakDb": -7.3,
+        "riseDb": 2.1
+      },
+      {
+        "t": 1.387,
+        "frame": 42,
+        "kind": "tick",
+        "strength": 0.22,
+        "peakDb": -3.3,
+        "riseDb": 4.1
+      },
+      {
+        "t": 1.687,
+        "frame": 51,
+        "kind": "tick",
+        "strength": 0.22,
+        "peakDb": -10.4,
+        "riseDb": 2.8
+      },
+      {
+        "t": 2.395,
+        "frame": 72,
+        "kind": "hit",
+        "strength": 0.31,
+        "peakDb": -3,
+        "riseDb": 10.8
+      },
+      {
+        "t": 3.143,
+        "frame": 94,
+        "kind": "tick",
+        "strength": 0.21,
+        "peakDb": -2,
+        "riseDb": 3.8
+      },
+      {
+        "t": 3.328,
+        "frame": 100,
+        "kind": "tick",
+        "strength": 0.45,
+        "peakDb": -8,
+        "riseDb": 2.4
+      },
+      {
+        "t": 3.815,
+        "frame": 114,
+        "kind": "tick",
+        "strength": 0.45,
+        "peakDb": -2.1,
+        "riseDb": 5.6
+      },
+      {
+        "t": 5.208,
+        "frame": 156,
+        "kind": "tick",
+        "strength": 0.82,
+        "peakDb": -1,
+        "riseDb": 3.8
+      },
+      {
+        "t": 6.125,
+        "frame": 184,
+        "kind": "tick",
+        "strength": 0.6,
+        "peakDb": -1.9,
+        "riseDb": 5.8
+      }
+    ],
+    "silences": [],
+    "quietSections": [],
+    "periods": [],
+    "phrase": null
+  },
+  "hitAlignment": [
+    {
+      "hit": 2.395,
+      "visualFrame": 72,
+      "offsetFrames": 0,
+      "change": 0.037,
+      "matched": true
+    }
+  ],
+  "strips": [
+    {
+      "file": "strips/strip_01.png",
+      "from": 0,
+      "to": 3.2,
+      "tileSeconds": 0.0667
+    },
+    {
+      "file": "strips/strip_02.png",
+      "from": 3.2,
+      "to": 6.4,
+      "tileSeconds": 0.0667
+    },
+    {
+      "file": "strips/strip_03.png",
+      "from": 6.4,
+      "to": 6.7,
+      "tileSeconds": 0.0667
+    }
+  ]
+}
