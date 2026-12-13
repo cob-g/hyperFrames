@@ -1,0 +1,1065 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 01: Define Your Property Buy Box. Built with proptix-editing-v5. Cover from cover/cover.json.",
+ "title": "7-Day Deal Cycle, Day 01: Define Your Property Buy Box",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 01",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box",
+   "STRIDE",
+   "7-Day Deal Cycle"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt",
+   "script/c15.txt",
+   "script/c16.txt",
+   "script/c17.txt",
+   "script/c18.txt",
+   "script/c19.txt",
+   "script/c20.txt",
+   "script/c21.txt",
+   "script/c22.txt",
+   "script/c23.txt",
+   "script/c24.txt",
+   "script/c25.txt",
+   "script/c26.txt",
+   "script/c27.txt",
+   "script/c28.txt",
+   "script/c29.txt",
+   "script/c30.txt",
+   "script/c31.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "Today we're going to do",
+   "headlineAt": "Today we're going to do",
+   "kicker": "Day 1 · Property Buy Box",
+   "headline": "Define your *Buy Box*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Hours on listings",
+       "icon": "clock",
+       "at": "spend hours looking at listings"
+      },
+      {
+       "text": "A beautiful renovation",
+       "icon": "home",
+       "at": "a beautiful renovation"
+      },
+      {
+       "text": "A cheap block of land",
+       "icon": "pin",
+       "at": "a cheap block of land"
+      },
+      {
+       "text": "A development opportunity",
+       "icon": "layers",
+       "at": "a development opportunity"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Your finances",
+       "desc": "What you can fund",
+       "icon": "money",
+       "at": "suit their finances"
+      },
+      {
+       "title": "Your experience",
+       "desc": "What you can manage",
+       "icon": "user",
+       "at": "experience or overall"
+      },
+      {
+       "title": "Your strategy",
+       "desc": "Where you're heading",
+       "icon": "target",
+       "at": "overall strategy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of today",
+   "kicker": "Today's outcome",
+   "headline": "A *practical filter*",
+   "beats": [
+    {
+     "type": "meter",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Buying a property today",
+       "at": "We're not buying",
+       "strikeAt": "a property today"
+      },
+      {
+       "label": "A full feasibility",
+       "at": "we're not doing a full",
+       "strikeAt": "full feasibility"
+      },
+      {
+       "label": "Getting focused before the search",
+       "at": "We're getting focused",
+       "segments": [
+        {
+         "text": "Clear criteria",
+         "hue": "blue",
+         "width": 0.5,
+         "at": "getting focused"
+        },
+        {
+         "text": "Then search",
+         "hue": "green",
+         "width": 0.3,
+         "at": "before the search begins"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "A Buy Box you can actually use",
+       "icon": "check",
+       "at": "finish with a property buy box"
+      },
+      {
+       "title": "Not a wish list",
+       "icon": "x",
+       "at": "Not a wish list"
+      },
+      {
+       "title": "Not so broad that everything fits",
+       "icon": "x",
+       "at": "not something so broad"
+      },
+      {
+       "title": "A practical filter",
+       "icon": "target",
+       "at": "A practical filter"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "A Buy Box helps you answer",
+   "kicker": "Today's steps",
+   "headline": "Is it *worth my time*?",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "docsearch",
+       "label": "Review",
+       "at": "review what you already have"
+      },
+      {
+       "icon": "target",
+       "label": "Strategy",
+       "at": "confirm your strategy"
+      },
+      {
+       "icon": "layers",
+       "label": "Criteria",
+       "at": "define your criteria"
+      },
+      {
+       "icon": "search",
+       "label": "Test",
+       "at": "test those criteria"
+      },
+      {
+       "icon": "check",
+       "label": "Save",
+       "at": "then save your decisions"
+      }
+     ],
+     "complete": {
+      "at": "save your decisions"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      300,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Focus: know what you want",
+       "icon": "target",
+       "at": "First know what you're looking for"
+      },
+      {
+       "text": "Filter: screen out what doesn't fit",
+       "icon": "x",
+       "at": "Second screen out"
+      },
+      {
+       "text": "Investigate what does",
+       "icon": "search",
+       "at": "Third spend your valuable time"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Here's something I want you to remember",
+   "kicker": "Attractive isn't suitable",
+   "headline": "Not every deal is *yours*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1000,
+      260
+     ],
+     "at": "an attractive property is not",
+     "icon": "home",
+     "hue": "amber",
+     "kicker": "An attractive property",
+     "title": "Isn't automatically right for you",
+     "lines": [
+      "Check your capital, skills, timeframe and appetite for risk."
+     ],
+     "outlineAt": "capital position",
+     "outlineHue": "amber"
+    },
+    {
+     "type": "chips",
+     "layout": "stack",
+     "area": [
+      1150,
+      0,
+      530,
+      300
+     ],
+     "items": [
+      {
+       "text": "Renovations on Monday",
+       "icon": "home",
+       "at": "renovations on Monday"
+      },
+      {
+       "text": "Subdivisions on Tuesday",
+       "icon": "layers",
+       "at": "subdivisions on Tuesday"
+      },
+      {
+       "text": "Knockdowns on Wednesday",
+       "icon": "x",
+       "at": "knockdown rebuilds on Wednesday"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your Buy Box creates discipline",
+     "icon": "target",
+     "text": "Not every deal: the *right deals* to investigate."
+    }
+   ]
+  },
+  {
+   "at": "We're not starting from a blank page",
+   "kicker": "Start with STRIDE",
+   "headline": "S is for *Situation and Strategy*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Situation",
+       "at": "Situation and Strategy"
+      },
+      {
+       "icon": "pin",
+       "label": "Target",
+       "at": "through targeting"
+      },
+      {
+       "icon": "home",
+       "label": "Pipeline",
+       "at": "your pipeline"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Investigate",
+       "at": "investigation"
+      },
+      {
+       "icon": "money",
+       "label": "Deal",
+       "at": "the deal and execution"
+      },
+      {
+       "icon": "flag",
+       "label": "Execute",
+       "at": "and execution"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "So I want you to review",
+     "icon": "edit",
+     "hue": "blue",
+     "kicker": "Review what you've captured",
+     "title": "Update or flag what's changed"
+    },
+    {
+     "type": "callout",
+     "at": "There is no need to complete",
+     "icon": "check",
+     "text": "No *second onboarding questionnaire*."
+    }
+   ]
+  },
+  {
+   "at": "Before you decide what sort",
+   "kicker": "Five questions",
+   "headline": "Know your *position*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "First what am I trying",
+     "title": "Ask yourself",
+     "icon": "help",
+     "items": [
+      {
+       "text": "What am I trying to achieve?",
+       "at": "First what am I trying"
+      },
+      {
+       "text": "What matches my experience?",
+       "at": "Second what approach"
+      },
+      {
+       "text": "What capital is genuinely available?",
+       "at": "Third what capital"
+      },
+      {
+       "text": "Is borrowing confirmed or assumed?",
+       "at": "Fourth is my borrowing"
+      },
+      {
+       "text": "How much time can I commit?",
+       "at": "And fifth how much time"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "If you don't know an answer",
+     "kicker": "Not sure yet?",
+     "title": "Don't guess",
+     "lines": [
+      "Note that it needs to be verified."
+     ],
+     "outlineAt": "needs to be verified",
+     "outlineHue": "amber"
+    }
+   ]
+  },
+  {
+   "at": "Now we move from understanding",
+   "kicker": "Your search criteria",
+   "headline": "Five *elements*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Primary strategy",
+       "icon": "target",
+       "hue": "blue",
+       "at": "Number one is your primary"
+      },
+      {
+       "title": "Property type",
+       "icon": "home",
+       "hue": "green",
+       "at": "Number two is the property type"
+      },
+      {
+       "title": "Indicative price range",
+       "icon": "money",
+       "hue": "amber",
+       "at": "Number three is your indicative"
+      },
+      {
+       "title": "The opportunity",
+       "icon": "bulb",
+       "hue": "violet",
+       "at": "Number four is the opportunity"
+      },
+      {
+       "title": "Non-negotiables",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "And number five is your"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "Together these five elements",
+     "kicker": "Together",
+     "title": "Your first filter",
+     "lines": [
+      "Not proving profit: deciding what deserves a closer look."
+     ],
+     "outlineAt": "deserves a closer look",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "This is where I'd like you",
+   "kicker": "One primary strategy",
+   "headline": "Make a *deliberate* choice",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Cosmetic renovation",
+       "desc": "Presentation, condition, minor improvements",
+       "icon": "home",
+       "hue": "blue",
+       "at": "A cosmetic renovation"
+      },
+      {
+       "title": "Structural renovation",
+       "desc": "More work, complexity and risk",
+       "icon": "layers",
+       "hue": "violet",
+       "at": "A structural renovation"
+      },
+      {
+       "title": "Subdivision",
+       "desc": "Land configuration and planning",
+       "icon": "pin",
+       "hue": "green",
+       "at": "Subdivision brings"
+      },
+      {
+       "title": "Knockdown and rebuild",
+       "desc": "Construction and approvals",
+       "icon": "refresh",
+       "hue": "amber",
+       "at": "Knockdown and rebuild introduces"
+      },
+      {
+       "title": "Small-scale development",
+       "desc": "Another layer of project delivery",
+       "icon": "flag",
+       "hue": "rose",
+       "at": "Small-scale development"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "There isn't one strategy",
+     "kicker": "No single best strategy",
+     "title": "Choose one primary focus",
+     "lines": [
+      "The one that fits your goals, capital, experience and capacity today."
+     ],
+     "outlineAt": "Choose one primary focus",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "There are two different questions",
+   "kicker": "Two questions",
+   "headline": "Property type vs. *opportunity*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      330
+     ],
+     "at": "what kind of property are you",
+     "icon": "home",
+     "hue": "blue",
+     "kicker": "Property type",
+     "title": "What are you looking for?",
+     "lines": [
+      "Renovation: an older three-bedroom house",
+      "Subdivision: a suitable residential site"
+     ],
+     "outlineAt": "Your property type might be",
+     "outlineHue": "blue"
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      330
+     ],
+     "at": "what is it about that property",
+     "icon": "bulb",
+     "hue": "violet",
+     "kicker": "Opportunity",
+     "title": "What could create value?",
+     "lines": [
+      "An outdated kitchen or poor floorplan",
+      "Land dimensions, access, configuration",
+      "A price supported by comparable sales"
+     ],
+     "outlineAt": "The opportunity might be an outdated",
+     "outlineHue": "violet"
+    },
+    {
+     "type": "callout",
+     "at": "But remember these are signs",
+     "icon": "docsearch",
+     "text": "Signs worth investigating, *not proof* the numbers work."
+    }
+   ]
+  },
+  {
+   "at": "Let's talk about price",
+   "kicker": "Price range",
+   "headline": "Your *total* commitment",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "home",
+       "label": "Purchase",
+       "at": "Your purchase price"
+      },
+      {
+       "icon": "file",
+       "label": "Acquisition",
+       "at": "allow for acquisition costs"
+      },
+      {
+       "icon": "layers",
+       "label": "Works",
+       "at": "Then there may be renovation"
+      },
+      {
+       "icon": "clock",
+       "label": "Holding",
+       "at": "interest rates and holding"
+      },
+      {
+       "icon": "shield",
+       "label": "Contingency",
+       "at": "leave room for contingencies"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "So if you've worked out",
+     "icon": "money",
+     "hue": "amber",
+     "kicker": "Don't make your total",
+     "title": "Your purchase budget",
+     "strike": {
+      "at": "your purchase budget"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "And one important point",
+     "icon": "flag",
+     "text": "Unverified borrowing? Label it an *assumption*."
+    }
+   ]
+  },
+  {
+   "at": "Once you know what you're looking for",
+   "kicker": "Signals and deal breakers",
+   "headline": "Know what will *stop you*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      330
+     ],
+     "at": "An opportunity signal could be",
+     "icon": "bulb",
+     "hue": "green",
+     "kicker": "Opportunity signals",
+     "title": "Worth investigating",
+     "lines": [
+      "An awkward layout to improve",
+      "A tired property, strong comparables",
+      "Useful development characteristics"
+     ],
+     "outlineAt": "This may be worth investigating",
+     "outlineHue": "green"
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      330
+     ],
+     "at": "Now consider your deal breakers",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Deal breakers",
+     "title": "Move on, or pause",
+     "lines": [
+      "Price well outside your range",
+      "Complexity beyond your appetite",
+      "Unacceptable risk, thin return"
+     ],
+     "outlineAt": "Some issues mean move on",
+     "outlineHue": "rose"
+    },
+    {
+     "type": "callout",
+     "at": "Strong operators don't just know",
+     "icon": "check",
+     "text": "Know when to say *no*, and when to ask better questions."
+    }
+   ]
+  },
+  {
+   "at": "Now let's put your buy box to work",
+   "kicker": "Test a listing",
+   "headline": "A sensible *first pass*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "Imagine you open a listing",
+     "icon": "search",
+     "hue": "blue",
+     "kicker": "A listing, a few minutes",
+     "title": "Is it worth investigating?",
+     "lines": [
+      "A first pass, not due diligence."
+     ]
+    },
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Does it match my primary",
+     "title": "Five quick questions",
+     "icon": "search",
+     "items": [
+      {
+       "text": "Matches my primary strategy?",
+       "at": "Does it match my primary"
+      },
+      {
+       "text": "The right type of property?",
+       "at": "Is it the right type"
+      },
+      {
+       "text": "Within my indicative range?",
+       "at": "Is the asking price"
+      },
+      {
+       "text": "A plausible source of value?",
+       "at": "Can I see a plausible"
+      },
+      {
+       "text": "Avoids my non-negotiables?",
+       "at": "And does it avoid"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "layers",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Investigate",
+       "desc": "It fits well enough to justify more research",
+       "icon": "search",
+       "hue": "green",
+       "tag": {
+        "text": "Go",
+        "hue": "green"
+       },
+       "at": "Investigate it fits"
+      },
+      {
+       "title": "Pause and verify",
+       "desc": "Something important is still unknown",
+       "icon": "help",
+       "hue": "amber",
+       "tag": {
+        "text": "Check",
+        "hue": "amber"
+       },
+       "at": "Pause and verify"
+      },
+      {
+       "title": "Move on",
+       "desc": "It clearly doesn't fit",
+       "icon": "x",
+       "hue": "rose",
+       "tag": {
+        "text": "Next",
+        "hue": "rose"
+       },
+       "at": "Or move on"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you can make that distinction",
+     "icon": "check",
+     "text": "Tell them apart, and your Buy Box *is doing its job*."
+    }
+   ]
+  },
+  {
+   "at": "We've reviewed your position",
+   "kicker": "Save it in Proptix",
+   "headline": "Confirm your *Buy Box*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Open your stride situation",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Situation",
+       "icon": "target"
+      },
+      {
+       "text": "My Buy Box",
+       "icon": "layers"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Strategy",
+         "value": "Cosmetic renovation",
+         "icon": "target",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Pipeline",
+         "value": "Not started",
+         "icon": "home",
+         "hue": "violet"
+        }
+       ]
+      },
+      {
+       "title": "Situation & Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Experience",
+         "One light renovation"
+        ],
+        [
+         "Capital",
+         "Cash available, equity not released"
+        ]
+       ]
+      },
+      {
+       "title": "My Buy Box",
+       "icon": "layers",
+       "rows": [
+        [
+         "Strategy and type",
+         "Cosmetic reno, older 3-bed house"
+        ],
+        [
+         "Price range",
+         "$550k to $650k"
+        ],
+        [
+         "Opportunity",
+         "Dated kitchen, poor layout"
+        ],
+        [
+         "Non-negotiables",
+         "No major structural work"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Open your stride situation"
+      },
+      {
+       "nav": 2,
+       "at": "Review and confirm your five"
+      },
+      {
+       "row": 0,
+       "at": "primary strategy property type",
+       "tag": {
+        "text": "Confirmed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "unconfirmed borrowing capacity",
+       "tag": {
+        "text": "Assumption",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "row": 3,
+       "at": "Then save or confirm",
+       "tag": {
+        "text": "Saved",
+        "hue": "green",
+        "icon": "check"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you've already captured",
+     "icon": "edit",
+     "text": "Already captured? *Review and update*, don't repeat."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Before we finish",
+   "title": [
+    "Day 1,",
+    "complete."
+   ],
+   "titleAt": "Before we finish",
+   "checklist": [
+    {
+     "text": "STRIDE Situation and Strategy reviewed.",
+     "tickAt": "Have you reviewed your stride"
+    },
+    {
+     "text": "One strategy and property type.",
+     "tickAt": "Have you selected one primary"
+    },
+    {
+     "text": "A price range, assumptions noted.",
+     "tickAt": "Have you set an indicative"
+    },
+    {
+     "text": "Signals and non-negotiables.",
+     "tickAt": "Have you identified the characteristics"
+    },
+    {
+     "text": "Buy Box saved in Proptix.",
+     "tickAt": "have you saved or confirmed"
+    }
+   ],
+   "upNext": {
+    "at": "In Day 2",
+    "lesson": "Day 02",
+    "title": "Choose your target market",
+    "line": "Use your Buy Box to make your search more specific.",
+    "cta": "Continue to Day 2"
+   },
+   "closing": {
+    "at": "Notice what we haven't asked",
+    "lines": [
+     "No property, no offer, no proof of profit.",
+     "Today was about *direction and discipline.*"
+    ],
+    "lines2At": "Today was about"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · Day 01 complete",
+   "next": "Next: Day 02, Choose your target market",
+   "hold": 6
+  }
+ ]
+}

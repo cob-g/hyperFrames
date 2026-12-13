@@ -1,0 +1,138 @@
+{
+ "fixed": [
+  "3,"
+ ],
+ "gaps": [
+  {
+   "after": "checking.",
+   "why": "pause",
+   "was": 0.5,
+   "now": 1.4,
+   "gap": [
+    24.58,
+    25.98
+   ]
+  },
+  {
+   "after": "execute.",
+   "why": "chapter break",
+   "was": 6.88,
+   "now": 1.4,
+   "gap": [
+    45.9,
+    47.3
+   ]
+  },
+  {
+   "after": "reality.",
+   "why": "chapter break",
+   "was": 7.35,
+   "now": 1.4,
+   "gap": [
+    95.6,
+    97.0
+   ]
+  },
+  {
+   "after": "made.",
+   "why": "chapter break",
+   "was": 6.22,
+   "now": 1.4,
+   "gap": [
+    136.2,
+    137.6
+   ]
+  },
+  {
+   "after": "project.",
+   "why": "chapter break",
+   "was": 6.14,
+   "now": 1.4,
+   "gap": [
+    181.7,
+    183.1
+   ]
+  },
+  {
+   "after": "market.",
+   "why": "chapter break",
+   "was": 5.38,
+   "now": 1.4,
+   "gap": [
+    234.12,
+    235.52
+   ]
+  },
+  {
+   "after": "execute.",
+   "why": "chapter break",
+   "was": 5.82,
+   "now": 1.4,
+   "gap": [
+    290.24,
+    291.64
+   ]
+  },
+  {
+   "after": "first.",
+   "why": "chapter break",
+   "was": 10.13,
+   "now": 1.4,
+   "gap": [
+    339.24,
+    340.64
+   ]
+  },
+  {
+   "after": "else.",
+   "why": "chapter break",
+   "was": 4.79,
+   "now": 1.4,
+   "gap": [
+    388.82,
+    390.22
+   ]
+  },
+  {
+   "after": "viability.",
+   "why": "chapter break",
+   "was": 8.47,
+   "now": 1.4,
+   "gap": [
+    433.96,
+    435.36
+   ]
+  },
+  {
+   "after": "clear.",
+   "why": "chapter break",
+   "was": 6.62,
+   "now": 1.4,
+   "gap": [
+    480.5,
+    481.9
+   ]
+  },
+  {
+   "after": "commitment.",
+   "why": "chapter break",
+   "was": 6.6,
+   "now": 1.4,
+   "gap": [
+    533.94,
+    535.34
+   ]
+  },
+  {
+   "after": "responsibly.",
+   "why": "chapter break",
+   "was": 15.57,
+   "now": 1.4,
+   "gap": [
+    574.48,
+    575.88
+   ]
+  }
+ ],
+ "duration": 579.41
+}

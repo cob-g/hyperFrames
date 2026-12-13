@@ -1,0 +1,39 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 02",
+ "title": [
+  "Day",
+  "Complete"
+ ],
+ "desc": "Up next, Day 03: build your first shortlist and feed your Proptix pipeline.",
+ "panel": "COMPLETE",
+ "rings": [
+  "pin",
+  "search",
+  "chart",
+  "home",
+  "users"
+ ],
+ "features": [
+  {
+   "icon": "search",
+   "title": "Two or three",
+   "line": "Markets researched"
+  },
+  {
+   "icon": "chart",
+   "title": "Compared",
+   "line": "Prices, sales, stock"
+  },
+  {
+   "icon": "pin",
+   "title": "One market",
+   "line": "Saved, with reasons"
+  },
+  {
+   "icon": "arrow",
+   "title": "Up next",
+   "line": "Day 03 · Shortlist"
+  }
+ ]
+}

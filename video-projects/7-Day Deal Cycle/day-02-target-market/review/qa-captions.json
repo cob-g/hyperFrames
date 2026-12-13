@@ -1,0 +1,3700 @@
+{
+ "summary": {
+  "captions": 283,
+  "matched": 283,
+  "lead_median": 0.07,
+  "lead_p10_p90": [
+   0.05,
+   0.07
+  ],
+  "flags": {
+   "late": 0,
+   "early": 0,
+   "cut": 0,
+   "brief": 0,
+   "flicker": 0,
+   "unmatched": 0
+  }
+ },
+ "captions": [
+  {
+   "i": 1,
+   "text": "Yesterday you defined your Property Buy",
+   "in": 5.19,
+   "out": 7.15,
+   "flags": [],
+   "spoken": [
+    5.24,
+    7.16
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 2,
+   "text": "Box: the type of property,",
+   "in": 7.15,
+   "out": 9.21,
+   "flags": [],
+   "spoken": [
+    7.22,
+    8.82
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 3,
+   "text": "strategy,",
+   "in": 9.21,
+   "out": 10.15,
+   "flags": [],
+   "spoken": [
+    9.26,
+    9.76
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 4,
+   "text": "price range and opportunity",
+   "in": 10.15,
+   "out": 11.79,
+   "flags": [],
+   "spoken": [
+    10.22,
+    11.78
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 5,
+   "text": "characteristics that make sense for you.",
+   "in": 11.79,
+   "out": 14.17,
+   "flags": [],
+   "spoken": [
+    11.84,
+    13.68
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 6,
+   "text": "Today we are going to answer the next",
+   "in": 14.17,
+   "out": 16.05,
+   "flags": [],
+   "spoken": [
+    14.24,
+    16.08
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 7,
+   "text": "question:",
+   "in": 16.05,
+   "out": 17.03,
+   "flags": [],
+   "spoken": [
+    16.12,
+    16.5
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 8,
+   "text": "where should you look?",
+   "in": 17.03,
+   "out": 18.53,
+   "flags": [],
+   "spoken": [
+    17.1,
+    17.94
+   ],
+   "lead": 0.07,
+   "tail": 0.59
+  },
+  {
+   "i": 9,
+   "text": "We are not trying to name the hottest",
+   "in": 18.53,
+   "out": 20.19,
+   "flags": [],
+   "spoken": [
+    18.58,
+    20.18
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 10,
+   "text": "suburb in Australia or make a prediction",
+   "in": 20.19,
+   "out": 22.43,
+   "flags": [],
+   "spoken": [
+    20.24,
+    22.46
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 11,
+   "text": "about future capital growth.",
+   "in": 22.43,
+   "out": 24.27,
+   "flags": [],
+   "spoken": [
+    22.5,
+    23.8
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 12,
+   "text": "We're choosing a market you can",
+   "in": 24.27,
+   "out": 25.57,
+   "flags": [],
+   "spoken": [
+    24.32,
+    25.58
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 13,
+   "text": "understand, research and work",
+   "in": 25.57,
+   "out": 28.09,
+   "flags": [],
+   "spoken": [
+    25.64,
+    28.12
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 14,
+   "text": "consistently.",
+   "in": 28.09,
+   "out": 29.21,
+   "flags": [],
+   "spoken": [
+    28.16,
+    28.8
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 15,
+   "text": "By the end of this lesson,",
+   "in": 30.13,
+   "out": 31.61,
+   "flags": [],
+   "spoken": [
+    30.2,
+    31.24
+   ],
+   "lead": 0.07,
+   "tail": 0.37
+  },
+  {
+   "i": 16,
+   "text": "I want you to have one clear primary",
+   "in": 31.61,
+   "out": 33.79,
+   "flags": [],
+   "spoken": [
+    31.66,
+    33.78
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 17,
+   "text": "target market and a written reason for",
+   "in": 33.79,
+   "out": 35.89,
+   "flags": [],
+   "spoken": [
+    33.84,
+    35.9
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 18,
+   "text": "choosing it.",
+   "in": 35.89,
+   "out": 36.85,
+   "flags": [],
+   "spoken": [
+    35.94,
+    36.4
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 19,
+   "text": "Then Day 3 becomes much easier,",
+   "in": 36.85,
+   "out": 39.45,
+   "flags": [],
+   "spoken": [
+    36.92,
+    39.04
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 20,
+   "text": "because your property searches will have a",
+   "in": 39.45,
+   "out": 41.31,
+   "flags": [],
+   "spoken": [
+    39.5,
+    41.18
+   ],
+   "lead": 0.05,
+   "tail": 0.13
+  },
+  {
+   "i": 21,
+   "text": "real focus.",
+   "in": 41.31,
+   "out": 42.53,
+   "flags": [],
+   "spoken": [
+    41.36,
+    42.12
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 22,
+   "text": "Let's make the outcome practical.",
+   "in": 43.45,
+   "out": 45.37,
+   "flags": [],
+   "spoken": [
+    43.52,
+    44.96
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 23,
+   "text": "I do not want you finishing this lesson",
+   "in": 45.91,
+   "out": 47.81,
+   "flags": [],
+   "spoken": [
+    45.96,
+    47.8
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 24,
+   "text": "with fifteen suburb reports saved and no",
+   "in": 47.81,
+   "out": 50.41,
+   "flags": [],
+   "spoken": [
+    47.88,
+    50.32
+   ],
+   "lead": 0.07,
+   "tail": 0.09
+  },
+  {
+   "i": 25,
+   "text": "decision made.",
+   "in": 50.41,
+   "out": 51.63,
+   "flags": [],
+   "spoken": [
+    50.46,
+    51.2
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 26,
+   "text": "I want you to review two or three",
+   "in": 51.63,
+   "out": 53.35,
+   "flags": [],
+   "spoken": [
+    51.7,
+    53.36
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 27,
+   "text": "candidate markets,",
+   "in": 53.35,
+   "out": 54.71,
+   "flags": [],
+   "spoken": [
+    53.42,
+    54.38
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 28,
+   "text": "compare them against the Buy Box you made",
+   "in": 54.71,
+   "out": 56.59,
+   "flags": [],
+   "spoken": [
+    54.78,
+    56.62
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 29,
+   "text": "yesterday",
+   "in": 56.59,
+   "out": 57.55,
+   "flags": [],
+   "spoken": [
+    56.64,
+    57.14
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 30,
+   "text": "and then select one primary market for the",
+   "in": 57.55,
+   "out": 59.91,
+   "flags": [],
+   "spoken": [
+    57.62,
+    59.92
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 31,
+   "text": "next search cycle.",
+   "in": 59.91,
+   "out": 61.35,
+   "flags": [],
+   "spoken": [
+    59.96,
+    60.9
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 32,
+   "text": "You should be able to say,",
+   "in": 61.35,
+   "out": 62.63,
+   "flags": [],
+   "spoken": [
+    61.4,
+    62.36
+   ],
+   "lead": 0.05,
+   "tail": 0.27
+  },
+  {
+   "i": 33,
+   "text": "in plain English, why that market fits",
+   "in": 62.63,
+   "out": 65.05,
+   "flags": [],
+   "spoken": [
+    62.7,
+    65.06
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 34,
+   "text": "your price range, the type of property",
+   "in": 65.05,
+   "out": 67.03,
+   "flags": [],
+   "spoken": [
+    65.1,
+    67.02
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 35,
+   "text": "you're chasing and the strategy you want",
+   "in": 67.03,
+   "out": 69.01,
+   "flags": [],
+   "spoken": [
+    67.1,
+    69.04
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 36,
+   "text": "to execute.",
+   "in": 69.01,
+   "out": 70.15,
+   "flags": [],
+   "spoken": [
+    69.08,
+    69.74
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 37,
+   "text": "You should also know what you do not yet know.",
+   "in": 70.57,
+   "out": 73.25,
+   "flags": [],
+   "spoken": [
+    70.64,
+    72.78
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 38,
+   "text": "We will use Proptix to research and save",
+   "in": 73.25,
+   "out": 75.49,
+   "flags": [],
+   "spoken": [
+    73.3,
+    75.52
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 39,
+   "text": "the work, rather than creating another",
+   "in": 75.49,
+   "out": 77.53,
+   "flags": [],
+   "spoken": [
+    75.54,
+    77.54
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 40,
+   "text": "form in CircleO.",
+   "in": 77.53,
+   "out": 78.81,
+   "flags": [],
+   "spoken": [
+    77.6,
+    77.94
+   ],
+   "lead": 0.07,
+   "tail": 0.87
+  },
+  {
+   "i": 41,
+   "text": "Here's the sequence I want you to",
+   "in": 79.73,
+   "out": 81.09,
+   "flags": [],
+   "spoken": [
+    80.1,
+    81.1
+   ],
+   "lead": 0.37,
+   "tail": -0.01
+  },
+  {
+   "i": 42,
+   "text": "remember.",
+   "in": 81.09,
+   "out": 81.95,
+   "flags": [],
+   "spoken": [
+    81.14,
+    81.54
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 43,
+   "text": "Your Buy Box tells you what you're",
+   "in": 82.51,
+   "out": 84.07,
+   "flags": [],
+   "spoken": [
+    82.58,
+    84.12
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 44,
+   "text": "searching for.",
+   "in": 84.07,
+   "out": 85.15,
+   "flags": [],
+   "spoken": [
+    84.14,
+    84.72
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 45,
+   "text": "Your target market tells you where to search.",
+   "in": 85.39,
+   "out": 88.03,
+   "flags": [],
+   "spoken": [
+    85.44,
+    87.5
+   ],
+   "lead": 0.05,
+   "tail": 0.53
+  },
+  {
+   "i": 46,
+   "text": "Your shortlist, which we'll start",
+   "in": 88.03,
+   "out": 89.51,
+   "flags": [],
+   "spoken": [
+    88.1,
+    89.52
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 47,
+   "text": "tomorrow, turns that into actual property",
+   "in": 89.51,
+   "out": 91.91,
+   "flags": [],
+   "spoken": [
+    89.56,
+    91.9
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 48,
+   "text": "opportunities.",
+   "in": 91.91,
+   "out": 93.03,
+   "flags": [],
+   "spoken": [
+    91.98,
+    92.64
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 49,
+   "text": "If you skip the market step,",
+   "in": 93.03,
+   "out": 94.55,
+   "flags": [],
+   "spoken": [
+    93.08,
+    94.26
+   ],
+   "lead": 0.05,
+   "tail": 0.29
+  },
+  {
+   "i": 50,
+   "text": "you can end up researching deals scattered",
+   "in": 94.55,
+   "out": 96.39,
+   "flags": [],
+   "spoken": [
+    94.62,
+    96.42
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 51,
+   "text": "across lots of unrelated suburbs and",
+   "in": 96.39,
+   "out": 98.71,
+   "flags": [],
+   "spoken": [
+    96.46,
+    98.72
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 52,
+   "text": "constantly starting from scratch.",
+   "in": 98.71,
+   "out": 100.95,
+   "flags": [],
+   "spoken": [
+    98.78,
+    100.34
+   ],
+   "lead": 0.08,
+   "tail": 0.61
+  },
+  {
+   "i": 53,
+   "text": "The purpose of selecting a target market",
+   "in": 100.95,
+   "out": 103.11,
+   "flags": [],
+   "spoken": [
+    101.03,
+    102.83
+   ],
+   "lead": 0.08,
+   "tail": 0.28
+  },
+  {
+   "i": 54,
+   "text": "isn't to limit your ambition forever.",
+   "in": 103.11,
+   "out": 105.13,
+   "flags": [],
+   "spoken": [
+    103.19,
+    104.72
+   ],
+   "lead": 0.08,
+   "tail": 0.41
+  },
+  {
+   "i": 55,
+   "text": "It's to improve the quality of your",
+   "in": 105.13,
+   "out": 106.65,
+   "flags": [],
+   "spoken": [
+    105.2,
+    106.7
+   ],
+   "lead": 0.08,
+   "tail": -0.05
+  },
+  {
+   "i": 56,
+   "text": "decisions and help you build local",
+   "in": 106.65,
+   "out": 108.59,
+   "flags": [],
+   "spoken": [
+    106.72,
+    108.62
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 57,
+   "text": "knowledge,",
+   "in": 108.59,
+   "out": 109.55,
+   "flags": [],
+   "spoken": [
+    108.64,
+    109.12
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 58,
+   "text": "understand comparable sales and have more",
+   "in": 109.55,
+   "out": 112.07,
+   "flags": [],
+   "spoken": [
+    109.62,
+    112.03
+   ],
+   "lead": 0.08,
+   "tail": 0.05
+  },
+  {
+   "i": 59,
+   "text": "useful conversations with agents.",
+   "in": 112.07,
+   "out": 114.15,
+   "flags": [],
+   "spoken": [
+    112.14,
+    113.75
+   ],
+   "lead": 0.08,
+   "tail": 0.41
+  },
+  {
+   "i": 60,
+   "text": "There are five steps today.",
+   "in": 115.07,
+   "out": 116.89,
+   "flags": [],
+   "spoken": [
+    115.12,
+    116.39
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 61,
+   "text": "First, bring your Day 1 Buy Box back into",
+   "in": 116.89,
+   "out": 119.43,
+   "flags": [],
+   "spoken": [
+    116.97,
+    119.44
+   ],
+   "lead": 0.08,
+   "tail": -0.01
+  },
+  {
+   "i": 62,
+   "text": "view, because it is your filter.",
+   "in": 119.43,
+   "out": 121.49,
+   "flags": [],
+   "spoken": [
+    119.48,
+    121.06
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 63,
+   "text": "Second, identify only two or three",
+   "in": 121.73,
+   "out": 124.35,
+   "flags": [],
+   "spoken": [
+    121.78,
+    124.36
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 64,
+   "text": "candidate markets.",
+   "in": 124.35,
+   "out": 125.85,
+   "flags": [],
+   "spoken": [
+    124.42,
+    125.34
+   ],
+   "lead": 0.08,
+   "tail": 0.51
+  },
+  {
+   "i": 65,
+   "text": "Third,",
+   "in": 125.85,
+   "out": 126.67,
+   "flags": [],
+   "spoken": [
+    125.91,
+    126.27
+   ],
+   "lead": 0.06,
+   "tail": 0.41
+  },
+  {
+   "i": 66,
+   "text": "compare the evidence,",
+   "in": 126.67,
+   "out": 128.11,
+   "flags": [],
+   "spoken": [
+    126.72,
+    127.77
+   ],
+   "lead": 0.05,
+   "tail": 0.34
+  },
+  {
+   "i": 67,
+   "text": "not just a headline median price,",
+   "in": 128.11,
+   "out": 130.29,
+   "flags": [],
+   "spoken": [
+    128.19,
+    130.03
+   ],
+   "lead": 0.07,
+   "tail": 0.26
+  },
+  {
+   "i": 68,
+   "text": "but relevant sales,",
+   "in": 130.29,
+   "out": 131.67,
+   "flags": [],
+   "spoken": [
+    130.37,
+    131.44
+   ],
+   "lead": 0.08,
+   "tail": 0.23
+  },
+  {
+   "i": 69,
+   "text": "available property types,",
+   "in": 131.67,
+   "out": 133.29,
+   "flags": [],
+   "spoken": [
+    131.72,
+    133.04
+   ],
+   "lead": 0.06,
+   "tail": 0.25
+  },
+  {
+   "i": 70,
+   "text": "market activity and whether you can",
+   "in": 133.29,
+   "out": 135.33,
+   "flags": [],
+   "spoken": [
+    133.37,
+    135.31
+   ],
+   "lead": 0.08,
+   "tail": 0.03
+  },
+  {
+   "i": 71,
+   "text": "realistically execute there.",
+   "in": 135.33,
+   "out": 137.25,
+   "flags": [],
+   "spoken": [
+    135.38,
+    136.82
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 72,
+   "text": "Fourth,",
+   "in": 137.75,
+   "out": 138.59,
+   "flags": [],
+   "spoken": [
+    137.82,
+    138.19
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 73,
+   "text": "note the uncertainties.",
+   "in": 138.85,
+   "out": 140.63,
+   "flags": [],
+   "spoken": [
+    138.93,
+    140.22
+   ],
+   "lead": 0.08,
+   "tail": 0.41
+  },
+  {
+   "i": 74,
+   "text": "A suburb report is a starting point,",
+   "in": 140.63,
+   "out": 142.99,
+   "flags": [],
+   "spoken": [
+    140.22,
+    142.62
+   ],
+   "lead": -0.41,
+   "tail": 0.37
+  },
+  {
+   "i": 75,
+   "text": "not permission to assume every property",
+   "in": 142.99,
+   "out": 144.97,
+   "flags": [],
+   "spoken": [
+    143.06,
+    144.96
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 76,
+   "text": "can be renovated, subdivided or developed.",
+   "in": 144.97,
+   "out": 148.27,
+   "flags": [],
+   "spoken": [
+    145.04,
+    147.86
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 77,
+   "text": "And finally, choose one primary market and",
+   "in": 148.79,
+   "out": 151.77,
+   "flags": [],
+   "spoken": [
+    148.86,
+    151.78
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 78,
+   "text": "write down why.",
+   "in": 151.77,
+   "out": 153.13,
+   "flags": [],
+   "spoken": [
+    151.82,
+    152.68
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 79,
+   "text": "This is a repeatable process,",
+   "in": 153.13,
+   "out": 155.11,
+   "flags": [],
+   "spoken": [
+    153.18,
+    154.76
+   ],
+   "lead": 0.05,
+   "tail": 0.35
+  },
+  {
+   "i": 80,
+   "text": "so it doesn't need to be perfect on the",
+   "in": 155.11,
+   "out": 156.75,
+   "flags": [],
+   "spoken": [
+    155.18,
+    156.78
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 81,
+   "text": "first attempt.",
+   "in": 156.75,
+   "out": 157.91,
+   "flags": [],
+   "spoken": [
+    156.82,
+    157.5
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 82,
+   "text": "Open your Day 1 Property Buy Box,",
+   "in": 158.83,
+   "out": 161.05,
+   "flags": [],
+   "spoken": [
+    158.9,
+    160.62
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 83,
+   "text": "or have it beside you as you work.",
+   "in": 161.05,
+   "out": 162.97,
+   "flags": [],
+   "spoken": [
+    161.12,
+    162.58
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 84,
+   "text": "This is where the research gets",
+   "in": 163.61,
+   "out": 164.91,
+   "flags": [],
+   "spoken": [
+    163.66,
+    164.94
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 85,
+   "text": "disciplined.",
+   "in": 164.91,
+   "out": 165.93,
+   "flags": [],
+   "spoken": [
+    164.98,
+    165.5
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 86,
+   "text": "If your strategy is a cosmetic renovation,",
+   "in": 166.15,
+   "out": 168.79,
+   "flags": [],
+   "spoken": [
+    166.2,
+    168.36
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 87,
+   "text": "a market made up mainly of expensive",
+   "in": 168.79,
+   "out": 170.57,
+   "flags": [],
+   "spoken": [
+    168.86,
+    170.62
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 88,
+   "text": "development sites may not be useful.",
+   "in": 170.57,
+   "out": 172.93,
+   "flags": [],
+   "spoken": [
+    170.64,
+    172.44
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 89,
+   "text": "If you need a particular property type and",
+   "in": 172.93,
+   "out": 175.03,
+   "flags": [],
+   "spoken": [
+    173.0,
+    175.06
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 90,
+   "text": "the area rarely offers it at a realistic",
+   "in": 175.03,
+   "out": 177.41,
+   "flags": [],
+   "spoken": [
+    175.1,
+    177.4
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 91,
+   "text": "acquisition price,",
+   "in": 177.41,
+   "out": 178.85,
+   "flags": [],
+   "spoken": [
+    177.48,
+    178.44
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 92,
+   "text": "that's also important.",
+   "in": 178.85,
+   "out": 180.39,
+   "flags": [],
+   "spoken": [
+    178.9,
+    179.92
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 93,
+   "text": "Consider the practical side:",
+   "in": 180.39,
+   "out": 182.15,
+   "flags": [],
+   "spoken": [
+    180.46,
+    181.8
+   ],
+   "lead": 0.07,
+   "tail": 0.35
+  },
+  {
+   "i": 94,
+   "text": "can you inspect there,",
+   "in": 182.15,
+   "out": 183.39,
+   "flags": [],
+   "spoken": [
+    182.2,
+    183.16
+   ],
+   "lead": 0.05,
+   "tail": 0.23
+  },
+  {
+   "i": 95,
+   "text": "speak with local agents and access",
+   "in": 183.39,
+   "out": 185.33,
+   "flags": [],
+   "spoken": [
+    183.46,
+    185.32
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 96,
+   "text": "suitable builders or trades?",
+   "in": 185.33,
+   "out": 187.23,
+   "flags": [],
+   "spoken": [
+    185.4,
+    186.82
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 97,
+   "text": "We are not choosing a suburb because",
+   "in": 188.03,
+   "out": 189.67,
+   "flags": [],
+   "spoken": [
+    188.1,
+    189.68
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 98,
+   "text": "someone on social media says it is booming.",
+   "in": 189.67,
+   "out": 192.51,
+   "flags": [],
+   "spoken": [
+    189.72,
+    192.06
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 99,
+   "text": "We're choosing one that fits what you are",
+   "in": 192.51,
+   "out": 194.43,
+   "flags": [],
+   "spoken": [
+    192.58,
+    194.48
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 100,
+   "text": "trying to do,",
+   "in": 194.43,
+   "out": 195.51,
+   "flags": [],
+   "spoken": [
+    194.5,
+    195.0
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 101,
+   "text": "and what you can genuinely investigate.",
+   "in": 195.51,
+   "out": 197.99,
+   "flags": [],
+   "spoken": [
+    195.58,
+    197.58
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 102,
+   "text": "Use Proptix Suburb Search to identify a",
+   "in": 198.91,
+   "out": 201.39,
+   "flags": [],
+   "spoken": [
+    198.98,
+    201.32
+   ],
+   "lead": 0.07,
+   "tail": 0.07
+  },
+  {
+   "i": 103,
+   "text": "small number of candidate markets.",
+   "in": 201.39,
+   "out": 203.55,
+   "flags": [],
+   "spoken": [
+    201.44,
+    203.16
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 104,
+   "text": "Two or three is enough to make a useful",
+   "in": 203.55,
+   "out": 205.49,
+   "flags": [],
+   "spoken": [
+    203.6,
+    205.52
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 105,
+   "text": "comparison without disappearing into",
+   "in": 205.49,
+   "out": 207.81,
+   "flags": [],
+   "spoken": [
+    205.56,
+    207.72
+   ],
+   "lead": 0.07,
+   "tail": 0.09
+  },
+  {
+   "i": 106,
+   "text": "endless research.",
+   "in": 207.81,
+   "out": 209.35,
+   "flags": [],
+   "spoken": [
+    207.86,
+    208.88
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 107,
+   "text": "Maybe these are markets where the entry",
+   "in": 209.35,
+   "out": 211.07,
+   "flags": [],
+   "spoken": [
+    209.4,
+    211.04
+   ],
+   "lead": 0.05,
+   "tail": 0.03
+  },
+  {
+   "i": 108,
+   "text": "price appears realistic and the property",
+   "in": 211.07,
+   "out": 213.47,
+   "flags": [],
+   "spoken": [
+    211.12,
+    213.44
+   ],
+   "lead": 0.05,
+   "tail": 0.03
+  },
+  {
+   "i": 109,
+   "text": "types suit your chosen strategy.",
+   "in": 213.47,
+   "out": 215.53,
+   "flags": [],
+   "spoken": [
+    213.52,
+    215.12
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 110,
+   "text": "Perhaps you already know the area,",
+   "in": 215.93,
+   "out": 217.83,
+   "flags": [],
+   "spoken": [
+    215.98,
+    217.36
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 111,
+   "text": "or can inspect and build relationships",
+   "in": 217.83,
+   "out": 219.73,
+   "flags": [],
+   "spoken": [
+    217.9,
+    219.76
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 112,
+   "text": "with agents there.",
+   "in": 219.73,
+   "out": 221.11,
+   "flags": [],
+   "spoken": [
+    219.8,
+    220.6
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 113,
+   "text": "That's a legitimate practical factor.",
+   "in": 221.11,
+   "out": 223.27,
+   "flags": [],
+   "spoken": [
+    221.16,
+    222.84
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 114,
+   "text": "You can keep another market in mind as a",
+   "in": 223.59,
+   "out": 225.37,
+   "flags": [],
+   "spoken": [
+    223.66,
+    225.34
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 115,
+   "text": "secondary option, but don't spread daily",
+   "in": 225.37,
+   "out": 227.79,
+   "flags": [],
+   "spoken": [
+    225.42,
+    227.78
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 116,
+   "text": "activity across many different locations.",
+   "in": 227.79,
+   "out": 230.37,
+   "flags": [],
+   "spoken": [
+    227.86,
+    229.96
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 117,
+   "text": "Consistency is what will help you start",
+   "in": 230.37,
+   "out": 232.37,
+   "flags": [],
+   "spoken": [
+    230.44,
+    232.36
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 118,
+   "text": "recognising local property values and",
+   "in": 232.37,
+   "out": 234.91,
+   "flags": [],
+   "spoken": [
+    233.14,
+    234.9
+   ],
+   "lead": 0.77,
+   "tail": 0.01
+  },
+  {
+   "i": 119,
+   "text": "opportunity signals.",
+   "in": 234.91,
+   "out": 236.39,
+   "flags": [],
+   "spoken": [
+    234.98,
+    235.98
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 120,
+   "text": "When you open a suburb report,",
+   "in": 237.31,
+   "out": 239.11,
+   "flags": [],
+   "spoken": [
+    237.38,
+    238.8
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 121,
+   "text": "resist the urge to look at one number and",
+   "in": 239.11,
+   "out": 241.49,
+   "flags": [],
+   "spoken": [
+    239.18,
+    241.52
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 122,
+   "text": "declare the market good or bad.",
+   "in": 241.49,
+   "out": 243.81,
+   "flags": [],
+   "spoken": [
+    241.56,
+    243.4
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 123,
+   "text": "First, check whether realistic entry",
+   "in": 244.39,
+   "out": 246.51,
+   "flags": [],
+   "spoken": [
+    244.44,
+    246.5
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 124,
+   "text": "prices exist for the property type in your",
+   "in": 246.51,
+   "out": 248.43,
+   "flags": [],
+   "spoken": [
+    246.58,
+    248.48
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 125,
+   "text": "Buy Box.",
+   "in": 248.43,
+   "out": 249.51,
+   "flags": [],
+   "spoken": [
+    248.5,
+    248.94
+   ],
+   "lead": 0.07,
+   "tail": 0.57
+  },
+  {
+   "i": 126,
+   "text": "Second,",
+   "in": 249.51,
+   "out": 250.51,
+   "flags": [],
+   "spoken": [
+    249.58,
+    250.04
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 127,
+   "text": "look at recent comparable sales,",
+   "in": 250.51,
+   "out": 252.85,
+   "flags": [],
+   "spoken": [
+    250.56,
+    252.36
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 128,
+   "text": "ideally properties genuinely similar to",
+   "in": 252.85,
+   "out": 254.91,
+   "flags": [],
+   "spoken": [
+    252.9,
+    254.94
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 129,
+   "text": "the stock you'll target.",
+   "in": 254.91,
+   "out": 256.51,
+   "flags": [],
+   "spoken": [
+    254.98,
+    256.0
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 130,
+   "text": "Third, review whichever market activity",
+   "in": 256.51,
+   "out": 259.05,
+   "flags": [],
+   "spoken": [
+    256.58,
+    259.0
+   ],
+   "lead": 0.07,
+   "tail": 0.05
+  },
+  {
+   "i": 131,
+   "text": "indicators Proptix makes available,",
+   "in": 259.05,
+   "out": 261.33,
+   "flags": [],
+   "spoken": [
+    259.1,
+    260.96
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 132,
+   "text": "such as relevant sale activity,",
+   "in": 261.33,
+   "out": 263.29,
+   "flags": [],
+   "spoken": [
+    261.38,
+    262.88
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 133,
+   "text": "listings or days on market.",
+   "in": 263.29,
+   "out": 265.65,
+   "flags": [],
+   "spoken": [
+    263.36,
+    265.06
+   ],
+   "lead": 0.07,
+   "tail": 0.59
+  },
+  {
+   "i": 134,
+   "text": "Fourth, consider whether the stock offers",
+   "in": 265.65,
+   "out": 267.89,
+   "flags": [],
+   "spoken": [
+    265.72,
+    267.92
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 135,
+   "text": "the renovation, subdivision or development",
+   "in": 267.89,
+   "out": 270.59,
+   "flags": [],
+   "spoken": [
+    267.94,
+    270.62
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 136,
+   "text": "characteristics your strategy needs.",
+   "in": 270.59,
+   "out": 272.93,
+   "flags": [],
+   "spoken": [
+    270.66,
+    272.5
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 137,
+   "text": "Finally, consider your ability to work in",
+   "in": 273.47,
+   "out": 275.83,
+   "flags": [],
+   "spoken": [
+    273.54,
+    275.86
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 138,
+   "text": "that area:",
+   "in": 275.83,
+   "out": 276.79,
+   "flags": [],
+   "spoken": [
+    275.88,
+    276.4
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 139,
+   "text": "inspections, local agents and trade",
+   "in": 276.79,
+   "out": 279.33,
+   "flags": [],
+   "spoken": [
+    276.86,
+    279.3
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 140,
+   "text": "availability.",
+   "in": 279.33,
+   "out": 280.45,
+   "flags": [],
+   "spoken": [
+    279.62,
+    279.98
+   ],
+   "lead": 0.29,
+   "tail": 0.47
+  },
+  {
+   "i": 141,
+   "text": "Where a metric isn't shown or isn't",
+   "in": 280.45,
+   "out": 282.33,
+   "flags": [],
+   "spoken": [
+    280.52,
+    282.36
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 142,
+   "text": "reliable, note the gap rather than",
+   "in": 282.33,
+   "out": 284.61,
+   "flags": [],
+   "spoken": [
+    282.38,
+    284.6
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 143,
+   "text": "guessing.",
+   "in": 284.61,
+   "out": 285.45,
+   "flags": [],
+   "spoken": [
+    284.66,
+    285.04
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 144,
+   "text": "Now let me show you the process in the",
+   "in": 286.37,
+   "out": 287.81,
+   "flags": [],
+   "spoken": [
+    286.42,
+    287.86
+   ],
+   "lead": 0.05,
+   "tail": -0.05
+  },
+  {
+   "i": 145,
+   "text": "platform.",
+   "in": 287.81,
+   "out": 288.89,
+   "flags": [],
+   "spoken": [
+    287.86,
+    288.36
+   ],
+   "lead": 0.05,
+   "tail": 0.53
+  },
+  {
+   "i": 146,
+   "text": "Open Proptix and navigate to the suburb",
+   "in": 288.89,
+   "out": 291.23,
+   "flags": [],
+   "spoken": [
+    288.96,
+    291.18
+   ],
+   "lead": 0.07,
+   "tail": 0.05
+  },
+  {
+   "i": 147,
+   "text": "search or reporting functionality that is",
+   "in": 291.23,
+   "out": 293.33,
+   "flags": [],
+   "spoken": [
+    291.3,
+    293.36
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 148,
+   "text": "available to you.",
+   "in": 293.33,
+   "out": 294.73,
+   "flags": [],
+   "spoken": [
+    293.38,
+    294.16
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 149,
+   "text": "Search for your first candidate suburb and",
+   "in": 294.73,
+   "out": 296.79,
+   "flags": [],
+   "spoken": [
+    294.78,
+    296.78
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 150,
+   "text": "open its report.",
+   "in": 296.79,
+   "out": 298.25,
+   "flags": [],
+   "spoken": [
+    296.86,
+    297.68
+   ],
+   "lead": 0.07,
+   "tail": 0.57
+  },
+  {
+   "i": 151,
+   "text": "Start with the market information that",
+   "in": 298.25,
+   "out": 299.91,
+   "flags": [],
+   "spoken": [
+    298.32,
+    299.88
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 152,
+   "text": "matters for your Buy Box.",
+   "in": 299.91,
+   "out": 301.59,
+   "flags": [],
+   "spoken": [
+    299.98,
+    301.06
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 153,
+   "text": "Take a moment to look at the type of",
+   "in": 301.59,
+   "out": 303.03,
+   "flags": [],
+   "spoken": [
+    301.66,
+    303.02
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 154,
+   "text": "property, current price context and",
+   "in": 303.03,
+   "out": 305.35,
+   "flags": [],
+   "spoken": [
+    303.08,
+    305.34
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 155,
+   "text": "relevant recent sales.",
+   "in": 305.35,
+   "out": 307.11,
+   "flags": [],
+   "spoken": [
+    305.42,
+    306.64
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 156,
+   "text": "Then repeat that process for your second,",
+   "in": 307.11,
+   "out": 309.71,
+   "flags": [],
+   "spoken": [
+    307.18,
+    309.3
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 157,
+   "text": "and if needed third,",
+   "in": 309.71,
+   "out": 310.93,
+   "flags": [],
+   "spoken": [
+    309.76,
+    310.72
+   ],
+   "lead": 0.05,
+   "tail": 0.21
+  },
+  {
+   "i": 158,
+   "text": "candidate market.",
+   "in": 310.93,
+   "out": 312.31,
+   "flags": [],
+   "spoken": [
+    310.98,
+    311.82
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 159,
+   "text": "If a report is missing something,",
+   "in": 312.31,
+   "out": 314.27,
+   "flags": [],
+   "spoken": [
+    312.36,
+    313.96
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 160,
+   "text": "appears dated or has inconsistent",
+   "in": 314.27,
+   "out": 316.33,
+   "flags": [],
+   "spoken": [
+    314.34,
+    316.1
+   ],
+   "lead": 0.07,
+   "tail": 0.23
+  },
+  {
+   "i": 161,
+   "text": "information,",
+   "in": 316.33,
+   "out": 317.39,
+   "flags": [],
+   "spoken": [
+    316.38,
+    316.98
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 162,
+   "text": "note that.",
+   "in": 317.39,
+   "out": 318.39,
+   "flags": [],
+   "spoken": [
+    317.46,
+    317.9
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 163,
+   "text": "We want to use the technology to support a",
+   "in": 318.39,
+   "out": 320.29,
+   "flags": [],
+   "spoken": [
+    318.44,
+    320.3
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 164,
+   "text": "decision, not pretend it can replace",
+   "in": 320.29,
+   "out": 322.31,
+   "flags": [],
+   "spoken": [
+    320.34,
+    322.34
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 165,
+   "text": "judgment.",
+   "in": 322.31,
+   "out": 323.25,
+   "flags": [],
+   "spoken": [
+    322.36,
+    322.8
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 166,
+   "text": "Your market choice and rationale should be",
+   "in": 323.25,
+   "out": 325.27,
+   "flags": [],
+   "spoken": [
+    323.3,
+    325.26
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 167,
+   "text": "recorded within Proptix wherever the",
+   "in": 325.27,
+   "out": 327.35,
+   "flags": [],
+   "spoken": [
+    325.34,
+    327.4
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 168,
+   "text": "current workspace allows.",
+   "in": 327.35,
+   "out": 329.05,
+   "flags": [],
+   "spoken": [
+    327.42,
+    328.64
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 169,
+   "text": "A simple comparison table will help",
+   "in": 329.97,
+   "out": 331.77,
+   "flags": [],
+   "spoken": [
+    330.02,
+    331.8
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 170,
+   "text": "prevent you moving the goalposts between suburbs.",
+   "in": 331.77,
+   "out": 334.69,
+   "flags": [],
+   "spoken": [
+    331.84,
+    334.26
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 171,
+   "text": "For each candidate market,",
+   "in": 334.69,
+   "out": 336.31,
+   "flags": [],
+   "spoken": [
+    334.76,
+    335.98
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 172,
+   "text": "ask the same questions.",
+   "in": 336.31,
+   "out": 337.95,
+   "flags": [],
+   "spoken": [
+    336.36,
+    337.58
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 173,
+   "text": "Does it fit the Buy Box price range?",
+   "in": 337.95,
+   "out": 340.25,
+   "flags": [],
+   "spoken": [
+    338.02,
+    339.94
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 174,
+   "text": "Are the relevant types of properties",
+   "in": 340.25,
+   "out": 341.73,
+   "flags": [],
+   "spoken": [
+    340.3,
+    341.76
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 175,
+   "text": "available?",
+   "in": 341.73,
+   "out": 342.69,
+   "flags": [],
+   "spoken": [
+    341.8,
+    342.26
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 176,
+   "text": "Can you find enough recent sales evidence",
+   "in": 342.69,
+   "out": 344.69,
+   "flags": [],
+   "spoken": [
+    342.76,
+    344.72
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 177,
+   "text": "to inform an assessment?",
+   "in": 344.69,
+   "out": 346.27,
+   "flags": [],
+   "spoken": [
+    344.76,
+    345.86
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 178,
+   "text": "Does the area's housing stock or site",
+   "in": 346.83,
+   "out": 348.77,
+   "flags": [],
+   "spoken": [
+    346.9,
+    348.82
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 179,
+   "text": "profile suit the strategy?",
+   "in": 348.77,
+   "out": 350.55,
+   "flags": [],
+   "spoken": [
+    348.84,
+    350.14
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 180,
+   "text": "And could you realistically inspect,",
+   "in": 350.87,
+   "out": 352.89,
+   "flags": [],
+   "spoken": [
+    350.94,
+    352.72
+   ],
+   "lead": 0.07,
+   "tail": 0.17
+  },
+  {
+   "i": 181,
+   "text": "develop relationships and execute there?",
+   "in": 352.89,
+   "out": 355.47,
+   "flags": [],
+   "spoken": [
+    352.96,
+    354.9
+   ],
+   "lead": 0.07,
+   "tail": 0.57
+  },
+  {
+   "i": 182,
+   "text": "Use Fit, Needs Checking or Not Suitable as",
+   "in": 355.47,
+   "out": 358.15,
+   "flags": [],
+   "spoken": [
+    355.52,
+    358.18
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 183,
+   "text": "your working categories.",
+   "in": 358.15,
+   "out": 359.81,
+   "flags": [],
+   "spoken": [
+    358.2,
+    359.4
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 184,
+   "text": "I'm not asking you to invent a numerical",
+   "in": 360.37,
+   "out": 362.41,
+   "flags": [],
+   "spoken": [
+    360.44,
+    362.38
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 185,
+   "text": "score or rely on a made-up ranking.",
+   "in": 362.41,
+   "out": 364.83,
+   "flags": [],
+   "spoken": [
+    362.46,
+    364.42
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 186,
+   "text": "If something is uncertain,",
+   "in": 365.17,
+   "out": 366.71,
+   "flags": [],
+   "spoken": [
+    365.24,
+    366.3
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 187,
+   "text": "label it honestly and decide what evidence",
+   "in": 366.71,
+   "out": 368.99,
+   "flags": [],
+   "spoken": [
+    366.78,
+    369.02
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 188,
+   "text": "is still required.",
+   "in": 368.99,
+   "out": 370.35,
+   "flags": [],
+   "spoken": [
+    369.06,
+    369.94
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 189,
+   "text": "This part is critical.",
+   "in": 371.27,
+   "out": 372.89,
+   "flags": [],
+   "spoken": [
+    371.32,
+    372.48
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 190,
+   "text": "Market-level information is useful,",
+   "in": 373.53,
+   "out": 375.77,
+   "flags": [],
+   "spoken": [
+    373.6,
+    375.44
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 191,
+   "text": "but it does not replace property-specific",
+   "in": 375.77,
+   "out": 377.93,
+   "flags": [],
+   "spoken": [
+    375.82,
+    377.94
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 192,
+   "text": "due diligence.",
+   "in": 377.93,
+   "out": 379.21,
+   "flags": [],
+   "spoken": [
+    378.0,
+    378.8
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 193,
+   "text": "A report might show older houses,",
+   "in": 379.45,
+   "out": 381.65,
+   "flags": [],
+   "spoken": [
+    379.5,
+    381.36
+   ],
+   "lead": 0.05,
+   "tail": 0.29
+  },
+  {
+   "i": 194,
+   "text": "large blocks or recent strong sales in a suburb.",
+   "in": 381.65,
+   "out": 385.09,
+   "flags": [],
+   "spoken": [
+    381.72,
+    384.68
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 195,
+   "text": "That does not mean a particular block can",
+   "in": 385.09,
+   "out": 386.93,
+   "flags": [],
+   "spoken": [
+    385.16,
+    386.98
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 196,
+   "text": "be subdivided or that a renovation will",
+   "in": 386.93,
+   "out": 389.27,
+   "flags": [],
+   "spoken": [
+    387.0,
+    389.3
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 197,
+   "text": "generate the resale price you hope for.",
+   "in": 389.27,
+   "out": 391.65,
+   "flags": [],
+   "spoken": [
+    389.34,
+    391.12
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 198,
+   "text": "Planning controls,",
+   "in": 391.65,
+   "out": 392.95,
+   "flags": [],
+   "spoken": [
+    391.7,
+    392.78
+   ],
+   "lead": 0.05,
+   "tail": 0.17
+  },
+  {
+   "i": 199,
+   "text": "overlays, environmental constraints,",
+   "in": 392.95,
+   "out": 395.57,
+   "flags": [],
+   "spoken": [
+    393.0,
+    395.26
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 200,
+   "text": "infrastructure requirements,",
+   "in": 395.57,
+   "out": 397.31,
+   "flags": [],
+   "spoken": [
+    395.64,
+    397.0
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 201,
+   "text": "builder feasibility and the actual",
+   "in": 397.31,
+   "out": 399.05,
+   "flags": [],
+   "spoken": [
+    397.36,
+    399.06
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 202,
+   "text": "property condition all need checking later.",
+   "in": 399.05,
+   "out": 401.87,
+   "flags": [],
+   "spoken": [
+    399.1,
+    401.42
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 203,
+   "text": "The same goes for forecasts:",
+   "in": 401.87,
+   "out": 403.61,
+   "flags": [],
+   "spoken": [
+    401.94,
+    403.32
+   ],
+   "lead": 0.07,
+   "tail": 0.29
+  },
+  {
+   "i": 204,
+   "text": "do not interpret one chart as a guarantee",
+   "in": 403.61,
+   "out": 406.05,
+   "flags": [],
+   "spoken": [
+    403.68,
+    406.02
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 205,
+   "text": "of future price growth or profit.",
+   "in": 406.05,
+   "out": 408.09,
+   "flags": [],
+   "spoken": [
+    406.12,
+    407.7
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 206,
+   "text": "We are building a shortlist of markets to",
+   "in": 408.09,
+   "out": 409.89,
+   "flags": [],
+   "spoken": [
+    408.16,
+    409.88
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 207,
+   "text": "investigate, not approving a project today.",
+   "in": 409.89,
+   "out": 412.69,
+   "flags": [],
+   "spoken": [
+    409.94,
+    412.28
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 208,
+   "text": "When you research a suburb,",
+   "in": 413.61,
+   "out": 415.15,
+   "flags": [],
+   "spoken": [
+    413.66,
+    414.86
+   ],
+   "lead": 0.05,
+   "tail": 0.29
+  },
+  {
+   "i": 209,
+   "text": "uncertainty is normal.",
+   "in": 415.15,
+   "out": 416.93,
+   "flags": [],
+   "spoken": [
+    415.2,
+    416.46
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 210,
+   "text": "You might see a small number of recent",
+   "in": 416.93,
+   "out": 418.79,
+   "flags": [],
+   "spoken": [
+    417.0,
+    418.8
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 211,
+   "text": "comparable sales or conflicting price",
+   "in": 418.79,
+   "out": 421.09,
+   "flags": [],
+   "spoken": [
+    418.84,
+    421.1
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 212,
+   "text": "estimates.",
+   "in": 421.09,
+   "out": 422.17,
+   "flags": [],
+   "spoken": [
+    421.14,
+    421.64
+   ],
+   "lead": 0.05,
+   "tail": 0.53
+  },
+  {
+   "i": 213,
+   "text": "Some Proptix data may not be available for",
+   "in": 422.17,
+   "out": 424.47,
+   "flags": [],
+   "spoken": [
+    422.24,
+    424.52
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 214,
+   "text": "the market or property type you're looking at.",
+   "in": 424.47,
+   "out": 427.15,
+   "flags": [],
+   "spoken": [
+    424.54,
+    426.64
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 215,
+   "text": "There may be planning or environmental",
+   "in": 427.15,
+   "out": 429.11,
+   "flags": [],
+   "spoken": [
+    427.22,
+    429.1
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 216,
+   "text": "issues you can only assess once you have a",
+   "in": 429.11,
+   "out": 431.31,
+   "flags": [],
+   "spoken": [
+    429.18,
+    431.34
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 217,
+   "text": "specific property.",
+   "in": 431.31,
+   "out": 432.71,
+   "flags": [],
+   "spoken": [
+    431.38,
+    432.16
+   ],
+   "lead": 0.07,
+   "tail": 0.55
+  },
+  {
+   "i": 218,
+   "text": "And you may not yet know how accessible a",
+   "in": 432.71,
+   "out": 434.57,
+   "flags": [],
+   "spoken": [
+    432.78,
+    434.58
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 219,
+   "text": "local builder or agent network will be.",
+   "in": 434.57,
+   "out": 437.09,
+   "flags": [],
+   "spoken": [
+    434.64,
+    436.66
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 220,
+   "text": "Don't ignore those limitations;",
+   "in": 437.61,
+   "out": 439.43,
+   "flags": [],
+   "spoken": [
+    437.68,
+    439.16
+   ],
+   "lead": 0.07,
+   "tail": 0.27
+  },
+  {
+   "i": 221,
+   "text": "record them.",
+   "in": 439.43,
+   "out": 440.53,
+   "flags": [],
+   "spoken": [
+    439.5,
+    440.02
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 222,
+   "text": "A good operator can distinguish between a",
+   "in": 440.53,
+   "out": 442.39,
+   "flags": [],
+   "spoken": [
+    440.6,
+    442.36
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 223,
+   "text": "fact, an estimate and something still",
+   "in": 442.39,
+   "out": 445.27,
+   "flags": [],
+   "spoken": [
+    442.46,
+    445.26
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 224,
+   "text": "requiring verification.",
+   "in": 445.27,
+   "out": 447.17,
+   "flags": [],
+   "spoken": [
+    445.34,
+    446.56
+   ],
+   "lead": 0.07,
+   "tail": 0.61
+  },
+  {
+   "i": 225,
+   "text": "That record gives you better questions to",
+   "in": 447.17,
+   "out": 449.13,
+   "flags": [],
+   "spoken": [
+    447.22,
+    449.06
+   ],
+   "lead": 0.05,
+   "tail": 0.07
+  },
+  {
+   "i": 226,
+   "text": "ask when you move into real properties on",
+   "in": 449.13,
+   "out": 451.17,
+   "flags": [],
+   "spoken": [
+    449.18,
+    451.22
+   ],
+   "lead": 0.05,
+   "tail": -0.05
+  },
+  {
+   "i": 227,
+   "text": "Days 3 and 4.",
+   "in": 451.17,
+   "out": 452.51,
+   "flags": [],
+   "spoken": [
+    451.28,
+    452.2
+   ],
+   "lead": 0.11,
+   "tail": 0.31
+  },
+  {
+   "i": 228,
+   "text": "Now it's decision time.",
+   "in": 453.43,
+   "out": 455.27,
+   "flags": [],
+   "spoken": [
+    453.48,
+    454.86
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 229,
+   "text": "Based on your comparison,",
+   "in": 455.27,
+   "out": 456.87,
+   "flags": [],
+   "spoken": [
+    455.34,
+    456.56
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 230,
+   "text": "choose one primary market for the upcoming",
+   "in": 456.87,
+   "out": 459.21,
+   "flags": [],
+   "spoken": [
+    456.94,
+    459.2
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 231,
+   "text": "search cycle.",
+   "in": 459.21,
+   "out": 460.51,
+   "flags": [],
+   "spoken": [
+    459.26,
+    459.9
+   ],
+   "lead": 0.05,
+   "tail": 0.61
+  },
+  {
+   "i": 232,
+   "text": "Keep your reasoning simple.",
+   "in": 460.51,
+   "out": 462.19,
+   "flags": [],
+   "spoken": [
+    460.56,
+    461.7
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 233,
+   "text": "You might say,",
+   "in": 462.19,
+   "out": 463.41,
+   "flags": [],
+   "spoken": [
+    462.24,
+    462.86
+   ],
+   "lead": 0.05,
+   "tail": 0.55
+  },
+  {
+   "i": 234,
+   "text": "\u201cI have chosen this suburb because the",
+   "in": 463.41,
+   "out": 464.93,
+   "flags": [],
+   "spoken": [
+    463.48,
+    464.96
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 235,
+   "text": "property types and indicative prices match",
+   "in": 464.93,
+   "out": 467.21,
+   "flags": [],
+   "spoken": [
+    464.98,
+    467.22
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 236,
+   "text": "my Buy Box,",
+   "in": 467.21,
+   "out": 468.33,
+   "flags": [],
+   "spoken": [
+    467.26,
+    467.86
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 237,
+   "text": "there appears to be enough relevant stock",
+   "in": 468.33,
+   "out": 470.09,
+   "flags": [],
+   "spoken": [
+    468.4,
+    470.1
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 238,
+   "text": "to investigate, and I can inspect and",
+   "in": 470.09,
+   "out": 472.23,
+   "flags": [],
+   "spoken": [
+    470.16,
+    472.24
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 239,
+   "text": "build agent relationships there.\u201d",
+   "in": 472.23,
+   "out": 474.19,
+   "flags": [],
+   "spoken": [
+    472.3,
+    473.74
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 240,
+   "text": "That's far stronger than saying,",
+   "in": 474.19,
+   "out": 476.19,
+   "flags": [],
+   "spoken": [
+    474.24,
+    475.8
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 241,
+   "text": "\u201cI heard the suburb is going to boom.\u201d",
+   "in": 476.19,
+   "out": 478.31,
+   "flags": [],
+   "spoken": [
+    476.24,
+    477.74
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 242,
+   "text": "If there's another suitable area,",
+   "in": 478.31,
+   "out": 479.93,
+   "flags": [],
+   "spoken": [
+    478.36,
+    479.64
+   ],
+   "lead": 0.05,
+   "tail": 0.29
+  },
+  {
+   "i": 243,
+   "text": "keep it as a secondary watchlist rather",
+   "in": 479.93,
+   "out": 481.85,
+   "flags": [],
+   "spoken": [
+    480.0,
+    481.9
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 244,
+   "text": "than splitting your attention equally.",
+   "in": 481.85,
+   "out": 483.75,
+   "flags": [],
+   "spoken": [
+    481.92,
+    483.32
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 245,
+   "text": "Finally,",
+   "in": 483.75,
+   "out": 484.67,
+   "flags": [],
+   "spoken": [
+    483.82,
+    484.2
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 246,
+   "text": "identify one material question that still",
+   "in": 484.67,
+   "out": 486.85,
+   "flags": [],
+   "spoken": [
+    484.72,
+    486.86
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 247,
+   "text": "needs testing.",
+   "in": 486.85,
+   "out": 487.99,
+   "flags": [],
+   "spoken": [
+    486.92,
+    487.6
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 248,
+   "text": "That might relate to sales evidence,",
+   "in": 487.99,
+   "out": 489.87,
+   "flags": [],
+   "spoken": [
+    488.06,
+    489.66
+   ],
+   "lead": 0.07,
+   "tail": 0.21
+  },
+  {
+   "i": 249,
+   "text": "particular property characteristics or the",
+   "in": 489.87,
+   "out": 492.03,
+   "flags": [],
+   "spoken": [
+    489.94,
+    492.04
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 250,
+   "text": "practical delivery pathway.",
+   "in": 492.03,
+   "out": 493.79,
+   "flags": [],
+   "spoken": [
+    492.08,
+    493.38
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 251,
+   "text": "Once you've made the decision,",
+   "in": 494.71,
+   "out": 496.15,
+   "flags": [],
+   "spoken": [
+    494.78,
+    495.84
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 252,
+   "text": "save the output in Proptix.",
+   "in": 496.15,
+   "out": 498.33,
+   "flags": [],
+   "spoken": [
+    496.2,
+    497.78
+   ],
+   "lead": 0.05,
+   "tail": 0.55
+  },
+  {
+   "i": 253,
+   "text": "At minimum, you need one primary target market,",
+   "in": 498.33,
+   "out": 501.71,
+   "flags": [],
+   "spoken": [
+    498.4,
+    501.3
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 254,
+   "text": "the reasons it fits your Buy Box,",
+   "in": 501.71,
+   "out": 503.71,
+   "flags": [],
+   "spoken": [
+    501.78,
+    503.28
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 255,
+   "text": "and the key uncertainty you're going to",
+   "in": 503.71,
+   "out": 505.35,
+   "flags": [],
+   "spoken": [
+    503.76,
+    505.32
+   ],
+   "lead": 0.05,
+   "tail": 0.03
+  },
+  {
+   "i": 256,
+   "text": "check as you begin looking at real",
+   "in": 505.35,
+   "out": 506.95,
+   "flags": [],
+   "spoken": [
+    505.4,
+    506.96
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 257,
+   "text": "property opportunities.",
+   "in": 506.95,
+   "out": 508.61,
+   "flags": [],
+   "spoken": [
+    507.0,
+    508.06
+   ],
+   "lead": 0.05,
+   "tail": 0.55
+  },
+  {
+   "i": 258,
+   "text": "You can retain useful suburb reports or",
+   "in": 508.61,
+   "out": 510.97,
+   "flags": [],
+   "spoken": [
+    508.68,
+    510.96
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 259,
+   "text": "links where the current Proptix",
+   "in": 510.97,
+   "out": 512.71,
+   "flags": [],
+   "spoken": [
+    511.02,
+    512.68
+   ],
+   "lead": 0.05,
+   "tail": 0.03
+  },
+  {
+   "i": 260,
+   "text": "functionality allows.",
+   "in": 512.71,
+   "out": 514.31,
+   "flags": [],
+   "spoken": [
+    512.76,
+    513.88
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 261,
+   "text": "You should not have to fill in an",
+   "in": 514.77,
+   "out": 516.15,
+   "flags": [],
+   "spoken": [
+    514.84,
+    516.18
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 262,
+   "text": "additional CircleO form that duplicates",
+   "in": 516.15,
+   "out": 518.25,
+   "flags": [],
+   "spoken": [
+    516.22,
+    518.28
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 263,
+   "text": "your profile or market work.",
+   "in": 518.25,
+   "out": 520.23,
+   "flags": [],
+   "spoken": [
+    518.3,
+    519.82
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 264,
+   "text": "Before you mark Day 2 complete,",
+   "in": 521.15,
+   "out": 523.29,
+   "flags": [],
+   "spoken": [
+    520.74,
+    522.98
+   ],
+   "lead": -0.41,
+   "tail": 0.31
+  },
+  {
+   "i": 265,
+   "text": "run through the checklist.",
+   "in": 523.29,
+   "out": 525.05,
+   "flags": [],
+   "spoken": [
+    523.36,
+    524.56
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 266,
+   "text": "Did you review the Buy Box you made",
+   "in": 525.05,
+   "out": 526.65,
+   "flags": [],
+   "spoken": [
+    525.12,
+    526.68
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 267,
+   "text": "yesterday?",
+   "in": 526.65,
+   "out": 527.73,
+   "flags": [],
+   "spoken": [
+    526.7,
+    527.16
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 268,
+   "text": "Did you research two or three markets",
+   "in": 527.73,
+   "out": 529.73,
+   "flags": [],
+   "spoken": [
+    527.78,
+    529.72
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 269,
+   "text": "using Proptix?",
+   "in": 529.73,
+   "out": 530.87,
+   "flags": [],
+   "spoken": [
+    529.8,
+    530.46
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 270,
+   "text": "Did you compare relevant prices,",
+   "in": 531.11,
+   "out": 533.21,
+   "flags": [],
+   "spoken": [
+    531.18,
+    532.88
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 271,
+   "text": "sales and availability",
+   "in": 533.21,
+   "out": 534.97,
+   "flags": [],
+   "spoken": [
+    533.26,
+    534.54
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 272,
+   "text": "rather than relying on one headline number?",
+   "in": 534.97,
+   "out": 537.47,
+   "flags": [],
+   "spoken": [
+    535.02,
+    537.06
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 273,
+   "text": "Did you record any gaps or site-specific",
+   "in": 538.03,
+   "out": 540.51,
+   "flags": [],
+   "spoken": [
+    538.08,
+    540.52
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 274,
+   "text": "assumptions that still need checking?",
+   "in": 540.51,
+   "out": 542.55,
+   "flags": [],
+   "spoken": [
+    540.56,
+    542.14
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 275,
+   "text": "And, most importantly,",
+   "in": 542.55,
+   "out": 544.37,
+   "flags": [],
+   "spoken": [
+    542.62,
+    544.04
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 276,
+   "text": "have you chosen one primary market and",
+   "in": 544.37,
+   "out": 546.73,
+   "flags": [],
+   "spoken": [
+    544.44,
+    546.66
+   ],
+   "lead": 0.07,
+   "tail": 0.07
+  },
+  {
+   "i": 277,
+   "text": "saved the reasons for that choice?",
+   "in": 546.73,
+   "out": 548.91,
+   "flags": [],
+   "spoken": [
+    546.8,
+    548.3
+   ],
+   "lead": 0.07,
+   "tail": 0.61
+  },
+  {
+   "i": 278,
+   "text": "If yes, you're ready for Day 3.",
+   "in": 548.91,
+   "out": 551.37,
+   "flags": [],
+   "spoken": [
+    548.98,
+    550.84
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 279,
+   "text": "Tomorrow we move from suburbs to actual",
+   "in": 551.37,
+   "out": 553.61,
+   "flags": [],
+   "spoken": [
+    551.4,
+    553.62
+   ],
+   "lead": 0.03,
+   "tail": -0.01
+  },
+  {
+   "i": 280,
+   "text": "properties: we're going to build your",
+   "in": 553.61,
+   "out": 555.51,
+   "flags": [],
+   "spoken": [
+    553.68,
+    555.48
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 281,
+   "text": "first shortlist and start feeding your",
+   "in": 555.51,
+   "out": 557.37,
+   "flags": [],
+   "spoken": [
+    555.56,
+    557.38
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 282,
+   "text": "Proptix pipeline with opportunities that",
+   "in": 557.37,
+   "out": 559.43,
+   "flags": [],
+   "spoken": [
+    557.42,
+    559.44
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 283,
+   "text": "match both your Buy Box and your chosen market.",
+   "in": 559.43,
+   "out": 562.57,
+   "flags": [],
+   "spoken": [
+    559.5,
+    562.14
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  }
+ ]
+}

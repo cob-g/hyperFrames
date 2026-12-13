@@ -1,0 +1,677 @@
+[
+  {
+    "text": "Welcome",
+    "start": 0.4,
+    "end": 0.8
+  },
+  {
+    "text": "to",
+    "start": 0.8,
+    "end": 0.95
+  },
+  {
+    "text": "day",
+    "start": 1.04,
+    "end": 1.36
+  },
+  {
+    "text": "one",
+    "start": 1.36,
+    "end": 1.66
+  },
+  {
+    "text": "of",
+    "start": 1.73,
+    "end": 1.83
+  },
+  {
+    "text": "the",
+    "start": 1.87,
+    "end": 1.91
+  },
+  {
+    "text": "PropTix",
+    "start": 2.08,
+    "end": 2.5
+  },
+  {
+    "text": "seven-day",
+    "start": 2.88,
+    "end": 3.41
+  },
+  {
+    "text": "deal",
+    "start": 3.48,
+    "end": 3.83
+  },
+  {
+    "text": "cycle.",
+    "start": 3.83,
+    "end": 4.68
+  },
+  {
+    "text": "Today,",
+    "start": 4.8,
+    "end": 5.07
+  },
+  {
+    "text": "we're",
+    "start": 5.09,
+    "end": 5.28
+  },
+  {
+    "text": "going",
+    "start": 5.36,
+    "end": 5.62
+  },
+  {
+    "text": "to",
+    "start": 5.62,
+    "end": 5.73
+  },
+  {
+    "text": "do",
+    "start": 5.73,
+    "end": 5.84
+  },
+  {
+    "text": "something",
+    "start": 5.84,
+    "end": 6.34
+  },
+  {
+    "text": "that",
+    "start": 6.41,
+    "end": 6.59
+  },
+  {
+    "text": "sounds",
+    "start": 6.76,
+    "end": 7.18
+  },
+  {
+    "text": "simple,",
+    "start": 7.56,
+    "end": 7.72
+  },
+  {
+    "text": "but",
+    "start": 7.84,
+    "end": 7.91
+  },
+  {
+    "text": "can",
+    "start": 7.91,
+    "end": 8.13
+  },
+  {
+    "text": "make",
+    "start": 8.13,
+    "end": 8.32
+  },
+  {
+    "text": "a",
+    "start": 8.4,
+    "end": 8.41
+  },
+  {
+    "text": "huge",
+    "start": 8.41,
+    "end": 8.66
+  },
+  {
+    "text": "difference",
+    "start": 8.66,
+    "end": 9.32
+  },
+  {
+    "text": "to",
+    "start": 9.44,
+    "end": 9.45
+  },
+  {
+    "text": "the",
+    "start": 9.48,
+    "end": 9.49
+  },
+  {
+    "text": "way",
+    "start": 9.72,
+    "end": 9.83
+  },
+  {
+    "text": "you",
+    "start": 9.83,
+    "end": 10.02
+  },
+  {
+    "text": "find",
+    "start": 10.02,
+    "end": 10.27
+  },
+  {
+    "text": "and",
+    "start": 10.28,
+    "end": 10.47
+  },
+  {
+    "text": "assess",
+    "start": 10.47,
+    "end": 10.86
+  },
+  {
+    "text": "property",
+    "start": 10.86,
+    "end": 11.23
+  },
+  {
+    "text": "opportunities.",
+    "start": 11.4,
+    "end": 12.48
+  },
+  {
+    "text": "We're",
+    "start": 12.6,
+    "end": 12.83
+  },
+  {
+    "text": "going",
+    "start": 12.89,
+    "end": 13.18
+  },
+  {
+    "text": "to",
+    "start": 13.18,
+    "end": 13.29
+  },
+  {
+    "text": "define",
+    "start": 13.36,
+    "end": 13.75
+  },
+  {
+    "text": "your",
+    "start": 13.75,
+    "end": 14.03
+  },
+  {
+    "text": "property",
+    "start": 14.03,
+    "end": 14.6
+  },
+  {
+    "text": "buy",
+    "start": 14.6,
+    "end": 14.77
+  },
+  {
+    "text": "box.",
+    "start": 14.81,
+    "end": 15.25
+  },
+  {
+    "text": "I",
+    "start": 15.25,
+    "end": 15.41
+  },
+  {
+    "text": "see",
+    "start": 15.41,
+    "end": 15.49
+  },
+  {
+    "text": "people",
+    "start": 15.69,
+    "end": 16.01
+  },
+  {
+    "text": "spend",
+    "start": 16.01,
+    "end": 16.38
+  },
+  {
+    "text": "hours",
+    "start": 16.38,
+    "end": 16.75
+  },
+  {
+    "text": "looking",
+    "start": 16.75,
+    "end": 17.19
+  },
+  {
+    "text": "at",
+    "start": 17.36,
+    "end": 17.44
+  },
+  {
+    "text": "listings",
+    "start": 17.44,
+    "end": 17.78
+  },
+  {
+    "text": "without",
+    "start": 17.78,
+    "end": 18.49
+  },
+  {
+    "text": "being",
+    "start": 18.49,
+    "end": 18.68
+  },
+  {
+    "text": "completely",
+    "start": 18.76,
+    "end": 19.31
+  },
+  {
+    "text": "clear",
+    "start": 19.31,
+    "end": 19.59
+  },
+  {
+    "text": "on",
+    "start": 19.59,
+    "end": 19.71
+  },
+  {
+    "text": "what",
+    "start": 19.71,
+    "end": 19.89
+  },
+  {
+    "text": "they're",
+    "start": 19.95,
+    "end": 20.26
+  },
+  {
+    "text": "looking",
+    "start": 20.37,
+    "end": 20.58
+  },
+  {
+    "text": "for.",
+    "start": 20.91,
+    "end": 21.1
+  },
+  {
+    "text": "They",
+    "start": 21.22,
+    "end": 21.37
+  },
+  {
+    "text": "get",
+    "start": 21.5,
+    "end": 21.57
+  },
+  {
+    "text": "excited",
+    "start": 21.57,
+    "end": 22.04
+  },
+  {
+    "text": "by",
+    "start": 22.04,
+    "end": 22.18
+  },
+  {
+    "text": "a",
+    "start": 22.18,
+    "end": 22.24
+  },
+  {
+    "text": "beautiful",
+    "start": 22.24,
+    "end": 22.85
+  },
+  {
+    "text": "renovation,",
+    "start": 22.85,
+    "end": 23.6
+  },
+  {
+    "text": "a",
+    "start": 23.6,
+    "end": 24.12
+  },
+  {
+    "text": "cheap",
+    "start": 24.12,
+    "end": 24.14
+  },
+  {
+    "text": "block",
+    "start": 24.14,
+    "end": 24.49
+  },
+  {
+    "text": "of",
+    "start": 24.49,
+    "end": 24.63
+  },
+  {
+    "text": "land",
+    "start": 24.63,
+    "end": 24.91
+  },
+  {
+    "text": "or",
+    "start": 24.91,
+    "end": 25.05
+  },
+  {
+    "text": "a",
+    "start": 25.05,
+    "end": 25.12
+  },
+  {
+    "text": "development",
+    "start": 25.12,
+    "end": 25.89
+  },
+  {
+    "text": "opportunity,",
+    "start": 25.9,
+    "end": 26.72
+  },
+  {
+    "text": "but",
+    "start": 26.84,
+    "end": 26.9
+  },
+  {
+    "text": "it",
+    "start": 26.9,
+    "end": 27.12
+  },
+  {
+    "text": "might",
+    "start": 27.12,
+    "end": 27.33
+  },
+  {
+    "text": "not",
+    "start": 27.4,
+    "end": 27.51
+  },
+  {
+    "text": "suit",
+    "start": 27.51,
+    "end": 27.67
+  },
+  {
+    "text": "their",
+    "start": 27.76,
+    "end": 28.07
+  },
+  {
+    "text": "finances,",
+    "start": 28.07,
+    "end": 28.72
+  },
+  {
+    "text": "experience",
+    "start": 29.12,
+    "end": 29.53
+  },
+  {
+    "text": "or",
+    "start": 29.6,
+    "end": 29.67
+  },
+  {
+    "text": "overall",
+    "start": 29.76,
+    "end": 30.36
+  },
+  {
+    "text": "strategy.",
+    "start": 30.36,
+    "end": 31.25
+  },
+  {
+    "text": "That's",
+    "start": 31.48,
+    "end": 31.73
+  },
+  {
+    "text": "what",
+    "start": 31.77,
+    "end": 31.96
+  },
+  {
+    "text": "we",
+    "start": 32.04,
+    "end": 32.1
+  },
+  {
+    "text": "want",
+    "start": 32.1,
+    "end": 32.31
+  },
+  {
+    "text": "to",
+    "start": 32.4,
+    "end": 32.47
+  },
+  {
+    "text": "avoid.",
+    "start": 32.47,
+    "end": 33
+  },
+  {
+    "text": "By",
+    "start": 33.12,
+    "end": 33.14
+  },
+  {
+    "text": "the",
+    "start": 33.14,
+    "end": 33.4
+  },
+  {
+    "text": "end",
+    "start": 33.4,
+    "end": 33.56
+  },
+  {
+    "text": "of",
+    "start": 33.56,
+    "end": 33.7
+  },
+  {
+    "text": "today,",
+    "start": 33.7,
+    "end": 34.22
+  },
+  {
+    "text": "you'll",
+    "start": 34.34,
+    "end": 34.39
+  },
+  {
+    "text": "have",
+    "start": 34.62,
+    "end": 34.76
+  },
+  {
+    "text": "a",
+    "start": 34.76,
+    "end": 34.81
+  },
+  {
+    "text": "clear",
+    "start": 34.81,
+    "end": 35.03
+  },
+  {
+    "text": "set",
+    "start": 35.1,
+    "end": 35.17
+  },
+  {
+    "text": "of",
+    "start": 35.26,
+    "end": 35.35
+  },
+  {
+    "text": "criteria",
+    "start": 35.35,
+    "end": 35.84
+  },
+  {
+    "text": "to",
+    "start": 35.84,
+    "end": 35.96
+  },
+  {
+    "text": "guide",
+    "start": 35.96,
+    "end": 36.13
+  },
+  {
+    "text": "your",
+    "start": 36.3,
+    "end": 36.51
+  },
+  {
+    "text": "search",
+    "start": 36.51,
+    "end": 36.75
+  },
+  {
+    "text": "and",
+    "start": 37.04,
+    "end": 37.13
+  },
+  {
+    "text": "you'll",
+    "start": 37.32,
+    "end": 37.52
+  },
+  {
+    "text": "confirm",
+    "start": 37.6,
+    "end": 38.06
+  },
+  {
+    "text": "that",
+    "start": 38.06,
+    "end": 38.35
+  },
+  {
+    "text": "information",
+    "start": 38.35,
+    "end": 39.09
+  },
+  {
+    "text": "in",
+    "start": 39.25,
+    "end": 39.29
+  },
+  {
+    "text": "PropTix.",
+    "start": 39.29,
+    "end": 40.06
+  },
+  {
+    "text": "We're",
+    "start": 40.17,
+    "end": 40.33
+  },
+  {
+    "text": "not",
+    "start": 40.46,
+    "end": 40.49
+  },
+  {
+    "text": "buying",
+    "start": 40.49,
+    "end": 40.82
+  },
+  {
+    "text": "a",
+    "start": 40.82,
+    "end": 40.87
+  },
+  {
+    "text": "property",
+    "start": 40.87,
+    "end": 41.32
+  },
+  {
+    "text": "today",
+    "start": 41.32,
+    "end": 41.64
+  },
+  {
+    "text": "and",
+    "start": 41.76,
+    "end": 41.83
+  },
+  {
+    "text": "we're",
+    "start": 41.95,
+    "end": 42.14
+  },
+  {
+    "text": "not",
+    "start": 42.14,
+    "end": 42.33
+  },
+  {
+    "text": "doing",
+    "start": 42.33,
+    "end": 42.59
+  },
+  {
+    "text": "a",
+    "start": 42.68,
+    "end": 42.71
+  },
+  {
+    "text": "full",
+    "start": 42.71,
+    "end": 42.96
+  },
+  {
+    "text": "feasibility.",
+    "start": 42.96,
+    "end": 43.82
+  },
+  {
+    "text": "We're",
+    "start": 43.99,
+    "end": 44.16
+  },
+  {
+    "text": "getting",
+    "start": 44.29,
+    "end": 44.48
+  },
+  {
+    "text": "focused",
+    "start": 44.56,
+    "end": 44.96
+  },
+  {
+    "text": "before",
+    "start": 44.96,
+    "end": 45.3
+  },
+  {
+    "text": "the",
+    "start": 45.3,
+    "end": 45.47
+  },
+  {
+    "text": "search",
+    "start": 45.47,
+    "end": 45.79
+  },
+  {
+    "text": "begins.",
+    "start": 45.96,
+    "end": 46.32
+  }
+]

@@ -1,0 +1,694 @@
+{
+  "duration": 635.58,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Day 7 · Review and set your target",
+      "headline": "Step back, then *move*",
+      "exitAt": 49.1
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 49.85,
+      "kicker": "Today's outcome",
+      "headline": "Clarity, not a *purchase*",
+      "exitAt": 93.38
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 94.63,
+      "kicker": "Look back",
+      "headline": "Six connected *outputs*",
+      "exitAt": 138.42
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 139.17,
+      "kicker": "Five steps",
+      "headline": "Review, decide, *plan*",
+      "exitAt": 181.5
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 182.25,
+      "kicker": "Review the evidence",
+      "headline": "Useful outputs, not *tutorials*",
+      "exitAt": 224.26
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 225.01,
+      "kicker": "Pipeline status",
+      "headline": "One status per *property*",
+      "exitAt": 266.86
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 267.61,
+      "kicker": "Patterns",
+      "headline": "Let the *pattern* inform you",
+      "exitAt": 307.9
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 308.65,
+      "kicker": "Your blocker",
+      "headline": "Make the blocker *specific*",
+      "exitAt": 353.46
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 354.21,
+      "kicker": "Example",
+      "headline": "Give the blocker an *owner*",
+      "exitAt": 396.06
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 396.81,
+      "kicker": "30-day outcome",
+      "headline": "One *measurable* outcome",
+      "exitAt": 441.88
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 442.63,
+      "kicker": "Weekly route",
+      "headline": "Destination and *route*",
+      "exitAt": 485.52
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 486.27,
+      "kicker": "Weekly rhythm",
+      "headline": "Survive a *busy week*",
+      "exitAt": 528.18
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "lesson",
+      "start": 528.93,
+      "kicker": "In the platform",
+      "headline": "Save your plan in *Proptix*",
+      "exitAt": 577.68
+    },
+    {
+      "id": "ch14",
+      "num": 13,
+      "type": "outro",
+      "start": 578.93,
+      "exitAt": 628.63
+    },
+    {
+      "id": "ch15",
+      "num": 13,
+      "type": "endcard",
+      "start": 629.38,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 7.07,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 7.47,
+      "what": "ch01 headline \"Step back, then move\""
+    },
+    {
+      "t": 9.36,
+      "what": "ch01-b1 chip \"Buy Box\""
+    },
+    {
+      "t": 11.24,
+      "what": "ch01-b1 chip \"Market\""
+    },
+    {
+      "t": 12.96,
+      "what": "ch01-b1 chip \"Shortlist\""
+    },
+    {
+      "t": 15,
+      "what": "ch01-b1 chip \"Analysis\""
+    },
+    {
+      "t": 16.92,
+      "what": "ch01-b1 chip \"Agent\""
+    },
+    {
+      "t": 18.54,
+      "what": "ch01-b1 chip \"Feasibility\""
+    },
+    {
+      "t": 25.68,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 26.86,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 29.74,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 31.81,
+      "what": "ch01-b3 clears the stage"
+    },
+    {
+      "t": 32.26,
+      "what": "ch01-b3 meter \"By the end of this lesson\""
+    },
+    {
+      "t": 43.96,
+      "what": "ch01-b3 meter \"A finish line\""
+    },
+    {
+      "t": 49.1,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 50.7,
+      "what": "ch02 headline \"Clarity, not a purchase\""
+    },
+    {
+      "t": 52.1,
+      "what": "ch02-b1 meter \"A purchase or an offer\""
+    },
+    {
+      "t": 60.65,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 61.1,
+      "what": "ch02-b2 row \"Your evidence in Proptix\""
+    },
+    {
+      "t": 72.26,
+      "what": "ch02-b2 row \"A decision on each property\""
+    },
+    {
+      "t": 78.04,
+      "what": "ch02-b2 row \"The one blocker\""
+    },
+    {
+      "t": 81.52,
+      "what": "ch02-b2 row \"One 30-day outcome\""
+    },
+    {
+      "t": 88.88,
+      "what": "ch02-b3 callout"
+    },
+    {
+      "t": 93.38,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 93.98,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 95.33,
+      "what": "ch03 headline \"Six connected outputs\""
+    },
+    {
+      "t": 97.94,
+      "what": "ch03-b1 node \"Day 1: Buy Box\""
+    },
+    {
+      "t": 100.6,
+      "what": "ch03-b1 node \"Day 2: market\""
+    },
+    {
+      "t": 104.5,
+      "what": "ch03-b1 node \"Day 3: shortlist\""
+    },
+    {
+      "t": 107.74,
+      "what": "ch03-b1 node \"Day 4: analysis\""
+    },
+    {
+      "t": 113.82,
+      "what": "ch03-b1 node \"Day 5: agent\""
+    },
+    {
+      "t": 119.4,
+      "what": "ch03-b1 node \"Day 6: feasibility\""
+    },
+    {
+      "t": 125.83,
+      "what": "ch03-b1 complete (green)"
+    },
+    {
+      "t": 129.74,
+      "what": "ch03-b2 chip \"What held up?\""
+    },
+    {
+      "t": 131.36,
+      "what": "ch03-b2 chip \"What changed?\""
+    },
+    {
+      "t": 132.36,
+      "what": "ch03-b2 chip \"Still unknown?\""
+    },
+    {
+      "t": 133.76,
+      "what": "ch03-b3 callout"
+    },
+    {
+      "t": 138.42,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 140.02,
+      "what": "ch04 headline \"Review, decide, plan\""
+    },
+    {
+      "t": 142.02,
+      "what": "ch04-b1 row \"Review the evidence\""
+    },
+    {
+      "t": 145.44,
+      "what": "ch04-b1 row \"Assign a status\""
+    },
+    {
+      "t": 151.58,
+      "what": "ch04-b1 row \"Choose the blocker\""
+    },
+    {
+      "t": 157.88,
+      "what": "ch04-b1 row \"One 30-day outcome\""
+    },
+    {
+      "t": 163.6,
+      "what": "ch04-b1 row \"A weekly rhythm\""
+    },
+    {
+      "t": 168.36,
+      "what": "ch04-b2 card \"Repeat parts of the process\""
+    },
+    {
+      "t": 181.5,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 183.1,
+      "what": "ch05 headline \"Useful outputs, not tutorials\""
+    },
+    {
+      "t": 189.04,
+      "what": "ch05-b1 card 0"
+    },
+    {
+      "t": 191.1,
+      "what": "ch05-b1 card 1"
+    },
+    {
+      "t": 194.54,
+      "what": "ch05-b1 card 2"
+    },
+    {
+      "t": 197.02,
+      "what": "ch05-b1 card 3"
+    },
+    {
+      "t": 200.14,
+      "what": "ch05-b1 card 4"
+    },
+    {
+      "t": 204.1,
+      "what": "ch05-b1 card 5"
+    },
+    {
+      "t": 210.66,
+      "what": "ch05-b2 callout"
+    },
+    {
+      "t": 224.26,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 225.86,
+      "what": "ch06 headline \"One status per property\""
+    },
+    {
+      "t": 231.26,
+      "what": "ch06-b1 row \"Investigate further\""
+    },
+    {
+      "t": 235.64,
+      "what": "ch06-b1 row \"Waiting on information\""
+    },
+    {
+      "t": 239.98,
+      "what": "ch06-b1 row \"Rejected\""
+    },
+    {
+      "t": 245.76,
+      "what": "ch06-b1 row \"Ready for detailed review\""
+    },
+    {
+      "t": 254.48,
+      "what": "ch06-b2 card \"Rejected stays separate\""
+    },
+    {
+      "t": 266.86,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 268.46,
+      "what": "ch07 headline \"Let the pattern inform you\""
+    },
+    {
+      "t": 272.12,
+      "what": "ch07-b1 card 0"
+    },
+    {
+      "t": 277.44,
+      "what": "ch07-b1 card 1"
+    },
+    {
+      "t": 282.14,
+      "what": "ch07-b1 card 2"
+    },
+    {
+      "t": 290.3,
+      "what": "ch07-b2 chip \"Narrow your Buy Box\""
+    },
+    {
+      "t": 291.68,
+      "what": "ch07-b2 chip \"Revisit the market\""
+    },
+    {
+      "t": 293.4,
+      "what": "ch07-b2 chip \"Improve sourcing\""
+    },
+    {
+      "t": 296.04,
+      "what": "ch07-b2 chip \"Better cost information\""
+    },
+    {
+      "t": 298.14,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 307.9,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 309.5,
+      "what": "ch08 headline \"Make the blocker specific\""
+    },
+    {
+      "t": 314.28,
+      "what": "ch08-b1 chip \"Knowledge\""
+    },
+    {
+      "t": 315.44,
+      "what": "ch08-b1 chip \"Sourcing\""
+    },
+    {
+      "t": 317.8,
+      "what": "ch08-b1 chip \"Finance\""
+    },
+    {
+      "t": 320.22,
+      "what": "ch08-b1 chip \"Time\""
+    },
+    {
+      "t": 321.44,
+      "what": "ch08-b1 chip \"Planning\""
+    },
+    {
+      "t": 323.44,
+      "what": "ch08-b1 chip \"Builder\""
+    },
+    {
+      "t": 324.78,
+      "what": "ch08-b1 chip \"Agent\""
+    },
+    {
+      "t": 328.76,
+      "what": "ch08-b2 card \"“I need more confidence”\""
+    },
+    {
+      "t": 331.7,
+      "what": "ch08-b3 card \"“A reliable renovation cost range”\""
+    },
+    {
+      "t": 337.3,
+      "what": "ch08-b4 callout"
+    },
+    {
+      "t": 353.46,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 355.06,
+      "what": "ch09 headline \"Give the blocker an owner\""
+    },
+    {
+      "t": 363.2,
+      "what": "ch09-b1 row \"Blocker\""
+    },
+    {
+      "t": 366.66,
+      "what": "ch09-b1 row \"You control\""
+    },
+    {
+      "t": 373.12,
+      "what": "ch09-b1 row \"External input\""
+    },
+    {
+      "t": 376,
+      "what": "ch09-b1 row \"Follow-up date\""
+    },
+    {
+      "t": 378.62,
+      "what": "ch09-b2 card \"Ask for the right support first\""
+    },
+    {
+      "t": 390.12,
+      "what": "ch09-b3 callout"
+    },
+    {
+      "t": 396.06,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 397.66,
+      "what": "ch10 headline \"One measurable outcome\""
+    },
+    {
+      "t": 408.8,
+      "what": "ch10-b1 row \"10 qualified opportunities\""
+    },
+    {
+      "t": 414.38,
+      "what": "ch10-b1 row \"4 evidence-based feasibilities\""
+    },
+    {
+      "t": 422.98,
+      "what": "ch10-b1 row \"5 local agents\""
+    },
+    {
+      "t": 430,
+      "what": "ch10-b1 row \"Due-diligence questions\""
+    },
+    {
+      "t": 433.12,
+      "what": "ch10-b2 card \"Not universal targets\""
+    },
+    {
+      "t": 441.88,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 443.48,
+      "what": "ch11 headline \"Destination and route\""
+    },
+    {
+      "t": 447.44,
+      "what": "ch11-b1 card \"Ten qualified opportunities in 30 days\""
+    },
+    {
+      "t": 452.68,
+      "what": "ch11-b2 node \"Week 1\""
+    },
+    {
+      "t": 457.28,
+      "what": "ch11-b2 node \"Week 2\""
+    },
+    {
+      "t": 460.38,
+      "what": "ch11-b2 node \"Week 3\""
+    },
+    {
+      "t": 466.6,
+      "what": "ch11-b2 node \"Week 4\""
+    },
+    {
+      "t": 471.27,
+      "what": "ch11-b2 complete (green)"
+    },
+    {
+      "t": 479.46,
+      "what": "ch11-b3 callout"
+    },
+    {
+      "t": 485.52,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 487.12,
+      "what": "ch12 headline \"Survive a busy week\""
+    },
+    {
+      "t": 491.86,
+      "what": "ch12-b1 row \"Search and save\""
+    },
+    {
+      "t": 494.58,
+      "what": "ch12-b1 row \"Comparables and feasibilities\""
+    },
+    {
+      "t": 497.46,
+      "what": "ch12-b1 row \"Agent calls\""
+    },
+    {
+      "t": 499.24,
+      "what": "ch12-b1 row \"Weekly review\""
+    },
+    {
+      "t": 503.34,
+      "what": "ch12-b2 card \"Not every activity every day\""
+    },
+    {
+      "t": 528.18,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 529.18,
+      "what": "ch13-b1 app"
+    },
+    {
+      "t": 529.78,
+      "what": "ch13 headline \"Save your plan in Proptix\""
+    },
+    {
+      "t": 533.14,
+      "what": "ch13-b1 nav 1"
+    },
+    {
+      "t": 535.12,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 537.44,
+      "what": "ch13-b1 row 2"
+    },
+    {
+      "t": 539,
+      "what": "ch13-b1 nav 3"
+    },
+    {
+      "t": 542.3,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 544.68,
+      "what": "ch13-b1 row 2"
+    },
+    {
+      "t": 550.22,
+      "what": "ch13-b1 row 3"
+    },
+    {
+      "t": 563.64,
+      "what": "ch13-b2 modal"
+    },
+    {
+      "t": 573.96,
+      "what": "ch13-b1 nav 4"
+    },
+    {
+      "t": 574.06,
+      "what": "ch13-b2 modal closes"
+    },
+    {
+      "t": 575.12,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 577.68,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 578.43,
+      "what": "cut to navy"
+    },
+    {
+      "t": 578.73,
+      "what": "ch14 outro title"
+    },
+    {
+      "t": 582.2,
+      "what": "ch14 tick 0"
+    },
+    {
+      "t": 585.32,
+      "what": "ch14 tick 1"
+    },
+    {
+      "t": 588.12,
+      "what": "ch14 tick 2"
+    },
+    {
+      "t": 590.06,
+      "what": "ch14 tick 3"
+    },
+    {
+      "t": 598.4,
+      "what": "ch14 up next card"
+    },
+    {
+      "t": 606.28,
+      "what": "ch14 closing statement"
+    },
+    {
+      "t": 628.63,
+      "what": "ch14 clears"
+    },
+    {
+      "t": 629.48,
+      "what": "ch15 end card"
+    }
+  ]
+}

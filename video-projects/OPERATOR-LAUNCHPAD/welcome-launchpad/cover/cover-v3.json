@@ -1,0 +1,69 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "START HERE",
+ "titleSize": 100,
+ "title": [
+  "Welcome to the",
+  "Launchpad"
+ ],
+ "desc": "This is where your journey as a property Operator begins: five lessons from strategy to your first actions.",
+ "rings": [
+  "target",
+  "calendar",
+  "orbit",
+  "flag"
+ ],
+ "features": [
+  {
+   "icon": "target",
+   "title": "Get clear",
+   "line": "Your start and strategy"
+  },
+  {
+   "icon": "calendar",
+   "title": "Build your plan",
+   "line": "A 90-day execution plan"
+  },
+  {
+   "icon": "orbit",
+   "title": "Use your support",
+   "line": "Orbit and your coach"
+  },
+  {
+   "icon": "flag",
+   "title": "Take action",
+   "line": "First moves in Proptix"
+  }
+ ],
+ "illustration": "corners",
+ "scene": [
+  [
+   "gantt",
+   0,
+   0,
+   1,
+   0.56
+  ],
+  [
+   "lines",
+   0.38,
+   0.68,
+   0.62,
+   0.32,
+   2
+  ]
+ ],
+ "composition": {
+  "shape": "wide",
+  "title": "YOUR JOURNEY",
+  "underline": true,
+  "rings": "stagger",
+  "connector": "dot",
+  "ringStyle": "outline",
+  "hero": {
+   "shape": "circle",
+   "icon": "pin",
+   "at": "bl"
+  }
+ }
+}

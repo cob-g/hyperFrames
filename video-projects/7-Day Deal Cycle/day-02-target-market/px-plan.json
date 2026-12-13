@@ -1,0 +1,1110 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 02: Choose Your Target Market. Built with proptix-editing-v5. Cover from cover/cover.json.",
+ "title": "7-Day Deal Cycle, Day 02: Choose Your Target Market",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 02",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box",
+   "CircleO",
+   "Suburb Search"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "Yesterday you defined",
+   "headlineAt": "Yesterday you defined",
+   "kicker": "Day 2 · Target market",
+   "headline": "Where should you *look*?",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Property type",
+       "icon": "home",
+       "at": "the type of property"
+      },
+      {
+       "text": "Strategy",
+       "icon": "target",
+       "at": "strategy price range"
+      },
+      {
+       "text": "Price range",
+       "icon": "money",
+       "at": "price range and opportunity"
+      },
+      {
+       "text": "Opportunity",
+       "icon": "bulb",
+       "at": "opportunity characteristics"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Understand it",
+       "desc": "Not the hottest suburb",
+       "icon": "bulb",
+       "at": "a market you can understand"
+      },
+      {
+       "title": "Research it",
+       "desc": "With real evidence",
+       "icon": "docsearch",
+       "at": "understand research"
+      },
+      {
+       "title": "Work it",
+       "desc": "Consistently",
+       "icon": "refresh",
+       "at": "and work consistently"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this lesson",
+   "kicker": "Today's outcome",
+   "headline": "One market, one *reason*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "One primary target market",
+       "icon": "pin",
+       "at": "one clear primary target market"
+      },
+      {
+       "title": "A written reason for choosing it",
+       "icon": "edit",
+       "at": "a written reason"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Fifteen reports, no decision",
+       "at": "I do not want you finishing",
+       "strikeAt": "no decision made"
+      },
+      {
+       "label": "Two or three markets, then one",
+       "at": "I want you to review two or three",
+       "segments": [
+        {
+         "text": "Compare to your Buy Box",
+         "hue": "blue",
+         "width": 0.5,
+         "at": "compare them against"
+        },
+        {
+         "text": "Choose one",
+         "hue": "green",
+         "width": 0.3,
+         "at": "select one primary market"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Why it fits your price range",
+       "icon": "money",
+       "at": "why that market fits your price range"
+      },
+      {
+       "title": "The property type you're chasing",
+       "icon": "home",
+       "at": "the type of property you're chasing"
+      },
+      {
+       "title": "The strategy you'll execute",
+       "icon": "target",
+       "at": "the strategy you want to execute"
+      },
+      {
+       "title": "What you don't yet know",
+       "icon": "help",
+       "at": "what you do not yet know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Here's the sequence",
+   "kicker": "The sequence",
+   "headline": "What, where, then *which*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "layers",
+       "label": "Buy Box: what",
+       "at": "Your buy box tells you"
+      },
+      {
+       "icon": "pin",
+       "label": "Market: where",
+       "at": "Your target market tells you"
+      },
+      {
+       "icon": "home",
+       "label": "Shortlist: which",
+       "at": "Your shortlist"
+      }
+     ],
+     "complete": {
+      "at": "actual property opportunities"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "If you skip the market step",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Skip the market step?",
+     "title": "Deals scattered everywhere",
+     "strike": {
+      "at": "starting from scratch"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "It's to improve the quality",
+     "icon": "trend",
+     "text": "Build *local knowledge*, comparables and better agent conversations."
+    }
+   ]
+  },
+  {
+   "at": "There are five steps today",
+   "kicker": "Today's five steps",
+   "headline": "A *repeatable* process",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Your Buy Box: the filter",
+       "icon": "layers",
+       "hue": "blue",
+       "at": "First bring your day 1"
+      },
+      {
+       "title": "Two or three candidates",
+       "icon": "pin",
+       "hue": "green",
+       "at": "Second identify only"
+      },
+      {
+       "title": "Compare the evidence",
+       "icon": "chart",
+       "hue": "violet",
+       "at": "Third compare the evidence"
+      },
+      {
+       "title": "Note the uncertainties",
+       "icon": "help",
+       "hue": "amber",
+       "at": "Fourth note the uncertainties"
+      },
+      {
+       "title": "Choose one, write why",
+       "icon": "flag",
+       "hue": "rose",
+       "at": "And finally choose one"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "This is a repeatable process",
+     "kicker": "Repeatable",
+     "title": "It doesn't need to be perfect",
+     "lines": [
+      "Not on the first attempt."
+     ],
+     "outlineAt": "on the first attempt",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Open your day 1 property",
+   "kicker": "Your Buy Box is the filter",
+   "headline": "Research with *discipline*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      330
+     ],
+     "at": "If your strategy is a cosmetic",
+     "icon": "home",
+     "hue": "amber",
+     "kicker": "Cosmetic renovation?",
+     "title": "Expensive development sites won't fit",
+     "lines": [
+      "Nor a property type the area rarely offers at a realistic price."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      330
+     ],
+     "at": "Consider the practical side",
+     "icon": "users",
+     "hue": "blue",
+     "kicker": "The practical side",
+     "title": "Can you work there?",
+     "lines": [
+      "Inspect in person",
+      "Speak with local agents",
+      "Access builders and trades"
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "We are not choosing a suburb",
+     "icon": "x",
+     "text": "Fit for your strategy, *not social media hype*."
+    }
+   ]
+  },
+  {
+   "at": "Use Proptix suburb search",
+   "kicker": "Candidate markets",
+   "headline": "Two or three is *enough*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Maybe these are markets",
+     "title": "A good candidate",
+     "icon": "pin",
+     "items": [
+      {
+       "text": "Entry price looks realistic",
+       "at": "entry price appears realistic"
+      },
+      {
+       "text": "Property types suit your strategy",
+       "at": "property types suit"
+      },
+      {
+       "text": "You know the area, or can inspect",
+       "at": "Perhaps you already know"
+      },
+      {
+       "text": "You can build agent relationships",
+       "at": "build relationships with agents"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "You can keep another market",
+     "kicker": "Another market?",
+     "title": "Keep it secondary",
+     "lines": [
+      "Don't spread daily activity everywhere."
+     ],
+     "outlineAt": "Consistency is what will help",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "When you open a suburb report",
+   "kicker": "Read a suburb report",
+   "headline": "More than *one number*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "money",
+       "label": "Entry prices",
+       "at": "First check whether realistic"
+      },
+      {
+       "icon": "chart",
+       "label": "Comparables",
+       "at": "Second look at recent"
+      },
+      {
+       "icon": "trend",
+       "label": "Activity",
+       "at": "Third review whichever"
+      },
+      {
+       "icon": "home",
+       "label": "Stock",
+       "at": "Fourth consider whether the stock"
+      },
+      {
+       "icon": "users",
+       "label": "Your access",
+       "at": "Finally consider your ability"
+      }
+     ],
+     "complete": {
+      "at": "trade availability"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Where a metric isn't shown",
+     "icon": "flag",
+     "text": "Missing or unreliable? *Note the gap*, don't guess."
+    }
+   ]
+  },
+  {
+   "at": "Now let me show you the process",
+   "kicker": "In the platform",
+   "headline": "Suburb reports in *Proptix*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Open Proptix and navigate",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "Suburb Search",
+       "icon": "search"
+      },
+      {
+       "text": "Suburb Report",
+       "icon": "file"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Buy Box",
+       "icon": "layers"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Buy Box",
+         "value": "Cosmetic reno, older 3-bed",
+         "icon": "layers",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Candidates",
+         "value": "3 suburbs to compare",
+         "icon": "pin",
+         "hue": "green"
+        }
+       ]
+      },
+      {
+       "title": "Suburb Search",
+       "icon": "search",
+       "rows": [
+        [
+         "Example suburb A",
+         "First candidate"
+        ],
+        [
+         "Example suburb B",
+         "Second candidate"
+        ],
+        [
+         "Example suburb C",
+         "Third, if needed"
+        ]
+       ]
+      },
+      {
+       "title": "Suburb Report: Example suburb A",
+       "icon": "file",
+       "rows": [
+        [
+         "Property type",
+         "Older 3-bed houses"
+        ],
+        [
+         "Price context",
+         "Example range only"
+        ],
+        [
+         "Recent sales",
+         "Similar stock, last 12 months"
+        ],
+        [
+         "Data notes",
+         "Some listings look dated"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "navigate to the suburb search"
+      },
+      {
+       "row": 0,
+       "at": "Search for your first candidate",
+       "tag": {
+        "text": "Opened",
+        "hue": "blue",
+        "icon": "search"
+       }
+      },
+      {
+       "nav": 2,
+       "at": "Start with the market information"
+      },
+      {
+       "row": 0,
+       "at": "the type of property",
+       "tag": {
+        "text": "Checked",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "current price context",
+       "tag": {
+        "text": "Checked",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 2,
+       "at": "relevant recent sales",
+       "tag": {
+        "text": "Checked",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 3,
+       "at": "If a report is missing",
+       "tag": {
+        "text": "Note it",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your market choice and rationale",
+     "icon": "edit",
+     "text": "Record your choice and reasons *in Proptix*."
+    }
+   ]
+  },
+  {
+   "at": "A simple comparison table",
+   "kicker": "Compare like with like",
+   "headline": "The same *questions*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Price range?",
+       "icon": "money",
+       "at": "Does it fit the buy box price"
+      },
+      {
+       "text": "Property types?",
+       "icon": "home",
+       "at": "Are the relevant types"
+      },
+      {
+       "text": "Sales evidence?",
+       "icon": "chart",
+       "at": "Can you find enough"
+      },
+      {
+       "text": "Stock suits strategy?",
+       "icon": "layers",
+       "at": "Does the area's housing"
+      },
+      {
+       "text": "Can you execute?",
+       "icon": "users",
+       "at": "And could you realistically"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "layers",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Example market A",
+       "desc": "Price fits, stock suits, enough sales evidence",
+       "icon": "pin",
+       "hue": "green",
+       "tag": {
+        "text": "Fit",
+        "hue": "green"
+       },
+       "at": "Use fit"
+      },
+      {
+       "title": "Example market B",
+       "desc": "Recent sales evidence is thin",
+       "icon": "pin",
+       "hue": "amber",
+       "tag": {
+        "text": "Needs checking",
+        "hue": "amber"
+       },
+       "at": "needs checking or"
+      },
+      {
+       "title": "Example market C",
+       "desc": "Outside the Buy Box price range",
+       "icon": "pin",
+       "hue": "rose",
+       "tag": {
+        "text": "Not suitable",
+        "hue": "rose"
+       },
+       "at": "or not suitable"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If something is uncertain",
+     "icon": "help",
+     "text": "No made-up scores. Uncertain? *Label it honestly.*"
+    }
+   ]
+  },
+  {
+   "at": "This part is critical",
+   "kicker": "Market vs. property",
+   "headline": "Not *due diligence* yet",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      300
+     ],
+     "at": "A report might show",
+     "icon": "file",
+     "hue": "blue",
+     "kicker": "A report might show",
+     "title": "Older houses, large blocks, strong sales"
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      300
+     ],
+     "at": "That does not mean",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "That doesn't prove",
+     "title": "This block can be subdivided",
+     "lines": [
+      "Or that a renovation reaches your resale price."
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      330,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Planning and overlays",
+       "icon": "file",
+       "at": "Planning controls"
+      },
+      {
+       "text": "Environment",
+       "icon": "pin",
+       "at": "environmental constraints"
+      },
+      {
+       "text": "Infrastructure",
+       "icon": "grid",
+       "at": "infrastructure requirements"
+      },
+      {
+       "text": "Builder and condition",
+       "icon": "users",
+       "at": "builder feasibility"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "We are building a shortlist",
+     "icon": "check",
+     "text": "Markets to investigate, *not an approved project*."
+    }
+   ]
+  },
+  {
+   "at": "When you research a suburb",
+   "kicker": "Record uncertainty",
+   "headline": "Uncertainty is *normal*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Few comparable sales",
+       "desc": "Or conflicting price estimates",
+       "icon": "chart",
+       "hue": "amber",
+       "at": "a small number of recent"
+      },
+      {
+       "title": "Data not available",
+       "desc": "For this market or property type",
+       "icon": "file",
+       "hue": "violet",
+       "at": "Some Proptix data"
+      },
+      {
+       "title": "Planning or environmental issues",
+       "desc": "Only clear once you have a property",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "There may be planning"
+      },
+      {
+       "title": "Builder and agent access",
+       "desc": "Not known yet",
+       "icon": "users",
+       "hue": "blue",
+       "at": "And you may not yet know"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "A good operator can distinguish",
+     "kicker": "Know the difference",
+     "title": "Fact, estimate, or to verify",
+     "lines": [
+      "Better questions for Days 3 and 4."
+     ],
+     "outlineAt": "still requiring verification",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Now it's decision time",
+   "kicker": "Decision time",
+   "headline": "One *primary market*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1000,
+      330
+     ],
+     "at": "You might say",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "A strong reason",
+     "title": "\"I have chosen this suburb because...\"",
+     "lines": [
+      "Property types and prices match my Buy Box",
+      "Enough relevant stock to investigate",
+      "I can inspect and build agent relationships"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1080,
+      0,
+      600,
+      200
+     ],
+     "at": "That's far stronger than saying",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "A weak reason",
+     "title": "\"It's going to boom\"",
+     "strike": {
+      "at": "going to boom"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Finally identify one material question",
+     "icon": "help",
+     "text": "Name *one material question* still to test."
+    }
+   ]
+  },
+  {
+   "at": "Once you've made the decision",
+   "kicker": "Save it in Proptix",
+   "headline": "Record your *target market*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "save the output in Proptix",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Buy Box",
+       "icon": "layers"
+      },
+      {
+       "text": "Target Market",
+       "icon": "pin"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Buy Box",
+         "value": "Cosmetic reno, older 3-bed",
+         "icon": "layers",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Target market",
+         "value": "To record",
+         "icon": "pin",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Buy Box",
+       "icon": "layers",
+       "rows": [
+        [
+         "Strategy",
+         "Cosmetic renovation"
+        ]
+       ]
+      },
+      {
+       "title": "Target Market",
+       "icon": "pin",
+       "rows": [
+        [
+         "Primary market",
+         "Example suburb A"
+        ],
+        [
+         "Why it fits",
+         "Price and stock match my Buy Box"
+        ],
+        [
+         "Key uncertainty",
+         "Enough recent sales evidence?"
+        ],
+        [
+         "Saved reports",
+         "Suburb report and 2 links"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 2,
+       "at": "save the output in Proptix"
+      },
+      {
+       "row": 0,
+       "at": "one primary target market",
+       "tag": {
+        "text": "Primary",
+        "hue": "green",
+        "icon": "pin"
+       }
+      },
+      {
+       "row": 1,
+       "at": "the reasons it fits",
+       "tag": {
+        "text": "Reasons",
+        "hue": "blue",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 2,
+       "at": "the key uncertainty",
+       "tag": {
+        "text": "To check",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "row": 3,
+       "at": "You can retain useful",
+       "tag": {
+        "text": "Saved",
+        "hue": "green",
+        "icon": "check"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "You should not have to fill",
+     "icon": "check",
+     "text": "No extra *CircleO form*, no duplicated work."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Before you mark day 2 complete",
+   "title": [
+    "Day 2,",
+    "complete."
+   ],
+   "titleAt": "Before you mark day 2 complete",
+   "checklist": [
+    {
+     "text": "Buy Box reviewed.",
+     "tickAt": "Did you review the buy box"
+    },
+    {
+     "text": "Two or three markets researched.",
+     "tickAt": "Did you research two or three"
+    },
+    {
+     "text": "Prices, sales, availability compared.",
+     "tickAt": "Did you compare relevant prices"
+    },
+    {
+     "text": "Gaps and assumptions recorded.",
+     "tickAt": "Did you record any gaps"
+    },
+    {
+     "text": "One primary market, reasons saved.",
+     "tickAt": "have you chosen one primary market"
+    }
+   ],
+   "upNext": {
+    "at": "If yes you're ready",
+    "lesson": "Day 03",
+    "title": "Build your first shortlist",
+    "line": "Feed your Proptix pipeline with matching opportunities.",
+    "cta": "Continue to Day 3"
+   },
+   "closing": {
+    "at": "Tomorrow we move from suburbs",
+    "lines": [
+     "If yes, you're ready for Day 3.",
+     "Next: from suburbs to *actual properties.*"
+    ],
+    "lines2At": "we're going to build your first shortlist"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · Day 02 complete",
+   "next": "Next: Day 03, Build your first shortlist",
+   "hold": 6
+  }
+ ]
+}

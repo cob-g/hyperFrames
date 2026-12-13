@@ -1,0 +1,1278 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 03: Build Your First Shortlist. Built with proptix-editing-v5. Cover from cover/cover.json.",
+ "title": "7-Day Deal Cycle, Day 03: Build Your First Shortlist",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 03",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box",
+   "CircleO"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "On Day 1 you defined",
+   "headlineAt": "On Day 1 you defined",
+   "kicker": "Day 3 · First shortlist",
+   "headline": "From market to *properties*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Day 1: Buy Box",
+       "icon": "layers",
+       "at": "your Property Buy Box"
+      },
+      {
+       "text": "Day 2: Target market",
+       "icon": "pin",
+       "at": "selected a target market"
+      },
+      {
+       "text": "Not an offer",
+       "icon": "x",
+       "hue": "rose",
+       "at": "make an offer"
+      },
+      {
+       "text": "Not the perfect property",
+       "icon": "x",
+       "hue": "rose",
+       "at": "the perfect property"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Search",
+       "desc": "In your market",
+       "icon": "search",
+       "at": "to search within"
+      },
+      {
+       "title": "Screen",
+       "desc": "Against your Buy Box",
+       "icon": "docsearch",
+       "at": "screen the results"
+      },
+      {
+       "title": "Save",
+       "desc": "Into the pipeline",
+       "icon": "home",
+       "at": "and save suitable"
+      },
+      {
+       "title": "Nominate",
+       "desc": "One, for Day 4",
+       "icon": "flag",
+       "at": "we will nominate one"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "I want you to finish today",
+   "kicker": "Today's outcome",
+   "headline": "Up to *three* real properties",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "Up to three real properties",
+       "icon": "home",
+       "at": "up to three real properties"
+      },
+      {
+       "title": "A short reason for each one",
+       "icon": "edit",
+       "at": "a short reason for keeping"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Weaken your Buy Box to fill a number",
+       "at": "Do not weaken your Buy Box",
+       "strikeAt": "just to fill a number"
+      },
+      {
+       "label": "A good pipeline lets you",
+       "at": "A good pipeline is not measured",
+       "segments": [
+        {
+         "text": "Investigate",
+         "hue": "blue",
+         "width": 0.3,
+         "at": "how well you can investigate"
+        },
+        {
+         "text": "Follow up",
+         "hue": "violet",
+         "width": 0.3,
+         "at": "follow up"
+        },
+        {
+         "text": "Rule in or out",
+         "hue": "green",
+         "width": 0.3,
+         "at": "and rule opportunities"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      80
+     ],
+     "items": [
+      {
+       "text": "Confirm",
+       "icon": "check",
+       "at": "confirm the criteria"
+      },
+      {
+       "text": "Search",
+       "icon": "search",
+       "at": "search screen"
+      },
+      {
+       "text": "Screen",
+       "icon": "docsearch",
+       "at": "screen save"
+      },
+      {
+       "text": "Save",
+       "icon": "home",
+       "at": "save and prioritise"
+      },
+      {
+       "text": "Prioritise",
+       "icon": "flag",
+       "at": "and prioritise"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Notice how the steps",
+   "kicker": "How it fits together",
+   "headline": "From criteria to *candidates*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "layers",
+       "label": "Day 1 Buy Box: what",
+       "at": "Your Buy Box from Day 1"
+      },
+      {
+       "icon": "pin",
+       "label": "Day 2 Market: where",
+       "at": "Your target market from Day 2"
+      },
+      {
+       "icon": "home",
+       "label": "Day 3 Shortlist: which",
+       "at": "Your shortlist today"
+      }
+     ],
+     "complete": {
+      "at": "deserve attention"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "A property can be interesting",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Interesting isn't enough",
+     "title": "Wrong strategy, price or market"
+    },
+    {
+     "type": "callout",
+     "at": "We want fewer distractions",
+     "icon": "target",
+     "text": "*Fewer distractions*, better decisions."
+    }
+   ]
+  },
+  {
+   "at": "Here are today's five steps",
+   "kicker": "Today's five steps",
+   "headline": "Deliberately *light-touch*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Your Buy Box and market",
+       "icon": "layers",
+       "hue": "blue",
+       "at": "First return to your Buy Box"
+      },
+      {
+       "title": "Search in Proptix",
+       "icon": "search",
+       "hue": "green",
+       "at": "Second use Proptix to search"
+      },
+      {
+       "title": "Screen the candidates",
+       "icon": "docsearch",
+       "hue": "violet",
+       "at": "Third screen the candidates"
+      },
+      {
+       "title": "Save to your pipeline",
+       "icon": "home",
+       "hue": "amber",
+       "at": "Fourth add suitable"
+      },
+      {
+       "title": "One priority for Day 4",
+       "icon": "flag",
+       "hue": "rose",
+       "at": "Fifth identify one property"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "These steps are deliberately",
+     "kicker": "Not today",
+     "title": "No full feasibility",
+     "lines": [
+      "Just enough facts to explain why it's worth investigating."
+     ],
+     "outlineAt": "disciplined judgment",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Before you open property search",
+   "kicker": "Before you search",
+   "headline": "Four things *in front of you*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Target market",
+       "icon": "pin",
+       "at": "the primary target market"
+      },
+      {
+       "text": "Strategy",
+       "icon": "target",
+       "at": "your strategy"
+      },
+      {
+       "text": "Budget",
+       "icon": "money",
+       "at": "your indicative budget"
+      },
+      {
+       "text": "Property characteristics",
+       "icon": "home",
+       "at": "and the property characteristics"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      120,
+      820,
+      300
+     ],
+     "at": "For instance if you're pursuing",
+     "icon": "home",
+     "hue": "amber",
+     "kicker": "Renovation strategy?",
+     "title": "Can your budget cover it all?",
+     "lines": [
+      "Acquisition, works and other costs."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      120,
+      820,
+      300
+     ],
+     "at": "A large block alone",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "On its own, it doesn't prove",
+     "title": "Subdivision or a profitable renovation",
+     "lines": [
+      "A large block, or an older house, is only a start."
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If the listing is in the wrong market",
+     "icon": "x",
+     "text": "Wrong market, price or type? *Don't shortlist it.*"
+    }
+   ]
+  },
+  {
+   "at": "Now open your chosen market",
+   "kicker": "Search your market",
+   "headline": "Candidates *A, B and C*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1100,
+      130
+     ],
+     "at": "think about candidates",
+     "icon": "search",
+     "hue": "blue",
+     "kicker": "Placeholders",
+     "title": "Real opportunities, not performance claims"
+    },
+    {
+     "type": "list",
+     "style": "layers",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Candidate A",
+       "desc": "Close to your Buy Box: add an initial note",
+       "icon": "home",
+       "hue": "green",
+       "tag": {
+        "text": "Note it",
+        "hue": "green"
+       },
+       "at": "Candidate A may look"
+      },
+      {
+       "title": "Candidate B",
+       "desc": "Keep only if a missing detail is verified",
+       "icon": "home",
+       "hue": "amber",
+       "tag": {
+        "text": "Verify",
+        "hue": "amber"
+       },
+       "at": "Candidate B might"
+      },
+      {
+       "title": "Candidate C",
+       "desc": "Fails a non-negotiable: exclude it",
+       "icon": "home",
+       "hue": "rose",
+       "tag": {
+        "text": "Exclude",
+        "hue": "rose"
+       },
+       "at": "Candidate C may be"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If there are fewer than three",
+     "icon": "edit",
+     "text": "Fewer than three? *Document the shortfall.*",
+     "aside": {
+      "text": "A race to collect listings",
+      "at": "not a competition",
+      "strikeAt": "accumulate listings"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Use the same five quick checks",
+   "kicker": "Five quick checks",
+   "headline": "The same checks, *every listing*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Use the same five quick checks",
+     "title": "Every listing",
+     "icon": "docsearch",
+     "items": [
+      {
+       "text": "Location: inside your market?",
+       "at": "First location"
+      },
+      {
+       "text": "Budget: within your range?",
+       "at": "Second budget"
+      },
+      {
+       "text": "Type: suits your strategy?",
+       "at": "Third property type"
+      },
+      {
+       "text": "Opportunity: a credible reason?",
+       "at": "Fourth opportunity"
+      },
+      {
+       "text": "Unknowns: one material question?",
+       "at": "Fifth unknowns"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "At this stage we are not determining",
+     "kicker": "Not today",
+     "title": "Developable, financeable, profitable?",
+     "lines": [
+      "Just: does it deserve a place in the pipeline?"
+     ],
+     "outlineAt": "deserves a place",
+     "outlineHue": "green"
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      370,
+      530,
+      160
+     ],
+     "at": "It is perfectly valid",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Perfectly valid",
+     "title": "Reject a listing"
+    }
+   ]
+  },
+  {
+   "at": "Let's go into Proptix",
+   "kicker": "In the platform",
+   "headline": "Property search in *Proptix*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Let's go into Proptix",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "Property Search",
+       "icon": "search"
+      },
+      {
+       "text": "Property",
+       "icon": "home"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "My Buy Box",
+       "icon": "target"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Target market",
+         "value": "Example suburb A",
+         "icon": "pin",
+         "hue": "green"
+        },
+        {
+         "kicker": "Buy Box",
+         "value": "Cosmetic reno, older 3-bed",
+         "icon": "layers",
+         "hue": "blue"
+        }
+       ]
+      },
+      {
+       "title": "Property Search: Example suburb A",
+       "icon": "search",
+       "rows": [
+        [
+         "Example listing 1",
+         "3-bed house, within range"
+        ],
+        [
+         "Example listing 2",
+         "A detail to check"
+        ],
+        [
+         "Example listing 3",
+         "Outside the Buy Box"
+        ]
+       ]
+      },
+      {
+       "title": "Example listing 1",
+       "icon": "home",
+       "rows": [
+        [
+         "Key facts",
+         "Price guide, type, land"
+        ],
+        [
+         "Pipeline",
+         "Save to My Pipeline"
+        ],
+        [
+         "Why it may fit",
+         "Matches my Buy Box"
+        ],
+        [
+         "Still to verify",
+         "Condition and works"
+        ]
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example listing 1",
+         "Saved, note added"
+        ],
+        [
+         "Example listing 2",
+         "Saved, detail to verify"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Use the property search functionality"
+      },
+      {
+       "row": 0,
+       "at": "Search the target suburb",
+       "tag": {
+        "text": "Matches",
+        "hue": "blue",
+        "icon": "search"
+       }
+      },
+      {
+       "row": 2,
+       "at": "that correspond to your Buy Box",
+       "tag": {
+        "text": "Filtered out",
+        "hue": "rose",
+        "icon": "x"
+       }
+      },
+      {
+       "nav": 2,
+       "at": "Open one property"
+      },
+      {
+       "row": 0,
+       "at": "check its key facts",
+       "tag": {
+        "text": "Checked",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "use the existing save",
+       "tag": {
+        "text": "Saved",
+        "hue": "green",
+        "icon": "home"
+       }
+      },
+      {
+       "row": 2,
+       "at": "Add a brief note",
+       "tag": {
+        "text": "Noted",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 3,
+       "at": "what you still need to verify",
+       "tag": {
+        "text": "To verify",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "nav": 3,
+       "at": "Repeat for other suitable"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "We are keeping the workflow",
+     "icon": "edit",
+     "text": "Keep the work *in Proptix*, not a CircleO spreadsheet."
+    }
+   ]
+  },
+  {
+   "at": "A scorecard helps you",
+   "kicker": "A simple scorecard",
+   "headline": "Fit, check or *no*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Market",
+       "icon": "pin",
+       "at": "check whether the market"
+      },
+      {
+       "text": "Price",
+       "icon": "money",
+       "at": "price property type"
+      },
+      {
+       "text": "Property type",
+       "icon": "home",
+       "at": "property type and intended"
+      },
+      {
+       "text": "Strategy",
+       "icon": "target",
+       "at": "intended strategy"
+      },
+      {
+       "text": "Key unknown",
+       "icon": "help",
+       "at": "Add a row for the key unknown"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "layers",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Property A",
+       "desc": "Market, price, type and strategy align",
+       "icon": "home",
+       "hue": "green",
+       "tag": {
+        "text": "Fit",
+        "hue": "green"
+       },
+       "at": "label each item fit"
+      },
+      {
+       "title": "Property B",
+       "desc": "Needs more investigation",
+       "icon": "home",
+       "hue": "amber",
+       "tag": {
+        "text": "Check",
+        "hue": "amber"
+       },
+       "at": "A check means"
+      },
+      {
+       "title": "Property C",
+       "desc": "Fails a true non-negotiable",
+       "icon": "home",
+       "hue": "rose",
+       "tag": {
+        "text": "No",
+        "hue": "rose"
+       },
+       "at": "a no on a true"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Don't add the labels",
+     "icon": "x",
+     "text": "No total score. *Judgment and evidence*, not false precision."
+    }
+   ]
+  },
+  {
+   "at": "A shortlisted property is a candidate",
+   "kicker": "Candidate, not a buy",
+   "headline": "Interesting, but *not proven*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      300
+     ],
+     "at": "Your shortlist can help you",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "A shortlist helps you",
+     "title": "Remember, organise, follow up",
+     "lines": [
+      "And stop wasting time on poor-fit properties."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      300
+     ],
+     "at": "But being on your shortlist",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "It doesn't mean",
+     "title": "It's ready to buy",
+     "lines": [
+      "That needs more investigation and qualified advice."
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      330,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Planning approvals",
+       "icon": "file",
+       "at": "planning approvals"
+      },
+      {
+       "text": "Property condition",
+       "icon": "home",
+       "at": "the property condition is acceptable"
+      },
+      {
+       "text": "Finance",
+       "icon": "money",
+       "at": "that finance is ready"
+      },
+      {
+       "text": "Profit margin",
+       "icon": "chart",
+       "at": "a profit margin"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "At this stage be comfortable",
+     "icon": "help",
+     "text": "Be comfortable saying *interesting, but not proven*."
+    }
+   ]
+  },
+  {
+   "at": "Your notes do not need",
+   "kicker": "Useful notes",
+   "headline": "Short notes, *useful* notes",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "A basic identifier",
+       "desc": "An address or listing reference",
+       "icon": "pin",
+       "hue": "blue",
+       "at": "a basic identifier"
+      },
+      {
+       "title": "Price or guide",
+       "desc": "With its source and date",
+       "icon": "money",
+       "hue": "green",
+       "at": "a price or guide"
+      },
+      {
+       "title": "Why it fits your strategy",
+       "desc": "One sentence",
+       "icon": "target",
+       "hue": "violet",
+       "at": "a sentence explaining"
+      },
+      {
+       "title": "One material unknown",
+       "desc": "Condition, price, tenancy, permissibility",
+       "icon": "help",
+       "hue": "amber",
+       "at": "and a material unknown"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "Do not present agent",
+     "kicker": "Missing detail?",
+     "title": "Write the question down",
+     "lines": [
+      "Agent copy and online ads aren't independent verification."
+     ],
+     "outlineAt": "start of your due diligence",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Once you have a small shortlist",
+   "kicker": "Pick a priority",
+   "headline": "One property for *Day 4*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      1080,
+      0,
+      600,
+      200
+     ],
+     "at": "The priority property is not",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Not necessarily",
+     "title": "Cheapest or prettiest",
+     "strike": {
+      "at": "most exciting pictures"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1000,
+      330
+     ],
+     "at": "Choose the candidate that",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "Choose the one that",
+     "title": "Best fits your Buy Box",
+     "lines": [
+      "You can research it properly",
+      "Write down why it's first",
+      "And the question you most need answered"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1080,
+      240,
+      600,
+      150
+     ],
+     "at": "You can leave another candidate",
+     "icon": "clock",
+     "hue": "blue",
+     "kicker": "Other candidates",
+     "title": "Leave them on watch"
+    },
+    {
+     "type": "callout",
+     "at": "Tomorrow we will open",
+     "icon": "flag",
+     "text": "Day 4: comps, value, costs and risks, then *proceed, hold or reject*."
+    }
+   ]
+  },
+  {
+   "at": "Now complete the work",
+   "kicker": "Save it in Proptix",
+   "headline": "Build your *pipeline*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Now complete the work",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "Property Search",
+       "icon": "search"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "My Buy Box",
+       "icon": "target"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Target market",
+         "value": "Example suburb A",
+         "icon": "pin",
+         "hue": "green"
+        },
+        {
+         "kicker": "Shortlist",
+         "value": "Up to 3 properties",
+         "icon": "home",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "Property Search",
+       "icon": "search",
+       "rows": [
+        [
+         "Area",
+         "Example suburb A"
+        ],
+        [
+         "Suitable listings",
+         "Save to My Pipeline"
+        ]
+       ]
+      },
+      {
+       "title": "My Pipeline: Example listing 1",
+       "icon": "layers",
+       "rows": [
+        [
+         "Reason to include",
+         "Fits price, type and strategy"
+        ],
+        [
+         "Biggest unknown",
+         "Condition: works needed?"
+        ],
+        [
+         "Source or report",
+         "Listing link, dated"
+        ],
+        [
+         "Priority",
+         "Selected for Day 4"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Open your property search"
+      },
+      {
+       "row": 0,
+       "at": "confirm the suburb or area",
+       "tag": {
+        "text": "Confirmed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "save each genuinely suitable",
+       "tag": {
+        "text": "Saved",
+        "hue": "green",
+        "icon": "home"
+       }
+      },
+      {
+       "nav": 2,
+       "at": "Record a short reason"
+      },
+      {
+       "row": 0,
+       "at": "Record a short reason",
+       "tag": {
+        "text": "Reason",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 1,
+       "at": "its biggest unknown",
+       "tag": {
+        "text": "Unknown",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "row": 2,
+       "at": "useful source or report link",
+       "tag": {
+        "text": "Linked",
+        "hue": "green",
+        "icon": "link"
+       }
+      },
+      {
+       "row": 3,
+       "at": "Select a priority candidate",
+       "tag": {
+        "text": "Priority",
+        "hue": "rose",
+        "icon": "flag"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you couldn't find three",
+     "icon": "check",
+     "text": "Fewer than three? Still *a valid day* of disciplined search."
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "CircleO teaches the process",
+     "kicker": "Remember",
+     "title": "CircleO teaches. *Proptix* holds the record.",
+     "area": [
+      340,
+      150,
+      1000,
+      220
+     ]
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Let's close Day 3",
+   "title": [
+    "Day 3,",
+    "complete."
+   ],
+   "titleAt": "Let's close Day 3",
+   "checklist": [
+    {
+     "text": "Target market searched.",
+     "tickAt": "Did you search your selected"
+    },
+    {
+     "text": "Buy Box applied, not every listing.",
+     "tickAt": "Did you apply your Buy Box"
+    },
+    {
+     "text": "Up to three saved, with reasons.",
+     "tickAt": "Did you save up to three"
+    },
+    {
+     "text": "One priority for tomorrow.",
+     "tickAt": "And have you identified one priority"
+    }
+   ],
+   "upNext": {
+    "at": "If the answer is yes",
+    "lesson": "Day 04",
+    "title": "Analyse your priority property",
+    "line": "Comparable sales, costs and risks, then a preliminary decision.",
+    "cta": "Continue to Day 4"
+   },
+   "closing": {
+    "at": "Remember a smaller",
+    "lines": [
+     "A small, high-quality shortlist beats a big, unexamined list.",
+     "Save your work, then mark today *complete.*"
+    ],
+    "lines2At": "Mark today's lesson complete"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · Day 03 complete",
+   "next": "Next: Day 04, Analyse your priority property",
+   "hold": 6
+  }
+ ]
+}

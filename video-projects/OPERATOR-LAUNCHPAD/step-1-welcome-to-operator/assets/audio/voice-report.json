@@ -1,0 +1,138 @@
+{
+ "fixed": [
+  "2,"
+ ],
+ "gaps": [
+  {
+   "after": "you.",
+   "why": "pause",
+   "was": 0.48,
+   "now": 1.4,
+   "gap": [
+    18.36,
+    19.76
+   ]
+  },
+  {
+   "after": "next.",
+   "why": "chapter break",
+   "was": 6.98,
+   "now": 1.4,
+   "gap": [
+    36.86,
+    38.26
+   ]
+  },
+  {
+   "after": "progress.",
+   "why": "chapter break",
+   "was": 12.92,
+   "now": 1.4,
+   "gap": [
+    77.54,
+    78.94
+   ]
+  },
+  {
+   "after": "quickly.",
+   "why": "chapter break",
+   "was": 10.5,
+   "now": 1.4,
+   "gap": [
+    111.68,
+    113.08
+   ]
+  },
+  {
+   "after": "support.",
+   "why": "chapter break",
+   "was": 8.31,
+   "now": 1.4,
+   "gap": [
+    146.26,
+    147.66
+   ]
+  },
+  {
+   "after": "launch.",
+   "why": "chapter break",
+   "was": 6.6,
+   "now": 1.4,
+   "gap": [
+    183.12,
+    184.52
+   ]
+  },
+  {
+   "after": "off.",
+   "why": "chapter break",
+   "was": 10.68,
+   "now": 1.4,
+   "gap": [
+    214.06,
+    215.46
+   ]
+  },
+  {
+   "after": "action.",
+   "why": "chapter break",
+   "was": 19.12,
+   "now": 1.4,
+   "gap": [
+    247.12,
+    248.52
+   ]
+  },
+  {
+   "after": "process.",
+   "why": "chapter break",
+   "was": 7.25,
+   "now": 1.4,
+   "gap": [
+    283.6,
+    285.0
+   ]
+  },
+  {
+   "after": "sake.",
+   "why": "chapter break",
+   "was": 13.32,
+   "now": 1.4,
+   "gap": [
+    318.26,
+    319.66
+   ]
+  },
+  {
+   "after": "background.",
+   "why": "chapter break",
+   "was": 16.09,
+   "now": 1.4,
+   "gap": [
+    354.96,
+    356.36
+   ]
+  },
+  {
+   "after": "information.",
+   "why": "chapter break",
+   "was": 82.62,
+   "now": 1.4,
+   "gap": [
+    391.08,
+    392.48
+   ]
+  },
+  {
+   "after": "forward.",
+   "why": "chapter break",
+   "was": 12.29,
+   "now": 1.4,
+   "gap": [
+    430.14,
+    431.54
+   ]
+  }
+ ],
+ "duration": 434.78
+}

@@ -1,0 +1,686 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr10/transcript.json",
+ "words": [
+  {
+   "text": "Continuing",
+   "start": 0.45,
+   "end": 0.97,
+   "nucleus": 0.49
+  },
+  {
+   "text": "our",
+   "start": 1.01,
+   "end": 1.11,
+   "nucleus": 1.01
+  },
+  {
+   "text": "example,",
+   "start": 1.13,
+   "end": 1.65,
+   "nucleus": 1.13
+  },
+  {
+   "text": "assume",
+   "start": 2.11,
+   "end": 2.51,
+   "nucleus": 2.11
+  },
+  {
+   "text": "the",
+   "start": 2.53,
+   "end": 2.61,
+   "nucleus": 2.59
+  },
+  {
+   "text": "projected",
+   "start": 2.63,
+   "end": 3.09,
+   "nucleus": 2.69
+  },
+  {
+   "text": "resale",
+   "start": 3.13,
+   "end": 3.51,
+   "nucleus": 3.19
+  },
+  {
+   "text": "value",
+   "start": 3.53,
+   "end": 3.89,
+   "nucleus": 3.59
+  },
+  {
+   "text": "is",
+   "start": 3.95,
+   "end": 4.05,
+   "nucleus": 3.95
+  },
+  {
+   "text": "$1,380,000.",
+   "start": 4.0,
+   "end": 7.04
+  },
+  {
+   "text": "Subtract",
+   "start": 7.55,
+   "end": 7.99,
+   "nucleus": 7.59
+  },
+  {
+   "text": "the",
+   "start": 8.07,
+   "end": 8.15,
+   "nucleus": 8.13
+  },
+  {
+   "text": "modelled",
+   "start": 8.19,
+   "end": 8.47,
+   "nucleus": 8.25
+  },
+  {
+   "text": "total",
+   "start": 8.53,
+   "end": 8.79,
+   "nucleus": 8.61
+  },
+  {
+   "text": "cost",
+   "start": 8.83,
+   "end": 9.13,
+   "nucleus": 8.93
+  },
+  {
+   "text": "of",
+   "start": 9.21,
+   "end": 9.27,
+   "nucleus": 9.21
+  },
+  {
+   "text": "$1,250,000",
+   "start": 9.82,
+   "end": 12.0
+  },
+  {
+   "text": "and",
+   "start": 12.21,
+   "end": 12.29,
+   "nucleus": 12.21
+  },
+  {
+   "text": "the",
+   "start": 12.29,
+   "end": 12.37,
+   "nucleus": 12.35
+  },
+  {
+   "text": "indicative",
+   "start": 12.43,
+   "end": 12.89,
+   "nucleus": 12.43
+  },
+  {
+   "text": "pre-tax",
+   "start": 12.93,
+   "end": 13.35,
+   "nucleus": 13.03
+  },
+  {
+   "text": "surplus",
+   "start": 13.45,
+   "end": 13.89,
+   "nucleus": 13.51
+  },
+  {
+   "text": "is",
+   "start": 14.01,
+   "end": 14.11,
+   "nucleus": 14.01
+  },
+  {
+   "text": "$130,000.",
+   "start": 13.95,
+   "end": 16.24
+  },
+  {
+   "text": "That",
+   "start": 16.47,
+   "end": 16.65,
+   "nucleus": 16.55
+  },
+  {
+   "text": "is",
+   "start": 16.69,
+   "end": 16.77,
+   "nucleus": 16.69
+  },
+  {
+   "text": "approximately",
+   "start": 16.81,
+   "end": 17.41,
+   "nucleus": 16.81
+  },
+  {
+   "text": "10.4%",
+   "start": 17.79,
+   "end": 18.69
+  },
+  {
+   "text": "of",
+   "start": 18.79,
+   "end": 18.85,
+   "nucleus": 18.79
+  },
+  {
+   "text": "the",
+   "start": 18.89,
+   "end": 18.97,
+   "nucleus": 18.93
+  },
+  {
+   "text": "modelled",
+   "start": 19.01,
+   "end": 19.31,
+   "nucleus": 19.07
+  },
+  {
+   "text": "cost,",
+   "start": 19.37,
+   "end": 19.79,
+   "nucleus": 19.47
+  },
+  {
+   "text": "but",
+   "start": 20.29,
+   "end": 20.39,
+   "nucleus": 20.31
+  },
+  {
+   "text": "an",
+   "start": 20.41,
+   "end": 20.49,
+   "nucleus": 20.41
+  },
+  {
+   "text": "attractive",
+   "start": 20.51,
+   "end": 21.03,
+   "nucleus": 20.51
+  },
+  {
+   "text": "number",
+   "start": 21.07,
+   "end": 21.33,
+   "nucleus": 21.13
+  },
+  {
+   "text": "on",
+   "start": 21.41,
+   "end": 21.49,
+   "nucleus": 21.41
+  },
+  {
+   "text": "one",
+   "start": 21.65,
+   "end": 21.79,
+   "nucleus": 21.65
+  },
+  {
+   "text": "line",
+   "start": 21.83,
+   "end": 22.15,
+   "nucleus": 22.03
+  },
+  {
+   "text": "is",
+   "start": 22.23,
+   "end": 22.31,
+   "nucleus": 22.23
+  },
+  {
+   "text": "not",
+   "start": 22.43,
+   "end": 22.61,
+   "nucleus": 22.51
+  },
+  {
+   "text": "enough.",
+   "start": 22.65,
+   "end": 22.99,
+   "nucleus": 22.65
+  },
+  {
+   "text": "Ask",
+   "start": 23.59,
+   "end": 23.81,
+   "nucleus": 23.59
+  },
+  {
+   "text": "whether",
+   "start": 23.85,
+   "end": 24.05,
+   "nucleus": 23.91
+  },
+  {
+   "text": "your",
+   "start": 24.09,
+   "end": 24.21,
+   "nucleus": 24.09
+  },
+  {
+   "text": "resale",
+   "start": 24.27,
+   "end": 24.71,
+   "nucleus": 24.33
+  },
+  {
+   "text": "evidence",
+   "start": 24.77,
+   "end": 25.13,
+   "nucleus": 24.77
+  },
+  {
+   "text": "supports",
+   "start": 25.15,
+   "end": 25.53,
+   "nucleus": 25.19
+  },
+  {
+   "text": "the",
+   "start": 25.55,
+   "end": 25.63,
+   "nucleus": 25.61
+  },
+  {
+   "text": "value,",
+   "start": 25.65,
+   "end": 26.03,
+   "nucleus": 25.71
+  },
+  {
+   "text": "whether",
+   "start": 26.43,
+   "end": 26.63,
+   "nucleus": 26.49
+  },
+  {
+   "text": "every",
+   "start": 26.77,
+   "end": 26.99,
+   "nucleus": 26.77
+  },
+  {
+   "text": "meaningful",
+   "start": 27.09,
+   "end": 27.49,
+   "nucleus": 27.13
+  },
+  {
+   "text": "cost",
+   "start": 27.53,
+   "end": 27.83,
+   "nucleus": 27.63
+  },
+  {
+   "text": "is",
+   "start": 27.87,
+   "end": 27.95,
+   "nucleus": 27.87
+  },
+  {
+   "text": "included,",
+   "start": 27.97,
+   "end": 28.45,
+   "nucleus": 27.97
+  },
+  {
+   "text": "whether",
+   "start": 29.43,
+   "end": 29.63,
+   "nucleus": 29.49
+  },
+  {
+   "text": "the",
+   "start": 29.65,
+   "end": 29.73,
+   "nucleus": 29.71
+  },
+  {
+   "text": "finance",
+   "start": 29.81,
+   "end": 30.31,
+   "nucleus": 29.99
+  },
+  {
+   "text": "and",
+   "start": 30.31,
+   "end": 30.41,
+   "nucleus": 30.31
+  },
+  {
+   "text": "time",
+   "start": 30.45,
+   "end": 30.71,
+   "nucleus": 30.63
+  },
+  {
+   "text": "allowances",
+   "start": 30.73,
+   "end": 31.21,
+   "nucleus": 30.73
+  },
+  {
+   "text": "are",
+   "start": 31.25,
+   "end": 31.33,
+   "nucleus": 31.25
+  },
+  {
+   "text": "reasonable,",
+   "start": 31.35,
+   "end": 31.83,
+   "nucleus": 31.41
+  },
+  {
+   "text": "and",
+   "start": 32.33,
+   "end": 32.41,
+   "nucleus": 32.33
+  },
+  {
+   "text": "whether",
+   "start": 32.45,
+   "end": 32.67,
+   "nucleus": 32.51
+  },
+  {
+   "text": "the",
+   "start": 32.69,
+   "end": 32.77,
+   "nucleus": 32.75
+  },
+  {
+   "text": "return",
+   "start": 32.81,
+   "end": 33.25,
+   "nucleus": 32.85
+  },
+  {
+   "text": "meets",
+   "start": 33.31,
+   "end": 33.51,
+   "nucleus": 33.35
+  },
+  {
+   "text": "your",
+   "start": 33.53,
+   "end": 33.65,
+   "nucleus": 33.53
+  },
+  {
+   "text": "personal",
+   "start": 33.69,
+   "end": 34.13,
+   "nucleus": 33.79
+  },
+  {
+   "text": "criteria",
+   "start": 34.17,
+   "end": 34.69,
+   "nucleus": 34.31
+  },
+  {
+   "text": "for",
+   "start": 34.75,
+   "end": 34.85,
+   "nucleus": 34.79
+  },
+  {
+   "text": "risk.",
+   "start": 34.91,
+   "end": 35.23,
+   "nucleus": 34.99
+  },
+  {
+   "text": "Also,",
+   "start": 35.75,
+   "end": 36.01,
+   "nucleus": 35.75
+  },
+  {
+   "text": "remember",
+   "start": 36.53,
+   "end": 36.87,
+   "nucleus": 36.59
+  },
+  {
+   "text": "that",
+   "start": 36.89,
+   "end": 37.01,
+   "nucleus": 36.93
+  },
+  {
+   "text": "income",
+   "start": 37.09,
+   "end": 37.41,
+   "nucleus": 37.09
+  },
+  {
+   "text": "tax,",
+   "start": 37.45,
+   "end": 37.75,
+   "nucleus": 37.57
+  },
+  {
+   "text": "GST",
+   "start": 38.13,
+   "end": 38.59,
+   "nucleus": 38.13
+  },
+  {
+   "text": "and",
+   "start": 39.19,
+   "end": 39.31,
+   "nucleus": 39.19
+  },
+  {
+   "text": "any",
+   "start": 39.45,
+   "end": 39.61,
+   "nucleus": 39.45
+  },
+  {
+   "text": "excluded",
+   "start": 39.69,
+   "end": 40.19,
+   "nucleus": 39.69
+  },
+  {
+   "text": "items",
+   "start": 40.35,
+   "end": 40.69,
+   "nucleus": 40.35
+  },
+  {
+   "text": "could",
+   "start": 40.75,
+   "end": 40.91,
+   "nucleus": 40.79
+  },
+  {
+   "text": "change",
+   "start": 40.95,
+   "end": 41.35,
+   "nucleus": 41.11
+  },
+  {
+   "text": "the",
+   "start": 41.39,
+   "end": 41.47,
+   "nucleus": 41.45
+  },
+  {
+   "text": "net",
+   "start": 41.51,
+   "end": 41.67,
+   "nucleus": 41.57
+  },
+  {
+   "text": "outcome",
+   "start": 41.75,
+   "end": 42.11,
+   "nucleus": 41.75
+  },
+  {
+   "text": "materially.",
+   "start": 42.13,
+   "end": 42.69,
+   "nucleus": 42.17
+  },
+  {
+   "text": "The",
+   "start": 43.73,
+   "end": 43.81,
+   "nucleus": 43.79
+  },
+  {
+   "text": "takeaway",
+   "start": 43.85,
+   "end": 44.31,
+   "nucleus": 43.93
+  },
+  {
+   "text": "is",
+   "start": 44.37,
+   "end": 44.47,
+   "nucleus": 44.37
+  },
+  {
+   "text": "not",
+   "start": 44.61,
+   "end": 44.79,
+   "nucleus": 44.67
+  },
+  {
+   "text": "that",
+   "start": 44.83,
+   "end": 44.93,
+   "nucleus": 44.87
+  },
+  {
+   "text": "this",
+   "start": 44.95,
+   "end": 45.07,
+   "nucleus": 44.99
+  },
+  {
+   "text": "example",
+   "start": 45.13,
+   "end": 45.57,
+   "nucleus": 45.13
+  },
+  {
+   "text": "is",
+   "start": 45.61,
+   "end": 45.69,
+   "nucleus": 45.61
+  },
+  {
+   "text": "a",
+   "start": 45.71,
+   "end": 45.73,
+   "nucleus": 45.71
+  },
+  {
+   "text": "good",
+   "start": 45.79,
+   "end": 45.93,
+   "nucleus": 45.83
+  },
+  {
+   "text": "deal.",
+   "start": 45.99,
+   "end": 46.25,
+   "nucleus": 46.07
+  },
+  {
+   "text": "It",
+   "start": 46.79,
+   "end": 46.85,
+   "nucleus": 46.79
+  },
+  {
+   "text": "is",
+   "start": 46.87,
+   "end": 46.95,
+   "nucleus": 46.87
+  },
+  {
+   "text": "that",
+   "start": 46.99,
+   "end": 47.11,
+   "nucleus": 47.03
+  },
+  {
+   "text": "you",
+   "start": 47.15,
+   "end": 47.25,
+   "nucleus": 47.15
+  },
+  {
+   "text": "need",
+   "start": 47.33,
+   "end": 47.51,
+   "nucleus": 47.39
+  },
+  {
+   "text": "to",
+   "start": 47.55,
+   "end": 47.61,
+   "nucleus": 47.59
+  },
+  {
+   "text": "understand",
+   "start": 47.69,
+   "end": 48.21,
+   "nucleus": 47.69
+  },
+  {
+   "text": "exactly",
+   "start": 48.31,
+   "end": 48.89,
+   "nucleus": 48.31
+  },
+  {
+   "text": "how",
+   "start": 48.95,
+   "end": 49.09,
+   "nucleus": 49.01
+  },
+  {
+   "text": "its",
+   "start": 49.15,
+   "end": 49.25,
+   "nucleus": 49.15
+  },
+  {
+   "text": "result",
+   "start": 49.29,
+   "end": 49.61,
+   "nucleus": 49.33
+  },
+  {
+   "text": "was",
+   "start": 49.63,
+   "end": 49.73,
+   "nucleus": 49.65
+  },
+  {
+   "text": "produced.",
+   "start": 49.79,
+   "end": 50.29,
+   "nucleus": 49.85
+  }
+ ]
+}

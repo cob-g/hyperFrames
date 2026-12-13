@@ -1,0 +1,557 @@
+[
+  {
+    "text": "Make",
+    "start": 0.14,
+    "end": 0.3
+  },
+  {
+    "text": "the",
+    "start": 0.43,
+    "end": 0.53
+  },
+  {
+    "text": "plan",
+    "start": 0.53,
+    "end": 0.75
+  },
+  {
+    "text": "practical",
+    "start": 0.87,
+    "end": 1.52
+  },
+  {
+    "text": "enough",
+    "start": 1.52,
+    "end": 1.95
+  },
+  {
+    "text": "to",
+    "start": 2.07,
+    "end": 2.16
+  },
+  {
+    "text": "survive",
+    "start": 2.25,
+    "end": 2.79
+  },
+  {
+    "text": "a",
+    "start": 2.79,
+    "end": 2.85
+  },
+  {
+    "text": "busy",
+    "start": 2.9,
+    "end": 3.22
+  },
+  {
+    "text": "week.",
+    "start": 3.22,
+    "end": 4.04
+  },
+  {
+    "text": "For",
+    "start": 4.18,
+    "end": 4.29
+  },
+  {
+    "text": "example,",
+    "start": 4.47,
+    "end": 5.04
+  },
+  {
+    "text": "you",
+    "start": 5.04,
+    "end": 5.18
+  },
+  {
+    "text": "might",
+    "start": 5.34,
+    "end": 5.42
+  },
+  {
+    "text": "reserve",
+    "start": 5.54,
+    "end": 5.85
+  },
+  {
+    "text": "one",
+    "start": 5.85,
+    "end": 5.98
+  },
+  {
+    "text": "session",
+    "start": 6.12,
+    "end": 6.38
+  },
+  {
+    "text": "for",
+    "start": 6.41,
+    "end": 6.55
+  },
+  {
+    "text": "searching",
+    "start": 6.55,
+    "end": 7
+  },
+  {
+    "text": "and",
+    "start": 7,
+    "end": 7.22
+  },
+  {
+    "text": "saving",
+    "start": 7.22,
+    "end": 7.46
+  },
+  {
+    "text": "properties,",
+    "start": 8.07,
+    "end": 8.52
+  },
+  {
+    "text": "another",
+    "start": 8.52,
+    "end": 8.64
+  },
+  {
+    "text": "for",
+    "start": 8.98,
+    "end": 9.03
+  },
+  {
+    "text": "reviewing",
+    "start": 9.27,
+    "end": 9.6
+  },
+  {
+    "text": "comparables",
+    "start": 9.6,
+    "end": 10.22
+  },
+  {
+    "text": "and",
+    "start": 10.34,
+    "end": 10.48
+  },
+  {
+    "text": "feasibility,",
+    "start": 10.48,
+    "end": 11.32
+  },
+  {
+    "text": "a",
+    "start": 11.32,
+    "end": 11.4
+  },
+  {
+    "text": "block",
+    "start": 11.4,
+    "end": 11.81
+  },
+  {
+    "text": "for",
+    "start": 11.83,
+    "end": 12.08
+  },
+  {
+    "text": "agent",
+    "start": 12.08,
+    "end": 12.28
+  },
+  {
+    "text": "calls,",
+    "start": 12.87,
+    "end": 13.16
+  },
+  {
+    "text": "and",
+    "start": 13.16,
+    "end": 13.32
+  },
+  {
+    "text": "a",
+    "start": 13.32,
+    "end": 13.37
+  },
+  {
+    "text": "short",
+    "start": 13.37,
+    "end": 13.64
+  },
+  {
+    "text": "weekly",
+    "start": 13.81,
+    "end": 14
+  },
+  {
+    "text": "review",
+    "start": 14.43,
+    "end": 14.51
+  },
+  {
+    "text": "to",
+    "start": 14.51,
+    "end": 14.61
+  },
+  {
+    "text": "update",
+    "start": 14.71,
+    "end": 15.15
+  },
+  {
+    "text": "statuses",
+    "start": 15.3,
+    "end": 15.87
+  },
+  {
+    "text": "and",
+    "start": 15.87,
+    "end": 16.13
+  },
+  {
+    "text": "next",
+    "start": 16.13,
+    "end": 16.47
+  },
+  {
+    "text": "actions.",
+    "start": 16.47,
+    "end": 17.31
+  },
+  {
+    "text": "You",
+    "start": 17.52,
+    "end": 17.62
+  },
+  {
+    "text": "do",
+    "start": 17.62,
+    "end": 17.81
+  },
+  {
+    "text": "not",
+    "start": 17.81,
+    "end": 17.99
+  },
+  {
+    "text": "need",
+    "start": 18.1,
+    "end": 18.35
+  },
+  {
+    "text": "to",
+    "start": 18.35,
+    "end": 18.51
+  },
+  {
+    "text": "do",
+    "start": 18.51,
+    "end": 18.52
+  },
+  {
+    "text": "every",
+    "start": 18.68,
+    "end": 19.08
+  },
+  {
+    "text": "activity",
+    "start": 19.08,
+    "end": 19.72
+  },
+  {
+    "text": "every",
+    "start": 19.74,
+    "end": 20.08
+  },
+  {
+    "text": "day.",
+    "start": 20.14,
+    "end": 20.68
+  },
+  {
+    "text": "Choose",
+    "start": 21.11,
+    "end": 21.12
+  },
+  {
+    "text": "realistic",
+    "start": 21.12,
+    "end": 21.78
+  },
+  {
+    "text": "times",
+    "start": 21.78,
+    "end": 22.06
+  },
+  {
+    "text": "and",
+    "start": 22.18,
+    "end": 22.37
+  },
+  {
+    "text": "frequency",
+    "start": 22.37,
+    "end": 23.02
+  },
+  {
+    "text": "based",
+    "start": 23.05,
+    "end": 23.38
+  },
+  {
+    "text": "on",
+    "start": 23.44,
+    "end": 23.52
+  },
+  {
+    "text": "your",
+    "start": 23.58,
+    "end": 23.82
+  },
+  {
+    "text": "work,",
+    "start": 23.82,
+    "end": 24.2
+  },
+  {
+    "text": "family",
+    "start": 24.2,
+    "end": 24.71
+  },
+  {
+    "text": "and",
+    "start": 24.71,
+    "end": 24.92
+  },
+  {
+    "text": "project",
+    "start": 24.92,
+    "end": 25.26
+  },
+  {
+    "text": "demands.",
+    "start": 25.65,
+    "end": 26.24
+  },
+  {
+    "text": "Also,",
+    "start": 26.38,
+    "end": 26.67
+  },
+  {
+    "text": "decide",
+    "start": 26.67,
+    "end": 27
+  },
+  {
+    "text": "where",
+    "start": 27.11,
+    "end": 27.38
+  },
+  {
+    "text": "you",
+    "start": 27.54,
+    "end": 27.62
+  },
+  {
+    "text": "will",
+    "start": 27.74,
+    "end": 27.96
+  },
+  {
+    "text": "capture",
+    "start": 27.96,
+    "end": 28.4
+  },
+  {
+    "text": "the",
+    "start": 28.49,
+    "end": 28.67
+  },
+  {
+    "text": "results.",
+    "start": 28.67,
+    "end": 29.44
+  },
+  {
+    "text": "The",
+    "start": 29.58,
+    "end": 29.62
+  },
+  {
+    "text": "best",
+    "start": 29.62,
+    "end": 29.87
+  },
+  {
+    "text": "place",
+    "start": 29.87,
+    "end": 30.05
+  },
+  {
+    "text": "is",
+    "start": 30.15,
+    "end": 30.2
+  },
+  {
+    "text": "alongside",
+    "start": 30.31,
+    "end": 30.8
+  },
+  {
+    "text": "the",
+    "start": 30.8,
+    "end": 30.97
+  },
+  {
+    "text": "relevant",
+    "start": 30.98,
+    "end": 31.39
+  },
+  {
+    "text": "property",
+    "start": 31.55,
+    "end": 31.92
+  },
+  {
+    "text": "and",
+    "start": 31.92,
+    "end": 32.09
+  },
+  {
+    "text": "plan",
+    "start": 32.1,
+    "end": 32.28
+  },
+  {
+    "text": "in",
+    "start": 32.34,
+    "end": 32.42
+  },
+  {
+    "text": "PropTix,",
+    "start": 32.46,
+    "end": 32.94
+  },
+  {
+    "text": "so",
+    "start": 32.97,
+    "end": 32.99
+  },
+  {
+    "text": "you",
+    "start": 33.02,
+    "end": 33.27
+  },
+  {
+    "text": "can",
+    "start": 33.27,
+    "end": 33.47
+  },
+  {
+    "text": "return",
+    "start": 33.47,
+    "end": 33.83
+  },
+  {
+    "text": "to",
+    "start": 33.88,
+    "end": 34
+  },
+  {
+    "text": "your",
+    "start": 34.14,
+    "end": 34.25
+  },
+  {
+    "text": "work",
+    "start": 34.43,
+    "end": 34.5
+  },
+  {
+    "text": "without",
+    "start": 34.5,
+    "end": 34.94
+  },
+  {
+    "text": "reconstructing",
+    "start": 34.94,
+    "end": 35.83
+  },
+  {
+    "text": "it",
+    "start": 35.83,
+    "end": 35.94
+  },
+  {
+    "text": "from",
+    "start": 35.94,
+    "end": 36.16
+  },
+  {
+    "text": "emails,",
+    "start": 36.25,
+    "end": 36.7
+  },
+  {
+    "text": "notes,",
+    "start": 36.7,
+    "end": 37.12
+  },
+  {
+    "text": "and",
+    "start": 37.12,
+    "end": 37.31
+  },
+  {
+    "text": "scattered",
+    "start": 37.31,
+    "end": 37.5
+  },
+  {
+    "text": "documents.",
+    "start": 38.03,
+    "end": 38.6
+  },
+  {
+    "text": "Consistency",
+    "start": 38.86,
+    "end": 39.33
+  },
+  {
+    "text": "is",
+    "start": 39.43,
+    "end": 39.46
+  },
+  {
+    "text": "more",
+    "start": 39.46,
+    "end": 39.69
+  },
+  {
+    "text": "important",
+    "start": 39.69,
+    "end": 40.1
+  },
+  {
+    "text": "than",
+    "start": 40.22,
+    "end": 40.44
+  },
+  {
+    "text": "an",
+    "start": 40.44,
+    "end": 40.55
+  },
+  {
+    "text": "elaborate",
+    "start": 40.55,
+    "end": 41.06
+  },
+  {
+    "text": "timetable.",
+    "start": 41.08,
+    "end": 41.8
+  }
+]

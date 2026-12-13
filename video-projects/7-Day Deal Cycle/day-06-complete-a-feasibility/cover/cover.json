@@ -1,0 +1,15 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 06",
+ "title": ["Complete a", "Feasibility"],
+ "desc": "Turn your research into numbers: model every cost, test the downside, and save a preliminary decision in Proptix.",
+ "panel": "MY FEASIBILITY",
+ "rings": ["money", "chart", "clock", "alert", "check"],
+ "features": [
+  { "icon": "money", "title": "All-in costs", "line": "Purchase to exit" },
+  { "icon": "clock", "title": "Cost of time", "line": "Holding and finance" },
+  { "icon": "alert", "title": "Stress test", "line": "Price, cost and time" },
+  { "icon": "check", "title": "Decide", "line": "Proceed, hold or reject" }
+ ],
+ "titleSize": 100
+}

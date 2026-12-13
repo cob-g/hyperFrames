@@ -1,0 +1,147 @@
+{
+ "fixed": [
+  "90",
+  "10",
+  "days.",
+  "90",
+  "90",
+  "90",
+  "90",
+  "and",
+  "Day",
+  "Execution"
+ ],
+ "gaps": [
+  {
+   "after": "first.",
+   "why": "pause",
+   "was": 0.56,
+   "now": 1.4,
+   "gap": [
+    28.7,
+    30.1
+   ]
+  },
+  {
+   "after": "PropTix.",
+   "why": "chapter break",
+   "was": 8.72,
+   "now": 1.4,
+   "gap": [
+    48.32,
+    49.72
+   ]
+  },
+  {
+   "after": "sake.",
+   "why": "chapter break",
+   "was": 5.76,
+   "now": 1.4,
+   "gap": [
+    101.82,
+    103.22
+   ]
+  },
+  {
+   "after": "commitment.",
+   "why": "chapter break",
+   "was": 20.2,
+   "now": 1.4,
+   "gap": [
+    157.08,
+    158.48
+   ]
+  },
+  {
+   "after": "decisions.",
+   "why": "chapter break",
+   "was": 6.09,
+   "now": 1.4,
+   "gap": [
+    214.84,
+    216.24
+   ]
+  },
+  {
+   "after": "goals",
+   "why": "chapter break",
+   "was": 12.18,
+   "now": 1.4,
+   "gap": [
+    265.52,
+    266.92
+   ]
+  },
+  {
+   "after": "decision.",
+   "why": "chapter break",
+   "was": 11.01,
+   "now": 1.4,
+   "gap": [
+    318.42,
+    319.82
+   ]
+  },
+  {
+   "after": "deadline.",
+   "why": "chapter break",
+   "was": 6.01,
+   "now": 1.4,
+   "gap": [
+    371.58,
+    372.98
+   ]
+  },
+  {
+   "after": "records.",
+   "why": "chapter break",
+   "was": 5.52,
+   "now": 1.4,
+   "gap": [
+    427.84,
+    429.24
+   ]
+  },
+  {
+   "after": "visible.",
+   "why": "chapter break",
+   "was": 6.72,
+   "now": 1.4,
+   "gap": [
+    481.5,
+    482.9
+   ]
+  },
+  {
+   "after": "decision.",
+   "why": "chapter break",
+   "was": 4.96,
+   "now": 1.4,
+   "gap": [
+    533.0,
+    534.4
+   ]
+  },
+  {
+   "after": "week.",
+   "why": "chapter break",
+   "was": 7.58,
+   "now": 1.4,
+   "gap": [
+    584.06,
+    585.46
+   ]
+  },
+  {
+   "after": "action.",
+   "why": "chapter break",
+   "was": 8.16,
+   "now": 1.4,
+   "gap": [
+    633.04,
+    634.44
+   ]
+  }
+ ],
+ "duration": 637.98
+}

@@ -1,0 +1,710 @@
+{
+  "duration": 701.79,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Day 4 · Preliminary analysis",
+      "headline": "Is there enough *evidence?*",
+      "exitAt": 60.13
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 60.88,
+      "kicker": "Today's outcome",
+      "headline": "One property, *not ten*",
+      "exitAt": 112.85
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 114.1,
+      "kicker": "Across the course",
+      "headline": "A candidate becomes a *question*",
+      "exitAt": 154.53
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 155.28,
+      "kicker": "Today's plan",
+      "headline": "Every step is *useful*",
+      "exitAt": 199.21
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 199.96,
+      "kicker": "Open the property",
+      "headline": "Facts, not *marketing*",
+      "exitAt": 251.27
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 252.02,
+      "kicker": "Three lenses",
+      "headline": "Each lens, a different *question*",
+      "exitAt": 302.77
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 303.52,
+      "kicker": "Choosing comparables",
+      "headline": "Not every sale is a *comparable*",
+      "exitAt": 356.35
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 357.1,
+      "kicker": "In the platform",
+      "headline": "Analyse it in *Proptix*",
+      "exitAt": 404.29
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 405.04,
+      "kicker": "Weigh the comparables",
+      "headline": "A discipline, not a *spreadsheet*",
+      "exitAt": 456.49
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 457.24,
+      "kicker": "Know the limits",
+      "headline": "Not *due diligence* yet",
+      "exitAt": 501.91
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 502.66,
+      "kicker": "Make unknowns visible",
+      "headline": "What could *stop* the strategy?",
+      "exitAt": 552.77
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 553.52,
+      "kicker": "Preliminary decision",
+      "headline": "Proceed, hold or *reject*",
+      "exitAt": 599.75
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "lesson",
+      "start": 600.5,
+      "kicker": "Save it in Proptix",
+      "headline": "Close the *task*",
+      "exitAt": 643.97
+    },
+    {
+      "id": "ch14",
+      "num": 13,
+      "type": "outro",
+      "start": 645.22,
+      "exitAt": 694.84
+    },
+    {
+      "id": "ch15",
+      "num": 13,
+      "type": "endcard",
+      "start": 695.59,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 4.8,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 5.2,
+      "what": "ch01 headline \"Is there enough evidence?\""
+    },
+    {
+      "t": 5.81,
+      "what": "ch01-b1 chip \"Buy Box\""
+    },
+    {
+      "t": 7.21,
+      "what": "ch01-b1 chip \"Target market\""
+    },
+    {
+      "t": 8.55,
+      "what": "ch01-b1 chip \"Shortlist\""
+    },
+    {
+      "t": 18.01,
+      "what": "ch01-b1 chip \"Do I like it?\""
+    },
+    {
+      "t": 20.35,
+      "what": "ch01-b1 chip \"Enough evidence?\""
+    },
+    {
+      "t": 26.79,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 30.19,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 33.63,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 36.74,
+      "what": "ch01-b3 clears the stage"
+    },
+    {
+      "t": 37.19,
+      "what": "ch01-b3 meter \"Your preliminary assessment, in Proptix\""
+    },
+    {
+      "t": 50.91,
+      "what": "ch01-b3 meter \"A final purchase recommendation\""
+    },
+    {
+      "t": 60.13,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 61.73,
+      "what": "ch02 headline \"One property, not ten\""
+    },
+    {
+      "t": 62.27,
+      "what": "ch02-b1 row \"One priority property\""
+    },
+    {
+      "t": 65.91,
+      "what": "ch02-b1 row \"Not every listing\""
+    },
+    {
+      "t": 73.52,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 73.97,
+      "what": "ch02-b2 row \"Check the basic facts\""
+    },
+    {
+      "t": 77.99,
+      "what": "ch02-b2 row \"Examine sold comparables\""
+    },
+    {
+      "t": 84.13,
+      "what": "ch02-b2 row \"A value range, if supported\""
+    },
+    {
+      "t": 90.71,
+      "what": "ch02-b2 row \"Scope, costs and constraints\""
+    },
+    {
+      "t": 96.61,
+      "what": "ch02-b2 row \"A decision and a next action\""
+    },
+    {
+      "t": 101,
+      "what": "ch02-b3 clears the stage"
+    },
+    {
+      "t": 101.45,
+      "what": "ch02-b3 chip \"Hold\""
+    },
+    {
+      "t": 102.13,
+      "what": "ch02-b3 chip \"Reject\""
+    },
+    {
+      "t": 106.65,
+      "what": "ch02-b3 chip \"Reasons behind it\""
+    },
+    {
+      "t": 108.47,
+      "what": "ch02-b3 chip \"Recorded in Proptix\""
+    },
+    {
+      "t": 112.85,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 113.45,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 114.8,
+      "what": "ch03 headline \"A candidate becomes a question\""
+    },
+    {
+      "t": 116.09,
+      "what": "ch03-b1 node \"Day 2: where\""
+    },
+    {
+      "t": 118.47,
+      "what": "ch03-b1 node \"Day 3: candidates\""
+    },
+    {
+      "t": 123.83,
+      "what": "ch03-b1 node \"Day 4: evidence\""
+    },
+    {
+      "t": 137.44,
+      "what": "ch03-b1 complete (green)"
+    },
+    {
+      "t": 138.87,
+      "what": "ch03-b2 card \"Ready to acquire a property\""
+    },
+    {
+      "t": 148.47,
+      "what": "ch03-b3 callout"
+    },
+    {
+      "t": 154.53,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 156.13,
+      "what": "ch04 headline \"Every step is useful\""
+    },
+    {
+      "t": 156.87,
+      "what": "ch04-b1 row \"Open the property\""
+    },
+    {
+      "t": 165.33,
+      "what": "ch04-b1 row \"Review sold comparables\""
+    },
+    {
+      "t": 171.05,
+      "what": "ch04-b1 row \"Judge value as a range\""
+    },
+    {
+      "t": 176.53,
+      "what": "ch04-b1 row \"Costs and constraints\""
+    },
+    {
+      "t": 180.41,
+      "what": "ch04-b1 row \"Proceed, hold or reject\""
+    },
+    {
+      "t": 190.09,
+      "what": "ch04-b2 card \"Nice numbers\""
+    },
+    {
+      "t": 199.21,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 200.81,
+      "what": "ch05 headline \"Facts, not marketing\""
+    },
+    {
+      "t": 203.83,
+      "what": "ch05-b1 check \"Address and location\""
+    },
+    {
+      "t": 208.01,
+      "what": "ch05-b1 check \"Land and dwelling details\""
+    },
+    {
+      "t": 210.35,
+      "what": "ch05-b1 check \"Condition information\""
+    },
+    {
+      "t": 212.27,
+      "what": "ch05-b1 check \"Price or guide\""
+    },
+    {
+      "t": 214.51,
+      "what": "ch05-b1 check \"Your strategy\""
+    },
+    {
+      "t": 218.98,
+      "what": "ch05-b2 clears the stage"
+    },
+    {
+      "t": 219.43,
+      "what": "ch05-b2 row \"“Renovator's delight”\""
+    },
+    {
+      "t": 222.99,
+      "what": "ch05-b2 row \"“Subdivision potential”\""
+    },
+    {
+      "t": 226.63,
+      "what": "ch05-b2 row \"The seller's guide\""
+    },
+    {
+      "t": 236.51,
+      "what": "ch05-b3 callout"
+    },
+    {
+      "t": 251.27,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 252.87,
+      "what": "ch06 headline \"Each lens, a different question\""
+    },
+    {
+      "t": 255.49,
+      "what": "ch06-b1 card 0"
+    },
+    {
+      "t": 261.07,
+      "what": "ch06-b1 card 1"
+    },
+    {
+      "t": 273.57,
+      "what": "ch06-b1 card 2"
+    },
+    {
+      "t": 287.55,
+      "what": "ch06-b2 callout"
+    },
+    {
+      "t": 302.77,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 304.37,
+      "what": "ch07 headline \"Not every sale is a comparable\""
+    },
+    {
+      "t": 309.29,
+      "what": "ch07-b1 node \"Timing\""
+    },
+    {
+      "t": 317.69,
+      "what": "ch07-b1 node \"Location\""
+    },
+    {
+      "t": 324.85,
+      "what": "ch07-b1 node \"Size and type\""
+    },
+    {
+      "t": 329.21,
+      "what": "ch07-b1 node \"Condition\""
+    },
+    {
+      "t": 331.39,
+      "what": "ch07-b2 card \"Renovated 4-bed vs tired 3-bed\""
+    },
+    {
+      "t": 337.89,
+      "what": "ch07-b1 node \"Confirmed?\""
+    },
+    {
+      "t": 347.3,
+      "what": "ch07-b1 complete (green)"
+    },
+    {
+      "t": 348.39,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 356.35,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 357.35,
+      "what": "ch08-b1 app"
+    },
+    {
+      "t": 357.95,
+      "what": "ch08 headline \"Analyse it in Proptix\""
+    },
+    {
+      "t": 360.23,
+      "what": "ch08-b1 nav 1"
+    },
+    {
+      "t": 361.79,
+      "what": "ch08-b1 row 0"
+    },
+    {
+      "t": 363.97,
+      "what": "ch08-b1 nav 2"
+    },
+    {
+      "t": 366.47,
+      "what": "ch08-b1 nav 3"
+    },
+    {
+      "t": 373.57,
+      "what": "ch08-b1 row 0"
+    },
+    {
+      "t": 376.43,
+      "what": "ch08-b1 row 1"
+    },
+    {
+      "t": 378.05,
+      "what": "ch08-b1 nav 4"
+    },
+    {
+      "t": 380.03,
+      "what": "ch08-b1 row 0"
+    },
+    {
+      "t": 383.05,
+      "what": "ch08-b1 row 1"
+    },
+    {
+      "t": 384.97,
+      "what": "ch08-b1 row 2"
+    },
+    {
+      "t": 386.73,
+      "what": "ch08-b1 row 3"
+    },
+    {
+      "t": 391.65,
+      "what": "ch08-b2 callout"
+    },
+    {
+      "t": 404.29,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 405.89,
+      "what": "ch09 headline \"A discipline, not a spreadsheet\""
+    },
+    {
+      "t": 416.35,
+      "what": "ch09-b1 chip \"Date and price\""
+    },
+    {
+      "t": 418.31,
+      "what": "ch09-b1 chip \"Proximity\""
+    },
+    {
+      "t": 419.43,
+      "what": "ch09-b1 chip \"Land and building\""
+    },
+    {
+      "t": 421.33,
+      "what": "ch09-b1 chip \"Condition and layout\""
+    },
+    {
+      "t": 422.97,
+      "what": "ch09-b1 chip \"Main adjustment\""
+    },
+    {
+      "t": 425.19,
+      "what": "ch09-b2 card \"Average three prices\""
+    },
+    {
+      "t": 435.21,
+      "what": "ch09-b3 card \"Compare with completed sales\""
+    },
+    {
+      "t": 446.77,
+      "what": "ch09-b4 callout"
+    },
+    {
+      "t": 456.49,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 458.09,
+      "what": "ch10 headline \"Not due diligence yet\""
+    },
+    {
+      "t": 466.83,
+      "what": "ch10-b1 card \"A working view\""
+    },
+    {
+      "t": 473.67,
+      "what": "ch10-b2 card \"Approvals, price, title or finance\""
+    },
+    {
+      "t": 477.65,
+      "what": "ch10-b3 chip \"DA approval\""
+    },
+    {
+      "t": 479.47,
+      "what": "ch10-b3 chip \"Builder's price\""
+    },
+    {
+      "t": 481.47,
+      "what": "ch10-b3 chip \"Legal title\""
+    },
+    {
+      "t": 483.39,
+      "what": "ch10-b3 chip \"Finance terms\""
+    },
+    {
+      "t": 489.91,
+      "what": "ch10-b4 callout"
+    },
+    {
+      "t": 501.91,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 503.51,
+      "what": "ch11 headline \"What could stop the strategy?\""
+    },
+    {
+      "t": 505.39,
+      "what": "ch11-b1 row \"Condition and scope\""
+    },
+    {
+      "t": 510.55,
+      "what": "ch11-b1 row \"Planning and land\""
+    },
+    {
+      "t": 521.05,
+      "what": "ch11-b2 card \"A CDC or DA route\""
+    },
+    {
+      "t": 528.39,
+      "what": "ch11-b1 row \"Costs and time\""
+    },
+    {
+      "t": 537.01,
+      "what": "ch11-b1 row \"Resale evidence\""
+    },
+    {
+      "t": 552.77,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 554.37,
+      "what": "ch12 headline \"Proceed, hold or reject\""
+    },
+    {
+      "t": 556.07,
+      "what": "ch12-b1 row \"Proceed\""
+    },
+    {
+      "t": 563.63,
+      "what": "ch12-b1 row \"Hold\""
+    },
+    {
+      "t": 573.21,
+      "what": "ch12-b1 row \"Reject\""
+    },
+    {
+      "t": 580.57,
+      "what": "ch12-b2 callout"
+    },
+    {
+      "t": 599.75,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 600.75,
+      "what": "ch13-b1 app"
+    },
+    {
+      "t": 601.35,
+      "what": "ch13 headline \"Close the task\""
+    },
+    {
+      "t": 602.15,
+      "what": "ch13-b1 nav 2"
+    },
+    {
+      "t": 604.79,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 609.33,
+      "what": "ch13-b1 row 1"
+    },
+    {
+      "t": 614.03,
+      "what": "ch13-b1 row 2"
+    },
+    {
+      "t": 618.45,
+      "what": "ch13-b1 row 3"
+    },
+    {
+      "t": 622.77,
+      "what": "ch13-b1 nav 3"
+    },
+    {
+      "t": 624.31,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 628.27,
+      "what": "ch13-b2 callout"
+    },
+    {
+      "t": 643.97,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 644.72,
+      "what": "cut to navy"
+    },
+    {
+      "t": 645.02,
+      "what": "ch14 outro title"
+    },
+    {
+      "t": 647.77,
+      "what": "ch14 tick 0"
+    },
+    {
+      "t": 650.93,
+      "what": "ch14 tick 1"
+    },
+    {
+      "t": 655.25,
+      "what": "ch14 tick 2"
+    },
+    {
+      "t": 660.05,
+      "what": "ch14 tick 3"
+    },
+    {
+      "t": 665.75,
+      "what": "ch14 tick 4"
+    },
+    {
+      "t": 671.53,
+      "what": "ch14 up next card"
+    },
+    {
+      "t": 673.67,
+      "what": "ch14 closing statement"
+    },
+    {
+      "t": 694.84,
+      "what": "ch14 clears"
+    },
+    {
+      "t": 695.69,
+      "what": "ch15 end card"
+    }
+  ]
+}

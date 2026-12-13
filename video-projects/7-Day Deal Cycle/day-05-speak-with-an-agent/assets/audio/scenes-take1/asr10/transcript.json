@@ -1,0 +1,597 @@
+[
+  {
+    "text": "Agent",
+    "start": 0.35,
+    "end": 0.45
+  },
+  {
+    "text": "conversations",
+    "start": 0.45,
+    "end": 1.27
+  },
+  {
+    "text": "are",
+    "start": 1.27,
+    "end": 1.47
+  },
+  {
+    "text": "helpful,",
+    "start": 1.47,
+    "end": 2.14
+  },
+  {
+    "text": "but",
+    "start": 2.14,
+    "end": 2.43
+  },
+  {
+    "text": "they",
+    "start": 2.43,
+    "end": 2.65
+  },
+  {
+    "text": "have",
+    "start": 2.65,
+    "end": 2.94
+  },
+  {
+    "text": "limits.",
+    "start": 2.94,
+    "end": 3.64
+  },
+  {
+    "text": "An",
+    "start": 3.64,
+    "end": 4.09
+  },
+  {
+    "text": "agent",
+    "start": 4.09,
+    "end": 4.11
+  },
+  {
+    "text": "can",
+    "start": 4.11,
+    "end": 4.31
+  },
+  {
+    "text": "generally",
+    "start": 4.31,
+    "end": 4.93
+  },
+  {
+    "text": "explain",
+    "start": 4.93,
+    "end": 5.43
+  },
+  {
+    "text": "the",
+    "start": 5.43,
+    "end": 5.52
+  },
+  {
+    "text": "current",
+    "start": 5.52,
+    "end": 5.6
+  },
+  {
+    "text": "marketing",
+    "start": 6.07,
+    "end": 6.28
+  },
+  {
+    "text": "process,",
+    "start": 6.28,
+    "end": 7.05
+  },
+  {
+    "text": "arrange",
+    "start": 7.54,
+    "end": 7.56
+  },
+  {
+    "text": "inspections,",
+    "start": 7.56,
+    "end": 8.56
+  },
+  {
+    "text": "provide",
+    "start": 8.56,
+    "end": 9.01
+  },
+  {
+    "text": "documents",
+    "start": 9.01,
+    "end": 9.52
+  },
+  {
+    "text": "they",
+    "start": 9.52,
+    "end": 9.71
+  },
+  {
+    "text": "are",
+    "start": 9.76,
+    "end": 9.94
+  },
+  {
+    "text": "authorised",
+    "start": 9.94,
+    "end": 10.51
+  },
+  {
+    "text": "to",
+    "start": 10.51,
+    "end": 10.98
+  },
+  {
+    "text": "share",
+    "start": 10.98,
+    "end": 11
+  },
+  {
+    "text": "and",
+    "start": 11,
+    "end": 11.18
+  },
+  {
+    "text": "describe",
+    "start": 11.18,
+    "end": 11.56
+  },
+  {
+    "text": "the",
+    "start": 11.73,
+    "end": 11.85
+  },
+  {
+    "text": "feedback",
+    "start": 11.85,
+    "end": 11.92
+  },
+  {
+    "text": "they",
+    "start": 12.47,
+    "end": 12.61
+  },
+  {
+    "text": "have",
+    "start": 12.61,
+    "end": 12.86
+  },
+  {
+    "text": "received.",
+    "start": 12.86,
+    "end": 13.44
+  },
+  {
+    "text": "That",
+    "start": 13.58,
+    "end": 13.7
+  },
+  {
+    "text": "does",
+    "start": 13.89,
+    "end": 13.96
+  },
+  {
+    "text": "not",
+    "start": 13.96,
+    "end": 14.14
+  },
+  {
+    "text": "establish",
+    "start": 14.14,
+    "end": 14.74
+  },
+  {
+    "text": "planning",
+    "start": 14.74,
+    "end": 15.27
+  },
+  {
+    "text": "approval,",
+    "start": 15.27,
+    "end": 15.92
+  },
+  {
+    "text": "confirm",
+    "start": 15.96,
+    "end": 16.43
+  },
+  {
+    "text": "structural",
+    "start": 16.43,
+    "end": 16.51
+  },
+  {
+    "text": "condition,",
+    "start": 17.35,
+    "end": 17.76
+  },
+  {
+    "text": "resolve",
+    "start": 18.29,
+    "end": 18.33
+  },
+  {
+    "text": "easements",
+    "start": 18.33,
+    "end": 18.96
+  },
+  {
+    "text": "or",
+    "start": 18.96,
+    "end": 19.1
+  },
+  {
+    "text": "title",
+    "start": 19.1,
+    "end": 19.45
+  },
+  {
+    "text": "questions,",
+    "start": 19.45,
+    "end": 20.18
+  },
+  {
+    "text": "guarantee",
+    "start": 20.27,
+    "end": 20.84
+  },
+  {
+    "text": "finance",
+    "start": 21.01,
+    "end": 21.25
+  },
+  {
+    "text": "or",
+    "start": 21.75,
+    "end": 21.77
+  },
+  {
+    "text": "prove",
+    "start": 21.77,
+    "end": 22.16
+  },
+  {
+    "text": "a",
+    "start": 22.26,
+    "end": 22.27
+  },
+  {
+    "text": "future",
+    "start": 22.27,
+    "end": 22.78
+  },
+  {
+    "text": "resale",
+    "start": 22.78,
+    "end": 23.28
+  },
+  {
+    "text": "value.",
+    "start": 23.28,
+    "end": 24
+  },
+  {
+    "text": "Those",
+    "start": 24,
+    "end": 24.45
+  },
+  {
+    "text": "matters",
+    "start": 24.45,
+    "end": 24.96
+  },
+  {
+    "text": "may",
+    "start": 25.03,
+    "end": 25.15
+  },
+  {
+    "text": "require",
+    "start": 25.24,
+    "end": 25.79
+  },
+  {
+    "text": "a",
+    "start": 25.79,
+    "end": 25.87
+  },
+  {
+    "text": "town",
+    "start": 25.87,
+    "end": 25.96
+  },
+  {
+    "text": "planner,",
+    "start": 26.43,
+    "end": 26.93
+  },
+  {
+    "text": "building",
+    "start": 26.93,
+    "end": 27.05
+  },
+  {
+    "text": "consultant,",
+    "start": 27.91,
+    "end": 28.55
+  },
+  {
+    "text": "solicitor,",
+    "start": 28.56,
+    "end": 29.46
+  },
+  {
+    "text": "broker,",
+    "start": 29.46,
+    "end": 30.05
+  },
+  {
+    "text": "valuer",
+    "start": 30.13,
+    "end": 30.68
+  },
+  {
+    "text": "or",
+    "start": 30.68,
+    "end": 31.13
+  },
+  {
+    "text": "another",
+    "start": 31.13,
+    "end": 31.23
+  },
+  {
+    "text": "appropriately",
+    "start": 31.23,
+    "end": 32.02
+  },
+  {
+    "text": "qualified",
+    "start": 32.02,
+    "end": 32.57
+  },
+  {
+    "text": "professional.",
+    "start": 32.59,
+    "end": 33.52
+  },
+  {
+    "text": "Treat",
+    "start": 33.66,
+    "end": 33.81
+  },
+  {
+    "text": "the",
+    "start": 33.97,
+    "end": 33.98
+  },
+  {
+    "text": "agent's",
+    "start": 33.98,
+    "end": 34.38
+  },
+  {
+    "text": "comments",
+    "start": 34.38,
+    "end": 34.85
+  },
+  {
+    "text": "as",
+    "start": 34.85,
+    "end": 34.96
+  },
+  {
+    "text": "a",
+    "start": 34.96,
+    "end": 35.01
+  },
+  {
+    "text": "starting",
+    "start": 35.01,
+    "end": 35.47
+  },
+  {
+    "text": "point",
+    "start": 35.47,
+    "end": 35.76
+  },
+  {
+    "text": "for",
+    "start": 35.76,
+    "end": 35.95
+  },
+  {
+    "text": "investigation",
+    "start": 35.95,
+    "end": 36.52
+  },
+  {
+    "text": "rather",
+    "start": 36.69,
+    "end": 37.03
+  },
+  {
+    "text": "than",
+    "start": 37.03,
+    "end": 37.29
+  },
+  {
+    "text": "a",
+    "start": 37.29,
+    "end": 37.43
+  },
+  {
+    "text": "replacement",
+    "start": 37.43,
+    "end": 37.96
+  },
+  {
+    "text": "for",
+    "start": 37.96,
+    "end": 38.3
+  },
+  {
+    "text": "due",
+    "start": 38.3,
+    "end": 38.55
+  },
+  {
+    "text": "diligence.",
+    "start": 38.76,
+    "end": 39.72
+  },
+  {
+    "text": "Also,",
+    "start": 39.86,
+    "end": 40.09
+  },
+  {
+    "text": "don't",
+    "start": 40.17,
+    "end": 40.4
+  },
+  {
+    "text": "tell",
+    "start": 40.4,
+    "end": 40.65
+  },
+  {
+    "text": "the",
+    "start": 40.65,
+    "end": 40.84
+  },
+  {
+    "text": "agent",
+    "start": 40.84,
+    "end": 41.16
+  },
+  {
+    "text": "you",
+    "start": 41.16,
+    "end": 41.35
+  },
+  {
+    "text": "have",
+    "start": 41.35,
+    "end": 41.6
+  },
+  {
+    "text": "unconditional",
+    "start": 41.6,
+    "end": 42.44
+  },
+  {
+    "text": "finance",
+    "start": 42.44,
+    "end": 42.72
+  },
+  {
+    "text": "approval",
+    "start": 42.89,
+    "end": 43.13
+  },
+  {
+    "text": "or",
+    "start": 43.13,
+    "end": 43.63
+  },
+  {
+    "text": "authority",
+    "start": 43.63,
+    "end": 44.16
+  },
+  {
+    "text": "to",
+    "start": 44.16,
+    "end": 44.34
+  },
+  {
+    "text": "proceed",
+    "start": 44.34,
+    "end": 45
+  },
+  {
+    "text": "unless",
+    "start": 45,
+    "end": 45.3
+  },
+  {
+    "text": "that",
+    "start": 45.4,
+    "end": 45.65
+  },
+  {
+    "text": "is",
+    "start": 45.65,
+    "end": 45.77
+  },
+  {
+    "text": "actually",
+    "start": 45.82,
+    "end": 46.22
+  },
+  {
+    "text": "true.",
+    "start": 46.32,
+    "end": 46.76
+  },
+  {
+    "text": "Credibility",
+    "start": 46.82,
+    "end": 47.47
+  },
+  {
+    "text": "comes",
+    "start": 47.54,
+    "end": 47.81
+  },
+  {
+    "text": "from",
+    "start": 47.81,
+    "end": 48.07
+  },
+  {
+    "text": "clarity",
+    "start": 48.07,
+    "end": 48.4
+  },
+  {
+    "text": "and",
+    "start": 48.54,
+    "end": 48.72
+  },
+  {
+    "text": "accurate",
+    "start": 49.18,
+    "end": 49.25
+  },
+  {
+    "text": "communication,",
+    "start": 49.28,
+    "end": 50.32
+  },
+  {
+    "text": "not",
+    "start": 50.32,
+    "end": 50.51
+  },
+  {
+    "text": "exaggerated",
+    "start": 50.67,
+    "end": 51.23
+  },
+  {
+    "text": "buying",
+    "start": 51.23,
+    "end": 51.62
+  },
+  {
+    "text": "power.",
+    "start": 51.62,
+    "end": 52.16
+  }
+]

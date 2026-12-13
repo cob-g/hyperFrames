@@ -1,0 +1,70 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "LESSON 02",
+ "title": [
+  "Confirm Your",
+  "Strategy"
+ ],
+ "desc": "A practical check of your experience, strategy and resources, so your plan reflects your real readiness.",
+ "rings": [
+  "target",
+  "money",
+  "help",
+  "check"
+ ],
+ "features": [
+  {
+   "icon": "target",
+   "title": "One strategy",
+   "line": "Clear and realistic"
+  },
+  {
+   "icon": "money",
+   "title": "Know your resources",
+   "line": "Capital, time, support"
+  },
+  {
+   "icon": "help",
+   "title": "Flag assumptions",
+   "line": "Known vs. unconfirmed"
+  },
+  {
+   "icon": "check",
+   "title": "Set your status",
+   "line": "Ready, review or advice"
+  }
+ ],
+ "illustration": "corners",
+ "scene": [
+  [
+   "donut",
+   0,
+   0,
+   0.4,
+   0.66
+  ],
+  [
+   "lines",
+   0.48,
+   0.06,
+   0.52,
+   0.42
+  ],
+  [
+   "checklist",
+   0.48,
+   0.62,
+   0.52,
+   0.38,
+   2
+  ]
+ ],
+ "composition": {
+  "shape": "wide",
+  "title": "MY STRATEGY",
+  "underline": true,
+  "rings": "corners",
+  "connector": "dot",
+  "ringStyle": "solid"
+ }
+}

@@ -1,0 +1,621 @@
+{
+  "duration": 442.38,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Welcome to Operator",
+      "headline": "Clarity on what comes *next*",
+      "exitAt": 18.66
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 19.41,
+      "kicker": "In this lesson",
+      "headline": "What we'll cover",
+      "exitAt": 37.16
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 38.41,
+      "kicker": "How Operator works",
+      "headline": "Execution, not *content*",
+      "exitAt": 77.84
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 78.59,
+      "kicker": "By the end of Launch",
+      "headline": "Five things should be *clear*",
+      "exitAt": 111.98
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 112.73,
+      "kicker": "One working environment",
+      "headline": "Learning and work, *together*",
+      "exitAt": 146.56
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 147.31,
+      "kicker": "The launch sequence",
+      "headline": "Five focused *lessons*",
+      "exitAt": 183.42
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 184.17,
+      "kicker": "Where the work happens",
+      "headline": "Orbit, week after *week*",
+      "exitAt": 214.36
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 215.11,
+      "kicker": "Three different ideas",
+      "headline": "Not competing *progress bars*",
+      "exitAt": 247.42
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 248.17,
+      "kicker": "Your working environment",
+      "headline": "Your Proptix *workspace*",
+      "exitAt": 283.9
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 284.65,
+      "kicker": "Your weekly rhythm",
+      "headline": "A *sustainable* weekly rhythm",
+      "exitAt": 318.56
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 319.31,
+      "kicker": "Making support useful",
+      "headline": "Arrive with a clear *question*",
+      "exitAt": 355.26
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 356.01,
+      "kicker": "Your first action",
+      "headline": "Review your *Situation and Strategy*",
+      "exitAt": 391.38
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "outro",
+      "start": 392.63,
+      "exitAt": 435.43
+    },
+    {
+      "id": "ch14",
+      "num": 12,
+      "type": "endcard",
+      "start": 436.18,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 5.57,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 5.97,
+      "what": "ch01 headline \"Clarity on what comes next\""
+    },
+    {
+      "t": 6.66,
+      "what": "ch01-b1 chip \"Your first serious pipeline\""
+    },
+    {
+      "t": 9.18,
+      "what": "ch01-b1 chip \"An existing opportunity\""
+    },
+    {
+      "t": 14.24,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 15.28,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 16.8,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 18.66,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 20.26,
+      "what": "ch02 headline \"What we'll cover\""
+    },
+    {
+      "t": 20.92,
+      "what": "ch02-b1 row \"How Operator works\""
+    },
+    {
+      "t": 23.22,
+      "what": "ch02-b1 row \"What we expect from you\""
+    },
+    {
+      "t": 24.88,
+      "what": "ch02-b1 row \"Your first meaningful action\""
+    },
+    {
+      "t": 27.79,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 28.24,
+      "what": "ch02-b2 meter \"Starting from zero\""
+    },
+    {
+      "t": 32.7,
+      "what": "ch02-b2 meter \"Building on your existing information\""
+    },
+    {
+      "t": 37.16,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 37.76,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 39.11,
+      "what": "ch03 headline \"Execution, not content\""
+    },
+    {
+      "t": 41.84,
+      "what": "ch03-b1 strike \"Watching more content\""
+    },
+    {
+      "t": 44.8,
+      "what": "ch03-b2 chip \"A property strategy\""
+    },
+    {
+      "t": 46.24,
+      "what": "ch03-b2 chip \"Real opportunities\""
+    },
+    {
+      "t": 47.68,
+      "what": "ch03-b2 chip \"An operating rhythm\""
+    },
+    {
+      "t": 51.23,
+      "what": "ch03-b3 clears the stage"
+    },
+    {
+      "t": 51.68,
+      "what": "ch03-b3 node \"Clarity\""
+    },
+    {
+      "t": 52.58,
+      "what": "ch03-b3 node \"Action\""
+    },
+    {
+      "t": 53.24,
+      "what": "ch03-b3 node \"Evidence\""
+    },
+    {
+      "t": 54.44,
+      "what": "ch03-b3 focus 0"
+    },
+    {
+      "t": 58.76,
+      "what": "ch03-b3 focus 1"
+    },
+    {
+      "t": 62.74,
+      "what": "ch03-b3 focus 2"
+    },
+    {
+      "t": 67.86,
+      "what": "ch03-b3 complete"
+    },
+    {
+      "t": 75.76,
+      "what": "ch03-b4 callout"
+    },
+    {
+      "t": 77.84,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 79.44,
+      "what": "ch04 headline \"Five things should be clear\""
+    },
+    {
+      "t": 82.98,
+      "what": "ch04-b1 check \"Your situation and strategy are in Proptix\""
+    },
+    {
+      "t": 87.64,
+      "what": "ch04-b1 check \"One meaningful 90-day objective\""
+    },
+    {
+      "t": 90.76,
+      "what": "ch04-b1 check \"Your weekly operating rhythm\""
+    },
+    {
+      "t": 94,
+      "what": "ch04-b1 check \"The right support route\""
+    },
+    {
+      "t": 97.3,
+      "what": "ch04-b1 check \"First action, with an owner and a date\""
+    },
+    {
+      "t": 101.34,
+      "what": "ch04-b2 card \"When these outcomes exist\""
+    },
+    {
+      "t": 111.98,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 112.98,
+      "what": "ch05-b1 chip \"Learning\""
+    },
+    {
+      "t": 113.58,
+      "what": "ch05 headline \"Learning and work, together\""
+    },
+    {
+      "t": 113.84,
+      "what": "ch05-b1 chip \"Property activity\""
+    },
+    {
+      "t": 114.86,
+      "what": "ch05-b1 chip \"Coaching\""
+    },
+    {
+      "t": 116.22,
+      "what": "ch05-b1 chips align"
+    },
+    {
+      "t": 120.68,
+      "what": "ch05-b2 card \"Your working environment\""
+    },
+    {
+      "t": 126.92,
+      "what": "ch05-b3 chip \"Learning resources: the process\""
+    },
+    {
+      "t": 130.04,
+      "what": "ch05-b3 chip \"Live support: better decisions\""
+    },
+    {
+      "t": 135.88,
+      "what": "ch05-b4 callout"
+    },
+    {
+      "t": 146.56,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 148.16,
+      "what": "ch06 headline \"Five focused lessons\""
+    },
+    {
+      "t": 151.18,
+      "what": "ch06-b1 row \"Understand the Operator experience\""
+    },
+    {
+      "t": 155.48,
+      "what": "ch06-b1 row \"Confirm your strategy and readiness\""
+    },
+    {
+      "t": 158.86,
+      "what": "ch06-b1 row \"Establish your 90-day execution plan\""
+    },
+    {
+      "t": 162.38,
+      "what": "ch06-b1 row \"How Orbit supports your weekly work\""
+    },
+    {
+      "t": 167.26,
+      "what": "ch06-b1 row \"Activate your first actions\""
+    },
+    {
+      "t": 175,
+      "what": "ch06-b2 card \"A waiting room\""
+    },
+    {
+      "t": 183.42,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 184.42,
+      "what": "ch07-b1 hub"
+    },
+    {
+      "t": 185.02,
+      "what": "ch07 headline \"Orbit, week after week\""
+    },
+    {
+      "t": 194.48,
+      "what": "ch07-b1 satellites collapse"
+    },
+    {
+      "t": 198.08,
+      "what": "ch07-b2 card 0"
+    },
+    {
+      "t": 204.42,
+      "what": "ch07-b2 card 1"
+    },
+    {
+      "t": 209.26,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 214.36,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 215.96,
+      "what": "ch08 headline \"Not competing progress bars\""
+    },
+    {
+      "t": 218.3,
+      "what": "ch08-b1 row \"Operator\""
+    },
+    {
+      "t": 223.12,
+      "what": "ch08-b1 row \"Launch and Orbit\""
+    },
+    {
+      "t": 227.58,
+      "what": "ch08-b1 row \"STRIDE and property records\""
+    },
+    {
+      "t": 234.71,
+      "what": "ch08-b2 clears the stage"
+    },
+    {
+      "t": 235.16,
+      "what": "ch08-b2 card \"An Operator in Orbit\""
+    },
+    {
+      "t": 242.02,
+      "what": "ch08-b3 callout"
+    },
+    {
+      "t": 247.42,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 248.42,
+      "what": "ch09-b1 app"
+    },
+    {
+      "t": 249.02,
+      "what": "ch09 headline \"Your Proptix workspace\""
+    },
+    {
+      "t": 258.46,
+      "what": "ch09-b1 nav 1"
+    },
+    {
+      "t": 262.6,
+      "what": "ch09-b1 nav 3"
+    },
+    {
+      "t": 266.8,
+      "what": "ch09-b1 row 3"
+    },
+    {
+      "t": 268.2,
+      "what": "ch09-b2 callout"
+    },
+    {
+      "t": 272.7,
+      "what": "ch09-b1 nav 0"
+    },
+    {
+      "t": 283.9,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 285.5,
+      "what": "ch10 headline \"A sustainable weekly rhythm\""
+    },
+    {
+      "t": 288.36,
+      "what": "ch10-b1 node \"Act\""
+    },
+    {
+      "t": 290.58,
+      "what": "ch10-b1 node \"Research\""
+    },
+    {
+      "t": 295.4,
+      "what": "ch10-b1 node \"Ask\""
+    },
+    {
+      "t": 301.32,
+      "what": "ch10-b1 node \"Review\""
+    },
+    {
+      "t": 305.69,
+      "what": "ch10-b1 complete (green)"
+    },
+    {
+      "t": 306.04,
+      "what": "ch10-b2 chart \"A sustainable weekly rhythm\""
+    },
+    {
+      "t": 307.82,
+      "what": "ch10-b2 chart \"A burst, then silence\""
+    },
+    {
+      "t": 318.56,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 320.16,
+      "what": "ch11 headline \"Arrive with a clear question\""
+    },
+    {
+      "t": 322.2,
+      "what": "ch11-b1 card 0"
+    },
+    {
+      "t": 322.45,
+      "what": "ch11-b1 card 1"
+    },
+    {
+      "t": 322.7,
+      "what": "ch11-b1 card 2"
+    },
+    {
+      "t": 322.95,
+      "what": "ch11-b1 card 3"
+    },
+    {
+      "t": 324.54,
+      "what": "ch11-b1 focus 0"
+    },
+    {
+      "t": 328.28,
+      "what": "ch11-b1 focus 1"
+    },
+    {
+      "t": 331.24,
+      "what": "ch11-b1 focus 2"
+    },
+    {
+      "t": 338.38,
+      "what": "ch11-b1 focus 3"
+    },
+    {
+      "t": 343.9,
+      "what": "ch11-b2 chip \"The property record\""
+    },
+    {
+      "t": 345.26,
+      "what": "ch11-b2 chip \"Your assumptions\""
+    },
+    {
+      "t": 346.68,
+      "what": "ch11-b2 chip \"Your documents\""
+    },
+    {
+      "t": 348.14,
+      "what": "ch11-b2 chip \"The decision\""
+    },
+    {
+      "t": 350.2,
+      "what": "ch11-b3 callout"
+    },
+    {
+      "t": 355.26,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 356.86,
+      "what": "ch12 headline \"Review your Situation and Strategy\""
+    },
+    {
+      "t": 360.84,
+      "what": "ch12-b1 app"
+    },
+    {
+      "t": 372.38,
+      "what": "ch12-b1 row 0"
+    },
+    {
+      "t": 373.94,
+      "what": "ch12-b1 row 3"
+    },
+    {
+      "t": 375.54,
+      "what": "ch12-b1 row 2"
+    },
+    {
+      "t": 377.92,
+      "what": "ch12-b2 modal"
+    },
+    {
+      "t": 384.88,
+      "what": "ch12-b3 callout"
+    },
+    {
+      "t": 391.38,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 392.13,
+      "what": "cut to navy"
+    },
+    {
+      "t": 392.43,
+      "what": "ch13 outro title"
+    },
+    {
+      "t": 394.66,
+      "what": "ch13 tick 0"
+    },
+    {
+      "t": 397.58,
+      "what": "ch13 tick 1"
+    },
+    {
+      "t": 399.78,
+      "what": "ch13 tick 2"
+    },
+    {
+      "t": 407.72,
+      "what": "ch13 tick 3"
+    },
+    {
+      "t": 415.3,
+      "what": "ch13 up next card"
+    },
+    {
+      "t": 422.38,
+      "what": "ch13 closing statement"
+    },
+    {
+      "t": 435.43,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 436.28,
+      "what": "ch14 end card"
+    }
+  ]
+}

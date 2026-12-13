@@ -1,0 +1,39 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 01",
+ "title": [
+  "Define Your",
+  "Buy Box"
+ ],
+ "desc": "Set clear criteria for your search, so your time goes to the opportunities that fit.",
+ "panel": "MY BUY BOX",
+ "rings": [
+  "target",
+  "home",
+  "money",
+  "search",
+  "alert"
+ ],
+ "features": [
+  {
+   "icon": "target",
+   "title": "One strategy",
+   "line": "Your primary focus"
+  },
+  {
+   "icon": "home",
+   "title": "Property type",
+   "line": "What suits it"
+  },
+  {
+   "icon": "money",
+   "title": "Price range",
+   "line": "Work backwards"
+  },
+  {
+   "icon": "alert",
+   "title": "Non-negotiables",
+   "line": "When to walk away"
+  }
+ ]
+}

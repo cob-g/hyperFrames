@@ -1,0 +1,236 @@
+{
+ "fixed": [],
+ "gaps": [
+  {
+   "after": "cycle.",
+   "why": "land \"Today, we're going to do\" at 5.25 s",
+   "was": 0.52,
+   "now": 0.93,
+   "gap": [
+    4.32,
+    5.25
+   ]
+  },
+  {
+   "after": "avoid.",
+   "why": "pause",
+   "was": 0.5,
+   "now": 1.4,
+   "gap": [
+    33.03,
+    34.43
+   ]
+  },
+  {
+   "after": "begins.",
+   "why": "chapter break",
+   "was": 1.01,
+   "now": 1.4,
+   "gap": [
+    47.51,
+    48.91
+   ]
+  },
+  {
+   "after": "filter.",
+   "why": "pause",
+   "was": 1.04,
+   "now": 1.4,
+   "gap": [
+    62.03,
+    63.43
+   ]
+  },
+  {
+   "after": "one.",
+   "why": "chapter break",
+   "was": 10.35,
+   "now": 1.4,
+   "gap": [
+    95.47,
+    96.87
+   ]
+  },
+  {
+   "after": "further.",
+   "why": "pause",
+   "was": 0.5,
+   "now": 1.4,
+   "gap": [
+    143.55,
+    144.95
+   ]
+  },
+  {
+   "after": "strategy.",
+   "why": "chapter break",
+   "was": 1.01,
+   "now": 1.4,
+   "gap": [
+    157.17,
+    158.57
+   ]
+  },
+  {
+   "after": "questionnaire.",
+   "why": "pause",
+   "was": 0.92,
+   "now": 1.4,
+   "gap": [
+    194.73,
+    196.13
+   ]
+  },
+  {
+   "after": "strategy.",
+   "why": "chapter break",
+   "was": 1.2,
+   "now": 1.4,
+   "gap": [
+    212.81,
+    214.21
+   ]
+  },
+  {
+   "after": "on.",
+   "why": "pause",
+   "was": 0.68,
+   "now": 1.4,
+   "gap": [
+    255.79,
+    257.19
+   ]
+  },
+  {
+   "after": "through.",
+   "why": "chapter break",
+   "was": 0.96,
+   "now": 1.4,
+   "gap": [
+    264.23,
+    265.63
+   ]
+  },
+  {
+   "after": "look.",
+   "why": "pause",
+   "was": 0.46,
+   "now": 1.4,
+   "gap": [
+    305.35,
+    306.75
+   ]
+  },
+  {
+   "after": "momentum.",
+   "why": "chapter break",
+   "was": 1.06,
+   "now": 1.4,
+   "gap": [
+    318.99,
+    320.39
+   ]
+  },
+  {
+   "after": "change.",
+   "why": "pause",
+   "was": 0.96,
+   "now": 1.4,
+   "gap": [
+    360.77,
+    362.17
+   ]
+  },
+  {
+   "after": "opportunity?",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    373.09,
+    374.49
+   ]
+  },
+  {
+   "after": "later.",
+   "why": "pause",
+   "was": 0.46,
+   "now": 1.4,
+   "gap": [
+    414.09,
+    415.49
+   ]
+  },
+  {
+   "after": "commitment.",
+   "why": "chapter break",
+   "was": 1.15,
+   "now": 1.4,
+   "gap": [
+    425.33,
+    426.73
+   ]
+  },
+  {
+   "after": "certainty.",
+   "why": "pause",
+   "was": 0.64,
+   "now": 1.4,
+   "gap": [
+    467.41,
+    468.81
+   ]
+  },
+  {
+   "after": "non-negotiable.",
+   "why": "chapter break",
+   "was": 1.0,
+   "now": 1.4,
+   "gap": [
+    477.07,
+    478.47
+   ]
+  },
+  {
+   "after": "questions.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    522.21,
+    523.61
+   ]
+  },
+  {
+   "after": "job.",
+   "why": "pause",
+   "was": 0.54,
+   "now": 1.4,
+   "gap": [
+    573.11,
+    574.51
+   ]
+  },
+  {
+   "after": "PropTix.",
+   "why": "chapter break",
+   "was": 1.1,
+   "now": 1.4,
+   "gap": [
+    582.17,
+    583.57
+   ]
+  },
+  {
+   "after": "one.",
+   "why": "chapter break",
+   "was": 1.0,
+   "now": 1.4,
+   "gap": [
+    629.57,
+    630.97
+   ]
+  }
+ ],
+ "duration": 681.21
+}

@@ -1,0 +1,1184 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 07: Review and Set Your 30-Day Target. Built with proptix-editing-v5. Cover from cover/cover.json.",
+ "title": "7-Day Deal Cycle, Day 07: Review and Set Your 30-Day Target",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 07",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box"
+  ],
+  "numberGlue": true,
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "Over the past six days",
+   "headlineAt": "Over the past six days",
+   "kicker": "Day 7 · Review and set your target",
+   "headline": "Step back, then *move*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Buy Box",
+       "icon": "layers",
+       "at": "built a Property Buy Box"
+      },
+      {
+       "text": "Market",
+       "icon": "pin",
+       "at": "chosen a target market"
+      },
+      {
+       "text": "Shortlist",
+       "icon": "home",
+       "at": "created a property shortlist"
+      },
+      {
+       "text": "Analysis",
+       "icon": "chart",
+       "at": "analysed one opportunity"
+      },
+      {
+       "text": "Agent",
+       "icon": "chat",
+       "at": "contacted an agent"
+      },
+      {
+       "text": "Feasibility",
+       "icon": "money",
+       "at": "built a preliminary feasibility"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Step back",
+       "desc": "No rushed offer",
+       "icon": "clock",
+       "at": "stepping back"
+      },
+      {
+       "title": "The evidence",
+       "desc": "What it actually tells you",
+       "icon": "help",
+       "at": "identifying what the evidence"
+      },
+      {
+       "title": "Keep moving",
+       "desc": "With discipline",
+       "icon": "trend",
+       "at": "deciding how to keep moving"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "By the end of this lesson",
+       "at": "By the end of this lesson",
+       "segments": [
+        {
+         "text": "Updated pipeline",
+         "hue": "blue",
+         "width": 0.23,
+         "at": "an updated property pipeline"
+        },
+        {
+         "text": "A clear blocker",
+         "hue": "amber",
+         "width": 0.22,
+         "at": "a clearly stated blocker"
+        },
+        {
+         "text": "One 30-day outcome",
+         "hue": "green",
+         "width": 0.25,
+         "at": "one measurable outcome"
+        },
+        {
+         "text": "Weekly rhythm",
+         "hue": "violet",
+         "width": 0.22,
+         "at": "a realistic weekly operating rhythm"
+        }
+       ]
+      },
+      {
+       "label": "A finish line",
+       "at": "The seven-day process is something",
+       "strikeAt": "not a finish line"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "Let's define success today",
+   "kicker": "Today's outcome",
+   "headline": "Clarity, not a *purchase*",
+   "beats": [
+    {
+     "type": "meter",
+     "area": [
+      0,
+      0,
+      1180,
+      200
+     ],
+     "rows": [
+      {
+       "label": "A purchase or an offer",
+       "at": "You do not have to purchase",
+       "strikeAt": "complete the cycle successfully"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      420
+     ],
+     "items": [
+      {
+       "title": "Your evidence in Proptix",
+       "icon": "file",
+       "at": "Start with the evidence"
+      },
+      {
+       "title": "A decision on each property",
+       "icon": "home",
+       "at": "Then decide which properties"
+      },
+      {
+       "title": "The one blocker",
+       "icon": "flag",
+       "at": "Identify the one issue"
+      },
+      {
+       "title": "One 30-day outcome",
+       "icon": "calendar",
+       "at": "Finally set one outcome"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "A meaningful plan is smaller",
+     "icon": "check",
+     "text": "A meaningful plan is *small and focused*."
+    }
+   ]
+  },
+  {
+   "at": "Before planning the future",
+   "kicker": "Look back",
+   "headline": "Six connected *outputs*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "layers",
+       "label": "Day 1: Buy Box",
+       "at": "Day 1 defined"
+      },
+      {
+       "icon": "pin",
+       "label": "Day 2: market",
+       "at": "Day 2 established"
+      },
+      {
+       "icon": "home",
+       "label": "Day 3: shortlist",
+       "at": "Day 3 helped"
+      },
+      {
+       "icon": "chart",
+       "label": "Day 4: analysis",
+       "at": "Day 4 tested"
+      },
+      {
+       "icon": "chat",
+       "label": "Day 5: agent",
+       "at": "Day 5 added"
+      },
+      {
+       "icon": "money",
+       "label": "Day 6: feasibility",
+       "at": "Day 6 brought"
+      }
+     ],
+     "complete": {
+      "at": "These are connected outputs"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      300,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "What held up?",
+       "icon": "check",
+       "hue": "green",
+       "at": "where your assumptions held up"
+      },
+      {
+       "text": "What changed?",
+       "icon": "trend",
+       "at": "what changed"
+      },
+      {
+       "text": "Still unknown?",
+       "icon": "help",
+       "hue": "amber",
+       "at": "what is still unknown"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The strongest insight",
+     "icon": "layers",
+     "text": "Your Buy Box may need to become *more precise*."
+    }
+   ]
+  },
+  {
+   "at": "Here is the structure",
+   "kicker": "Five steps",
+   "headline": "Review, decide, *plan*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Review the evidence",
+       "icon": "file",
+       "hue": "blue",
+       "at": "First review the actual evidence"
+      },
+      {
+       "title": "Assign a status",
+       "icon": "layers",
+       "hue": "green",
+       "at": "Second assign a current status"
+      },
+      {
+       "title": "Choose the blocker",
+       "icon": "flag",
+       "hue": "violet",
+       "at": "Third choose your main blocker"
+      },
+      {
+       "title": "One 30-day outcome",
+       "icon": "target",
+       "hue": "amber",
+       "at": "Fourth choose one measurable"
+      },
+      {
+       "title": "A weekly rhythm",
+       "icon": "calendar",
+       "hue": "rose",
+       "at": "Fifth set a practical weekly"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "You may find that some parts",
+     "kicker": "That is normal",
+     "title": "Repeat parts of the process",
+     "lines": [
+      "Better than ticking a box."
+     ],
+     "outlineAt": "simply to tick a box",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Open the work you have saved",
+   "kicker": "Review the evidence",
+   "headline": "Useful outputs, not *tutorials*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      360
+     ],
+     "cols": 3,
+     "cardHeight": 160,
+     "cursor": false,
+     "items": [
+      {
+       "kicker": "Buy Box",
+       "title": "Can you explain it?",
+       "icon": "layers",
+       "hue": "blue",
+       "at": "Can you explain your Buy Box"
+      },
+      {
+       "kicker": "Market",
+       "title": "Defined, with a reason?",
+       "icon": "pin",
+       "hue": "green",
+       "at": "Do you have a defined target"
+      },
+      {
+       "kicker": "Properties",
+       "title": "Recorded with notes?",
+       "icon": "home",
+       "hue": "violet",
+       "at": "Are properties recorded"
+      },
+      {
+       "kicker": "Analysis",
+       "title": "Linked to comparables?",
+       "icon": "chart",
+       "hue": "amber",
+       "at": "Is your analysis linked"
+      },
+      {
+       "kicker": "Agent",
+       "title": "Facts and open questions?",
+       "icon": "chat",
+       "hue": "rose",
+       "at": "Have you kept the facts"
+      },
+      {
+       "kicker": "Feasibility",
+       "title": "Costs and a decision?",
+       "icon": "money",
+       "hue": "blue",
+       "at": "Does your feasibility include"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Missing evidence is not something",
+     "icon": "help",
+     "text": "Missing evidence *tells you what to do next*.",
+     "aside": {
+      "text": "Search ten more properties",
+      "at": "It may be more productive",
+      "strikeAt": "ten more properties"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Now review the properties",
+   "kicker": "Pipeline status",
+   "headline": "One status per *property*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Investigate further",
+       "desc": "Promising, needs more work",
+       "icon": "help",
+       "hue": "blue",
+       "at": "Investigate further"
+      },
+      {
+       "title": "Waiting on information",
+       "desc": "An important input is missing",
+       "icon": "clock",
+       "hue": "amber",
+       "at": "Waiting on information"
+      },
+      {
+       "title": "Rejected",
+       "desc": "No longer fits, or the numbers fail",
+       "icon": "x",
+       "hue": "rose",
+       "at": "Rejected the property"
+      },
+      {
+       "title": "Ready for detailed review",
+       "desc": "Due diligence, not automatically an offer",
+       "icon": "check",
+       "hue": "green",
+       "at": "Ready for detailed review"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "Do not allow rejected",
+     "kicker": "Keep it clean",
+     "title": "Rejected stays separate",
+     "lines": [
+      "Record why, and the next action."
+     ],
+     "outlineAt": "Record why you chose",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "When you look at several",
+   "kicker": "Patterns",
+   "headline": "Let the *pattern* inform you",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "kicker": "Maybe",
+       "title": "Work beyond your capital",
+       "desc": "In your price range",
+       "icon": "money",
+       "hue": "blue",
+       "at": "Maybe the properties in your price"
+      },
+      {
+       "kicker": "Maybe",
+       "title": "Resale doesn't support it",
+       "desc": "Below the value you expected",
+       "icon": "chart",
+       "hue": "amber",
+       "at": "Maybe local resale evidence"
+      },
+      {
+       "kicker": "Maybe",
+       "title": "Wrong complexity or timeline",
+       "desc": "None align with your project",
+       "icon": "clock",
+       "hue": "violet",
+       "at": "Maybe you are finding properties"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      270,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Narrow your Buy Box",
+       "icon": "layers",
+       "at": "narrow your Buy Box"
+      },
+      {
+       "text": "Revisit the market",
+       "icon": "pin",
+       "at": "revisit your target market"
+      },
+      {
+       "text": "Improve sourcing",
+       "icon": "home",
+       "at": "improve your sourcing process"
+      },
+      {
+       "text": "Better cost information",
+       "icon": "money",
+       "at": "more reliable cost information"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Avoid changing the strategy",
+     "icon": "trend",
+     "text": "Change strategy *for a reason supported by evidence*."
+    }
+   ]
+  },
+  {
+   "at": "Next identify the biggest obstacle",
+   "kicker": "Your blocker",
+   "headline": "Make the blocker *specific*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Knowledge",
+       "icon": "help",
+       "at": "a knowledge gap"
+      },
+      {
+       "text": "Sourcing",
+       "icon": "home",
+       "at": "difficulty finding"
+      },
+      {
+       "text": "Finance",
+       "icon": "money",
+       "at": "uncertainty about available finance"
+      },
+      {
+       "text": "Time",
+       "icon": "clock",
+       "at": "limited time"
+      },
+      {
+       "text": "Planning",
+       "icon": "file",
+       "at": "an unresolved planning question"
+      },
+      {
+       "text": "Builder",
+       "icon": "edit",
+       "at": "a builder estimate"
+      },
+      {
+       "text": "Agent",
+       "icon": "chat",
+       "at": "an agent who has not replied"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      120,
+      820,
+      280
+     ],
+     "at": "I need more confidence",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Hard to act on",
+     "title": "“I need more confidence”",
+     "strike": {
+      "at": "is difficult to act on"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      120,
+      820,
+      280
+     ],
+     "at": "I need a reliable renovation",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "Much clearer",
+     "title": "“A reliable renovation cost range”",
+     "lines": [
+      "Before updating the feasibility"
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Then separate what you can do",
+     "icon": "users",
+     "text": "Separate *what you control* from what others provide.",
+     "aside": {
+      "text": "A lack of effort",
+      "at": "This stops an external delay",
+      "strikeAt": "a lack of effort"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Let's turn a blocker",
+   "kicker": "Example",
+   "headline": "Give the blocker an *owner*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      430
+     ],
+     "items": [
+      {
+       "title": "Blocker",
+       "desc": "Unconfirmed scope and costs",
+       "icon": "flag",
+       "hue": "rose",
+       "at": "Your blocker is"
+      },
+      {
+       "title": "You control",
+       "desc": "Send the scope, arrange an inspection",
+       "icon": "edit",
+       "hue": "blue",
+       "at": "The next action you control"
+      },
+      {
+       "title": "External input",
+       "desc": "The written quotation",
+       "icon": "file",
+       "hue": "amber",
+       "at": "The external input is"
+      },
+      {
+       "title": "Follow-up date",
+       "desc": "When to check back",
+       "icon": "calendar",
+       "hue": "green",
+       "at": "The follow-up date"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "If you are unsure who",
+     "kicker": "Not sure who?",
+     "title": "Ask for the right support first",
+     "lines": [
+      "Funding, planning, sales, agents."
+     ],
+     "outlineAt": "This structure applies",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "The idea is simple",
+     "icon": "alert",
+     "text": "No owner, no date: *the blocker stays invisible*."
+    }
+   ]
+  },
+  {
+   "at": "With your priorities clearer",
+   "kicker": "30-day outcome",
+   "headline": "One *measurable* outcome",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "10 qualified opportunities",
+       "desc": "Still learning your market",
+       "icon": "home",
+       "hue": "blue",
+       "at": "build a pipeline of ten"
+      },
+      {
+       "title": "4 evidence-based feasibilities",
+       "desc": "A reasonable pipeline already",
+       "icon": "money",
+       "hue": "green",
+       "at": "complete four evidence-supported"
+      },
+      {
+       "title": "5 local agents",
+       "desc": "Thin market intelligence",
+       "icon": "chat",
+       "hue": "violet",
+       "at": "speaking with five local agents"
+      },
+      {
+       "title": "Due-diligence questions",
+       "desc": "Progressing one deal",
+       "icon": "check",
+       "hue": "amber",
+       "at": "resolve a defined set"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "These figures are illustrations",
+     "kicker": "Illustrations",
+     "title": "Not universal targets",
+     "lines": [
+      "Can you tell if it was achieved?"
+     ],
+     "outlineAt": "whether the outcome was achieved",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "An outcome is the destination",
+   "kicker": "Weekly route",
+   "headline": "Destination and *route*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1680,
+      110
+     ],
+     "at": "Let's use an illustrative target",
+     "icon": "target",
+     "hue": "amber",
+     "kicker": "Illustrative target",
+     "title": "Ten qualified opportunities in 30 days"
+    },
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      150,
+      1680,
+      250
+     ],
+     "items": [
+      {
+       "icon": "edit",
+       "label": "Week 1",
+       "desc": "Criteria and sourcing",
+       "at": "In week one"
+      },
+      {
+       "icon": "home",
+       "label": "Week 2",
+       "desc": "Shortlist and notes",
+       "at": "In week two"
+      },
+      {
+       "icon": "chart",
+       "label": "Week 3",
+       "desc": "Analyse, agents, feasibility",
+       "at": "In week three"
+      },
+      {
+       "icon": "check",
+       "label": "Week 4",
+       "desc": "Review and decide",
+       "at": "In week four"
+      }
+     ],
+     "complete": {
+      "at": "choose the next cycle"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Keep each week focused",
+     "icon": "calendar",
+     "text": "Focus on *observable actions*, and allow for delays."
+    }
+   ]
+  },
+  {
+   "at": "Make the plan practical",
+   "kicker": "Weekly rhythm",
+   "headline": "Survive a *busy week*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Search and save",
+       "desc": "One session",
+       "icon": "home",
+       "hue": "blue",
+       "at": "one session for searching"
+      },
+      {
+       "title": "Comparables and feasibilities",
+       "desc": "Another session",
+       "icon": "chart",
+       "hue": "green",
+       "at": "another for reviewing comparables"
+      },
+      {
+       "title": "Agent calls",
+       "desc": "A block",
+       "icon": "chat",
+       "hue": "violet",
+       "at": "a block for agent calls"
+      },
+      {
+       "title": "Weekly review",
+       "desc": "Statuses and next actions",
+       "icon": "calendar",
+       "hue": "amber",
+       "at": "a short weekly review"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "You do not need to do every",
+     "kicker": "Realistic",
+     "title": "Not every activity every day",
+     "lines": [
+      "Fit your work, family and project."
+     ],
+     "foot": {
+      "text": "Capture it in Proptix",
+      "hue": "green",
+      "icon": "file",
+      "at": "The best place is alongside"
+     },
+     "outlineAt": "Consistency is more important",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Let's finish the practical activity",
+   "kicker": "In the platform",
+   "headline": "Save your plan in *Proptix*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Let's finish the practical activity",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "Property",
+       "icon": "home"
+      },
+      {
+       "text": "My Plan",
+       "icon": "target"
+      },
+      {
+       "text": "Next Actions",
+       "icon": "calendar"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Saved properties",
+         "value": "3 to review",
+         "icon": "home",
+         "hue": "blue"
+        },
+        {
+         "kicker": "30-day plan",
+         "value": "To set",
+         "icon": "target",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example property 1",
+         "Ready for detailed review"
+        ],
+        [
+         "Example property 2",
+         "Waiting on information"
+        ],
+        [
+         "Example property 3",
+         "Rejected: over budget"
+        ]
+       ]
+      },
+      {
+       "title": "Example property 1",
+       "icon": "home",
+       "rows": [
+        [
+         "Status",
+         "Ready for detailed review"
+        ]
+       ]
+      },
+      {
+       "title": "My Plan",
+       "icon": "target",
+       "rows": [
+        [
+         "30-day outcome",
+         "10 qualified opportunities"
+        ],
+        [
+         "Current priority",
+         "Example property 1"
+        ],
+        [
+         "First action",
+         "Due Friday"
+        ],
+        [
+         "Waiting on",
+         "Builder quote"
+        ]
+       ]
+      },
+      {
+       "title": "Next Actions",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Request two comparable sales",
+         "Agent, by Friday"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "review your saved properties"
+      },
+      {
+       "row": 0,
+       "at": "Update or record each",
+       "tag": {
+        "text": "Status",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 2,
+       "at": "status and reason",
+       "tag": {
+        "text": "Reason",
+        "hue": "rose",
+        "icon": "edit"
+       }
+      },
+      {
+       "nav": 3,
+       "at": "Next capture your chosen"
+      },
+      {
+       "row": 0,
+       "at": "current priority",
+       "tag": {
+        "text": "Set",
+        "hue": "blue",
+        "icon": "target"
+       }
+      },
+      {
+       "row": 2,
+       "at": "with a due date",
+       "tag": {
+        "text": "Dated",
+        "hue": "green",
+        "icon": "calendar"
+       }
+      },
+      {
+       "row": 3,
+       "at": "record any blocker",
+       "tag": {
+        "text": "Blocker",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "nav": 4,
+       "at": "Save the work"
+      },
+      {
+       "row": 0,
+       "at": "check that you know exactly",
+       "tag": {
+        "text": "Saved",
+        "hue": "green",
+        "icon": "check"
+       }
+      }
+     ]
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "Keep the next action specific",
+     "closeAt": "Save the work",
+     "kicker": "Specific enough to recognise completion",
+     "title": "Request two comparables *by Friday*",
+     "no": {
+      "text": "Research property",
+      "at": "Research property is vague"
+     },
+     "line": {
+      "text": "Useful: an action, a who and a date.",
+      "at": "is useful"
+     }
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "You have now completed",
+   "title": [
+    "Day 7,",
+    "complete."
+   ],
+   "titleAt": "You have now completed",
+   "checklist": [
+    {
+     "text": "All six days reviewed.",
+     "tickAt": "reviewed the outputs from all six"
+    },
+    {
+     "text": "Pipeline statuses updated.",
+     "tickAt": "updated the status"
+    },
+    {
+     "text": "Leading blocker identified.",
+     "tickAt": "identified your leading blocker"
+    },
+    {
+     "text": "30-day outcome and first action saved.",
+     "tickAt": "set one measurable thirty-day"
+    }
+   ],
+   "upNext": {
+    "at": "The next cycle may involve",
+    "lesson": "Next cycle",
+    "title": "Run the cycle again",
+    "line": "Same market, a revised shortlist or a deeper investigation.",
+    "cta": "Keep using it"
+   },
+   "closing": {
+    "at": "You do not need to force",
+    "lines": [
+     "No forced offer needed to show progress.",
+     "Good decisions, *consistent follow-through.*"
+    ],
+    "lines2At": "Good decisions transparent"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · complete",
+   "next": "Congratulations: keep using the cycle",
+   "hold": 6
+  }
+ ]
+}

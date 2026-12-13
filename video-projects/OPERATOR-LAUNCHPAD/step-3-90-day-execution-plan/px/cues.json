@@ -1,0 +1,613 @@
+{
+  "duration": 645.58,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Your 90-day plan",
+      "headline": "From position to *plan*",
+      "exitAt": 29
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 29.75,
+      "kicker": "In this lesson",
+      "headline": "A plan for your *stage*",
+      "exitAt": 48.62
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 49.87,
+      "kicker": "Busy isn't progress",
+      "headline": "Outcomes, not *activity*",
+      "exitAt": 102.12
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 102.87,
+      "kicker": "Lesson outcomes",
+      "headline": "Five things to *leave with*",
+      "exitAt": 157.38
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 158.13,
+      "kicker": "Outcomes vs. activities",
+      "headline": "Know the *difference*",
+      "exitAt": 215.14
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 215.89,
+      "kicker": "Draft your plan",
+      "headline": "Five *elements*",
+      "exitAt": 265.82
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 266.57,
+      "kicker": "Three checkpoints",
+      "headline": "Days *30, 60 and 90*",
+      "exitAt": 318.72
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 319.47,
+      "kicker": "Check your outcome",
+      "headline": "Specific, realistic, *evidenced*",
+      "exitAt": 371.88
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 372.63,
+      "kicker": "Build it in Proptix",
+      "headline": "Record your *90-day plan*",
+      "exitAt": 428.14
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 428.89,
+      "kicker": "Who owns what",
+      "headline": "Actions vs. *waiting*",
+      "exitAt": 481.8
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 482.55,
+      "kicker": "Outcomes by stage",
+      "headline": "Your stage, your *outcome*",
+      "exitAt": 533.3
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 534.05,
+      "kicker": "Your practical action",
+      "headline": "Write your *90-day plan*",
+      "exitAt": 584.36
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "outro",
+      "start": 585.61,
+      "exitAt": 638.63
+    },
+    {
+      "id": "ch14",
+      "num": 12,
+      "type": "endcard",
+      "start": 639.38,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 6.07,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 6.47,
+      "what": "ch01 headline \"From position to plan\""
+    },
+    {
+      "t": 7.64,
+      "what": "ch01-b1 chip \"Your strategy\""
+    },
+    {
+      "t": 9,
+      "what": "ch01-b1 chip \"Your resources\""
+    },
+    {
+      "t": 10.86,
+      "what": "ch01-b1 chip \"Open questions\""
+    },
+    {
+      "t": 22.08,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 25.7,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 27.22,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 29,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 30,
+      "what": "ch02-b1 row \"Searching for a property\""
+    },
+    {
+      "t": 30.6,
+      "what": "ch02 headline \"A plan for your stage\""
+    },
+    {
+      "t": 31.84,
+      "what": "ch02-b1 row \"Assessing a live opportunity\""
+    },
+    {
+      "t": 33.64,
+      "what": "ch02-b1 row \"Arranging finance\""
+    },
+    {
+      "t": 35.3,
+      "what": "ch02-b1 row \"Delivering a project\""
+    },
+    {
+      "t": 41.63,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 42.08,
+      "what": "ch02-b2 row \"One primary outcome\""
+    },
+    {
+      "t": 44.14,
+      "what": "ch02-b2 row \"Three progress checkpoints\""
+    },
+    {
+      "t": 45.86,
+      "what": "ch02-b2 row \"A clear next commitment\""
+    },
+    {
+      "t": 48.62,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 49.22,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 50.57,
+      "what": "ch03 headline \"Outcomes, not activity\""
+    },
+    {
+      "t": 53.68,
+      "what": "ch03-b1 strike \"Being busy\""
+    },
+    {
+      "t": 55.78,
+      "what": "ch03-b2 chip \"10 inspections, unclear criteria\""
+    },
+    {
+      "t": 60.48,
+      "what": "ch03-b2 chip \"Hours on one feasibility\""
+    },
+    {
+      "t": 66.79,
+      "what": "ch03-b3 clears the stage"
+    },
+    {
+      "t": 67.24,
+      "what": "ch03-b3 node \"Outcome\""
+    },
+    {
+      "t": 70.46,
+      "what": "ch03-b3 node \"Evidence\""
+    },
+    {
+      "t": 76.44,
+      "what": "ch03-b3 node \"Rhythm\""
+    },
+    {
+      "t": 79.67,
+      "what": "ch03-b3 complete (green)"
+    },
+    {
+      "t": 80.56,
+      "what": "ch03-b4 card \"A qualified pipeline\""
+    },
+    {
+      "t": 94.46,
+      "what": "ch03-b5 callout"
+    },
+    {
+      "t": 102.12,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 103.72,
+      "what": "ch04 headline \"Five things to leave with\""
+    },
+    {
+      "t": 106.06,
+      "what": "ch04-b1 check \"One primary 90-day outcome\""
+    },
+    {
+      "t": 109.22,
+      "what": "ch04-b1 check \"Your baseline\""
+    },
+    {
+      "t": 114.36,
+      "what": "ch04-b1 check \"Checks at 30, 60 and 90 days\""
+    },
+    {
+      "t": 119.84,
+      "what": "ch04-b1 check \"What your outcome depends on\""
+    },
+    {
+      "t": 125.52,
+      "what": "ch04-b1 check \"A next action, owner and due date\""
+    },
+    {
+      "t": 129.7,
+      "what": "ch04-b2 card \"Start, aim, track, act\""
+    },
+    {
+      "t": 157.38,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 158.98,
+      "what": "ch05 headline \"Know the difference\""
+    },
+    {
+      "t": 161.92,
+      "what": "ch05-b1 card \"Results you can evidence\""
+    },
+    {
+      "t": 172.12,
+      "what": "ch05-b2 card \"Steps that support them\""
+    },
+    {
+      "t": 186.54,
+      "what": "ch05-b3 modal"
+    },
+    {
+      "t": 215.14,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 216.74,
+      "what": "ch06 headline \"Five elements\""
+    },
+    {
+      "t": 219.4,
+      "what": "ch06-b1 row \"Your current position\""
+    },
+    {
+      "t": 228.58,
+      "what": "ch06-b1 row \"One primary outcome\""
+    },
+    {
+      "t": 233.1,
+      "what": "ch06-b1 row \"The evidence\""
+    },
+    {
+      "t": 246.58,
+      "what": "ch06-b1 row \"Three milestones\""
+    },
+    {
+      "t": 250.48,
+      "what": "ch06-b1 row \"First action, owner, due date\""
+    },
+    {
+      "t": 258.06,
+      "what": "ch06-b2 card \"One strong outcome\""
+    },
+    {
+      "t": 265.82,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 267.42,
+      "what": "ch07 headline \"Days 30, 60 and 90\""
+    },
+    {
+      "t": 271.9,
+      "what": "ch07-b1 node \"Day 30\""
+    },
+    {
+      "t": 283.22,
+      "what": "ch07-b1 node \"Day 60\""
+    },
+    {
+      "t": 288.96,
+      "what": "ch07-b1 node \"Day 90\""
+    },
+    {
+      "t": 293.21,
+      "what": "ch07-b1 complete (green)"
+    },
+    {
+      "t": 302.94,
+      "what": "ch07-b2 card \"A complete application, not the approval\""
+    },
+    {
+      "t": 313.42,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 318.72,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 320.32,
+      "what": "ch08 headline \"Specific, realistic, evidenced\""
+    },
+    {
+      "t": 323,
+      "what": "ch08-b1 node \"Specific\""
+    },
+    {
+      "t": 329.88,
+      "what": "ch08-b1 node \"Realistic\""
+    },
+    {
+      "t": 339.14,
+      "what": "ch08-b1 node \"Evidenced\""
+    },
+    {
+      "t": 345.42,
+      "what": "ch08-b1 complete"
+    },
+    {
+      "t": 346.29,
+      "what": "ch08-b2 clears the stage"
+    },
+    {
+      "t": 346.74,
+      "what": "ch08-b2 card \"Find a great investment\""
+    },
+    {
+      "t": 348.72,
+      "what": "ch08-b3 card \"Two supported feasibility reviews\""
+    },
+    {
+      "t": 366.88,
+      "what": "ch08-b4 callout"
+    },
+    {
+      "t": 371.88,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 372.88,
+      "what": "ch09-b1 app"
+    },
+    {
+      "t": 373.48,
+      "what": "ch09 headline \"Record your 90-day plan\""
+    },
+    {
+      "t": 377.44,
+      "what": "ch09-b1 nav 1"
+    },
+    {
+      "t": 385.96,
+      "what": "ch09-b1 nav 2"
+    },
+    {
+      "t": 388.96,
+      "what": "ch09-b1 row 0"
+    },
+    {
+      "t": 394.76,
+      "what": "ch09-b1 row 1"
+    },
+    {
+      "t": 397.44,
+      "what": "ch09-b1 row 2"
+    },
+    {
+      "t": 399.2,
+      "what": "ch09-b1 row 3"
+    },
+    {
+      "t": 415.16,
+      "what": "ch09-b2 callout"
+    },
+    {
+      "t": 428.14,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 429.14,
+      "what": "ch10-b1 card 0"
+    },
+    {
+      "t": 429.39,
+      "what": "ch10-b1 card 1"
+    },
+    {
+      "t": 429.64,
+      "what": "ch10-b1 card 2"
+    },
+    {
+      "t": 429.74,
+      "what": "ch10 headline \"Actions vs. waiting\""
+    },
+    {
+      "t": 429.89,
+      "what": "ch10-b1 card 3"
+    },
+    {
+      "t": 435.28,
+      "what": "ch10-b1 focus 0"
+    },
+    {
+      "t": 444.98,
+      "what": "ch10-b1 focus 1"
+    },
+    {
+      "t": 450.36,
+      "what": "ch10-b1 focus 2"
+    },
+    {
+      "t": 462.66,
+      "what": "ch10-b1 focus 3"
+    },
+    {
+      "t": 473.3,
+      "what": "ch10-b2 callout"
+    },
+    {
+      "t": 481.8,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 483.4,
+      "what": "ch11 headline \"Your stage, your outcome\""
+    },
+    {
+      "t": 488.04,
+      "what": "ch11-b1 row \"Sourcing\""
+    },
+    {
+      "t": 495.68,
+      "what": "ch11-b1 row \"A live deal\""
+    },
+    {
+      "t": 504.02,
+      "what": "ch11-b1 row \"Finance\""
+    },
+    {
+      "t": 512.74,
+      "what": "ch11-b1 row \"Delivering\""
+    },
+    {
+      "t": 521.46,
+      "what": "ch11-b2 card \"Illustrations\""
+    },
+    {
+      "t": 533.3,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 534.9,
+      "what": "ch12 headline \"Write your 90-day plan\""
+    },
+    {
+      "t": 541.84,
+      "what": "ch12-b1 node \"Outcome\""
+    },
+    {
+      "t": 548.62,
+      "what": "ch12-b1 node \"Baseline\""
+    },
+    {
+      "t": 552.54,
+      "what": "ch12-b1 node \"Checkpoints\""
+    },
+    {
+      "t": 556.72,
+      "what": "ch12-b1 node \"Blockers\""
+    },
+    {
+      "t": 563.34,
+      "what": "ch12-b1 node \"Action\""
+    },
+    {
+      "t": 567.08,
+      "what": "ch12-b2 chip \"Who owns it\""
+    },
+    {
+      "t": 568.88,
+      "what": "ch12-b2 chip \"When it's due\""
+    },
+    {
+      "t": 570.26,
+      "what": "ch12-b2 chip \"When you'll review\""
+    },
+    {
+      "t": 571.41,
+      "what": "ch12-b1 complete (green)"
+    },
+    {
+      "t": 576.48,
+      "what": "ch12-b3 callout"
+    },
+    {
+      "t": 584.36,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 585.11,
+      "what": "cut to navy"
+    },
+    {
+      "t": 585.41,
+      "what": "ch13 outro title"
+    },
+    {
+      "t": 592.66,
+      "what": "ch13 tick 0"
+    },
+    {
+      "t": 593.92,
+      "what": "ch13 tick 1"
+    },
+    {
+      "t": 595.16,
+      "what": "ch13 tick 2"
+    },
+    {
+      "t": 600.7,
+      "what": "ch13 tick 3"
+    },
+    {
+      "t": 605.14,
+      "what": "ch13 closing statement"
+    },
+    {
+      "t": 617.9,
+      "what": "ch13 up next card"
+    },
+    {
+      "t": 638.63,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 639.48,
+      "what": "ch14 end card"
+    }
+  ]
+}

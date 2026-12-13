@@ -1,0 +1,15 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 03",
+ "title": ["Build Your First", "Shortlist"],
+ "desc": "Search your target market, screen listings against your Buy Box, and save up to three real opportunities.",
+ "panel": "MY SHORTLIST",
+ "rings": ["search", "docsearch", "home", "flag", "check"],
+ "features": [
+  { "icon": "search", "title": "Search", "line": "Your target market" },
+  { "icon": "docsearch", "title": "Screen", "line": "Against your Buy Box" },
+  { "icon": "home", "title": "Up to three", "line": "Saved in your pipeline" },
+  { "icon": "flag", "title": "One priority", "line": "Ready for Day 4" }
+ ],
+ "titleSize": 106
+}

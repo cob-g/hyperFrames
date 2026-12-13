@@ -1,0 +1,686 @@
+{
+  "duration": 626.79,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Day 3 · First shortlist",
+      "headline": "From market to *properties*",
+      "exitAt": 49.07
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 49.82,
+      "kicker": "Today's outcome",
+      "headline": "Up to *three* real properties",
+      "exitAt": 91.83
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 93.08,
+      "kicker": "How it fits together",
+      "headline": "From criteria to *candidates*",
+      "exitAt": 134.59
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 135.34,
+      "kicker": "Today's five steps",
+      "headline": "Deliberately *light-touch*",
+      "exitAt": 179.29
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 180.04,
+      "kicker": "Before you search",
+      "headline": "Four things *in front of you*",
+      "exitAt": 223.25
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 224,
+      "kicker": "Search your market",
+      "headline": "Candidates *A, B and C*",
+      "exitAt": 268.79
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 269.54,
+      "kicker": "Five quick checks",
+      "headline": "The same checks, *every listing*",
+      "exitAt": 316.61
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 317.36,
+      "kicker": "In the platform",
+      "headline": "Property search in *Proptix*",
+      "exitAt": 363.21
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 363.96,
+      "kicker": "A simple scorecard",
+      "headline": "Fit, check or *no*",
+      "exitAt": 412.13
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 412.88,
+      "kicker": "Candidate, not a buy",
+      "headline": "Interesting, but *not proven*",
+      "exitAt": 454.79
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 455.54,
+      "kicker": "Useful notes",
+      "headline": "Short notes, *useful* notes",
+      "exitAt": 496.19
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 496.94,
+      "kicker": "Pick a priority",
+      "headline": "One property for *Day 4*",
+      "exitAt": 538.31
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "lesson",
+      "start": 539.06,
+      "kicker": "Save it in Proptix",
+      "headline": "Build your *pipeline*",
+      "exitAt": 574.43
+    },
+    {
+      "id": "ch14",
+      "num": 13,
+      "type": "outro",
+      "start": 575.68,
+      "exitAt": 619.84
+    },
+    {
+      "id": "ch15",
+      "num": 13,
+      "type": "endcard",
+      "start": 620.59,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 4.8,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 5.2,
+      "what": "ch01 headline \"From market to properties\""
+    },
+    {
+      "t": 6.43,
+      "what": "ch01-b1 chip \"Day 1: Buy Box\""
+    },
+    {
+      "t": 8.95,
+      "what": "ch01-b1 chip \"Day 2: Target market\""
+    },
+    {
+      "t": 18.41,
+      "what": "ch01-b1 chip \"Not an offer\""
+    },
+    {
+      "t": 21.83,
+      "what": "ch01-b1 chip \"Not the perfect property\""
+    },
+    {
+      "t": 29.55,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 31.61,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 33.83,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 37.87,
+      "what": "ch01-b2 in #ov3"
+    },
+    {
+      "t": 49.07,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 50.67,
+      "what": "ch02 headline \"Up to three real properties\""
+    },
+    {
+      "t": 51.31,
+      "what": "ch02-b1 row \"Up to three real properties\""
+    },
+    {
+      "t": 55.01,
+      "what": "ch02-b1 row \"A short reason for each one\""
+    },
+    {
+      "t": 64.78,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 65.23,
+      "what": "ch02-b2 meter \"Weaken your Buy Box to fill a number\""
+    },
+    {
+      "t": 70.93,
+      "what": "ch02-b2 meter \"A good pipeline lets you\""
+    },
+    {
+      "t": 82.68,
+      "what": "ch02-b3 clears the stage"
+    },
+    {
+      "t": 83.13,
+      "what": "ch02-b3 chip \"Confirm\""
+    },
+    {
+      "t": 84.61,
+      "what": "ch02-b3 chip \"Search\""
+    },
+    {
+      "t": 85.31,
+      "what": "ch02-b3 chip \"Screen\""
+    },
+    {
+      "t": 86.13,
+      "what": "ch02-b3 chip \"Save\""
+    },
+    {
+      "t": 86.73,
+      "what": "ch02-b3 chip \"Prioritise\""
+    },
+    {
+      "t": 91.83,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 92.43,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 93.78,
+      "what": "ch03 headline \"From criteria to candidates\""
+    },
+    {
+      "t": 94.89,
+      "what": "ch03-b1 node \"Day 1 Buy Box: what\""
+    },
+    {
+      "t": 99.77,
+      "what": "ch03-b1 node \"Day 2 Market: where\""
+    },
+    {
+      "t": 103.57,
+      "what": "ch03-b1 node \"Day 3 Shortlist: which\""
+    },
+    {
+      "t": 107.88,
+      "what": "ch03-b1 complete (green)"
+    },
+    {
+      "t": 114.21,
+      "what": "ch03-b2 card \"Wrong strategy, price or market\""
+    },
+    {
+      "t": 119.41,
+      "what": "ch03-b3 callout"
+    },
+    {
+      "t": 134.59,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 136.19,
+      "what": "ch04 headline \"Deliberately light-touch\""
+    },
+    {
+      "t": 138.13,
+      "what": "ch04-b1 row \"Your Buy Box and market\""
+    },
+    {
+      "t": 143.59,
+      "what": "ch04-b1 row \"Search in Proptix\""
+    },
+    {
+      "t": 148.09,
+      "what": "ch04-b1 row \"Screen the candidates\""
+    },
+    {
+      "t": 152.51,
+      "what": "ch04-b1 row \"Save to your pipeline\""
+    },
+    {
+      "t": 159.23,
+      "what": "ch04-b1 row \"One priority for Day 4\""
+    },
+    {
+      "t": 163.35,
+      "what": "ch04-b2 card \"No full feasibility\""
+    },
+    {
+      "t": 179.29,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 180.89,
+      "what": "ch05 headline \"Four things in front of you\""
+    },
+    {
+      "t": 184.13,
+      "what": "ch05-b1 chip \"Target market\""
+    },
+    {
+      "t": 186.91,
+      "what": "ch05-b1 chip \"Strategy\""
+    },
+    {
+      "t": 188.09,
+      "what": "ch05-b1 chip \"Budget\""
+    },
+    {
+      "t": 189.57,
+      "what": "ch05-b1 chip \"Property characteristics\""
+    },
+    {
+      "t": 193.03,
+      "what": "ch05-b2 card \"Can your budget cover it all?\""
+    },
+    {
+      "t": 206.15,
+      "what": "ch05-b3 card \"Subdivision or a profitable renovation\""
+    },
+    {
+      "t": 213.65,
+      "what": "ch05-b4 callout"
+    },
+    {
+      "t": 223.25,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 224.85,
+      "what": "ch06 headline \"Candidates A, B and C\""
+    },
+    {
+      "t": 230.37,
+      "what": "ch06-b1 card \"Real opportunities, not performance claims\""
+    },
+    {
+      "t": 237.38,
+      "what": "ch06-b2 clears the stage"
+    },
+    {
+      "t": 237.83,
+      "what": "ch06-b2 row \"Candidate A\""
+    },
+    {
+      "t": 242.13,
+      "what": "ch06-b2 row \"Candidate B\""
+    },
+    {
+      "t": 246.95,
+      "what": "ch06-b2 row \"Candidate C\""
+    },
+    {
+      "t": 257.79,
+      "what": "ch06-b3 callout"
+    },
+    {
+      "t": 268.79,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 270.39,
+      "what": "ch07 headline \"The same checks, every listing\""
+    },
+    {
+      "t": 273.19,
+      "what": "ch07-b1 check \"Location: inside your market?\""
+    },
+    {
+      "t": 276.95,
+      "what": "ch07-b1 check \"Budget: within your range?\""
+    },
+    {
+      "t": 283.21,
+      "what": "ch07-b1 check \"Type: suits your strategy?\""
+    },
+    {
+      "t": 288.91,
+      "what": "ch07-b1 check \"Opportunity: a credible reason?\""
+    },
+    {
+      "t": 296.99,
+      "what": "ch07-b1 check \"Unknowns: one material question?\""
+    },
+    {
+      "t": 302.91,
+      "what": "ch07-b2 card \"Developable, financeable, profitable?\""
+    },
+    {
+      "t": 312.55,
+      "what": "ch07-b3 card \"Reject a listing\""
+    },
+    {
+      "t": 316.61,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 317.61,
+      "what": "ch08-b1 app"
+    },
+    {
+      "t": 318.21,
+      "what": "ch08 headline \"Property search in Proptix\""
+    },
+    {
+      "t": 319.49,
+      "what": "ch08-b1 nav 1"
+    },
+    {
+      "t": 323.83,
+      "what": "ch08-b1 row 0"
+    },
+    {
+      "t": 328.17,
+      "what": "ch08-b1 row 2"
+    },
+    {
+      "t": 330.31,
+      "what": "ch08-b1 nav 2"
+    },
+    {
+      "t": 331.53,
+      "what": "ch08-b1 row 0"
+    },
+    {
+      "t": 334.39,
+      "what": "ch08-b1 row 1"
+    },
+    {
+      "t": 338.49,
+      "what": "ch08-b1 row 2"
+    },
+    {
+      "t": 341.21,
+      "what": "ch08-b1 row 3"
+    },
+    {
+      "t": 342.99,
+      "what": "ch08-b1 nav 3"
+    },
+    {
+      "t": 352.85,
+      "what": "ch08-b2 callout"
+    },
+    {
+      "t": 363.21,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 364.81,
+      "what": "ch09 headline \"Fit, check or no\""
+    },
+    {
+      "t": 378.39,
+      "what": "ch09-b1 chip \"Market\""
+    },
+    {
+      "t": 379.73,
+      "what": "ch09-b1 chip \"Price\""
+    },
+    {
+      "t": 380.43,
+      "what": "ch09-b1 chip \"Property type\""
+    },
+    {
+      "t": 381.67,
+      "what": "ch09-b1 chip \"Strategy\""
+    },
+    {
+      "t": 384.97,
+      "what": "ch09-b1 chip \"Key unknown\""
+    },
+    {
+      "t": 387.36,
+      "what": "ch09-b2 clears the stage"
+    },
+    {
+      "t": 387.81,
+      "what": "ch09-b2 row \"Property A\""
+    },
+    {
+      "t": 390.91,
+      "what": "ch09-b2 row \"Property B\""
+    },
+    {
+      "t": 393.53,
+      "what": "ch09-b2 row \"Property C\""
+    },
+    {
+      "t": 397.79,
+      "what": "ch09-b3 callout"
+    },
+    {
+      "t": 412.13,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 413.73,
+      "what": "ch10 headline \"Interesting, but not proven\""
+    },
+    {
+      "t": 417.73,
+      "what": "ch10-b1 card \"Remember, organise, follow up\""
+    },
+    {
+      "t": 428.69,
+      "what": "ch10-b2 card \"It's ready to buy\""
+    },
+    {
+      "t": 430.71,
+      "what": "ch10-b3 chip \"Planning approvals\""
+    },
+    {
+      "t": 432.91,
+      "what": "ch10-b3 chip \"Property condition\""
+    },
+    {
+      "t": 434.89,
+      "what": "ch10-b3 chip \"Finance\""
+    },
+    {
+      "t": 436.67,
+      "what": "ch10-b3 chip \"Profit margin\""
+    },
+    {
+      "t": 445.31,
+      "what": "ch10-b4 callout"
+    },
+    {
+      "t": 454.79,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 456.39,
+      "what": "ch11 headline \"Short notes, useful notes\""
+    },
+    {
+      "t": 461.25,
+      "what": "ch11-b1 row \"A basic identifier\""
+    },
+    {
+      "t": 462.87,
+      "what": "ch11-b1 row \"Price or guide\""
+    },
+    {
+      "t": 465.51,
+      "what": "ch11-b1 row \"Why it fits your strategy\""
+    },
+    {
+      "t": 467.77,
+      "what": "ch11-b1 row \"One material unknown\""
+    },
+    {
+      "t": 480.67,
+      "what": "ch11-b2 card \"Write the question down\""
+    },
+    {
+      "t": 496.19,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 497.79,
+      "what": "ch12 headline \"One property for Day 4\""
+    },
+    {
+      "t": 503.15,
+      "what": "ch12-b1 card \"Cheapest or prettiest\""
+    },
+    {
+      "t": 508.87,
+      "what": "ch12-b2 card \"Best fits your Buy Box\""
+    },
+    {
+      "t": 521.27,
+      "what": "ch12-b3 card \"Leave them on watch\""
+    },
+    {
+      "t": 525.67,
+      "what": "ch12-b4 callout"
+    },
+    {
+      "t": 538.31,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 539.31,
+      "what": "ch13-b1 app"
+    },
+    {
+      "t": 539.91,
+      "what": "ch13 headline \"Build your pipeline\""
+    },
+    {
+      "t": 543.75,
+      "what": "ch13-b1 nav 1"
+    },
+    {
+      "t": 545.27,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 547.59,
+      "what": "ch13-b1 row 1"
+    },
+    {
+      "t": 551.83,
+      "what": "ch13-b1 nav 2"
+    },
+    {
+      "t": 551.83,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 554.17,
+      "what": "ch13-b1 row 1"
+    },
+    {
+      "t": 556.05,
+      "what": "ch13-b1 row 2"
+    },
+    {
+      "t": 558.71,
+      "what": "ch13-b1 row 3"
+    },
+    {
+      "t": 561.39,
+      "what": "ch13-b2 callout"
+    },
+    {
+      "t": 570.21,
+      "what": "ch13-b3 modal"
+    },
+    {
+      "t": 574.43,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 575.18,
+      "what": "cut to navy"
+    },
+    {
+      "t": 575.48,
+      "what": "ch14 outro title"
+    },
+    {
+      "t": 578.09,
+      "what": "ch14 tick 0"
+    },
+    {
+      "t": 580.59,
+      "what": "ch14 tick 1"
+    },
+    {
+      "t": 584.01,
+      "what": "ch14 tick 2"
+    },
+    {
+      "t": 592.81,
+      "what": "ch14 tick 3"
+    },
+    {
+      "t": 596.03,
+      "what": "ch14 up next card"
+    },
+    {
+      "t": 601.57,
+      "what": "ch14 closing statement"
+    },
+    {
+      "t": 619.84,
+      "what": "ch14 clears"
+    },
+    {
+      "t": 620.69,
+      "what": "ch15 end card"
+    }
+  ]
+}

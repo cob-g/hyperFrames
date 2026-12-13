@@ -1,0 +1,39 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 05",
+ "title": [
+  "Day",
+  "Complete"
+ ],
+ "desc": "Up next, Day 06: run a property feasibility, from acquisition to exit value.",
+ "panel": "COMPLETE",
+ "rings": [
+  "edit",
+  "chat",
+  "help",
+  "file",
+  "calendar"
+ ],
+ "features": [
+  {
+   "icon": "chat",
+   "title": "Agent contacted",
+   "line": "Or attempts logged"
+  },
+  {
+   "icon": "file",
+   "title": "Claims vs. facts",
+   "line": "Recorded separately"
+  },
+  {
+   "icon": "calendar",
+   "title": "Next action",
+   "line": "Saved and dated"
+  },
+  {
+   "icon": "arrow",
+   "title": "Up next",
+   "line": "Day 06 · Feasibility"
+  }
+ ]
+}

@@ -1,0 +1,4378 @@
+{
+ "summary": {
+  "captions": 335,
+  "matched": 334,
+  "lead_median": 0.06,
+  "lead_p10_p90": [
+   0.06,
+   0.07
+  ],
+  "flags": {
+   "late": 0,
+   "early": 0,
+   "cut": 0,
+   "brief": 3,
+   "flicker": 0,
+   "unmatched": 1
+  }
+ },
+ "captions": [
+  {
+   "i": 2,
+   "text": "During the previous days,",
+   "in": 6.04,
+   "out": 7.6,
+   "flags": [],
+   "spoken": [
+    6.1,
+    7.28
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 3,
+   "text": "you defined your Property Buy Box,",
+   "in": 7.6,
+   "out": 9.6,
+   "flags": [],
+   "spoken": [
+    7.66,
+    9.18
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 4,
+   "text": "selected a target market,",
+   "in": 9.6,
+   "out": 11.4,
+   "flags": [],
+   "spoken": [
+    9.68,
+    10.98
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 5,
+   "text": "shortlisted suitable properties,",
+   "in": 11.4,
+   "out": 13.32,
+   "flags": [],
+   "spoken": [
+    11.46,
+    12.98
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 6,
+   "text": "completed a preliminary assessment and",
+   "in": 13.32,
+   "out": 15.58,
+   "flags": [],
+   "spoken": [
+    13.38,
+    15.58
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 7,
+   "text": "gathered feedback from an agent.",
+   "in": 15.58,
+   "out": 17.56,
+   "flags": [],
+   "spoken": [
+    15.64,
+    17.08
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 8,
+   "text": "Today, we take that evidence and test the",
+   "in": 17.56,
+   "out": 20.2,
+   "flags": [],
+   "spoken": [
+    17.62,
+    20.22
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 9,
+   "text": "financial side of the opportunity.",
+   "in": 20.2,
+   "out": 22.28,
+   "flags": [],
+   "spoken": [
+    20.26,
+    21.86
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 10,
+   "text": "A feasibility is not a promise of profit.",
+   "in": 22.52,
+   "out": 25.42,
+   "flags": [],
+   "spoken": [
+    22.58,
+    24.94
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 11,
+   "text": "It is a structured way to ask whether the",
+   "in": 25.42,
+   "out": 27.32,
+   "flags": [],
+   "spoken": [
+    25.48,
+    27.32
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 12,
+   "text": "numbers support further investigation,",
+   "in": 27.32,
+   "out": 29.72,
+   "flags": [],
+   "spoken": [
+    27.38,
+    29.32
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 13,
+   "text": "what assumptions still need checking,",
+   "in": 29.72,
+   "out": 31.76,
+   "flags": [],
+   "spoken": [
+    29.8,
+    31.42
+   ],
+   "lead": 0.08,
+   "tail": 0.34
+  },
+  {
+   "i": 14,
+   "text": "and how vulnerable the deal might be to",
+   "in": 31.76,
+   "out": 33.56,
+   "flags": [],
+   "spoken": [
+    31.82,
+    33.56
+   ],
+   "lead": 0.06,
+   "tail": -0.0
+  },
+  {
+   "i": 15,
+   "text": "changes in price, cost or time.",
+   "in": 33.56,
+   "out": 36.58,
+   "flags": [],
+   "spoken": [
+    33.62,
+    36.14
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 16,
+   "text": "By the end of this lesson,",
+   "in": 36.58,
+   "out": 38.0,
+   "flags": [],
+   "spoken": [
+    36.64,
+    37.66
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 17,
+   "text": "your objective is to save one preliminary",
+   "in": 38,
+   "out": 40.36,
+   "flags": [],
+   "spoken": [
+    38.06,
+    40.34
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 18,
+   "text": "feasibility in Proptix,",
+   "in": 40.36,
+   "out": 42.1,
+   "flags": [],
+   "spoken": [
+    40.42,
+    41.08
+   ],
+   "lead": 0.06,
+   "tail": 1.02
+  },
+  {
+   "i": 19,
+   "text": "understand its key results,",
+   "in": 42.1,
+   "out": 43.84,
+   "flags": [],
+   "spoken": [
+    42.16,
+    43.54
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 20,
+   "text": "and record what you still need to verify.",
+   "in": 43.84,
+   "out": 46.38,
+   "flags": [],
+   "spoken": [
+    43.9,
+    45.96
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 21,
+   "text": "Let's turn property research into a more",
+   "in": 46.7,
+   "out": 48.66,
+   "flags": [],
+   "spoken": [
+    46.76,
+    48.64
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 22,
+   "text": "disciplined decision.",
+   "in": 48.66,
+   "out": 50.08,
+   "flags": [],
+   "spoken": [
+    48.74,
+    49.66
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 23,
+   "text": "Before opening the numbers,",
+   "in": 51,
+   "out": 52.64,
+   "flags": [],
+   "spoken": [
+    51.06,
+    52.32
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 24,
+   "text": "let's define today's outcome.",
+   "in": 52.64,
+   "out": 54.66,
+   "flags": [],
+   "spoken": [
+    52.7,
+    54.22
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 25,
+   "text": "We want one feasibility linked to the",
+   "in": 54.66,
+   "out": 56.6,
+   "flags": [],
+   "spoken": [
+    54.72,
+    56.64
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 26,
+   "text": "property you have been reviewing.",
+   "in": 56.6,
+   "out": 58.48,
+   "flags": [],
+   "spoken": [
+    56.66,
+    57.98
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 27,
+   "text": "That model should contain a realistic",
+   "in": 58.48,
+   "out": 60.52,
+   "flags": [],
+   "spoken": [
+    58.54,
+    60.48
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 28,
+   "text": "purchase-price assumption,",
+   "in": 60.52,
+   "out": 62.16,
+   "flags": [],
+   "spoken": [
+    60.58,
+    61.72
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 29,
+   "text": "acquisition costs,",
+   "in": 62.16,
+   "out": 63.6,
+   "flags": [],
+   "spoken": [
+    62.22,
+    63.3
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 30,
+   "text": "renovation or construction costs where",
+   "in": 63.6,
+   "out": 65.48,
+   "flags": [],
+   "spoken": [
+    63.66,
+    65.5
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 31,
+   "text": "relevant,",
+   "in": 65.48,
+   "out": 66.44,
+   "flags": [],
+   "spoken": [
+    65.54,
+    66.02
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 32,
+   "text": "holding and finance expenses,",
+   "in": 66.44,
+   "out": 68.52,
+   "flags": [],
+   "spoken": [
+    66.5,
+    68.22
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 33,
+   "text": "contingency,",
+   "in": 68.52,
+   "out": 69.64,
+   "flags": [],
+   "spoken": [
+    68.58,
+    69.24
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 34,
+   "text": "and your proposed sale or other exit",
+   "in": 69.64,
+   "out": 71.6,
+   "flags": [],
+   "spoken": [
+    69.7,
+    71.64
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 35,
+   "text": "assumption.",
+   "in": 71.6,
+   "out": 72.62,
+   "flags": [],
+   "spoken": [
+    71.66,
+    72.1
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 36,
+   "text": "You also need to know which inputs are",
+   "in": 72.62,
+   "out": 74.54,
+   "flags": [],
+   "spoken": [
+    72.68,
+    74.58
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 37,
+   "text": "supported by evidence and which are",
+   "in": 74.54,
+   "out": 76.74,
+   "flags": [],
+   "spoken": [
+    74.6,
+    76.74
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 38,
+   "text": "estimates.",
+   "in": 76.74,
+   "out": 77.88,
+   "flags": [],
+   "spoken": [
+    76.8,
+    77.34
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 39,
+   "text": "We'll follow five steps:",
+   "in": 77.88,
+   "out": 79.7,
+   "flags": [],
+   "spoken": [
+    77.94,
+    79.26
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 40,
+   "text": "select the correct feasibility type,",
+   "in": 79.7,
+   "out": 81.82,
+   "flags": [],
+   "spoken": [
+    79.76,
+    81.52
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 41,
+   "text": "enter acquisition costs,",
+   "in": 81.82,
+   "out": 83.48,
+   "flags": [],
+   "spoken": [
+    81.88,
+    83.16
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 42,
+   "text": "add delivery and funding costs,",
+   "in": 83.48,
+   "out": 85.6,
+   "flags": [],
+   "spoken": [
+    83.54,
+    85.34
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 43,
+   "text": "test the output, and save a clear",
+   "in": 85.6,
+   "out": 87.54,
+   "flags": [],
+   "spoken": [
+    85.66,
+    87.54
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 44,
+   "text": "preliminary decision.",
+   "in": 87.54,
+   "out": 89.18,
+   "flags": [],
+   "spoken": [
+    87.6,
+    88.62
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 45,
+   "text": "A completed feasibility isn't necessarily",
+   "in": 89.18,
+   "out": 91.6,
+   "flags": [],
+   "spoken": [
+    89.24,
+    91.56
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 46,
+   "text": "an attractive feasibility.",
+   "in": 91.6,
+   "out": 93.32,
+   "flags": [],
+   "spoken": [
+    91.66,
+    92.9
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 47,
+   "text": "If the result tells you the deal does not",
+   "in": 93.98,
+   "out": 95.86,
+   "flags": [],
+   "spoken": [
+    94.04,
+    95.84
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 48,
+   "text": "fit your criteria,",
+   "in": 95.86,
+   "out": 97.18,
+   "flags": [],
+   "spoken": [
+    95.92,
+    96.78
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 49,
+   "text": "that is valuable information.",
+   "in": 97.18,
+   "out": 98.98,
+   "flags": [],
+   "spoken": [
+    97.24,
+    98.58
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 50,
+   "text": "It may help you avoid a costly mistake.",
+   "in": 98.98,
+   "out": 101.48,
+   "flags": [],
+   "spoken": [
+    99.04,
+    101.06
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 51,
+   "text": "Here's the progression.",
+   "in": 102.4,
+   "out": 103.66,
+   "flags": [],
+   "spoken": [
+    102.46,
+    103.26
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 52,
+   "text": "On Day 4 you gathered property-level",
+   "in": 104.34,
+   "out": 106.42,
+   "flags": [],
+   "spoken": [
+    104.4,
+    106.38
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 53,
+   "text": "evidence, including comparable sales,",
+   "in": 106.42,
+   "out": 108.94,
+   "flags": [],
+   "spoken": [
+    106.48,
+    108.64
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 54,
+   "text": "an indicative value range and identified risks.",
+   "in": 108.94,
+   "out": 112.3,
+   "flags": [],
+   "spoken": [
+    109.12,
+    111.84
+   ],
+   "lead": 0.18,
+   "tail": 0.46
+  },
+  {
+   "i": 55,
+   "text": "On Day 5 you spoke with an agent or",
+   "in": 112.3,
+   "out": 114.52,
+   "flags": [],
+   "spoken": [
+    112.36,
+    114.5
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 56,
+   "text": "documented your attempts and captured",
+   "in": 114.52,
+   "out": 116.62,
+   "flags": [],
+   "spoken": [
+    114.58,
+    116.66
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 57,
+   "text": "information that could affect the",
+   "in": 116.62,
+   "out": 117.94,
+   "flags": [],
+   "spoken": [
+    116.68,
+    117.94
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 58,
+   "text": "opportunity.",
+   "in": 117.94,
+   "out": 118.96,
+   "flags": [],
+   "spoken": [
+    118.26,
+    118.54
+   ],
+   "lead": 0.32,
+   "tail": 0.42
+  },
+  {
+   "i": 59,
+   "text": "On Day 6 we translate those findings into",
+   "in": 119.58,
+   "out": 122.34,
+   "flags": [],
+   "spoken": [
+    119.66,
+    122.34
+   ],
+   "lead": 0.08,
+   "tail": 0.0
+  },
+  {
+   "i": 60,
+   "text": "financial assumptions.",
+   "in": 122.34,
+   "out": 124.08,
+   "flags": [],
+   "spoken": [
+    122.4,
+    123.6
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 61,
+   "text": "Keep in mind that agent feedback,",
+   "in": 124.08,
+   "out": 126.28,
+   "flags": [],
+   "spoken": [
+    124.14,
+    125.94
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 62,
+   "text": "online estimates and preliminary cost",
+   "in": 126.28,
+   "out": 128.6,
+   "flags": [],
+   "spoken": [
+    126.34,
+    128.6
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 63,
+   "text": "allowances are not the same as verified facts.",
+   "in": 128.6,
+   "out": 132.18,
+   "flags": [],
+   "spoken": [
+    128.66,
+    131.58
+   ],
+   "lead": 0.06,
+   "tail": 0.6
+  },
+  {
+   "i": 64,
+   "text": "Your feasibility should reflect that",
+   "in": 132.18,
+   "out": 133.96,
+   "flags": [],
+   "spoken": [
+    132.24,
+    133.98
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 65,
+   "text": "difference.",
+   "in": 133.96,
+   "out": 135.04,
+   "flags": [],
+   "spoken": [
+    134.02,
+    134.58
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 66,
+   "text": "If an inspection, builder quote,",
+   "in": 135.04,
+   "out": 137.14,
+   "flags": [],
+   "spoken": [
+    135.1,
+    137.02
+   ],
+   "lead": 0.06,
+   "tail": 0.12
+  },
+  {
+   "i": 67,
+   "text": "planning opinion or lending term is still",
+   "in": 137.14,
+   "out": 139.46,
+   "flags": [],
+   "spoken": [
+    137.2,
+    139.46
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 68,
+   "text": "missing, record the uncertainty;",
+   "in": 139.46,
+   "out": 142.08,
+   "flags": [],
+   "spoken": [
+    139.52,
+    141.52
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 69,
+   "text": "don't quietly treat the assumption as",
+   "in": 142.08,
+   "out": 143.7,
+   "flags": [],
+   "spoken": [
+    142.14,
+    143.72
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 70,
+   "text": "confirmed.",
+   "in": 143.7,
+   "out": 144.76,
+   "flags": [],
+   "spoken": [
+    143.76,
+    144.34
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 71,
+   "text": "Our goal is a model you can challenge and",
+   "in": 145.14,
+   "out": 147.2,
+   "flags": [],
+   "spoken": [
+    145.2,
+    147.2
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 72,
+   "text": "update as new evidence arrives.",
+   "in": 147.2,
+   "out": 149.6,
+   "flags": [],
+   "spoken": [
+    147.26,
+    149.18
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 73,
+   "text": "The process is straightforward.",
+   "in": 150.52,
+   "out": 152.36,
+   "flags": [],
+   "spoken": [
+    150.58,
+    151.9
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 74,
+   "text": "First, choose a feasibility model suited",
+   "in": 152.36,
+   "out": 154.84,
+   "flags": [],
+   "spoken": [
+    152.42,
+    154.88
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 75,
+   "text": "to the proposed strategy.",
+   "in": 154.84,
+   "out": 156.36,
+   "flags": [],
+   "spoken": [
+    154.92,
+    155.94
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 76,
+   "text": "Second,",
+   "in": 156.86,
+   "out": 157.74,
+   "flags": [],
+   "spoken": [
+    156.92,
+    157.34
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 77,
+   "text": "enter the full acquisition position,",
+   "in": 157.74,
+   "out": 159.84,
+   "flags": [],
+   "spoken": [
+    157.8,
+    159.52
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 78,
+   "text": "including purchase and transaction costs.",
+   "in": 159.84,
+   "out": 162.72,
+   "flags": [],
+   "spoken": [
+    159.92,
+    162.16
+   ],
+   "lead": 0.08,
+   "tail": 0.56
+  },
+  {
+   "i": 79,
+   "text": "Third, build out delivery,",
+   "in": 162.72,
+   "out": 164.74,
+   "flags": [],
+   "spoken": [
+    162.78,
+    164.42
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 80,
+   "text": "holding, finance, contingency and exit",
+   "in": 164.74,
+   "out": 167.38,
+   "flags": [],
+   "spoken": [
+    164.8,
+    167.4
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 81,
+   "text": "assumptions.",
+   "in": 167.38,
+   "out": 168.64,
+   "flags": [],
+   "spoken": [
+    167.44,
+    168.04
+   ],
+   "lead": 0.06,
+   "tail": 0.6
+  },
+  {
+   "i": 82,
+   "text": "Fourth, review the result and run downside",
+   "in": 168.64,
+   "out": 171.12,
+   "flags": [],
+   "spoken": [
+    168.7,
+    171.16
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 83,
+   "text": "scenarios.",
+   "in": 171.12,
+   "out": 172.32,
+   "flags": [],
+   "spoken": [
+    171.18,
+    171.82
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 84,
+   "text": "Fifth,",
+   "in": 172.32,
+   "out": 173.08,
+   "flags": [
+    "brief"
+   ],
+   "spoken": [
+    172.4,
+    172.68
+   ],
+   "lead": 0.08,
+   "tail": 0.4
+  },
+  {
+   "i": 85,
+   "text": "save the work and record whether the",
+   "in": 173.08,
+   "out": 174.84,
+   "flags": [],
+   "spoken": [
+    173.14,
+    174.82
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 86,
+   "text": "opportunity warrants more investigation,",
+   "in": 174.84,
+   "out": 177.36,
+   "flags": [],
+   "spoken": [
+    174.9,
+    176.98
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 87,
+   "text": "needs more information or should be set aside.",
+   "in": 177.36,
+   "out": 180.68,
+   "flags": [],
+   "spoken": [
+    177.44,
+    180.08
+   ],
+   "lead": 0.08,
+   "tail": 0.6
+  },
+  {
+   "i": 88,
+   "text": "You don't have to know every answer on the",
+   "in": 180.68,
+   "out": 182.34,
+   "flags": [],
+   "spoken": [
+    180.74,
+    182.36
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 89,
+   "text": "first pass, but you do need to make the",
+   "in": 182.34,
+   "out": 184.62,
+   "flags": [],
+   "spoken": [
+    182.4,
+    184.64
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 90,
+   "text": "gaps visible.",
+   "in": 184.62,
+   "out": 185.88,
+   "flags": [],
+   "spoken": [
+    184.68,
+    185.4
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 91,
+   "text": "And don't rush from a promising headline",
+   "in": 185.88,
+   "out": 187.64,
+   "flags": [],
+   "spoken": [
+    185.94,
+    187.68
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 92,
+   "text": "profit to a buying decision.",
+   "in": 187.64,
+   "out": 189.38,
+   "flags": [],
+   "spoken": [
+    187.7,
+    188.96
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 93,
+   "text": "There are still legal,",
+   "in": 189.38,
+   "out": 190.54,
+   "flags": [],
+   "spoken": [
+    189.44,
+    190.36
+   ],
+   "lead": 0.06,
+   "tail": 0.18
+  },
+  {
+   "i": 94,
+   "text": "planning, technical,",
+   "in": 190.54,
+   "out": 192.04,
+   "flags": [],
+   "spoken": [
+    190.6,
+    191.8
+   ],
+   "lead": 0.06,
+   "tail": 0.24
+  },
+  {
+   "i": 95,
+   "text": "funding and tax checks that may be needed",
+   "in": 192.04,
+   "out": 194.12,
+   "flags": [],
+   "spoken": [
+    192.1,
+    194.14
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 96,
+   "text": "before any commitment.",
+   "in": 194.12,
+   "out": 195.64,
+   "flags": [],
+   "spoken": [
+    194.18,
+    195.22
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 97,
+   "text": "Begin by matching the model to your",
+   "in": 196.56,
+   "out": 198.22,
+   "flags": [],
+   "spoken": [
+    196.62,
+    198.26
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 98,
+   "text": "strategy.",
+   "in": 198.22,
+   "out": 199.28,
+   "flags": [],
+   "spoken": [
+    198.28,
+    198.72
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 99,
+   "text": "A renovation and resale has very different",
+   "in": 199.28,
+   "out": 201.58,
+   "flags": [],
+   "spoken": [
+    199.34,
+    201.62
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 100,
+   "text": "cost drivers from a knockdown and rebuild",
+   "in": 201.58,
+   "out": 203.94,
+   "flags": [],
+   "spoken": [
+    201.64,
+    203.9
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 101,
+   "text": "or a subdivision.",
+   "in": 203.94,
+   "out": 205.28,
+   "flags": [],
+   "spoken": [
+    204.0,
+    204.76
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 102,
+   "text": "For example, a renovation model may need",
+   "in": 205.28,
+   "out": 207.92,
+   "flags": [],
+   "spoken": [
+    205.34,
+    207.92
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 103,
+   "text": "detailed works allowances and an",
+   "in": 207.92,
+   "out": 209.98,
+   "flags": [],
+   "spoken": [
+    208.0,
+    210.02
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 104,
+   "text": "achievable resale value.",
+   "in": 209.98,
+   "out": 211.86,
+   "flags": [],
+   "spoken": [
+    210.04,
+    211.44
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 105,
+   "text": "A development model may need planning,",
+   "in": 212.4,
+   "out": 214.5,
+   "flags": [],
+   "spoken": [
+    212.46,
+    214.3
+   ],
+   "lead": 0.06,
+   "tail": 0.2
+  },
+  {
+   "i": 106,
+   "text": "consultant,",
+   "in": 214.5,
+   "out": 215.68,
+   "flags": [],
+   "spoken": [
+    214.64,
+    215.24
+   ],
+   "lead": 0.14,
+   "tail": 0.44
+  },
+  {
+   "i": 107,
+   "text": "civil or building allowances and a longer",
+   "in": 215.68,
+   "out": 218.22,
+   "flags": [],
+   "spoken": [
+    215.74,
+    218.24
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 108,
+   "text": "delivery schedule.",
+   "in": 218.22,
+   "out": 219.5,
+   "flags": [],
+   "spoken": [
+    218.28,
+    219.08
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 109,
+   "text": "In Proptix,",
+   "in": 219.5,
+   "out": 220.64,
+   "flags": [
+    "unmatched"
+   ]
+  },
+  {
+   "i": 110,
+   "text": "use the feasibility type that best matches",
+   "in": 220.64,
+   "out": 222.84,
+   "flags": [],
+   "spoken": [
+    220.7,
+    222.88
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 111,
+   "text": "your actual proposal,",
+   "in": 222.84,
+   "out": 224.3,
+   "flags": [],
+   "spoken": [
+    222.92,
+    223.96
+   ],
+   "lead": 0.08,
+   "tail": 0.34
+  },
+  {
+   "i": 112,
+   "text": "where that option is available.",
+   "in": 224.3,
+   "out": 225.92,
+   "flags": [],
+   "spoken": [
+    224.36,
+    225.54
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 113,
+   "text": "If the exact scenario cannot be",
+   "in": 225.92,
+   "out": 227.7,
+   "flags": [],
+   "spoken": [
+    225.98,
+    227.7
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 114,
+   "text": "represented reliably,",
+   "in": 227.7,
+   "out": 229.3,
+   "flags": [],
+   "spoken": [
+    227.76,
+    228.88
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 115,
+   "text": "don't force the numbers into an unsuitable model.",
+   "in": 229.3,
+   "out": 232.26,
+   "flags": [],
+   "spoken": [
+    229.36,
+    231.72
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 116,
+   "text": "Document the gap and seek a more",
+   "in": 232.26,
+   "out": 234.16,
+   "flags": [],
+   "spoken": [
+    232.32,
+    234.2
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 117,
+   "text": "appropriate assessment.",
+   "in": 234.16,
+   "out": 235.9,
+   "flags": [],
+   "spoken": [
+    234.22,
+    235.3
+   ],
+   "lead": 0.06,
+   "tail": 0.6
+  },
+  {
+   "i": 118,
+   "text": "The model is only useful when the",
+   "in": 235.9,
+   "out": 237.52,
+   "flags": [],
+   "spoken": [
+    235.96,
+    237.54
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 119,
+   "text": "categories and timing reflect what you",
+   "in": 237.52,
+   "out": 239.66,
+   "flags": [],
+   "spoken": [
+    237.58,
+    239.68
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 120,
+   "text": "intend to do.",
+   "in": 239.66,
+   "out": 240.7,
+   "flags": [],
+   "spoken": [
+    239.72,
+    240.28
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 121,
+   "text": "Now",
+   "in": 241.62,
+   "out": 242.34,
+   "flags": [
+    "brief"
+   ],
+   "spoken": [
+    241.68,
+    241.92
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 122,
+   "text": "start with the acquisition.",
+   "in": 242.7,
+   "out": 244.5,
+   "flags": [],
+   "spoken": [
+    242.76,
+    243.86
+   ],
+   "lead": 0.06,
+   "tail": 0.64
+  },
+  {
+   "i": 123,
+   "text": "Enter the proposed purchase price or price",
+   "in": 244.5,
+   "out": 247.04,
+   "flags": [],
+   "spoken": [
+    244.56,
+    247.08
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 124,
+   "text": "assumption;",
+   "in": 247.04,
+   "out": 248.0,
+   "flags": [],
+   "spoken": [
+    247.1,
+    247.58
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 125,
+   "text": "do not confuse it with an agreed contract",
+   "in": 248,
+   "out": 250.24,
+   "flags": [],
+   "spoken": [
+    248.06,
+    250.26
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 126,
+   "text": "price if you haven't secured the property.",
+   "in": 250.24,
+   "out": 252.48,
+   "flags": [],
+   "spoken": [
+    250.3,
+    251.96
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 127,
+   "text": "Add transfer duty,",
+   "in": 252.48,
+   "out": 253.94,
+   "flags": [],
+   "spoken": [
+    252.54,
+    253.46
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 128,
+   "text": "legal and conveyancing costs,",
+   "in": 253.94,
+   "out": 255.92,
+   "flags": [],
+   "spoken": [
+    254.0,
+    255.58
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 129,
+   "text": "searches, inspections and any other",
+   "in": 255.92,
+   "out": 258.36,
+   "flags": [],
+   "spoken": [
+    255.98,
+    258.38
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 130,
+   "text": "relevant buying costs.",
+   "in": 258.36,
+   "out": 260.08,
+   "flags": [],
+   "spoken": [
+    258.42,
+    259.58
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 131,
+   "text": "The duty amount depends on the state or",
+   "in": 260.08,
+   "out": 261.96,
+   "flags": [],
+   "spoken": [
+    260.14,
+    261.98
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 132,
+   "text": "territory, transaction and purchaser",
+   "in": 261.96,
+   "out": 264.32,
+   "flags": [],
+   "spoken": [
+    262.02,
+    263.86
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 133,
+   "text": "circumstances, so it must be checked using",
+   "in": 264.32,
+   "out": 266.78,
+   "flags": [],
+   "spoken": [
+    264.38,
+    266.82
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 134,
+   "text": "an appropriate basis.",
+   "in": 266.78,
+   "out": 268.44,
+   "flags": [],
+   "spoken": [
+    266.84,
+    267.92
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 135,
+   "text": "If an estimate has been taken from a",
+   "in": 268.44,
+   "out": 269.98,
+   "flags": [],
+   "spoken": [
+    268.52,
+    270.0
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 136,
+   "text": "calculator, quote or adviser,",
+   "in": 269.98,
+   "out": 272.24,
+   "flags": [],
+   "spoken": [
+    270.04,
+    271.36
+   ],
+   "lead": 0.06,
+   "tail": 0.88
+  },
+  {
+   "i": 137,
+   "text": "record the source and date.",
+   "in": 272.24,
+   "out": 274.24,
+   "flags": [],
+   "spoken": [
+    272.3,
+    273.66
+   ],
+   "lead": 0.06,
+   "tail": 0.58
+  },
+  {
+   "i": 138,
+   "text": "At this stage we are building an all-in",
+   "in": 274.24,
+   "out": 276.3,
+   "flags": [],
+   "spoken": [
+    274.3,
+    276.24
+   ],
+   "lead": 0.06,
+   "tail": 0.06
+  },
+  {
+   "i": 139,
+   "text": "acquisition cost.",
+   "in": 276.3,
+   "out": 277.74,
+   "flags": [],
+   "spoken": [
+    276.36,
+    277.24
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 140,
+   "text": "A deal that appears affordable based on",
+   "in": 277.74,
+   "out": 279.64,
+   "flags": [],
+   "spoken": [
+    277.8,
+    279.68
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 141,
+   "text": "its purchase price alone may look very",
+   "in": 279.64,
+   "out": 282.06,
+   "flags": [],
+   "spoken": [
+    279.7,
+    282.04
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 142,
+   "text": "different after transaction costs are",
+   "in": 282.06,
+   "out": 283.76,
+   "flags": [],
+   "spoken": [
+    282.26,
+    283.82
+   ],
+   "lead": 0.2,
+   "tail": -0.06
+  },
+  {
+   "i": 143,
+   "text": "included.",
+   "in": 283.76,
+   "out": 284.7,
+   "flags": [],
+   "spoken": [
+    283.82,
+    284.28
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 144,
+   "text": "Next, describe what must happen to create",
+   "in": 285.62,
+   "out": 288.1,
+   "flags": [],
+   "spoken": [
+    285.68,
+    288.14
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 145,
+   "text": "the projected uplift.",
+   "in": 288.1,
+   "out": 289.74,
+   "flags": [],
+   "spoken": [
+    288.16,
+    289.32
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 146,
+   "text": "For a renovation, that might include",
+   "in": 290.28,
+   "out": 292.14,
+   "flags": [],
+   "spoken": [
+    290.34,
+    292.14
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 147,
+   "text": "building works, trades,",
+   "in": 292.14,
+   "out": 294.04,
+   "flags": [],
+   "spoken": [
+    292.2,
+    293.78
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 148,
+   "text": "materials, demolition,",
+   "in": 294.04,
+   "out": 295.92,
+   "flags": [],
+   "spoken": [
+    294.1,
+    295.72
+   ],
+   "lead": 0.06,
+   "tail": 0.2
+  },
+  {
+   "i": 149,
+   "text": "repairs, permits and professional",
+   "in": 295.92,
+   "out": 298.12,
+   "flags": [],
+   "spoken": [
+    295.98,
+    298.12
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 150,
+   "text": "services.",
+   "in": 298.12,
+   "out": 299.22,
+   "flags": [],
+   "spoken": [
+    298.18,
+    298.74
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 151,
+   "text": "For a development,",
+   "in": 299.22,
+   "out": 300.32,
+   "flags": [],
+   "spoken": [
+    299.3,
+    300.02
+   ],
+   "lead": 0.08,
+   "tail": 0.3
+  },
+  {
+   "i": 152,
+   "text": "it may also include planning,",
+   "in": 300.32,
+   "out": 301.96,
+   "flags": [],
+   "spoken": [
+    300.38,
+    301.8
+   ],
+   "lead": 0.06,
+   "tail": 0.16
+  },
+  {
+   "i": 153,
+   "text": "design, engineering,",
+   "in": 301.96,
+   "out": 303.72,
+   "flags": [],
+   "spoken": [
+    302.02,
+    303.4
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 154,
+   "text": "civil works, infrastructure,",
+   "in": 303.72,
+   "out": 305.74,
+   "flags": [],
+   "spoken": [
+    303.78,
+    305.44
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 155,
+   "text": "statutory contributions and other",
+   "in": 305.74,
+   "out": 307.56,
+   "flags": [],
+   "spoken": [
+    305.8,
+    307.6
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 156,
+   "text": "project-specific items.",
+   "in": 307.56,
+   "out": 309.38,
+   "flags": [],
+   "spoken": [
+    307.62,
+    308.88
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 157,
+   "text": "Not every cost applies to every strategy.",
+   "in": 309.38,
+   "out": 312.06,
+   "flags": [],
+   "spoken": [
+    309.44,
+    311.48
+   ],
+   "lead": 0.06,
+   "tail": 0.58
+  },
+  {
+   "i": 158,
+   "text": "Where possible, use actual quotes,",
+   "in": 312.06,
+   "out": 314.6,
+   "flags": [],
+   "spoken": [
+    312.12,
+    314.34
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 159,
+   "text": "scope documents and relevant professional advice.",
+   "in": 314.6,
+   "out": 317.76,
+   "flags": [],
+   "spoken": [
+    314.66,
+    317.28
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 160,
+   "text": "If you only have early estimates,",
+   "in": 317.76,
+   "out": 319.72,
+   "flags": [],
+   "spoken": [
+    317.82,
+    319.42
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 161,
+   "text": "label them as such.",
+   "in": 319.72,
+   "out": 321.22,
+   "flags": [],
+   "spoken": [
+    319.78,
+    320.72
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 162,
+   "text": "Include a contingency that reflects the",
+   "in": 321.22,
+   "out": 323.22,
+   "flags": [],
+   "spoken": [
+    321.28,
+    323.24
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 163,
+   "text": "uncertainty and complexity of the work;",
+   "in": 323.22,
+   "out": 325.86,
+   "flags": [],
+   "spoken": [
+    323.28,
+    325.42
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 164,
+   "text": "contingency is not a substitute for",
+   "in": 325.86,
+   "out": 327.88,
+   "flags": [],
+   "spoken": [
+    325.92,
+    327.92
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 165,
+   "text": "investigating risks.",
+   "in": 327.88,
+   "out": 329.42,
+   "flags": [],
+   "spoken": [
+    327.94,
+    329.02
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 166,
+   "text": "An overly optimistic works budget can make",
+   "in": 329.42,
+   "out": 331.54,
+   "flags": [],
+   "spoken": [
+    329.48,
+    331.58
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 167,
+   "text": "a poor project look viable.",
+   "in": 331.54,
+   "out": 333.64,
+   "flags": [],
+   "spoken": [
+    331.6,
+    333.22
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 168,
+   "text": "The next part is easy to underestimate:",
+   "in": 334.56,
+   "out": 337.06,
+   "flags": [],
+   "spoken": [
+    334.64,
+    336.76
+   ],
+   "lead": 0.08,
+   "tail": 0.3
+  },
+  {
+   "i": 169,
+   "text": "the cost of time.",
+   "in": 337.06,
+   "out": 338.7,
+   "flags": [],
+   "spoken": [
+    337.12,
+    338.14
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 170,
+   "text": "Model a realistic holding period,",
+   "in": 338.7,
+   "out": 340.84,
+   "flags": [],
+   "spoken": [
+    338.76,
+    340.56
+   ],
+   "lead": 0.06,
+   "tail": 0.28
+  },
+  {
+   "i": 171,
+   "text": "including settlement,",
+   "in": 340.84,
+   "out": 341.96,
+   "flags": [],
+   "spoken": [
+    340.9,
+    341.86
+   ],
+   "lead": 0.06,
+   "tail": 0.1
+  },
+  {
+   "i": 172,
+   "text": "approvals, works, marketing and sale where",
+   "in": 341.96,
+   "out": 345.28,
+   "flags": [],
+   "spoken": [
+    342.02,
+    345.3
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 173,
+   "text": "relevant.",
+   "in": 345.28,
+   "out": 346.26,
+   "flags": [],
+   "spoken": [
+    345.34,
+    345.76
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 174,
+   "text": "Consider loan establishment or lender",
+   "in": 346.26,
+   "out": 348.2,
+   "flags": [],
+   "spoken": [
+    346.32,
+    348.22
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 175,
+   "text": "fees, interest, rates,",
+   "in": 348.2,
+   "out": 350.44,
+   "flags": [],
+   "spoken": [
+    348.26,
+    350.3
+   ],
+   "lead": 0.06,
+   "tail": 0.14
+  },
+  {
+   "i": 176,
+   "text": "insurance, utilities and other running costs.",
+   "in": 350.44,
+   "out": 353.9,
+   "flags": [],
+   "spoken": [
+    350.5,
+    353.48
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 177,
+   "text": "Use indicative finance assumptions until a",
+   "in": 354.46,
+   "out": 356.76,
+   "flags": [],
+   "spoken": [
+    354.52,
+    356.74
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 178,
+   "text": "broker or lender has confirmed the",
+   "in": 356.76,
+   "out": 358.86,
+   "flags": [],
+   "spoken": [
+    356.82,
+    358.9
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 179,
+   "text": "proposed structure.",
+   "in": 358.86,
+   "out": 360.26,
+   "flags": [],
+   "spoken": [
+    358.92,
+    359.88
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 180,
+   "text": "Then enter your expected exit:",
+   "in": 360.26,
+   "out": 362.54,
+   "flags": [],
+   "spoken": [
+    360.32,
+    362.08
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 181,
+   "text": "projected resale proceeds or another",
+   "in": 362.54,
+   "out": 364.64,
+   "flags": [],
+   "spoken": [
+    362.6,
+    364.66
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 182,
+   "text": "relevant outcome, along with sale",
+   "in": 364.64,
+   "out": 366.64,
+   "flags": [],
+   "spoken": [
+    364.7,
+    366.68
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 183,
+   "text": "commissions, marketing and settlement",
+   "in": 366.64,
+   "out": 368.76,
+   "flags": [],
+   "spoken": [
+    366.7,
+    368.78
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 184,
+   "text": "costs where applicable.",
+   "in": 368.76,
+   "out": 370.42,
+   "flags": [],
+   "spoken": [
+    368.82,
+    369.88
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 185,
+   "text": "Never assume that the highest comparable",
+   "in": 370.42,
+   "out": 372.48,
+   "flags": [],
+   "spoken": [
+    370.48,
+    372.46
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 186,
+   "text": "sale automatically represents what your",
+   "in": 372.48,
+   "out": 374.66,
+   "flags": [],
+   "spoken": [
+    372.54,
+    374.7
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 187,
+   "text": "property will achieve.",
+   "in": 374.66,
+   "out": 376.32,
+   "flags": [],
+   "spoken": [
+    374.72,
+    375.72
+   ],
+   "lead": 0.06,
+   "tail": 0.6
+  },
+  {
+   "i": 188,
+   "text": "Use a supportable range and make a note of",
+   "in": 376.32,
+   "out": 378.6,
+   "flags": [],
+   "spoken": [
+    376.38,
+    378.64
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 189,
+   "text": "what remains unconfirmed.",
+   "in": 378.6,
+   "out": 380.44,
+   "flags": [],
+   "spoken": [
+    378.68,
+    380.0
+   ],
+   "lead": 0.08,
+   "tail": 0.44
+  },
+  {
+   "i": 190,
+   "text": "Tax, GST treatment and funding structure",
+   "in": 380.44,
+   "out": 383.58,
+   "flags": [],
+   "spoken": [
+    380.5,
+    383.36
+   ],
+   "lead": 0.06,
+   "tail": 0.22
+  },
+  {
+   "i": 191,
+   "text": "can materially change the outcome,",
+   "in": 383.58,
+   "out": 385.7,
+   "flags": [],
+   "spoken": [
+    383.64,
+    385.38
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 192,
+   "text": "so get specialist advice as required.",
+   "in": 385.7,
+   "out": 388.14,
+   "flags": [],
+   "spoken": [
+    385.76,
+    387.74
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 193,
+   "text": "Let's work through an illustrative example",
+   "in": 389.06,
+   "out": 390.92,
+   "flags": [],
+   "spoken": [
+    389.12,
+    390.9
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 194,
+   "text": "to see how the parts fit together.",
+   "in": 390.92,
+   "out": 392.92,
+   "flags": [],
+   "spoken": [
+    390.98,
+    392.5
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 195,
+   "text": "Assume a purchase price of $850,000.",
+   "in": 393.34,
+   "out": 397.03,
+   "flags": [],
+   "spoken": [
+    393.4,
+    396.77
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 196,
+   "text": "Add $42,000 in acquisition costs,",
+   "in": 397.03,
+   "out": 399.68,
+   "flags": [],
+   "spoken": [
+    397.0,
+    399.56
+   ],
+   "lead": -0.03,
+   "tail": 0.12
+  },
+  {
+   "i": 197,
+   "text": "$190,000 in works,",
+   "in": 399.68,
+   "out": 401.76,
+   "flags": [],
+   "spoken": [
+    400.13,
+    401.84
+   ],
+   "lead": 0.45,
+   "tail": -0.08
+  },
+  {
+   "i": 198,
+   "text": "$35,000 in consultants and other project",
+   "in": 401.76,
+   "out": 404.64,
+   "flags": [],
+   "spoken": [
+    402.61,
+    404.64
+   ],
+   "lead": 0.85,
+   "tail": 0.0
+  },
+  {
+   "i": 199,
+   "text": "expenses, $74,000 in holding and finance,",
+   "in": 404.64,
+   "out": 407.98,
+   "flags": [],
+   "spoken": [
+    404.7,
+    408.02
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 200,
+   "text": "$29,000 in selling costs,",
+   "in": 407.98,
+   "out": 410.42,
+   "flags": [],
+   "spoken": [
+    408.85,
+    410.48
+   ],
+   "lead": 0.87,
+   "tail": -0.06
+  },
+  {
+   "i": 201,
+   "text": "and $30,000 in contingency.",
+   "in": 410.42,
+   "out": 413.26,
+   "flags": [],
+   "spoken": [
+    410.86,
+    412.62
+   ],
+   "lead": 0.44,
+   "tail": 0.64
+  },
+  {
+   "i": 202,
+   "text": "Together those items add up to $1,250,000.",
+   "in": 413.26,
+   "out": 418.68,
+   "flags": [],
+   "spoken": [
+    413.32,
+    417.45
+   ],
+   "lead": 0.06,
+   "tail": 1.23
+  },
+  {
+   "i": 203,
+   "text": "Notice how far this is from the headline",
+   "in": 418.68,
+   "out": 420.38,
+   "flags": [],
+   "spoken": [
+    418.61,
+    420.43
+   ],
+   "lead": -0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 204,
+   "text": "purchase price.",
+   "in": 420.38,
+   "out": 421.7,
+   "flags": [],
+   "spoken": [
+    420.44,
+    421.25
+   ],
+   "lead": 0.06,
+   "tail": 0.45
+  },
+  {
+   "i": 205,
+   "text": "This is why simply comparing the purchase",
+   "in": 421.7,
+   "out": 423.72,
+   "flags": [],
+   "spoken": [
+    421.76,
+    423.76
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 206,
+   "text": "price against the expected resale price",
+   "in": 423.72,
+   "out": 426.36,
+   "flags": [],
+   "spoken": [
+    423.79,
+    426.11
+   ],
+   "lead": 0.06,
+   "tail": 0.25
+  },
+  {
+   "i": 207,
+   "text": "gives a misleading view of profit.",
+   "in": 426.36,
+   "out": 428.5,
+   "flags": [],
+   "spoken": [
+    426.43,
+    428.06
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 208,
+   "text": "These are invented teaching figures,",
+   "in": 428.5,
+   "out": 430.68,
+   "flags": [],
+   "spoken": [
+    428.58,
+    430.32
+   ],
+   "lead": 0.08,
+   "tail": 0.36
+  },
+  {
+   "i": 209,
+   "text": "not a live property assessment,",
+   "in": 430.68,
+   "out": 432.62,
+   "flags": [],
+   "spoken": [
+    430.75,
+    432.31
+   ],
+   "lead": 0.06,
+   "tail": 0.31
+  },
+  {
+   "i": 210,
+   "text": "and your actual feasibility must use",
+   "in": 432.62,
+   "out": 434.7,
+   "flags": [],
+   "spoken": [
+    432.69,
+    434.73
+   ],
+   "lead": 0.06,
+   "tail": -0.03
+  },
+  {
+   "i": 211,
+   "text": "figures appropriate to your property,",
+   "in": 434.7,
+   "out": 436.78,
+   "flags": [],
+   "spoken": [
+    434.76,
+    436.44
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 212,
+   "text": "location and strategy.",
+   "in": 436.78,
+   "out": 438.66,
+   "flags": [],
+   "spoken": [
+    436.85,
+    438.23
+   ],
+   "lead": 0.07,
+   "tail": 0.44
+  },
+  {
+   "i": 213,
+   "text": "Continuing our example,",
+   "in": 439.58,
+   "out": 441.24,
+   "flags": [],
+   "spoken": [
+    439.64,
+    440.82
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 214,
+   "text": "assume the projected resale value is",
+   "in": 441.24,
+   "out": 443.18,
+   "flags": [],
+   "spoken": [
+    441.31,
+    443.25
+   ],
+   "lead": 0.06,
+   "tail": -0.06
+  },
+  {
+   "i": 215,
+   "text": "$1,380,000.",
+   "in": 443.18,
+   "out": 446.68,
+   "flags": [],
+   "spoken": [
+    443.62,
+    446.08
+   ],
+   "lead": 0.44,
+   "tail": 0.6
+  },
+  {
+   "i": 216,
+   "text": "Subtract the modelled total cost of",
+   "in": 446.68,
+   "out": 448.95,
+   "flags": [],
+   "spoken": [
+    446.75,
+    448.46
+   ],
+   "lead": 0.06,
+   "tail": 0.49
+  },
+  {
+   "i": 217,
+   "text": "$1,250,000, and the indicative pre-tax",
+   "in": 448.95,
+   "out": 452.58,
+   "flags": [],
+   "spoken": [
+    448.89,
+    452.52
+   ],
+   "lead": -0.06,
+   "tail": 0.06
+  },
+  {
+   "i": 218,
+   "text": "surplus is $130,000.",
+   "in": 452.58,
+   "out": 455.6,
+   "flags": [],
+   "spoken": [
+    452.64,
+    455.0
+   ],
+   "lead": 0.06,
+   "tail": 0.6
+  },
+  {
+   "i": 219,
+   "text": "That is approximately 10.4% of the",
+   "in": 455.6,
+   "out": 458.14,
+   "flags": [],
+   "spoken": [
+    455.67,
+    458.14
+   ],
+   "lead": 0.06,
+   "tail": -0.0
+  },
+  {
+   "i": 220,
+   "text": "modelled cost.",
+   "in": 458.14,
+   "out": 459.42,
+   "flags": [],
+   "spoken": [
+    458.2,
+    458.96
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 221,
+   "text": "But an attractive number on one line is",
+   "in": 459.42,
+   "out": 461.56,
+   "flags": [],
+   "spoken": [
+    459.49,
+    461.5
+   ],
+   "lead": 0.06,
+   "tail": 0.06
+  },
+  {
+   "i": 222,
+   "text": "not enough.",
+   "in": 461.56,
+   "out": 462.72,
+   "flags": [],
+   "spoken": [
+    461.62,
+    462.19
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 223,
+   "text": "Ask whether your resale evidence supports",
+   "in": 462.72,
+   "out": 464.68,
+   "flags": [],
+   "spoken": [
+    462.79,
+    464.73
+   ],
+   "lead": 0.06,
+   "tail": -0.05
+  },
+  {
+   "i": 224,
+   "text": "the value, whether every meaningful cost",
+   "in": 464.68,
+   "out": 467.0,
+   "flags": [],
+   "spoken": [
+    464.75,
+    467.0
+   ],
+   "lead": 0.06,
+   "tail": -0.0
+  },
+  {
+   "i": 225,
+   "text": "is included,",
+   "in": 467,
+   "out": 468.06,
+   "flags": [],
+   "spoken": [
+    467.06,
+    467.64
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 226,
+   "text": "whether the finance and time allowances",
+   "in": 468.56,
+   "out": 470.38,
+   "flags": [],
+   "spoken": [
+    468.62,
+    470.4
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 227,
+   "text": "are reasonable,",
+   "in": 470.38,
+   "out": 471.46,
+   "flags": [],
+   "spoken": [
+    470.43,
+    471.02
+   ],
+   "lead": 0.05,
+   "tail": 0.44
+  },
+  {
+   "i": 228,
+   "text": "and whether the return meets your personal",
+   "in": 471.46,
+   "out": 473.3,
+   "flags": [],
+   "spoken": [
+    471.5,
+    473.32
+   ],
+   "lead": 0.05,
+   "tail": -0.02
+  },
+  {
+   "i": 229,
+   "text": "criteria for risk.",
+   "in": 473.3,
+   "out": 474.88,
+   "flags": [],
+   "spoken": [
+    473.35,
+    474.43
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 230,
+   "text": "Also",
+   "in": 474.88,
+   "out": 475.66,
+   "flags": [
+    "brief"
+   ],
+   "spoken": [
+    474.94,
+    475.19
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 231,
+   "text": "remember that income tax,",
+   "in": 475.66,
+   "out": 477.26,
+   "flags": [],
+   "spoken": [
+    475.75,
+    476.94
+   ],
+   "lead": 0.08,
+   "tail": 0.32
+  },
+  {
+   "i": 232,
+   "text": "GST",
+   "in": 477.26,
+   "out": 478.32,
+   "flags": [],
+   "spoken": [
+    477.32,
+    477.78
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 233,
+   "text": "and any excluded items could change the",
+   "in": 478.32,
+   "out": 480.64,
+   "flags": [],
+   "spoken": [
+    478.38,
+    480.66
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 234,
+   "text": "net outcome materially.",
+   "in": 480.64,
+   "out": 482.3,
+   "flags": [],
+   "spoken": [
+    480.7,
+    481.88
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 235,
+   "text": "The takeaway is not that this example is a",
+   "in": 482.86,
+   "out": 484.92,
+   "flags": [],
+   "spoken": [
+    482.92,
+    484.92
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 236,
+   "text": "good deal.",
+   "in": 484.92,
+   "out": 485.92,
+   "flags": [],
+   "spoken": [
+    484.98,
+    485.44
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 237,
+   "text": "It is that you need to understand exactly",
+   "in": 485.92,
+   "out": 488.08,
+   "flags": [],
+   "spoken": [
+    485.98,
+    488.08
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 238,
+   "text": "how its result was produced.",
+   "in": 488.08,
+   "out": 489.9,
+   "flags": [],
+   "spoken": [
+    488.16,
+    489.5
+   ],
+   "lead": 0.08,
+   "tail": 0.4
+  },
+  {
+   "i": 239,
+   "text": "Now we stress-test the example.",
+   "in": 490.82,
+   "out": 493.0,
+   "flags": [],
+   "spoken": [
+    490.88,
+    492.5
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 240,
+   "text": "In the base case, the indicative pre-tax",
+   "in": 493,
+   "out": 495.4,
+   "flags": [],
+   "spoken": [
+    493.06,
+    495.36
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 241,
+   "text": "surplus was $130,000.",
+   "in": 495.4,
+   "out": 498.38,
+   "flags": [],
+   "spoken": [
+    495.46,
+    497.84
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 242,
+   "text": "If the resale value is 5% lower,",
+   "in": 498.38,
+   "out": 501.0,
+   "flags": [],
+   "spoken": [
+    498.42,
+    500.64
+   ],
+   "lead": 0.04,
+   "tail": 0.36
+  },
+  {
+   "i": 243,
+   "text": "the surplus falls to about $61,000.",
+   "in": 501,
+   "out": 504.4,
+   "flags": [],
+   "spoken": [
+    501.06,
+    504.2
+   ],
+   "lead": 0.06,
+   "tail": 0.2
+  },
+  {
+   "i": 244,
+   "text": "If works costs are 20% higher,",
+   "in": 504.4,
+   "out": 506.66,
+   "flags": [],
+   "spoken": [
+    504.42,
+    506.36
+   ],
+   "lead": 0.02,
+   "tail": 0.3
+  },
+  {
+   "i": 245,
+   "text": "the surplus falls to about $92,000.",
+   "in": 506.66,
+   "out": 509.92,
+   "flags": [],
+   "spoken": [
+    506.74,
+    509.71
+   ],
+   "lead": 0.08,
+   "tail": 0.21
+  },
+  {
+   "i": 246,
+   "text": "If the project takes three additional",
+   "in": 509.92,
+   "out": 511.84,
+   "flags": [],
+   "spoken": [
+    509.98,
+    511.86
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 247,
+   "text": "months at an assumed $9,000 per month in",
+   "in": 511.84,
+   "out": 515.18,
+   "flags": [],
+   "spoken": [
+    511.9,
+    515.13
+   ],
+   "lead": 0.06,
+   "tail": 0.05
+  },
+  {
+   "i": 248,
+   "text": "extra holding and finance,",
+   "in": 515.18,
+   "out": 516.98,
+   "flags": [],
+   "spoken": [
+    515.25,
+    516.63
+   ],
+   "lead": 0.07,
+   "tail": 0.35
+  },
+  {
+   "i": 249,
+   "text": "it falls to about $103,000.",
+   "in": 516.98,
+   "out": 519.92,
+   "flags": [],
+   "spoken": [
+    517.05,
+    519.53
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 250,
+   "text": "And if all three setbacks occur together,",
+   "in": 519.92,
+   "out": 522.34,
+   "flags": [],
+   "spoken": [
+    519.97,
+    521.97
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 251,
+   "text": "the original surplus is more than consumed",
+   "in": 522.34,
+   "out": 525.14,
+   "flags": [],
+   "spoken": [
+    522.41,
+    524.81
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 252,
+   "text": "and the example shows a small loss of",
+   "in": 525.14,
+   "out": 527.06,
+   "flags": [],
+   "spoken": [
+    525.21,
+    527.09
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 253,
+   "text": "about $4,000.",
+   "in": 527.06,
+   "out": 529.08,
+   "flags": [],
+   "spoken": [
+    527.13,
+    528.4
+   ],
+   "lead": 0.07,
+   "tail": 0.68
+  },
+  {
+   "i": 254,
+   "text": "That is the point of sensitivity testing:",
+   "in": 529.08,
+   "out": 531.34,
+   "flags": [],
+   "spoken": [
+    529.03,
+    530.93
+   ],
+   "lead": -0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 255,
+   "text": "small changes can compound.",
+   "in": 531.34,
+   "out": 533.38,
+   "flags": [],
+   "spoken": [
+    531.39,
+    532.97
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 256,
+   "text": "Choose stress tests that reflect your",
+   "in": 533.38,
+   "out": 535.2,
+   "flags": [],
+   "spoken": [
+    533.45,
+    535.23
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 257,
+   "text": "project's actual risks rather than",
+   "in": 535.2,
+   "out": 537.58,
+   "flags": [],
+   "spoken": [
+    535.27,
+    537.59
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 258,
+   "text": "treating this example as a universal",
+   "in": 537.58,
+   "out": 539.5,
+   "flags": [],
+   "spoken": [
+    537.65,
+    539.53
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 259,
+   "text": "benchmark.",
+   "in": 539.5,
+   "out": 540.54,
+   "flags": [],
+   "spoken": [
+    539.57,
+    540.13
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 260,
+   "text": "When you review your assumptions,",
+   "in": 541.46,
+   "out": 543.28,
+   "flags": [],
+   "spoken": [
+    541.53,
+    543.01
+   ],
+   "lead": 0.07,
+   "tail": 0.27
+  },
+  {
+   "i": 261,
+   "text": "separate three categories.",
+   "in": 543.28,
+   "out": 545.34,
+   "flags": [],
+   "spoken": [
+    543.33,
+    544.77
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 262,
+   "text": "The first is documented:",
+   "in": 545.34,
+   "out": 547.28,
+   "flags": [],
+   "spoken": [
+    545.41,
+    546.77
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 263,
+   "text": "costs supported by written quotations,",
+   "in": 547.28,
+   "out": 549.82,
+   "flags": [],
+   "spoken": [
+    547.35,
+    549.55
+   ],
+   "lead": 0.07,
+   "tail": 0.27
+  },
+  {
+   "i": 264,
+   "text": "signed terms or other reliable current records.",
+   "in": 549.82,
+   "out": 553.38,
+   "flags": [],
+   "spoken": [
+    549.87,
+    552.91
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 265,
+   "text": "Even documented information may have",
+   "in": 553.38,
+   "out": 555.32,
+   "flags": [],
+   "spoken": [
+    553.43,
+    555.35
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 266,
+   "text": "exclusions or conditions.",
+   "in": 555.32,
+   "out": 557.4,
+   "flags": [],
+   "spoken": [
+    555.37,
+    556.97
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 267,
+   "text": "The second is indicative:",
+   "in": 557.96,
+   "out": 559.64,
+   "flags": [],
+   "spoken": [
+    558.01,
+    559.19
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 268,
+   "text": "estimates, preliminary allowances or",
+   "in": 559.64,
+   "out": 562.06,
+   "flags": [],
+   "spoken": [
+    559.71,
+    562.06
+   ],
+   "lead": 0.07,
+   "tail": 0.0
+  },
+  {
+   "i": 269,
+   "text": "market views that need more investigation.",
+   "in": 562.06,
+   "out": 564.68,
+   "flags": [],
+   "spoken": [
+    562.12,
+    564.22
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 270,
+   "text": "The third is unresolved:",
+   "in": 564.68,
+   "out": 566.54,
+   "flags": [],
+   "spoken": [
+    564.74,
+    566.18
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 271,
+   "text": "inputs that cannot yet be reliably",
+   "in": 566.54,
+   "out": 568.5,
+   "flags": [],
+   "spoken": [
+    566.6,
+    568.52
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 272,
+   "text": "quantified, such as a planning outcome,",
+   "in": 568.5,
+   "out": 571.14,
+   "flags": [],
+   "spoken": [
+    568.56,
+    570.86
+   ],
+   "lead": 0.06,
+   "tail": 0.28
+  },
+  {
+   "i": 273,
+   "text": "a detailed engineering issue or a funding",
+   "in": 571.14,
+   "out": 573.48,
+   "flags": [],
+   "spoken": [
+    571.2,
+    573.5
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 274,
+   "text": "approval.",
+   "in": 573.48,
+   "out": 574.48,
+   "flags": [],
+   "spoken": [
+    573.54,
+    573.96
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 275,
+   "text": "Each uncertain item should have a question",
+   "in": 574.48,
+   "out": 576.62,
+   "flags": [],
+   "spoken": [
+    574.54,
+    576.66
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 276,
+   "text": "attached to it:",
+   "in": 576.62,
+   "out": 577.92,
+   "flags": [],
+   "spoken": [
+    576.68,
+    577.38
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 277,
+   "text": "what needs to be confirmed,",
+   "in": 577.92,
+   "out": 579.6,
+   "flags": [],
+   "spoken": [
+    577.98,
+    579.26
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 278,
+   "text": "by whom and by when?",
+   "in": 579.6,
+   "out": 581.56,
+   "flags": [],
+   "spoken": [
+    579.66,
+    581.02
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 279,
+   "text": "A transparent feasibility is more useful",
+   "in": 581.56,
+   "out": 583.96,
+   "flags": [],
+   "spoken": [
+    581.62,
+    583.96
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 280,
+   "text": "than a polished spreadsheet that hides",
+   "in": 583.96,
+   "out": 585.82,
+   "flags": [],
+   "spoken": [
+    584.02,
+    585.82
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 281,
+   "text": "missing information.",
+   "in": 585.82,
+   "out": 587.16,
+   "flags": [],
+   "spoken": [
+    585.88,
+    586.74
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 282,
+   "text": "You can update the result as evidence",
+   "in": 587.78,
+   "out": 589.68,
+   "flags": [],
+   "spoken": [
+    587.84,
+    589.7
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 283,
+   "text": "improves.",
+   "in": 589.68,
+   "out": 590.72,
+   "flags": [],
+   "spoken": [
+    589.74,
+    590.32
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 284,
+   "text": "Let's now put this into practice in Proptix.",
+   "in": 591.64,
+   "out": 594.26,
+   "flags": [],
+   "spoken": [
+    591.7,
+    593.84
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 285,
+   "text": "Open the relevant saved property and",
+   "in": 594.56,
+   "out": 596.52,
+   "flags": [],
+   "spoken": [
+    594.62,
+    596.48
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 286,
+   "text": "access the appropriate feasibility tool",
+   "in": 596.52,
+   "out": 598.7,
+   "flags": [],
+   "spoken": [
+    596.58,
+    598.66
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 287,
+   "text": "available in your version of the platform.",
+   "in": 598.7,
+   "out": 601.18,
+   "flags": [],
+   "spoken": [
+    598.76,
+    600.68
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 288,
+   "text": "Enter your purchase price assumption,",
+   "in": 601.18,
+   "out": 603.16,
+   "flags": [],
+   "spoken": [
+    601.24,
+    602.8
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 289,
+   "text": "transaction costs,",
+   "in": 603.16,
+   "out": 604.56,
+   "flags": [],
+   "spoken": [
+    603.22,
+    604.3
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 290,
+   "text": "project costs, holding and finance",
+   "in": 604.56,
+   "out": 606.84,
+   "flags": [],
+   "spoken": [
+    604.64,
+    606.88
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 291,
+   "text": "allowances, contingency,",
+   "in": 606.84,
+   "out": 608.98,
+   "flags": [],
+   "spoken": [
+    606.9,
+    608.52
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 292,
+   "text": "and your exit assumption.",
+   "in": 608.98,
+   "out": 610.68,
+   "flags": [],
+   "spoken": [
+    609.04,
+    610.18
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 293,
+   "text": "Review the totals and test a less",
+   "in": 610.68,
+   "out": 612.7,
+   "flags": [],
+   "spoken": [
+    610.74,
+    612.68
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 294,
+   "text": "favourable scenario using the tools",
+   "in": 612.7,
+   "out": 614.52,
+   "flags": [],
+   "spoken": [
+    613.22,
+    614.54
+   ],
+   "lead": 0.52,
+   "tail": -0.02
+  },
+  {
+   "i": 295,
+   "text": "available;",
+   "in": 614.52,
+   "out": 615.5,
+   "flags": [],
+   "spoken": [
+    614.58,
+    615.04
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 296,
+   "text": "otherwise record a short written",
+   "in": 615.5,
+   "out": 617.38,
+   "flags": [],
+   "spoken": [
+    615.56,
+    617.38
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 297,
+   "text": "sensitivity note.",
+   "in": 617.38,
+   "out": 618.74,
+   "flags": [],
+   "spoken": [
+    617.44,
+    618.3
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 298,
+   "text": "Save the feasibility and document its",
+   "in": 619.1,
+   "out": 621.14,
+   "flags": [],
+   "spoken": [
+    618.32,
+    621.16
+   ],
+   "lead": -0.78,
+   "tail": -0.02
+  },
+  {
+   "i": 299,
+   "text": "preliminary status.",
+   "in": 621.14,
+   "out": 622.62,
+   "flags": [],
+   "spoken": [
+    621.2,
+    622.18
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 300,
+   "text": "Proceed means continue due diligence and",
+   "in": 622.62,
+   "out": 624.84,
+   "flags": [],
+   "spoken": [
+    622.68,
+    624.84
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 301,
+   "text": "validate remaining assumptions;",
+   "in": 624.84,
+   "out": 626.7,
+   "flags": [],
+   "spoken": [
+    624.9,
+    626.38
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 302,
+   "text": "it does not mean buy now.",
+   "in": 626.7,
+   "out": 628.6,
+   "flags": [],
+   "spoken": [
+    626.76,
+    628.14
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 303,
+   "text": "Hold means important information is",
+   "in": 628.6,
+   "out": 630.4,
+   "flags": [],
+   "spoken": [
+    628.66,
+    630.4
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 304,
+   "text": "missing or the model needs revision.",
+   "in": 630.4,
+   "out": 632.68,
+   "flags": [],
+   "spoken": [
+    630.46,
+    632.32
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 305,
+   "text": "Reject means the opportunity no longer",
+   "in": 632.68,
+   "out": 634.78,
+   "flags": [],
+   "spoken": [
+    632.74,
+    634.8
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 306,
+   "text": "fits your criteria.",
+   "in": 634.78,
+   "out": 636.22,
+   "flags": [],
+   "spoken": [
+    634.84,
+    635.74
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 307,
+   "text": "Finally, record one next action,",
+   "in": 636.22,
+   "out": 638.8,
+   "flags": [],
+   "spoken": [
+    636.28,
+    638.46
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 308,
+   "text": "the person who can help verify the key",
+   "in": 638.8,
+   "out": 640.54,
+   "flags": [],
+   "spoken": [
+    638.86,
+    640.56
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 309,
+   "text": "assumption and the date you intend to",
+   "in": 640.54,
+   "out": 642.5,
+   "flags": [],
+   "spoken": [
+    640.6,
+    642.5
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 310,
+   "text": "follow it up.",
+   "in": 642.5,
+   "out": 643.5,
+   "flags": [],
+   "spoken": [
+    642.56,
+    643.08
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 311,
+   "text": "To complete Day 6,",
+   "in": 644.42,
+   "out": 646.02,
+   "flags": [],
+   "spoken": [
+    644.48,
+    645.56
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 312,
+   "text": "check that you have chosen an appropriate",
+   "in": 646.02,
+   "out": 647.94,
+   "flags": [],
+   "spoken": [
+    646.08,
+    647.98
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 313,
+   "text": "feasibility,",
+   "in": 647.94,
+   "out": 649.04,
+   "flags": [],
+   "spoken": [
+    648.0,
+    648.58
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 314,
+   "text": "entered acquisition and project costs,",
+   "in": 649.04,
+   "out": 651.44,
+   "flags": [],
+   "spoken": [
+    649.1,
+    651.16
+   ],
+   "lead": 0.06,
+   "tail": 0.28
+  },
+  {
+   "i": 315,
+   "text": "included holding, finance,",
+   "in": 651.44,
+   "out": 653.56,
+   "flags": [],
+   "spoken": [
+    651.5,
+    653.36
+   ],
+   "lead": 0.06,
+   "tail": 0.2
+  },
+  {
+   "i": 316,
+   "text": "contingency and exit assumptions,",
+   "in": 653.56,
+   "out": 655.92,
+   "flags": [],
+   "spoken": [
+    653.62,
+    655.58
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 317,
+   "text": "and reviewed the provisional outcome.",
+   "in": 655.92,
+   "out": 658.02,
+   "flags": [],
+   "spoken": [
+    655.98,
+    657.54
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 318,
+   "text": "Make sure your major estimates are",
+   "in": 658.02,
+   "out": 659.54,
+   "flags": [],
+   "spoken": [
+    658.08,
+    659.6
+   ],
+   "lead": 0.06,
+   "tail": -0.06
+  },
+  {
+   "i": 319,
+   "text": "labelled, your downside sensitivities have",
+   "in": 659.54,
+   "out": 661.88,
+   "flags": [],
+   "spoken": [
+    660.38,
+    661.92
+   ],
+   "lead": 0.84,
+   "tail": -0.04
+  },
+  {
+   "i": 320,
+   "text": "been considered and the feasibility has",
+   "in": 661.88,
+   "out": 663.96,
+   "flags": [],
+   "spoken": [
+    661.94,
+    663.98
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 321,
+   "text": "been saved in Proptix.",
+   "in": 663.96,
+   "out": 665.66,
+   "flags": [],
+   "spoken": [
+    664.02,
+    665.14
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 322,
+   "text": "You should also have a clear preliminary",
+   "in": 665.98,
+   "out": 667.76,
+   "flags": [],
+   "spoken": [
+    666.04,
+    667.78
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 323,
+   "text": "decision and a short list of unresolved checks.",
+   "in": 667.76,
+   "out": 671.04,
+   "flags": [],
+   "spoken": [
+    667.82,
+    670.56
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 324,
+   "text": "There is no requirement that the",
+   "in": 671.04,
+   "out": 672.52,
+   "flags": [],
+   "spoken": [
+    671.1,
+    672.5
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 325,
+   "text": "opportunity must look viable;",
+   "in": 672.52,
+   "out": 674.62,
+   "flags": [],
+   "spoken": [
+    672.58,
+    674.16
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 326,
+   "text": "an informed rejection is still progress.",
+   "in": 674.62,
+   "out": 677.36,
+   "flags": [],
+   "spoken": [
+    674.7,
+    676.88
+   ],
+   "lead": 0.08,
+   "tail": 0.48
+  },
+  {
+   "i": 327,
+   "text": "Tomorrow, in Day 7,",
+   "in": 677.36,
+   "out": 679.1,
+   "flags": [],
+   "spoken": [
+    677.44,
+    678.72
+   ],
+   "lead": 0.08,
+   "tail": 0.38
+  },
+  {
+   "i": 328,
+   "text": "you'll review the work completed across",
+   "in": 679.1,
+   "out": 680.78,
+   "flags": [],
+   "spoken": [
+    679.18,
+    680.8
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 329,
+   "text": "the week,",
+   "in": 680.78,
+   "out": 681.64,
+   "flags": [],
+   "spoken": [
+    680.84,
+    681.22
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 330,
+   "text": "look at what moved forward,",
+   "in": 681.64,
+   "out": 683.28,
+   "flags": [],
+   "spoken": [
+    681.7,
+    682.82
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 331,
+   "text": "identify the biggest blockers and set a",
+   "in": 683.28,
+   "out": 685.56,
+   "flags": [],
+   "spoken": [
+    683.34,
+    685.56
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 332,
+   "text": "practical thirty-day target.",
+   "in": 685.56,
+   "out": 687.6,
+   "flags": [],
+   "spoken": [
+    685.62,
+    687.14
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 333,
+   "text": "The goal of the seven-day cycle is",
+   "in": 687.6,
+   "out": 689.34,
+   "flags": [],
+   "spoken": [
+    687.66,
+    689.34
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 334,
+   "text": "consistent,",
+   "in": 689.34,
+   "out": 690.52,
+   "flags": [],
+   "spoken": [
+    689.4,
+    690.1
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 335,
+   "text": "evidence-led action,",
+   "in": 690.52,
+   "out": 692.0,
+   "flags": [],
+   "spoken": [
+    690.58,
+    691.64
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 336,
+   "text": "not a rushed purchase.",
+   "in": 692,
+   "out": 693.58,
+   "flags": [],
+   "spoken": [
+    692.06,
+    693.18
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  }
+ ]
+}

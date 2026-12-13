@@ -1,0 +1,80 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 03",
+ "title": [
+  "Build Your First",
+  "Shortlist"
+ ],
+ "desc": "Search your target market, screen listings against your Buy Box, and save up to three real opportunities.",
+ "rings": [
+  "search",
+  "docsearch",
+  "home",
+  "flag"
+ ],
+ "features": [
+  {
+   "icon": "search",
+   "title": "Search",
+   "line": "Your target market"
+  },
+  {
+   "icon": "docsearch",
+   "title": "Screen",
+   "line": "Against your Buy Box"
+  },
+  {
+   "icon": "home",
+   "title": "Up to three",
+   "line": "Saved in your pipeline"
+  },
+  {
+   "icon": "flag",
+   "title": "One priority",
+   "line": "Ready for Day 4"
+  }
+ ],
+ "titleSize": 106,
+ "illustration": "corners",
+ "scene": [
+  [
+   "search",
+   0,
+   0,
+   1,
+   0.16
+  ],
+  [
+   "listing",
+   0,
+   0.22,
+   1,
+   0.24
+  ],
+  [
+   "listing",
+   0,
+   0.49,
+   1,
+   0.24
+  ],
+  [
+   "listing",
+   0,
+   0.76,
+   1,
+   0.24
+  ]
+ ],
+ "composition": {
+  "shape": "portrait",
+  "rings": "stagger",
+  "connector": "circuit",
+  "ringStyle": "solid",
+  "branches": [
+   0.6,
+   0.77,
+   0.88
+  ]
+ }
+}

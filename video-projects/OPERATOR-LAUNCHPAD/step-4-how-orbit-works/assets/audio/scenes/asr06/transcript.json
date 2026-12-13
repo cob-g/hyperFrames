@@ -1,0 +1,657 @@
+[
+  {
+    "text": "You",
+    "start": 0.15,
+    "end": 0.21
+  },
+  {
+    "text": "can",
+    "start": 0.21,
+    "end": 0.48
+  },
+  {
+    "text": "organize",
+    "start": 0.48,
+    "end": 0.99
+  },
+  {
+    "text": "your",
+    "start": 0.99,
+    "end": 1.27
+  },
+  {
+    "text": "week",
+    "start": 1.27,
+    "end": 1.55
+  },
+  {
+    "text": "around",
+    "start": 1.55,
+    "end": 2
+  },
+  {
+    "text": "three",
+    "start": 2,
+    "end": 2.46
+  },
+  {
+    "text": "checkpoints.",
+    "start": 2.46,
+    "end": 3.67
+  },
+  {
+    "text": "At",
+    "start": 3.72,
+    "end": 3.77
+  },
+  {
+    "text": "the",
+    "start": 3.77,
+    "end": 3.91
+  },
+  {
+    "text": "start,",
+    "start": 4.06,
+    "end": 4.33
+  },
+  {
+    "text": "review",
+    "start": 4.69,
+    "end": 4.86
+  },
+  {
+    "text": "your",
+    "start": 4.91,
+    "end": 5.2
+  },
+  {
+    "text": "90-day",
+    "start": 5.2,
+    "end": 5.76
+  },
+  {
+    "text": "goal",
+    "start": 5.76,
+    "end": 6
+  },
+  {
+    "text": "and",
+    "start": 6,
+    "end": 6.36
+  },
+  {
+    "text": "choose",
+    "start": 6.36,
+    "end": 6.78
+  },
+  {
+    "text": "one",
+    "start": 6.89,
+    "end": 7
+  },
+  {
+    "text": "realistic",
+    "start": 7,
+    "end": 7.78
+  },
+  {
+    "text": "priority.",
+    "start": 7.96,
+    "end": 8.46
+  },
+  {
+    "text": "Ask",
+    "start": 8.75,
+    "end": 8.92
+  },
+  {
+    "text": "yourself,",
+    "start": 9.08,
+    "end": 9.99
+  },
+  {
+    "text": "what",
+    "start": 9.99,
+    "end": 10.24
+  },
+  {
+    "text": "could",
+    "start": 10.24,
+    "end": 10.54
+  },
+  {
+    "text": "I",
+    "start": 10.54,
+    "end": 10.6
+  },
+  {
+    "text": "complete",
+    "start": 10.6,
+    "end": 11.06
+  },
+  {
+    "text": "that",
+    "start": 11.06,
+    "end": 11.24
+  },
+  {
+    "text": "would",
+    "start": 11.3,
+    "end": 11.59
+  },
+  {
+    "text": "make",
+    "start": 11.61,
+    "end": 11.81
+  },
+  {
+    "text": "the",
+    "start": 11.85,
+    "end": 12.03
+  },
+  {
+    "text": "clearest",
+    "start": 12.03,
+    "end": 12.5
+  },
+  {
+    "text": "difference?",
+    "start": 12.5,
+    "end": 13.3
+  },
+  {
+    "text": "During",
+    "start": 13.3,
+    "end": 13.61
+  },
+  {
+    "text": "the",
+    "start": 13.61,
+    "end": 13.77
+  },
+  {
+    "text": "week,",
+    "start": 13.77,
+    "end": 14.1
+  },
+  {
+    "text": "work",
+    "start": 14.1,
+    "end": 14.52
+  },
+  {
+    "text": "on",
+    "start": 14.52,
+    "end": 14.73
+  },
+  {
+    "text": "that",
+    "start": 14.73,
+    "end": 15.12
+  },
+  {
+    "text": "priority.",
+    "start": 15.17,
+    "end": 16
+  },
+  {
+    "text": "You",
+    "start": 16.15,
+    "end": 16.27
+  },
+  {
+    "text": "may",
+    "start": 16.48,
+    "end": 16.54
+  },
+  {
+    "text": "also",
+    "start": 16.54,
+    "end": 16.9
+  },
+  {
+    "text": "use",
+    "start": 16.9,
+    "end": 17.17
+  },
+  {
+    "text": "an",
+    "start": 17.17,
+    "end": 17.35
+  },
+  {
+    "text": "operator",
+    "start": 17.35,
+    "end": 18.02
+  },
+  {
+    "text": "check-in,",
+    "start": 18.24,
+    "end": 18.99
+  },
+  {
+    "text": "technology",
+    "start": 19.19,
+    "end": 19.73
+  },
+  {
+    "text": "session,",
+    "start": 19.73,
+    "end": 20.33
+  },
+  {
+    "text": "deal",
+    "start": 20.69,
+    "end": 20.73
+  },
+  {
+    "text": "clinic,",
+    "start": 20.73,
+    "end": 21.4
+  },
+  {
+    "text": "proptics",
+    "start": 21.55,
+    "end": 21.96
+  },
+  {
+    "text": "training",
+    "start": 22.02,
+    "end": 22.57
+  },
+  {
+    "text": "or",
+    "start": 22.57,
+    "end": 22.71
+  },
+  {
+    "text": "specialist",
+    "start": 22.71,
+    "end": 23.42
+  },
+  {
+    "text": "session",
+    "start": 23.64,
+    "end": 23.94
+  },
+  {
+    "text": "where",
+    "start": 23.96,
+    "end": 24.34
+  },
+  {
+    "text": "available",
+    "start": 24.34,
+    "end": 24.95
+  },
+  {
+    "text": "and",
+    "start": 25.12,
+    "end": 25.18
+  },
+  {
+    "text": "relevant.",
+    "start": 25.25,
+    "end": 26.03
+  },
+  {
+    "text": "Those",
+    "start": 26.1,
+    "end": 26.4
+  },
+  {
+    "text": "sessions",
+    "start": 26.4,
+    "end": 26.91
+  },
+  {
+    "text": "are",
+    "start": 27,
+    "end": 27.21
+  },
+  {
+    "text": "support,",
+    "start": 27.21,
+    "end": 27.87
+  },
+  {
+    "text": "not",
+    "start": 27.87,
+    "end": 28.09
+  },
+  {
+    "text": "a",
+    "start": 28.09,
+    "end": 28.13
+  },
+  {
+    "text": "substitute",
+    "start": 28.2,
+    "end": 28.9
+  },
+  {
+    "text": "for",
+    "start": 28.9,
+    "end": 29.02
+  },
+  {
+    "text": "the",
+    "start": 29.13,
+    "end": 29.24
+  },
+  {
+    "text": "work",
+    "start": 29.36,
+    "end": 29.63
+  },
+  {
+    "text": "itself.",
+    "start": 29.63,
+    "end": 30.4
+  },
+  {
+    "text": "At",
+    "start": 30.4,
+    "end": 30.55
+  },
+  {
+    "text": "the",
+    "start": 30.55,
+    "end": 30.7
+  },
+  {
+    "text": "end",
+    "start": 30.87,
+    "end": 30.88
+  },
+  {
+    "text": "of",
+    "start": 30.88,
+    "end": 30.95
+  },
+  {
+    "text": "the",
+    "start": 31.02,
+    "end": 31.11
+  },
+  {
+    "text": "week,",
+    "start": 31.18,
+    "end": 31.55
+  },
+  {
+    "text": "take",
+    "start": 31.55,
+    "end": 31.79
+  },
+  {
+    "text": "a",
+    "start": 31.8,
+    "end": 31.86
+  },
+  {
+    "text": "few",
+    "start": 31.86,
+    "end": 32.04
+  },
+  {
+    "text": "minutes",
+    "start": 32.04,
+    "end": 32.42
+  },
+  {
+    "text": "to",
+    "start": 32.42,
+    "end": 32.64
+  },
+  {
+    "text": "capture",
+    "start": 32.64,
+    "end": 33.02
+  },
+  {
+    "text": "what",
+    "start": 33.02,
+    "end": 33.27
+  },
+  {
+    "text": "changed,",
+    "start": 33.27,
+    "end": 33.9
+  },
+  {
+    "text": "identify",
+    "start": 34.12,
+    "end": 34.56
+  },
+  {
+    "text": "what's",
+    "start": 34.56,
+    "end": 35.05
+  },
+  {
+    "text": "still",
+    "start": 35.1,
+    "end": 35.46
+  },
+  {
+    "text": "open",
+    "start": 35.46,
+    "end": 35.8
+  },
+  {
+    "text": "and",
+    "start": 35.8,
+    "end": 35.92
+  },
+  {
+    "text": "choose",
+    "start": 36,
+    "end": 36.34
+  },
+  {
+    "text": "your",
+    "start": 36.34,
+    "end": 36.58
+  },
+  {
+    "text": "next",
+    "start": 36.58,
+    "end": 36.82
+  },
+  {
+    "text": "action.",
+    "start": 36.82,
+    "end": 37.4
+  },
+  {
+    "text": "There",
+    "start": 37.55,
+    "end": 37.74
+  },
+  {
+    "text": "is",
+    "start": 37.74,
+    "end": 37.88
+  },
+  {
+    "text": "no",
+    "start": 37.88,
+    "end": 37.95
+  },
+  {
+    "text": "requirement",
+    "start": 38.02,
+    "end": 38.75
+  },
+  {
+    "text": "for",
+    "start": 38.75,
+    "end": 38.95
+  },
+  {
+    "text": "every",
+    "start": 38.95,
+    "end": 39.29
+  },
+  {
+    "text": "operator",
+    "start": 39.29,
+    "end": 39.83
+  },
+  {
+    "text": "to",
+    "start": 39.83,
+    "end": 39.94
+  },
+  {
+    "text": "follow",
+    "start": 39.94,
+    "end": 40.36
+  },
+  {
+    "text": "the",
+    "start": 40.38,
+    "end": 40.55
+  },
+  {
+    "text": "exact",
+    "start": 40.55,
+    "end": 40.91
+  },
+  {
+    "text": "same",
+    "start": 41.12,
+    "end": 41.18
+  },
+  {
+    "text": "daily",
+    "start": 41.18,
+    "end": 41.52
+  },
+  {
+    "text": "timetable.",
+    "start": 41.52,
+    "end": 42.4
+  },
+  {
+    "text": "The",
+    "start": 42.55,
+    "end": 42.6
+  },
+  {
+    "text": "right",
+    "start": 42.87,
+    "end": 42.94
+  },
+  {
+    "text": "weekly",
+    "start": 42.94,
+    "end": 43.34
+  },
+  {
+    "text": "rhythm",
+    "start": 43.34,
+    "end": 43.74
+  },
+  {
+    "text": "depends",
+    "start": 43.74,
+    "end": 44.21
+  },
+  {
+    "text": "on",
+    "start": 44.21,
+    "end": 44.34
+  },
+  {
+    "text": "your",
+    "start": 44.34,
+    "end": 44.42
+  },
+  {
+    "text": "deal",
+    "start": 44.64,
+    "end": 44.86
+  },
+  {
+    "text": "stage,",
+    "start": 44.91,
+    "end": 45.39
+  },
+  {
+    "text": "external",
+    "start": 45.39,
+    "end": 46.12
+  },
+  {
+    "text": "deadlines",
+    "start": 46.12,
+    "end": 46.74
+  },
+  {
+    "text": "and",
+    "start": 46.74,
+    "end": 47.1
+  },
+  {
+    "text": "available",
+    "start": 47.1,
+    "end": 47.79
+  },
+  {
+    "text": "time.",
+    "start": 47.79,
+    "end": 48.4
+  },
+  {
+    "text": "the",
+    "start": 48.4,
+    "end": 48.87
+  },
+  {
+    "text": "current",
+    "start": 48.87,
+    "end": 48.92
+  },
+  {
+    "text": "session",
+    "start": 48.92,
+    "end": 49.29
+  },
+  {
+    "text": "calendar",
+    "start": 49.29,
+    "end": 49.71
+  },
+  {
+    "text": "for",
+    "start": 49.71,
+    "end": 49.86
+  },
+  {
+    "text": "actual",
+    "start": 49.86,
+    "end": 50.2
+  },
+  {
+    "text": "times",
+    "start": 50.2,
+    "end": 50.72
+  },
+  {
+    "text": "and",
+    "start": 50.72,
+    "end": 50.86
+  },
+  {
+    "text": "access",
+    "start": 50.91,
+    "end": 51.23
+  },
+  {
+    "text": "details.",
+    "start": 51.23,
+    "end": 51.82
+  }
+]

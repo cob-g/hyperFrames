@@ -1,0 +1,39 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 01",
+ "title": [
+  "Day",
+  "Complete"
+ ],
+ "desc": "Up next, Day 02: choose your target market, using your Buy Box to focus the search.",
+ "panel": "COMPLETE",
+ "rings": [
+  "target",
+  "home",
+  "money",
+  "search",
+  "alert"
+ ],
+ "features": [
+  {
+   "icon": "target",
+   "title": "One strategy",
+   "line": "And property type"
+  },
+  {
+   "icon": "money",
+   "title": "Price range",
+   "line": "Assumptions noted"
+  },
+  {
+   "icon": "check",
+   "title": "Buy Box saved",
+   "line": "In Proptix"
+  },
+  {
+   "icon": "arrow",
+   "title": "Up next",
+   "line": "Day 02 · Market"
+  }
+ ]
+}

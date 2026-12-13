@@ -1,0 +1,39 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "LESSON 04",
+ "title": [
+  "How Orbit",
+  "Works"
+ ],
+ "desc": "Connect your 90-day plan to a weekly rhythm of action, evidence and the right support.",
+ "panel": "ORBIT",
+ "rings": [
+  "refresh",
+  "bolt",
+  "docsearch",
+  "users",
+  "calendar"
+ ],
+ "features": [
+  {
+   "icon": "bolt",
+   "title": "Take action",
+   "line": "Move your priority"
+  },
+  {
+   "icon": "docsearch",
+   "title": "Show evidence",
+   "line": "Proof of real progress"
+  },
+  {
+   "icon": "users",
+   "title": "Use support",
+   "line": "The right session"
+  },
+  {
+   "icon": "calendar",
+   "title": "Weekly rhythm",
+   "line": "Review and reset"
+  }
+ ]
+}

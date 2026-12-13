@@ -1,0 +1,576 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "asr09/transcript.json",
+ "words": [
+  {
+   "text": "You",
+   "start": 0.4,
+   "end": 0.48,
+   "nucleus": 0.4
+  },
+  {
+   "text": "don't",
+   "start": 0.5,
+   "end": 0.64,
+   "nucleus": 0.52
+  },
+  {
+   "text": "need",
+   "start": 0.66,
+   "end": 0.78,
+   "nucleus": 0.68
+  },
+  {
+   "text": "to",
+   "start": 0.8,
+   "end": 0.86,
+   "nucleus": 0.84
+  },
+  {
+   "text": "spend",
+   "start": 0.9,
+   "end": 1.16,
+   "nucleus": 1.02
+  },
+  {
+   "text": "all",
+   "start": 1.32,
+   "end": 1.44,
+   "nucleus": 1.32
+  },
+  {
+   "text": "week",
+   "start": 1.5,
+   "end": 1.68,
+   "nucleus": 1.58
+  },
+  {
+   "text": "in",
+   "start": 1.74,
+   "end": 1.78,
+   "nucleus": 1.74
+  },
+  {
+   "text": "meetings",
+   "start": 1.84,
+   "end": 2.22,
+   "nucleus": 1.9
+  },
+  {
+   "text": "to",
+   "start": 2.26,
+   "end": 2.32,
+   "nucleus": 2.3
+  },
+  {
+   "text": "be",
+   "start": 2.34,
+   "end": 2.4,
+   "nucleus": 2.38
+  },
+  {
+   "text": "an",
+   "start": 2.46,
+   "end": 2.52,
+   "nucleus": 2.46
+  },
+  {
+   "text": "active",
+   "start": 2.62,
+   "end": 2.88,
+   "nucleus": 2.62
+  },
+  {
+   "text": "operator.",
+   "start": 2.92,
+   "end": 3.36,
+   "nucleus": 2.92
+  },
+  {
+   "text": "Start",
+   "start": 3.86,
+   "end": 4.12,
+   "nucleus": 4.0
+  },
+  {
+   "text": "with",
+   "start": 4.16,
+   "end": 4.26,
+   "nucleus": 4.18
+  },
+  {
+   "text": "your",
+   "start": 4.28,
+   "end": 4.4,
+   "nucleus": 4.28
+  },
+  {
+   "text": "most",
+   "start": 4.44,
+   "end": 4.66,
+   "nucleus": 4.48
+  },
+  {
+   "text": "important",
+   "start": 4.7,
+   "end": 5.06,
+   "nucleus": 4.7
+  },
+  {
+   "text": "action.",
+   "start": 5.12,
+   "end": 5.44,
+   "nucleus": 5.12
+  },
+  {
+   "text": "Make",
+   "start": 6.08,
+   "end": 6.28,
+   "nucleus": 6.14
+  },
+  {
+   "text": "time",
+   "start": 6.3,
+   "end": 6.56,
+   "nucleus": 6.48
+  },
+  {
+   "text": "for",
+   "start": 6.58,
+   "end": 6.68,
+   "nucleus": 6.62
+  },
+  {
+   "text": "targeted",
+   "start": 6.72,
+   "end": 7.18,
+   "nucleus": 6.88
+  },
+  {
+   "text": "property",
+   "start": 7.2,
+   "end": 7.5,
+   "nucleus": 7.3
+  },
+  {
+   "text": "research,",
+   "start": 7.58,
+   "end": 8.12,
+   "nucleus": 7.64
+  },
+  {
+   "text": "analysis",
+   "start": 8.48,
+   "end": 9.1,
+   "nucleus": 8.48
+  },
+  {
+   "text": "or",
+   "start": 9.26,
+   "end": 9.32,
+   "nucleus": 9.26
+  },
+  {
+   "text": "project",
+   "start": 9.36,
+   "end": 9.74,
+   "nucleus": 9.46
+  },
+  {
+   "text": "follow-up.",
+   "start": 9.78,
+   "end": 10.2,
+   "nucleus": 9.84
+  },
+  {
+   "text": "Use",
+   "start": 10.9,
+   "end": 11.08,
+   "nucleus": 10.9
+  },
+  {
+   "text": "the",
+   "start": 11.1,
+   "end": 11.2,
+   "nucleus": 11.18
+  },
+  {
+   "text": "appropriate",
+   "start": 11.24,
+   "end": 11.8,
+   "nucleus": 11.24
+  },
+  {
+   "text": "session",
+   "start": 11.84,
+   "end": 12.22,
+   "nucleus": 11.9
+  },
+  {
+   "text": "when",
+   "start": 12.28,
+   "end": 12.42,
+   "nucleus": 12.34
+  },
+  {
+   "text": "you",
+   "start": 12.46,
+   "end": 12.54,
+   "nucleus": 12.46
+  },
+  {
+   "text": "need",
+   "start": 12.58,
+   "end": 12.74,
+   "nucleus": 12.62
+  },
+  {
+   "text": "a",
+   "start": 12.78,
+   "end": 12.8,
+   "nucleus": 12.78
+  },
+  {
+   "text": "decision,",
+   "start": 12.84,
+   "end": 13.3,
+   "nucleus": 12.88
+  },
+  {
+   "text": "a",
+   "start": 13.76,
+   "end": 13.78,
+   "nucleus": 13.76
+  },
+  {
+   "text": "second",
+   "start": 13.88,
+   "end": 14.2,
+   "nucleus": 13.94
+  },
+  {
+   "text": "view",
+   "start": 14.24,
+   "end": 14.48,
+   "nucleus": 14.3
+  },
+  {
+   "text": "or",
+   "start": 14.72,
+   "end": 14.78,
+   "nucleus": 14.72
+  },
+  {
+   "text": "specialist",
+   "start": 14.86,
+   "end": 15.36,
+   "nucleus": 14.98
+  },
+  {
+   "text": "input.",
+   "start": 15.44,
+   "end": 15.82,
+   "nucleus": 15.44
+  },
+  {
+   "text": "Then",
+   "start": 16.82,
+   "end": 17.06,
+   "nucleus": 16.92
+  },
+  {
+   "text": "review",
+   "start": 17.18,
+   "end": 17.46,
+   "nucleus": 17.24
+  },
+  {
+   "text": "the",
+   "start": 17.52,
+   "end": 17.6,
+   "nucleus": 17.56
+  },
+  {
+   "text": "evidence",
+   "start": 17.7,
+   "end": 18.08,
+   "nucleus": 17.7
+  },
+  {
+   "text": "of",
+   "start": 18.1,
+   "end": 18.16,
+   "nucleus": 18.1
+  },
+  {
+   "text": "what",
+   "start": 18.2,
+   "end": 18.34,
+   "nucleus": 18.26
+  },
+  {
+   "text": "you've",
+   "start": 18.38,
+   "end": 18.52,
+   "nucleus": 18.38
+  },
+  {
+   "text": "done,",
+   "start": 18.56,
+   "end": 18.84,
+   "nucleus": 18.62
+  },
+  {
+   "text": "what",
+   "start": 19.22,
+   "end": 19.34,
+   "nucleus": 19.28
+  },
+  {
+   "text": "is",
+   "start": 19.38,
+   "end": 19.46,
+   "nucleus": 19.38
+  },
+  {
+   "text": "blocked",
+   "start": 19.52,
+   "end": 19.94,
+   "nucleus": 19.66
+  },
+  {
+   "text": "and",
+   "start": 20.1,
+   "end": 20.2,
+   "nucleus": 20.1
+  },
+  {
+   "text": "what",
+   "start": 20.22,
+   "end": 20.36,
+   "nucleus": 20.28
+  },
+  {
+   "text": "comes",
+   "start": 20.42,
+   "end": 20.66,
+   "nucleus": 20.48
+  },
+  {
+   "text": "next.",
+   "start": 20.72,
+   "end": 21.1,
+   "nucleus": 20.8
+  },
+  {
+   "text": "A",
+   "start": 21.54,
+   "end": 21.56,
+   "nucleus": 21.54
+  },
+  {
+   "text": "sustainable",
+   "start": 21.64,
+   "end": 22.2,
+   "nucleus": 21.68
+  },
+  {
+   "text": "weekly",
+   "start": 22.24,
+   "end": 22.56,
+   "nucleus": 22.3
+  },
+  {
+   "text": "rhythm",
+   "start": 22.62,
+   "end": 22.9,
+   "nucleus": 22.68
+  },
+  {
+   "text": "beats",
+   "start": 23.04,
+   "end": 23.28,
+   "nucleus": 23.1
+  },
+  {
+   "text": "a",
+   "start": 23.32,
+   "end": 23.34,
+   "nucleus": 23.32
+  },
+  {
+   "text": "burst",
+   "start": 23.46,
+   "end": 23.76,
+   "nucleus": 23.54
+  },
+  {
+   "text": "of",
+   "start": 23.82,
+   "end": 23.88,
+   "nucleus": 23.82
+  },
+  {
+   "text": "frantic",
+   "start": 23.98,
+   "end": 24.38,
+   "nucleus": 24.1
+  },
+  {
+   "text": "activity",
+   "start": 24.44,
+   "end": 24.86,
+   "nucleus": 24.44
+  },
+  {
+   "text": "followed",
+   "start": 25.28,
+   "end": 25.56,
+   "nucleus": 25.34
+  },
+  {
+   "text": "by",
+   "start": 25.58,
+   "end": 25.7,
+   "nucleus": 25.68
+  },
+  {
+   "text": "two",
+   "start": 25.8,
+   "end": 25.98,
+   "nucleus": 25.96
+  },
+  {
+   "text": "weeks",
+   "start": 26.02,
+   "end": 26.28,
+   "nucleus": 26.1
+  },
+  {
+   "text": "of",
+   "start": 26.3,
+   "end": 26.36,
+   "nucleus": 26.3
+  },
+  {
+   "text": "silence.",
+   "start": 26.42,
+   "end": 26.94,
+   "nucleus": 26.56
+  },
+  {
+   "text": "The",
+   "start": 27.88,
+   "end": 27.98,
+   "nucleus": 27.94
+  },
+  {
+   "text": "purpose",
+   "start": 28.0,
+   "end": 28.36,
+   "nucleus": 28.08
+  },
+  {
+   "text": "of",
+   "start": 28.38,
+   "end": 28.44,
+   "nucleus": 28.38
+  },
+  {
+   "text": "accountability",
+   "start": 28.46,
+   "end": 29.1,
+   "nucleus": 28.46
+  },
+  {
+   "text": "is",
+   "start": 29.24,
+   "end": 29.32,
+   "nucleus": 29.24
+  },
+  {
+   "text": "to",
+   "start": 29.36,
+   "end": 29.42,
+   "nucleus": 29.4
+  },
+  {
+   "text": "help",
+   "start": 29.46,
+   "end": 29.64,
+   "nucleus": 29.52
+  },
+  {
+   "text": "you",
+   "start": 29.7,
+   "end": 29.78,
+   "nucleus": 29.7
+  },
+  {
+   "text": "make",
+   "start": 29.82,
+   "end": 30.0,
+   "nucleus": 29.86
+  },
+  {
+   "text": "measurable",
+   "start": 30.1,
+   "end": 30.56,
+   "nucleus": 30.16
+  },
+  {
+   "text": "progress,",
+   "start": 30.6,
+   "end": 31.12,
+   "nucleus": 30.72
+  },
+  {
+   "text": "not",
+   "start": 31.7,
+   "end": 31.86,
+   "nucleus": 31.76
+  },
+  {
+   "text": "to",
+   "start": 31.92,
+   "end": 31.98,
+   "nucleus": 31.96
+  },
+  {
+   "text": "create",
+   "start": 32.04,
+   "end": 32.34,
+   "nucleus": 32.14
+  },
+  {
+   "text": "reporting",
+   "start": 32.36,
+   "end": 32.8,
+   "nucleus": 32.4
+  },
+  {
+   "text": "for",
+   "start": 32.84,
+   "end": 32.94,
+   "nucleus": 32.88
+  },
+  {
+   "text": "its",
+   "start": 32.98,
+   "end": 33.08,
+   "nucleus": 32.98
+  },
+  {
+   "text": "own",
+   "start": 33.14,
+   "end": 33.26,
+   "nucleus": 33.14
+  },
+  {
+   "text": "sake.",
+   "start": 33.36,
+   "end": 33.66,
+   "nucleus": 33.44
+  }
+ ]
+}

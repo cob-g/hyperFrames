@@ -1,0 +1,722 @@
+[
+  {
+    "text": "Welcome",
+    "start": 0.42,
+    "end": 0.6
+  },
+  {
+    "text": "to",
+    "start": 0.6,
+    "end": 0.77
+  },
+  {
+    "text": "Operator",
+    "start": 0.77,
+    "end": 1.46
+  },
+  {
+    "text": "Launch,",
+    "start": 1.46,
+    "end": 2.21
+  },
+  {
+    "text": "lesson",
+    "start": 2.23,
+    "end": 2.85
+  },
+  {
+    "text": "four,",
+    "start": 2.85,
+    "end": 3.5
+  },
+  {
+    "text": "how",
+    "start": 3.5,
+    "end": 3.84
+  },
+  {
+    "text": "Orbit",
+    "start": 3.84,
+    "end": 4.38
+  },
+  {
+    "text": "works.",
+    "start": 4.48,
+    "end": 5
+  },
+  {
+    "text": "In",
+    "start": 5,
+    "end": 5.16
+  },
+  {
+    "text": "the",
+    "start": 5.16,
+    "end": 5.17
+  },
+  {
+    "text": "previous",
+    "start": 5.44,
+    "end": 5.83
+  },
+  {
+    "text": "lessons,",
+    "start": 5.91,
+    "end": 6.44
+  },
+  {
+    "text": "you",
+    "start": 6.44,
+    "end": 6.61
+  },
+  {
+    "text": "clarified",
+    "start": 6.62,
+    "end": 6.89
+  },
+  {
+    "text": "your",
+    "start": 7.23,
+    "end": 7.36
+  },
+  {
+    "text": "strategy,",
+    "start": 7.46,
+    "end": 7.99
+  },
+  {
+    "text": "checked",
+    "start": 8,
+    "end": 8.34
+  },
+  {
+    "text": "your",
+    "start": 8.4,
+    "end": 8.54
+  },
+  {
+    "text": "readiness,",
+    "start": 8.54,
+    "end": 9.15
+  },
+  {
+    "text": "and",
+    "start": 9.15,
+    "end": 9.36
+  },
+  {
+    "text": "built",
+    "start": 9.38,
+    "end": 9.64
+  },
+  {
+    "text": "a",
+    "start": 9.71,
+    "end": 10
+  },
+  {
+    "text": "90-day",
+    "start": 10.36,
+    "end": 10.76
+  },
+  {
+    "text": "execution",
+    "start": 10.76,
+    "end": 11.4
+  },
+  {
+    "text": "plan.",
+    "start": 11.5,
+    "end": 11.92
+  },
+  {
+    "text": "Now",
+    "start": 12.15,
+    "end": 12.21
+  },
+  {
+    "text": "we're",
+    "start": 12.35,
+    "end": 12.56
+  },
+  {
+    "text": "going",
+    "start": 12.56,
+    "end": 12.83
+  },
+  {
+    "text": "to",
+    "start": 12.9,
+    "end": 13.05
+  },
+  {
+    "text": "connect",
+    "start": 13.05,
+    "end": 13.54
+  },
+  {
+    "text": "that",
+    "start": 13.54,
+    "end": 13.82
+  },
+  {
+    "text": "plan",
+    "start": 13.82,
+    "end": 13.91
+  },
+  {
+    "text": "to",
+    "start": 14.23,
+    "end": 14.24
+  },
+  {
+    "text": "what",
+    "start": 14.24,
+    "end": 14.52
+  },
+  {
+    "text": "happens",
+    "start": 14.52,
+    "end": 14.92
+  },
+  {
+    "text": "week",
+    "start": 14.94,
+    "end": 15.08
+  },
+  {
+    "text": "by",
+    "start": 15.37,
+    "end": 15.43
+  },
+  {
+    "text": "week.",
+    "start": 15.43,
+    "end": 16
+  },
+  {
+    "text": "Orbit",
+    "start": 16,
+    "end": 16.44
+  },
+  {
+    "text": "is",
+    "start": 16.44,
+    "end": 16.52
+  },
+  {
+    "text": "your",
+    "start": 16.52,
+    "end": 16.82
+  },
+  {
+    "text": "active",
+    "start": 16.82,
+    "end": 17.27
+  },
+  {
+    "text": "operating",
+    "start": 17.27,
+    "end": 17.87
+  },
+  {
+    "text": "environment.",
+    "start": 18.23,
+    "end": 18.98
+  },
+  {
+    "text": "It",
+    "start": 18.98,
+    "end": 19.15
+  },
+  {
+    "text": "is",
+    "start": 19.15,
+    "end": 19.26
+  },
+  {
+    "text": "not",
+    "start": 19.42,
+    "end": 19.46
+  },
+  {
+    "text": "another",
+    "start": 19.46,
+    "end": 19.92
+  },
+  {
+    "text": "course",
+    "start": 19.92,
+    "end": 20.31
+  },
+  {
+    "text": "to",
+    "start": 20.31,
+    "end": 20.44
+  },
+  {
+    "text": "finish,",
+    "start": 20.44,
+    "end": 20.91
+  },
+  {
+    "text": "and",
+    "start": 21.23,
+    "end": 21.24
+  },
+  {
+    "text": "it",
+    "start": 21.24,
+    "end": 21.36
+  },
+  {
+    "text": "is",
+    "start": 21.46,
+    "end": 21.56
+  },
+  {
+    "text": "not",
+    "start": 21.56,
+    "end": 21.8
+  },
+  {
+    "text": "a",
+    "start": 21.8,
+    "end": 21.87
+  },
+  {
+    "text": "place",
+    "start": 21.87,
+    "end": 22.01
+  },
+  {
+    "text": "you",
+    "start": 22.4,
+    "end": 22.53
+  },
+  {
+    "text": "enter",
+    "start": 22.53,
+    "end": 23
+  },
+  {
+    "text": "only",
+    "start": 23,
+    "end": 23.25
+  },
+  {
+    "text": "after",
+    "start": 23.25,
+    "end": 23.52
+  },
+  {
+    "text": "you've",
+    "start": 23.52,
+    "end": 23.92
+  },
+  {
+    "text": "found",
+    "start": 23.92,
+    "end": 24.23
+  },
+  {
+    "text": "a",
+    "start": 24.23,
+    "end": 24.36
+  },
+  {
+    "text": "property.",
+    "start": 24.36,
+    "end": 24.92
+  },
+  {
+    "text": "It",
+    "start": 24.92,
+    "end": 25.15
+  },
+  {
+    "text": "is",
+    "start": 25.15,
+    "end": 25.28
+  },
+  {
+    "text": "where",
+    "start": 25.42,
+    "end": 25.62
+  },
+  {
+    "text": "you",
+    "start": 25.7,
+    "end": 25.83
+  },
+  {
+    "text": "take",
+    "start": 25.91,
+    "end": 26.08
+  },
+  {
+    "text": "action,",
+    "start": 26.18,
+    "end": 26.67
+  },
+  {
+    "text": "use",
+    "start": 26.68,
+    "end": 26.89
+  },
+  {
+    "text": "the",
+    "start": 26.89,
+    "end": 26.91
+  },
+  {
+    "text": "right",
+    "start": 27.23,
+    "end": 27.36
+  },
+  {
+    "text": "support,",
+    "start": 27.46,
+    "end": 28.03
+  },
+  {
+    "text": "review",
+    "start": 28.37,
+    "end": 28.5
+  },
+  {
+    "text": "evidence,",
+    "start": 28.5,
+    "end": 29.2
+  },
+  {
+    "text": "and",
+    "start": 29.2,
+    "end": 29.39
+  },
+  {
+    "text": "keep",
+    "start": 29.48,
+    "end": 29.64
+  },
+  {
+    "text": "moving",
+    "start": 29.64,
+    "end": 30.11
+  },
+  {
+    "text": "toward",
+    "start": 30.36,
+    "end": 30.52
+  },
+  {
+    "text": "your",
+    "start": 30.65,
+    "end": 30.81
+  },
+  {
+    "text": "agreed",
+    "start": 30.81,
+    "end": 31.12
+  },
+  {
+    "text": "outcome.",
+    "start": 31.22,
+    "end": 31.92
+  },
+  {
+    "text": "You",
+    "start": 32.15,
+    "end": 32.21
+  },
+  {
+    "text": "may",
+    "start": 32.21,
+    "end": 32.44
+  },
+  {
+    "text": "be",
+    "start": 32.44,
+    "end": 32.56
+  },
+  {
+    "text": "researching",
+    "start": 32.56,
+    "end": 33.33
+  },
+  {
+    "text": "a",
+    "start": 33.33,
+    "end": 33.4
+  },
+  {
+    "text": "market,",
+    "start": 33.4,
+    "end": 33.91
+  },
+  {
+    "text": "analyzing",
+    "start": 34.23,
+    "end": 34.58
+  },
+  {
+    "text": "a",
+    "start": 34.58,
+    "end": 34.7
+  },
+  {
+    "text": "potential",
+    "start": 34.7,
+    "end": 35
+  },
+  {
+    "text": "purchase,",
+    "start": 35.39,
+    "end": 36
+  },
+  {
+    "text": "preparing",
+    "start": 36,
+    "end": 36.49
+  },
+  {
+    "text": "funding,",
+    "start": 36.49,
+    "end": 37
+  },
+  {
+    "text": "or",
+    "start": 37,
+    "end": 37.12
+  },
+  {
+    "text": "delivering",
+    "start": 37.36,
+    "end": 37.74
+  },
+  {
+    "text": "an",
+    "start": 37.74,
+    "end": 37.86
+  },
+  {
+    "text": "existing",
+    "start": 37.86,
+    "end": 38.35
+  },
+  {
+    "text": "project.",
+    "start": 38.35,
+    "end": 38.92
+  },
+  {
+    "text": "Whatever",
+    "start": 39.42,
+    "end": 39.62
+  },
+  {
+    "text": "your",
+    "start": 39.7,
+    "end": 39.94
+  },
+  {
+    "text": "stage,",
+    "start": 40.01,
+    "end": 40.52
+  },
+  {
+    "text": "the",
+    "start": 40.52,
+    "end": 40.7
+  },
+  {
+    "text": "aim",
+    "start": 40.77,
+    "end": 40.91
+  },
+  {
+    "text": "is",
+    "start": 40.91,
+    "end": 41.23
+  },
+  {
+    "text": "the",
+    "start": 41.23,
+    "end": 41.36
+  },
+  {
+    "text": "same.",
+    "start": 41.46,
+    "end": 41.99
+  },
+  {
+    "text": "Stay",
+    "start": 42.15,
+    "end": 42.25
+  },
+  {
+    "text": "clear",
+    "start": 42.42,
+    "end": 42.56
+  },
+  {
+    "text": "on",
+    "start": 42.56,
+    "end": 42.61
+  },
+  {
+    "text": "the",
+    "start": 42.7,
+    "end": 42.83
+  },
+  {
+    "text": "next",
+    "start": 42.91,
+    "end": 43.08
+  },
+  {
+    "text": "useful",
+    "start": 43.18,
+    "end": 43.48
+  },
+  {
+    "text": "action,",
+    "start": 43.48,
+    "end": 43.91
+  },
+  {
+    "text": "bring",
+    "start": 44.23,
+    "end": 44.37
+  },
+  {
+    "text": "forward",
+    "start": 44.46,
+    "end": 44.86
+  },
+  {
+    "text": "blockers",
+    "start": 44.88,
+    "end": 45.47
+  },
+  {
+    "text": "early,",
+    "start": 45.47,
+    "end": 46
+  },
+  {
+    "text": "and",
+    "start": 46,
+    "end": 46.23
+  },
+  {
+    "text": "keep",
+    "start": 46.23,
+    "end": 46.52
+  },
+  {
+    "text": "a",
+    "start": 46.52,
+    "end": 46.6
+  },
+  {
+    "text": "reliable",
+    "start": 46.6,
+    "end": 46.82
+  },
+  {
+    "text": "record",
+    "start": 47.36,
+    "end": 47.67
+  },
+  {
+    "text": "of",
+    "start": 47.67,
+    "end": 47.82
+  },
+  {
+    "text": "your",
+    "start": 47.82,
+    "end": 48.11
+  },
+  {
+    "text": "progress.",
+    "start": 48.11,
+    "end": 48.92
+  },
+  {
+    "text": "By",
+    "start": 48.92,
+    "end": 49.15
+  },
+  {
+    "text": "the",
+    "start": 49.15,
+    "end": 49.25
+  },
+  {
+    "text": "end",
+    "start": 49.25,
+    "end": 49.44
+  },
+  {
+    "text": "of",
+    "start": 49.44,
+    "end": 49.5
+  },
+  {
+    "text": "this",
+    "start": 49.5,
+    "end": 49.61
+  },
+  {
+    "text": "lesson,",
+    "start": 49.7,
+    "end": 50.08
+  },
+  {
+    "text": "you'll",
+    "start": 50.18,
+    "end": 50.4
+  },
+  {
+    "text": "know",
+    "start": 50.4,
+    "end": 50.59
+  },
+  {
+    "text": "how",
+    "start": 50.59,
+    "end": 50.72
+  },
+  {
+    "text": "to",
+    "start": 50.77,
+    "end": 50.85
+  },
+  {
+    "text": "make",
+    "start": 50.85,
+    "end": 50.91
+  },
+  {
+    "text": "Orbit",
+    "start": 51.23,
+    "end": 51.3
+  },
+  {
+    "text": "work",
+    "start": 51.3,
+    "end": 51.5
+  },
+  {
+    "text": "for",
+    "start": 51.5,
+    "end": 51.57
+  },
+  {
+    "text": "you.",
+    "start": 51.7,
+    "end": 51.98
+  }
+]

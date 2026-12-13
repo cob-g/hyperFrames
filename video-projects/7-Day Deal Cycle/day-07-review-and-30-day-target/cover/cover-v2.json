@@ -1,0 +1,69 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 07",
+ "title": [
+  "Review &",
+  "30-Day Target"
+ ],
+ "desc": "Review the week's evidence, update your pipeline, name your blocker and set one measurable outcome for the next thirty days.",
+ "rings": [
+  "check",
+  "layers",
+  "flag",
+  "target"
+ ],
+ "features": [
+  {
+   "icon": "check",
+   "title": "Review",
+   "line": "Six days of evidence"
+  },
+  {
+   "icon": "layers",
+   "title": "Status",
+   "line": "Every property"
+  },
+  {
+   "icon": "flag",
+   "title": "Blocker",
+   "line": "An owner and a date"
+  },
+  {
+   "icon": "target",
+   "title": "30-day target",
+   "line": "One measurable outcome"
+  }
+ ],
+ "titleSize": 96,
+ "illustration": "corners",
+ "scene": [
+  [
+   "rows",
+   0,
+   0,
+   0.56,
+   1,
+   4
+  ],
+  [
+   "growth",
+   0.62,
+   0,
+   0.38,
+   0.5
+  ]
+ ],
+ "composition": {
+  "shape": "square",
+  "title": "30-DAY TARGET",
+  "underline": true,
+  "rings": "sides",
+  "connector": "dot",
+  "ringStyle": "solid",
+  "hero": {
+   "shape": "circle",
+   "icon": "calendar",
+   "at": "br"
+  }
+ }
+}

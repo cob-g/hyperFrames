@@ -1,0 +1,15 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 07",
+ "title": ["Review &", "30-Day Target"],
+ "desc": "Review the week's evidence, update your pipeline, name your blocker and set one measurable outcome for the next thirty days.",
+ "panel": "MY 30-DAY PLAN",
+ "rings": ["check", "layers", "flag", "target", "calendar"],
+ "features": [
+  { "icon": "check", "title": "Review", "line": "Six days of evidence" },
+  { "icon": "layers", "title": "Status", "line": "Every property" },
+  { "icon": "flag", "title": "Blocker", "line": "An owner and a date" },
+  { "icon": "target", "title": "30-day target", "line": "One measurable outcome" }
+ ],
+ "titleSize": 96
+}

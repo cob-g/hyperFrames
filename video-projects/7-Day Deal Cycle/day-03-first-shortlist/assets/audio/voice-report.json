@@ -1,0 +1,148 @@
+{
+ "fixed": [
+  "3"
+ ],
+ "gaps": [
+  {
+   "after": "cycle.",
+   "why": "land \"On day one you defined\" at 5.25 s",
+   "was": 0.74,
+   "now": 1.49,
+   "gap": [
+    3.76,
+    5.25
+   ]
+  },
+  {
+   "after": "action.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    48.77,
+    50.17
+   ]
+  },
+  {
+   "after": "analysis.",
+   "why": "chapter break",
+   "was": 1.22,
+   "now": 1.4,
+   "gap": [
+    91.53,
+    92.93
+   ]
+  },
+  {
+   "after": "risks.",
+   "why": "chapter break",
+   "was": 1.03,
+   "now": 1.4,
+   "gap": [
+    134.29,
+    135.69
+   ]
+  },
+  {
+   "after": "investigating.",
+   "why": "chapter break",
+   "was": 1.08,
+   "now": 1.4,
+   "gap": [
+    178.99,
+    180.39
+   ]
+  },
+  {
+   "after": "shortlisted.",
+   "why": "chapter break",
+   "was": 1.04,
+   "now": 1.4,
+   "gap": [
+    222.95,
+    224.35
+   ]
+  },
+  {
+   "after": "listings.",
+   "why": "chapter break",
+   "was": 1.13,
+   "now": 1.4,
+   "gap": [
+    268.49,
+    269.89
+   ]
+  },
+  {
+   "after": "criteria.",
+   "why": "chapter break",
+   "was": 1.41,
+   "now": 1.4,
+   "gap": [
+    316.31,
+    317.71
+   ]
+  },
+  {
+   "after": "CircleO.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    362.91,
+    364.31
+   ]
+  },
+  {
+   "after": "PropTix.",
+   "why": "chapter break",
+   "was": 1.1,
+   "now": 1.4,
+   "gap": [
+    411.83,
+    413.23
+   ]
+  },
+  {
+   "after": "funding.",
+   "why": "chapter break",
+   "was": 1.19,
+   "now": 1.4,
+   "gap": [
+    454.49,
+    455.89
+   ]
+  },
+  {
+   "after": "diligence.",
+   "why": "chapter break",
+   "was": 1.06,
+   "now": 1.4,
+   "gap": [
+    495.89,
+    497.29
+   ]
+  },
+  {
+   "after": "decision.",
+   "why": "chapter break",
+   "was": 1.23,
+   "now": 1.4,
+   "gap": [
+    538.01,
+    539.41
+   ]
+  },
+  {
+   "after": "record.",
+   "why": "chapter break",
+   "was": 1.15,
+   "now": 1.4,
+   "gap": [
+    574.13,
+    575.53
+   ]
+  }
+ ],
+ "duration": 619.19
+}

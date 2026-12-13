@@ -1,0 +1,63 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "COMPLETE",
+ "titleSize": 90,
+ "title": [
+  "You've Completed",
+  "the Launchpad"
+ ],
+ "desc": "Your foundations are in place. Now it's time to put your strategy into action.",
+ "rings": [
+  "check",
+  "chat",
+  "calendar",
+  "trend"
+ ],
+ "features": [
+  {
+   "icon": "check",
+   "title": "Foundations set",
+   "line": "Five lessons complete"
+  },
+  {
+   "icon": "chat",
+   "title": "Strategy Call",
+   "line": "With a Property Coach"
+  },
+  {
+   "icon": "calendar",
+   "title": "7-Day Deal Cycle",
+   "line": "Begin with Day 1"
+  },
+  {
+   "icon": "trend",
+   "title": "Take action",
+   "line": "Real opportunities"
+  }
+ ],
+ "scene": [
+  [
+   "checklist",
+   0,
+   0,
+   0.56,
+   1,
+   5
+  ],
+  [
+   "bars",
+   0.64,
+   0.04,
+   0.36,
+   0.42
+  ],
+  [
+   "icon:flag",
+   0.63,
+   0.56,
+   0.37,
+   0.44
+  ]
+ ],
+ "illustration": "corners"
+}

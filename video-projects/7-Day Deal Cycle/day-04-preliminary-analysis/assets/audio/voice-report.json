@@ -1,0 +1,149 @@
+{
+ "fixed": [
+  "is",
+  "3."
+ ],
+ "gaps": [
+  {
+   "after": "cycle.",
+   "why": "land \"We now have a\" at 5.25 s",
+   "was": 0.66,
+   "now": 1.49,
+   "gap": [
+    3.76,
+    5.25
+   ]
+  },
+  {
+   "after": "next.",
+   "why": "chapter break",
+   "was": 1.15,
+   "now": 1.4,
+   "gap": [
+    59.83,
+    61.23
+   ]
+  },
+  {
+   "after": "have.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    112.55,
+    113.95
+   ]
+  },
+  {
+   "after": "investigation.",
+   "why": "chapter break",
+   "was": 1.23,
+   "now": 1.4,
+   "gap": [
+    154.23,
+    155.63
+   ]
+  },
+  {
+   "after": "justified.",
+   "why": "chapter break",
+   "was": 1.1,
+   "now": 1.4,
+   "gap": [
+    198.91,
+    200.31
+   ]
+  },
+  {
+   "after": "safer.",
+   "why": "chapter break",
+   "was": 1.07,
+   "now": 1.4,
+   "gap": [
+    250.97,
+    252.37
+   ]
+  },
+  {
+   "after": "later.",
+   "why": "chapter break",
+   "was": 1.1,
+   "now": 1.4,
+   "gap": [
+    302.47,
+    303.87
+   ]
+  },
+  {
+   "after": "value.",
+   "why": "chapter break",
+   "was": 1.0,
+   "now": 1.4,
+   "gap": [
+    356.05,
+    357.45
+   ]
+  },
+  {
+   "after": "live.",
+   "why": "chapter break",
+   "was": 1.23,
+   "now": 1.4,
+   "gap": [
+    403.99,
+    405.39
+   ]
+  },
+  {
+   "after": "open.",
+   "why": "chapter break",
+   "was": 1.24,
+   "now": 1.4,
+   "gap": [
+    456.19,
+    457.59
+   ]
+  },
+  {
+   "after": "justified.",
+   "why": "chapter break",
+   "was": 11.12,
+   "now": 1.4,
+   "gap": [
+    501.61,
+    503.01
+   ]
+  },
+  {
+   "after": "first.",
+   "why": "chapter break",
+   "was": 1.16,
+   "now": 1.4,
+   "gap": [
+    552.47,
+    553.87
+   ]
+  },
+  {
+   "after": "forever.",
+   "why": "chapter break",
+   "was": 1.0,
+   "now": 1.4,
+   "gap": [
+    599.45,
+    600.85
+   ]
+  },
+  {
+   "after": "discussion.",
+   "why": "chapter break",
+   "was": 1.71,
+   "now": 1.4,
+   "gap": [
+    643.67,
+    645.07
+   ]
+  }
+ ],
+ "duration": 694.19
+}
