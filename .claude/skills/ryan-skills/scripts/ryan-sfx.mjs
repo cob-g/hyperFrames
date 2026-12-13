@@ -21,6 +21,8 @@ import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
 export const SR = 48000;
+let REFB = null;   // reference bubble files (useReferenceBubbles)
+export function useReferenceBubbles(paths) { REFB = paths?.length ? paths : null; }
 const TAU = Math.PI * 2;
 const N = s => Math.max(1, Math.round(s * SR));
 
@@ -117,6 +119,26 @@ const SOUNDS = {
     return { hit: 0.002, out: fadeOut(norm(room(mix(N(1.3), [sub, 1], [burst, 0.5], [knock, 0.8]), 0.18, 1.2, 0.9)), 0.3) };
   },
   // Chip / pill / badge in: a pitch-dropping "plip" with a glassy octave.
+  // Bubble (cards popping up from the bottom): a short tone that glides UP in pitch - the "bloop" - with a fast attack,
+  // a quick decay, a soft octave partial and a wide image (the right side 6 ms late). `i` steps it up per card, and the
+  // later cards glide further and faster, like the reference's three pops (measured: 215->294, 280->361, 380->690 Hz).
+  bubble: (i = 0) => {
+    if (REFB) {   // the reference's own three card pops, lifted from its side channel (assets/sfx/ref-bubble-N.wav)
+      const path = REFB[i % REFB.length];
+      const r = spawnSync('ffmpeg', ['-v', 'error', '-i', path, '-ac', '1', '-ar', '48000', '-f', 'f32le', '-'], { maxBuffer: 1 << 24 });
+      if (r.status !== 0) throw new Error(`could not decode ${path}`);
+      const b = Buffer.from(r.stdout), n = b.length >> 2, M = new Float32Array(n);
+      for (let j = 0; j < n; j++) M[j] = b.readFloatLE(j * 4);
+      return { hit: 0.004, out: norm([M, Float32Array.from(M)]) };
+    }
+    const k = Math.min(i, 6), f0 = 215 * Math.pow(1.3, k), ratio = 1.35 + 0.12 * k, T = Math.max(0.055, 0.08 - 0.007 * k), d = T + 0.07;
+    const f = t => f0 * Math.pow(ratio, Math.min(1, t / T));
+    const env = t => (t < 0.004 ? t / 0.004 : Math.exp(-(t - 0.004) / (T * 0.55)));
+    const m = mix(N(d), [tone(d, f, env), 1], [tone(d, t => f(t) * 2, t => env(t) * 0.18), 1]);
+    const dl = Math.round(0.006 * SR), L = new Float32Array(m.length + dl), R = new Float32Array(m.length + dl);
+    for (let j = 0; j < m.length; j++) { L[j] += m[j]; R[j + dl] += m[j] * 0.92; }
+    return { hit: 0.004, out: norm([L, R]) };
+  },
   pop: (i = 0) => {
     const f = note(i) * 0.5;
     const body = tone(0.18, t => f * (1 + 0.6 * Math.exp(-t / 0.01)), ad(0.0015, 0.045));
@@ -299,6 +321,7 @@ export const KINDS = {
   whoosh: { sound: 'whoosh', gain: -19, pri: 3 },
   swipe: { sound: 'swipe', gain: -19, pri: 3 },
   pop: { sound: 'pop', gain: -17, pri: 2 },
+  bubble: { sound: 'bubble', gain: -15, pri: 3 },
   fill: { sound: 'fill', gain: -24, pri: 2 },
   draw: { sound: 'draw', gain: -23, pri: 2 },
   morph: { sound: 'morph', gain: -24, pri: 2 },
@@ -326,6 +349,7 @@ export function thin(cues, { window = 0.3, maxPer = 2, gap = 0.12 } = {}) {
   for (const c of cues.slice().sort((a, b) => a.t - b.t)) {
     if (c.kind === 'tick') { if (!kept.some(k => k.kind === 'tick' && Math.abs(k.t - c.t) < 0.05)) kept.push(c); continue; }
     if (c.kind === 'drone') { kept.push(c); continue; }   // a bed, not a cue: never thinned
+    if (c.kind === 'bubble') { if (!kept.some(k => k.kind === 'bubble' && Math.abs(k.t - c.t) < 0.08)) kept.push(c); continue; }   // a run of card pops is one gesture
     if (kept.some(k => k.kind === c.kind && Math.abs(k.t - c.t) < gap)) continue;
     const near = kept.filter(k => k.kind !== 'tick' && k.kind !== 'drone' && Math.abs(k.t - c.t) < window);
     if (near.length >= maxPer) {

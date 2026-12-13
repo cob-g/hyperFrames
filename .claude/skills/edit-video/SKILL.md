@@ -28,6 +28,8 @@ missing, propose a style from `style-library/registry.json` based on the footage
 6. Read `MOTION_PHILOSOPHY.md`, `../hyperframes/SKILL.md`, and relevant GSAP
    references before authoring. Use `../style-library/SKILL.md` to select or
    adapt a card. Localize every asset used by the composition.
+   For requested music/SFX or soundtrack finishing, use [sound-design](../sound-design/SKILL.md)
+   to source local effects, align cues, duck music and verify the final mix.
 7. Run preflight and HyperFrames lint from the project, plus the transcript-sync
    validator for anchored sub-compositions. Review Studio before the draft.
 8. Render a draft, inspect encoded frames and transitions, and listen across cut

@@ -116,7 +116,7 @@ if (!SKIP_LINT) {
   const pf = run('node', [join(KIT, 'scripts', 'preflight.mjs'), P]);
   if (pf.status !== 0 || /✗|fail/i.test(pf.stdout + pf.stderr)) err('S9', `preflight failed:\n${(pf.stdout + pf.stderr).trim().split('\n').slice(-6).join('\n')}`); else ok('S9', 'preflight passed');
   const ln = run('npx', ['hyperframes', 'lint'], { cwd: P });
-  const sum = (ln.stdout + ln.stderr).match(/(\d+) errors?, (\d+) warnings?/);
+  const sum = (ln.stdout + ln.stderr).replace(/\x1b\[[0-9;]*m/g, '').match(/(\d+) errors?(?:\(s\))?, (\d+) warnings?(?:\(s\))?/);   // the CLI now prints "0 error(s), 1 warning(s)"
   if (!sum) wrn('S9', 'could not read the lint summary');
   else if (+sum[1] > 0) err('S9', `hyperframes lint: ${sum[1]} errors, ${sum[2]} warnings`);
   else if (+sum[2] > 0) wrn('S9', `hyperframes lint: ${sum[2]} warnings`); else ok('S9', 'lint 0 errors, 0 warnings');
@@ -135,7 +135,9 @@ if (RENDER) {
     const flashT = (cues?.sfx ?? []).filter(c => /^white flash$/.test(c.event ?? '')).map(c => c.t);
     const nearFlash = t => flashT.some(x => Math.abs(x - t) < 0.5);
     const spans = (pred) => { const r = []; let s = -1; for (let f = 0; f <= N; f++) { const p = f < N && pred(f); if (p && s < 0) s = f; if (!p && s >= 0) { r.push([s / 30, f / 30]); s = -1; } } return r; };
-    const black = spans(f => mean[f] < 6 && sd[f] < 4);
+    // an end slate fades to black in its last second: that black is planned (v1 and v2 of the full edit flagged it)
+    const endFade = (plan.beats ?? []).some(b => b.type === 'endslate') ? 1.2 : 0;
+    const black = spans(f => mean[f] < 6 && sd[f] < 4).filter(([a]) => a < D - endFade);
     if (black.length) err('R1', `black frames at ${black.map(([a, b]) => `${a.toFixed(2)}-${b.toFixed(2)} s`).join(', ')} (a layer went missing)`); else ok('R1', 'no black frames');
     const white = spans(f => mean[f] > 236 && sd[f] < 10).filter(([a, b]) => !nearFlash((a + b) / 2));
     if (white.length) err('R2', `white frames outside the planned flash at ${white.map(([a, b]) => `${a.toFixed(2)}-${b.toFixed(2)} s`).join(', ')}`); else ok('R2', `no stray white frames (${flashT.length} planned flash${flashT.length === 1 ? '' : 'es'})`);

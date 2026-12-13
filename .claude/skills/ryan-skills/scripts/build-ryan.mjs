@@ -158,8 +158,29 @@ const textW = (s, fs, k = 0.6) => String(s).length * fs * k;   // rough width fo
 
 // ------------------------------------------------------------------ beats: resolve times, tiers
 const TIER = { hook: 'tko', title: 'tko', counter: 'tko', compare: 'tko', phones: 'tko', chapters: 'tko', flow: 'tko', payoff: 'tko',
-  progress: 'ovl', timeline: 'ovl', tip: 'ovl', callout: 'pin', section: 'pin' };
-const DEFLEN = { hook: 3, title: 1.6, counter: 5, compare: 3.5, phones: 2.5, chapters: 5, flow: 5, payoff: 8, progress: 8, timeline: 14, tip: 6, callout: 3.2, section: 3.5 };
+  progress: 'ovl', timeline: 'ovl', tip: 'ovl', callout: 'pin', section: 'pin', endslate: 'pin', hub: 'tko', vault: 'tko', stairs: 'tko', checks: 'ovl', prompt: 'ovl' };
+// Owner defaults (Classic): a bubble pop on every card that rises from the bottom (bubbleCards), and those cards
+// make no other sound - no zip, riser or whoosh (cardsOnlyBubble; owner: "remove the rising sound on those cards,
+// it should be only the bubble"). Set either to false in the plan to turn it off.
+const BUB_CARDS = plan.bubbleCards !== false;
+const BUB_ONLY = BUB_CARDS && plan.cardsOnlyBubble !== false, CARD_BEATS = new Set(['title', 'compare', 'phones', 'chapters']);
+// The bubble itself: the reference's own three card pops (owner: "that exact sound"), from the project's
+// assets/sfx/ref-bubble-1..3.wav or, when the project has none yet, copied in from the private cache
+// raw-media/ryan-ref/ (gitignored; lift-ref-bubbles.py makes it from the reference). "bubbleSource": "synth" uses
+// the synthesized lookalike instead; without the files the synth is used and the build warns.
+const REF_NAMES = [1, 2, 3].map(n => `ref-bubble-${n}.wav`);
+const REF_BUB = (() => {
+  if (!BUB_CARDS || plan.bubbleSource === 'synth') return false;
+  if (REF_NAMES.every(f => existsSync(join(P, 'assets', 'sfx', f)))) return true;
+  const cache = join(KIT, 'raw-media', 'ryan-ref');
+  if (REF_NAMES.every(f => existsSync(join(cache, f)))) {
+    if (!DRY) { mkdirSync(join(P, 'assets', 'sfx'), { recursive: true }); REF_NAMES.forEach(f => copyFileSync(join(cache, f), join(P, 'assets', 'sfx', f))); }
+    return true;
+  }
+  warn.push('the reference bubble pops are missing (assets/sfx/ref-bubble-1..3.wav, raw-media/ryan-ref/): using the synthesized bubble. Run scripts/lift-ref-bubbles.py on the reference to get the exact sound');
+  return false;
+})();
+const DEFLEN = { hook: 3, title: 1.6, counter: 5, compare: 3.5, phones: 2.5, chapters: 5, flow: 5, payoff: 8, progress: 8, timeline: 14, tip: 6, callout: 3.2, section: 3.5, hub: 8, vault: 8, stairs: 5, endslate: 5, checks: 10, prompt: 8 };
 let prevT = 0;
 const beats = (plan.beats ?? []).map((b, i) => {
   if (!TIER[b.type]) die(`beat ${i}: unknown type "${b.type}" (${Object.keys(TIER).join(', ')})`);
@@ -201,7 +222,7 @@ function sweepAt(t, sound = 'whoosh') {
 // magenta -> purple), peaks as a white flash at U, and the white fades to reveal the app. The takeover is
 // removed at the white peak, so the cut is invisible. A riser builds into it and the flash hit lands on it.
 let usesLeak = false;
-function flashOut(U) {
+function flashOut(U, { riser = true } = {}) {
   usesLeak = true;
   set('#leak', U - 0.38, { opacity: 1 });
   add('#leak .l1', U - 0.38, 0.32, { opacity: 0, x: 280, scale: 0.7 }, { opacity: 1, x: 0, scale: 1.25 }, 'power2.in');
@@ -211,7 +232,7 @@ function flashOut(U) {
   ['.l1', '.l2', '.l3'].forEach(c => set(`#leak ${c}`, U + 0.02, { opacity: 0 }));
   add('#leak .wh', U + 0.02, 0.34, { opacity: 1 }, { opacity: 0 }, 'power2.out');
   set('#leak', U + 0.42, { opacity: 0 });
-  cue(U - 0.02, 'riser', { what: 'riser into the white flash' });
+  if (riser) cue(U - 0.02, 'riser', { what: 'riser into the white flash' });
   cue(U - 0.08, 'flash', { what: 'white flash' });
 }
 function enterContainer(b, { sound = 'whoosh', x = 960 } = {}) {
@@ -223,9 +244,15 @@ function enterContainer(b, { sound = 'whoosh', x = 960 } = {}) {
   else if (b.tier === 'tko') add(sel, b.t, 0.05, { opacity: 0 }, { opacity: 1 }, 'none');
   else add(sel, b.t, 0.35, { opacity: 0 }, { opacity: 1 }, 'power1.out');
   if (b.tier === 'tko' && tkWin.some(([a]) => Math.abs(a - b.t) < 0.01) && b.t > 0.05) sound = null;   // the sweep carries the sound
+  if (BUB_ONLY && CARD_BEATS.has(b.type)) sound = null;   // the cards' bubbles are their only sound
   const exit = b.tier !== 'tko' ? 'fade' : b.exit ?? (handoff ? (b.type === 'hook' ? 'hold' : 'drop') : 'cut');
   b.exitKind = exit;
-  if (exit === 'flash') { set(sel, b.until, { opacity: 0 }); flashOut(b.until); }
+  if (exit === 'flash') { set(sel, b.until, { opacity: 0 }); flashOut(b.until, { riser: !(BUB_ONLY && b.type === 'title') }); }
+  else if (exit === 'gold') {   // gold light out: the scene softens as the gold streaks cross, and the app is back behind them
+    add(sel, b.until - 0.3, 0.3, { scale: 1, filter: 'blur(0px)' }, { scale: 1.04, filter: 'blur(8px)' }, 'power2.in');
+    set(sel, b.until, { opacity: 0, filter: 'none', scale: 1 });
+    sweepAt(b.until - 0.12, 'whoosh');
+  } else if (exit === 'end') add(sel, b.until - 1.0, 0.95, { opacity: 1 }, { opacity: 0 }, 'power1.inOut');   // the last scene fades to the dark
   else if (exit === 'hold') add(sel, b.until + 0.05, 0.25, { opacity: 1 }, { opacity: 0 }, 'power1.inOut');
   else if (exit === 'drop') {
     add(sel, b.until - 0.3, 0.32, { y: 0, opacity: 1, filter: 'blur(0px)' }, { y: 240, opacity: 0, filter: 'blur(10px)' }, 'power2.in');
@@ -332,7 +359,7 @@ R.title = b => {
   let html = `<div class="glow" style="left:460px;top:-200px;width:1000px;height:760px"></div>
 <div id="${b.id}-k" class="kick" style="position:absolute;left:0;right:0;top:${n ? 104 : 300}px;text-align:center;font-size:30px">${esc(b.kicker ?? '')}</div>
 <div style="position:absolute;left:0;right:0;top:${n ? 150 : 350}px;text-align:center;font-weight:900;font-size:${fs}px;line-height:1;letter-spacing:-0.005em;white-space:nowrap">${[...name].map((ch, k) => ch === ' ' ? ' ' : `<span id="${b.id}-L${k}" style="display:inline-block">${esc(ch)}</span>`).join('')}</div>`;
-  sweepAt(b.t - 0.02, 'zip');
+  sweepAt(b.t - 0.02, BUB_ONLY ? null : 'zip');
   [...name].forEach((ch, k) => { if (ch !== ' ') focusIn(`#${b.id}-L${k}`, b.t + 0.04 + k * 0.045, { y: 0, x: -10, s: 1.05, blur: 16, dur: 0.32, ease: 'power2.out' }); });
   fadeUp(`#${b.id}-k`, pt(b, b.kickerAt, b.t + 0.45, 'kicker'), { y: 10 });
   cards.forEach((c, k) => {
@@ -340,6 +367,7 @@ R.title = b => {
     html += `<div id="${b.id}-c${k}" class="fcard" style="left:${x}px;top:${y}px;width:${cw}px;height:${chh}px;transform:rotate(${rot}deg);z-index:${Math.round(10 - a * 2)};border:2px solid rgba(255,255,255,0.2);border-radius:26px">${media(c, { t: b.t, dur: b.until - b.t + 0.1 })}</div>`;
     const delay = Math.max(0, (n - 1) / 2 - a) * 0.05;   // outer cards first
     riseIn(`#${b.id}-c${k}`, b.t + 0.16 + delay, { from: 620, over: 52, rise: 0.46, settle: 0.4, ease: 'power1.out', rot: [rot * 2.4, rot], float: 8, until: b.until });
+    if (BUB_CARDS && (!REF_BUB || k < 3)) cue(b.t + 0.2 + k * 0.1, 'bubble', { i: k, x: x + cw / 2, what: `title card ${k} pops up` });   // a rising run, 100 ms apart (the reference: three pops)
   });
   enterContainer(b, { sound: null });
   return `<div id="${b.id}" class="tko">${html}</div>`;
@@ -436,7 +464,7 @@ R.compare = b => {
       extra: xt != null ? `<div id="${b.id}-x${k}" class="stamp" style="left:${(w - 150) / 2}px;top:${(h - 150) / 2}px">${icon('x')}</div>` : '' });
     riseIn(`#${b.id}-ph${k}`, at, { from: 640, over: 26, rise: 0.45, settle: 0.35, ease: 'power2.out', rot: [rot * 3, rot] });
     fadeUp(`#${b.id}-lb${k}`, at + 0.25, { y: 10 });
-    cue(at + 0.2, 'draw', { x: x + w / 2, what: `compare ${it.label}` });
+    if (BUB_CARDS) cue(at + 0.06, 'bubble', { i: 1 + k, x: x + w / 2, what: `compare ${it.label} pops up` }); else cue(at + 0.2, 'draw', { x: x + w / 2, what: `compare ${it.label}` });
     if (xt != null) {
       focusIn(`#${b.id}-x${k}`, xt, { y: 0, s: 2.3, blur: 14, dur: 0.2, ease: 'expo.out', rot: [-12, 0] });
       add(`#${b.id}-ph${k}-dk`, xt, 0.3, { opacity: 0 }, { opacity: 0.5 }, 'power1.out');
@@ -462,10 +490,11 @@ R.phones = b => {
   });
   html += phoneHtml(`${b.id}-c`, b.center, { x: cx, y: cy, w: cw, h: chh, gold: true, t: b.t, dur: b.until - b.t + 0.1, z: 6 });
   focusIn(`#${b.id}-c`, b.t + 0.04, { y: 420, s: 0.86, blur: 4, dur: 0.55, ease: 'power3.out' });
+  if (BUB_CARDS) cue(b.t + 0.12, 'bubble', { i: 2, x: 960, what: 'gold phone pops up' });
   if (b.badge) {
     const bt = pt(b, b.badge.at, b.t + 0.6, 'badge');
     html += `<div style="position:absolute;left:0;right:0;top:${cy - 58}px;text-align:center;z-index:8"><span id="${b.id}-bd" class="chip goldc" style="display:inline-flex">${b.badge.icon ? icon(b.badge.icon) : ''}${esc(b.badge.text)}</span></div>`;
-    focusIn(`#${b.id}-bd`, bt, { y: 10, s: 0.94, blur: 8, dur: 0.38 }); cue(bt, 'pop', { i: 7, what: 'badge' });
+    focusIn(`#${b.id}-bd`, bt, { y: 10, s: 0.94, blur: 8, dur: 0.38 }); if (!(BUB_ONLY && Math.abs(bt - (b.t + 0.12)) < 0.3)) cue(bt, 'pop', { i: 7, what: 'badge' });   // on top of the phone's bubble: the bubble alone
   }
   if (b.slider) {
     const st = pt(b, b.slider.at, b.t + 2, 'slider'), lo = b.slider.from ?? 8, hi = b.slider.to ?? 15, max = b.slider.max ?? 20;
@@ -513,7 +542,7 @@ R.chapters = b => {
     const at = pt(b, c.at, b.t + 0.6 + k * 0.5, `card ${k}`);
     html += `<div id="${b.id}-c${k}" class="ccard" style="left:${x0 + k * (cw + gap)}px;top:628px;width:${cw}px;height:253px"><div class="n">${String(k + 1).padStart(2, '0')}</div><div class="tile goldfill">${icon(c.icon ?? 'sparkle')}</div><div class="cl">${esc(c.label)}</div></div>`;
     riseIn(`#${b.id}-c${k}`, at, { from: 360, over: 60, rise: 0.32, settle: 0.4, ease: 'power2.out' });
-    cue(at, 'pop', { i: 2 + k * 2, x: x0 + k * (cw + gap) + cw / 2, what: `chapter ${c.label}` });
+    if (BUB_CARDS) cue(at + 0.04, 'bubble', { i: k, x: x0 + k * (cw + gap) + cw / 2, what: `chapter ${c.label} pops up` }); else cue(at, 'pop', { i: 2 + k * 2, x: x0 + k * (cw + gap) + cw / 2, what: `chapter ${c.label}` });
   });
   enterContainer(b);
   return `<div id="${b.id}" class="tko">${html}</div>`;
@@ -683,11 +712,204 @@ R.payoff = b => {
   return `<div id="${b.id}" class="tko">${html}</div>`;
 };
 
+// ===== formats for the rest of a full-length edit (each used ONCE per video; none repeats a first-minute format) =====
+// title words: "*word*" renders gold, "|" breaks the line
+function titleSpans(id, title) {
+  let gold = false, k = 0;
+  return String(title ?? '').split('|').map(line => line.trim().split(/\s+/).map(w => {
+    const open = w.startsWith('*'), close = w.endsWith('*'); if (open) gold = true;
+    const out = `<span id="${id}-w${k++}" style="display:inline-block" class="${gold ? 'gold' : ''}">${esc(w.replace(/\*/g, ''))}</span>`;
+    if (close) gold = false; return out;
+  }).join(' ')).join('<br>');
+}
+const titleWords = title => String(title ?? '').replace(/\|/g, ' ').split(/\s+/).filter(Boolean).length;
+
+R.hub = b => {
+  // A feature list said out loud. The brand sits in a hub at the centre; each feature flies in from its own side on
+  // its word, docks around the hub and is wired to it by a gold line; on the merge word the features fly into the
+  // hub, it lights gold and an "all in one" pill lands under it.
+  const cx = 960, cy = 610, R0 = 128, items = (b.items ?? []).slice(0, 3);
+  const slots = [[455, 520, -1, 0], [1465, 520, 1, 0], [960, 905, 0, 1]];
+  let html = `<div class="glow" style="left:460px;top:250px;width:1000px;height:760px"></div>
+<div id="${b.id}-k" class="kick" style="position:absolute;left:0;right:0;top:120px;text-align:center">${esc(b.kicker ?? '')}</div>
+<div style="position:absolute;left:0;right:0;top:168px;text-align:center;font-weight:900;font-size:96px;line-height:1;text-transform:uppercase;white-space:nowrap">${titleSpans(b.id, b.title)}</div>
+<svg class="arrowSvg hubLines" viewBox="0 0 1920 1080">${items.map((_, k) => { const [x, y] = slots[k]; return `<path id="${b.id}-l${k}" d="M${cx} ${cy} L${x} ${y}" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1"/>`; }).join('')}</svg>
+<div id="${b.id}-hp" class="hubPulse" style="left:${cx - R0}px;top:${cy - R0}px;width:${R0 * 2}px;height:${R0 * 2}px;opacity:0"></div>
+<div id="${b.id}-hub" class="hub" style="left:${cx - R0}px;top:${cy - R0}px;width:${R0 * 2}px;height:${R0 * 2}px"><div id="${b.id}-hg" class="hubGold" style="opacity:0"></div><div class="disc">${icon(b.icon ?? 'play')}</div><div class="hubName">${esc(b.hub ?? '')}</div></div>`;
+  fadeUp(`#${b.id}-k`, b.t + 0.1, { y: 12 });
+  for (let k = 0; k < titleWords(b.title); k++) focusIn(`#${b.id}-w${k}`, b.t + 0.2 + k * 0.09, { y: 0, x: -12, s: 1.06, blur: 16, dur: 0.5, ease: 'power2.out' });
+  focusIn(`#${b.id}-hub`, b.t + 0.35, { y: 0, s: 0.8, blur: 14, dur: 0.6 });
+  cue(b.t + 0.4, 'land', { what: 'hub in', gain: -2 });
+  const mt = b.merge ? pt(b, b.merge.at, b.until - 1.2, 'merge') : null;
+  items.forEach((it, k) => {
+    const [x, y, dx, dy] = slots[k], at = pt(b, it.at, b.t + 0.8 + k * 0.8, `item ${k}`);
+    html += `<div class="ctr hcw" style="left:${x}px;top:${y - 48}px"><div id="${b.id}-c${k}" class="hchip"><div class="disc">${icon(it.icon ?? 'sparkle')}</div>${esc(it.label)}</div></div>`;
+    focusIn(`#${b.id}-c${k}`, at, { x: dx * 340, y: dy * 260, s: 0.9, blur: 14, dur: 0.6, ease: 'expo.out' });
+    add(`#${b.id}-l${k}`, at + 0.35, 0.4, { strokeDashoffset: 1 }, { strokeDashoffset: 0 }, 'power2.out');
+    cue(at + 0.05, 'pop', { i: 3 + k * 2, x, what: `hub item ${it.label}` });
+    if (mt != null) {   // fly into the hub
+      add(`#${b.id}-c${k}`, mt + k * 0.06, 0.42, { x: 0, y: 0, scale: 1, opacity: 1 }, { x: cx - x, y: cy - (y - 48) - 48, scale: 0.3, opacity: 0 }, 'power2.in');
+      add(`#${b.id}-l${k}`, mt, 0.3, { opacity: 1 }, { opacity: 0 }, 'power1.in');
+    }
+  });
+  if (mt != null) {
+    const lt = mt + 0.5;
+    add(`#${b.id}-hg`, lt - 0.05, 0.25, { opacity: 0 }, { opacity: 1 }, 'power2.out');
+    add(`#${b.id}-hub`, lt - 0.05, 0.5, { scale: 1.1 }, { scale: 1 }, 'power2.out');
+    add(`#${b.id}-hp`, lt, 0.7, { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.6 }, 'power2.out');
+    html += `<div style="position:absolute;left:0;right:0;top:${cy + R0 + 44}px;text-align:center"><span id="${b.id}-m" class="chip goldc" style="display:inline-flex;height:64px;font-size:30px;padding:0 34px">${icon('check')}${esc(b.merge.text)}</span></div>`;
+    focusIn(`#${b.id}-m`, lt + 0.05, { y: 14, s: 0.92, blur: 10, dur: 0.45 });
+    cue(mt, 'whoosh', { what: 'features fly into the hub', gain: -3 });
+    cue(lt, 'chime', { what: 'hub lights' });
+  }
+  enterContainer(b);
+  return `<div id="${b.id}" class="tko">${html}</div>`;
+};
+
+R.checks = b => {
+  // Details he points at, checked off on his words beside the clip they are in; a stamp lands on the verdict.
+  const items = b.items ?? [], cw = 1020, chh = 660, cx = (W - cw) / 2, cy = b.top ?? 90;
+  let html = `<div id="${b.id}-card" class="card" style="left:${cx}px;top:${cy}px;width:${cw}px;height:${chh}px">
+<div id="${b.id}-fr" class="ckFrame" style="left:46px;top:46px;width:318px;height:${chh - 92}px">${media(b.media, { t: b.t, dur: b.until - b.t + 0.1, style: 'position:absolute;inset:0;width:100%;height:100%;object-fit:cover' })}</div>
+<div id="${b.id}-k" class="kick" style="position:absolute;left:430px;top:70px;font-size:28px">${esc(b.kicker ?? '')}</div>
+<div id="${b.id}-tt" style="position:absolute;left:430px;top:112px;font-weight:900;font-size:68px;line-height:1;text-transform:uppercase">${esc(b.title ?? '')}</div>`;
+  items.forEach((it, k) => {
+    const at = pt(b, it.at, b.t + 0.8 + k * 0.9, `item ${k}`), y = 222 + k * 84;
+    html += `<div id="${b.id}-r${k}" class="ckRow" style="left:430px;top:${y}px"><div id="${b.id}-o${k}" class="ckBox"><div id="${b.id}-v${k}" class="ckTick">${icon('check')}</div></div><span>${esc(it.text)}</span></div>`;
+    focusIn(`#${b.id}-r${k}`, at - 0.05, { x: -24, y: 0, s: 1, blur: 8, dur: 0.4 });
+    add(`#${b.id}-v${k}`, at + 0.2, 0.32, { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1 }, 'power3.out');
+    cue(at + 0.2, 'check', { i: 3 + k, what: `check ${it.text}`, gain: -3 });
+  });
+  if (b.stamp) {
+    const st = pt(b, b.stamp.at, b.until - 1.5, 'stamp');
+    html += `<div style="position:absolute;left:430px;top:${chh - 120}px"><span id="${b.id}-s" class="chip goldc" style="display:inline-flex;height:66px;font-size:30px;padding:0 32px">${icon('star')}${esc(b.stamp.text)}</span></div>`;
+    focusIn(`#${b.id}-s`, st, { y: 0, s: 1.35, blur: 14, dur: 0.32, ease: 'expo.out', rot: [-6, -2] });
+    cue(st, 'chime', { what: 'stamp' });
+  }
+  html += '</div>';
+  focusIn(`#${b.id}-card`, b.t + 0.08, { y: 30, s: 0.96, blur: 14, dur: 0.6 });
+  focusIn(`#${b.id}-fr`, b.t + 0.3, { y: -50, s: 1.05, blur: 12, dur: 0.6 });
+  fadeUp(`#${b.id}-k`, b.t + 0.35, { y: 10 }); fadeUp(`#${b.id}-tt`, b.t + 0.42, { y: 14 });
+  cue(b.t + 0.3, 'land', { what: 'checks card', gain: -2 });
+  enterContainer(b, { sound: null });
+  return `<div id="${b.id}" class="ovl">${html}</div>`;
+};
+
+R.prompt = b => {
+  // The app's own prompt, rebuilt large: a white input bar with a gold focus ring; each word types in on the
+  // moment he says it, @tokens land as gold chips, and short notes drop in under the bar on their words.
+  const words = b.words ?? [], bx = 200, bw = 1520, by = 410, bh = 150;
+  let html = `<div id="${b.id}-k" class="kick" style="position:absolute;left:${bx + 6}px;top:${by - 66}px;font-size:30px;display:flex;align-items:center;gap:14px">${icon(b.icon ?? 'sparkle')}${esc(b.kicker ?? 'Directions')}</div>
+<div id="${b.id}-bar" class="pBar" style="left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px"><div class="pRow">`;
+  let prev = b.t - 0.3;
+  words.forEach((w, k) => {
+    const at = tm(w.at ?? w.text, prev, `beat ${b.i} word ${k}`) ?? prev + 0.3; prev = at;
+    dryRows.push({ t: at, what: `${b.type}#${b.i} types "${w.text}"`, said: said(at) });
+    html += `<span id="${b.id}-t${k}" class="${w.chip ? 'pChip' : 'pWord'}" style="opacity:0">${esc(w.text)}</span>`;
+    if (w.chip) { focusIn(`#${b.id}-t${k}`, at - 0.04, { y: 0, s: 1.3, blur: 8, dur: 0.32, ease: 'expo.out' }); cue(at, 'pop', { i: 5 + k % 4, what: `token ${w.text}` }); }
+    else add(`#${b.id}-t${k}`, at - 0.04, 0.16, { opacity: 0, y: 8 }, { opacity: 1, y: 0 }, 'power2.out');
+  });
+  html += `</div></div><div class="pNotes" style="left:${bx}px;top:${by + bh + 34}px;width:${bw}px">`;
+  (b.notes ?? []).forEach((n, k) => {
+    const at = pt(b, n.at, b.t + 2 + k, `note ${k}`);
+    html += `<span id="${b.id}-n${k}" class="chip dark" style="display:inline-flex;height:56px;font-size:22px">${icon(n.icon ?? 'arrow')}<b class="pNt">${esc(n.token)}</b>${esc(n.text)}</span>`;
+    popIn(`#${b.id}-n${k}`, at, { y: 12 }); cue(at, 'pop', { i: 2 + k, what: `note ${n.text}`, gain: -3 });
+  });
+  html += '</div>';
+  focusIn(`#${b.id}-bar`, b.t + 0.08, { y: 20, s: 0.96, blur: 12, dur: 0.55 });
+  fadeUp(`#${b.id}-k`, b.t + 0.18, { y: 10 });
+  cue(b.t + 0.2, 'land', { what: 'prompt bar', gain: -2 });
+  enterContainer(b, { sound: null });
+  return `<div id="${b.id}" class="ovl">${html}</div>`;
+};
+
+R.vault = b => {
+  // A collection that is kept: title on the left; on the right a gold-framed vault; each tile drops into its slot
+  // on its word (out of depth: larger, blurred, settling); a gold lock seals the vault on the lock word.
+  const items = (b.items ?? []).slice(0, 4), fx = 960, fy = 236, fw = 800, fh = 620, tw = 340, th = 250, g = 40;
+  let html = `<div class="glow" style="left:820px;top:140px;width:1080px;height:820px"></div>
+<div id="${b.id}-k" class="kick" style="position:absolute;left:150px;top:350px">${esc(b.kicker ?? '')}</div>
+<div style="position:absolute;left:150px;top:404px;font-weight:900;font-size:124px;line-height:1.02;text-transform:uppercase;white-space:nowrap">${titleSpans(b.id, b.title)}</div>
+<div id="${b.id}-fr" class="vFrame" style="left:${fx}px;top:${fy}px;width:${fw}px;height:${fh}px"></div>`;
+  fadeUp(`#${b.id}-k`, b.t + 0.1, { y: 12 });
+  for (let k = 0; k < titleWords(b.title); k++) focusIn(`#${b.id}-w${k}`, b.t + 0.2 + k * 0.1, { y: 0, x: -14, s: 1.06, blur: 16, dur: 0.5, ease: 'power2.out' });
+  focusIn(`#${b.id}-fr`, b.t + 0.25, { y: 0, s: 0.95, blur: 10, dur: 0.55 });
+  items.forEach((it, k) => {
+    const at = pt(b, it.at, b.t + 0.8 + k * 0.6, `tile ${k}`), x = fx + g + (k % 2) * (tw + g), y = fy + g + Math.floor(k / 2) * (th + g);
+    html += `<div id="${b.id}-v${k}" class="vTile" style="left:${x}px;top:${y}px;width:${tw}px;height:${th}px"><div class="n">${String(k + 1).padStart(2, '0')}</div><div class="disc">${icon(it.icon ?? 'sparkle')}</div><div class="vl">${esc(it.label)}</div></div>`;
+    focusIn(`#${b.id}-v${k}`, at - 0.06, { y: -46, s: 1.16, blur: 14, dur: 0.5, ease: 'power3.out' });
+    cue(at, 'pop', { i: 2 + k * 2, x, what: `vault ${it.label}` });
+  });
+  if (b.lock) {
+    const lt = pt(b, b.lock.at, b.until - 1.2, 'lock');
+    html += `<div class="ctr" style="left:${fx + fw / 2}px;top:${fy - 36}px"><span id="${b.id}-lk" class="chip goldc" style="display:inline-flex;height:72px;font-size:30px;padding:0 34px">${icon('lock')}${esc(b.lock.text)}</span></div>`;
+    focusIn(`#${b.id}-lk`, lt, { y: -70, s: 1.08, blur: 12, dur: 0.45, ease: 'power3.out' });
+    add(`#${b.id}-fr`, lt + 0.38, 0.5, { boxShadow: '0 0 0px rgba(252,212,68,0)' }, { boxShadow: '0 0 60px rgba(252,212,68,0.45)' }, 'power2.out');
+    cue(lt + 0.3, 'land', { what: 'vault locks' });
+  }
+  enterContainer(b);
+  return `<div id="${b.id}" class="tko">${html}</div>`;
+};
+
+R.stairs = b => {
+  // The ending: the steps of the workflow climb a gold stair line, one by one, and the frame fades out.
+  const steps = (b.steps ?? []).slice(0, 4), cw = 400, chh = 168, x0 = 140, dx = 420, yb = 950, dy = 150;
+  const pts = []; steps.forEach((_, k) => { const L = x0 + k * dx, bot = yb - k * dy; if (k === 0) pts.push([L, bot]); else pts.push([L - 20, yb - (k - 1) * dy], [L - 20, bot]); pts.push([L + cw, bot]); });
+  const d = pts.map((p, k) => `${k ? 'L' : 'M'}${p[0]} ${p[1]}`).join(' ');
+  const segLen = pts.slice(1).map((p, k) => Math.hypot(p[0] - pts[k][0], p[1] - pts[k][1])), tot = segLen.reduce((a, c) => a + c, 0);
+  let html = `<div class="glow" style="left:900px;top:-60px;width:1100px;height:760px"></div>
+<div id="${b.id}-k" class="kick" style="position:absolute;left:150px;top:130px">${esc(b.kicker ?? '')}</div>
+<div style="position:absolute;left:150px;top:178px;font-weight:900;font-size:88px;line-height:1;text-transform:uppercase;white-space:nowrap">${titleSpans(b.id, b.title)}</div>
+<svg class="arrowSvg stairLine" viewBox="0 0 1920 1080"><path id="${b.id}-ln" d="${d}" pathLength="1" style="stroke-dasharray:1;stroke-dashoffset:1"/></svg>`;
+  fadeUp(`#${b.id}-k`, b.t + 0.1, { y: 12 });
+  for (let k = 0; k < titleWords(b.title); k++) focusIn(`#${b.id}-w${k}`, b.t + 0.18 + k * 0.08, { y: 0, x: -12, s: 1.06, blur: 14, dur: 0.45, ease: 'power2.out' });
+  const each = b.each ?? 0.62, t0 = b.t + 0.55;
+  let acc = 0, prevF = 0;
+  steps.forEach((s, k) => {
+    const L = x0 + k * dx, top = yb - k * dy - chh - 18, at = t0 + k * each;
+    // the line reaches the end of this step's tread as the card lands
+    acc += segLen.slice(k === 0 ? 0 : 1 + (k - 1) * 3, k === 0 ? 1 : 1 + (k - 1) * 3 + 3).reduce((a, c) => a + c, 0);
+    const f = Math.min(1, acc / tot);
+    add(`#${b.id}-ln`, at - 0.1, each, { strokeDashoffset: 1 - prevF }, { strokeDashoffset: 1 - f }, 'power2.inOut'); prevF = f;
+    html += `<div id="${b.id}-s${k}" class="stCard${k === steps.length - 1 ? ' last' : ''}" style="left:${L}px;top:${top}px;width:${cw}px;height:${chh}px"><div class="n">${String(k + 1).padStart(2, '0')}</div><div class="disc">${icon(s.icon ?? 'check')}</div><div class="tx"><div class="t1">${esc(s.label)}</div><div class="t2">${esc(s.sub ?? '')}</div></div></div>`;
+    riseIn(`#${b.id}-s${k}`, at + 0.18, { from: 70, over: 14, rise: 0.32, settle: 0.3, ease: 'power2.out' });
+    cue(at + 0.2, 'pop', { i: 2 + k * 2, x: L + cw / 2, what: `step ${s.label}` });
+  });
+  const tl = t0 + steps.length * each + 0.2;
+  add(`#${b.id}-s${steps.length - 1}`, tl, 0.6, { boxShadow: '0 0 0px rgba(252,212,68,0)' }, { boxShadow: '0 0 70px rgba(252,212,68,0.5)' }, 'power2.out');
+  cue(tl, 'chime', { what: 'workflow complete' });
+  b.exit = 'end';
+  enterContainer(b);
+  return `<div id="${b.id}" class="tko">${html}</div>`;
+};
+
+let topHtml = '';
+R.endslate = b => {
+  // A simple sign-off: the last frame dims (his bubble stays), a thin gold line draws out from the centre, the line
+  // of text focuses in above it with a small kicker, one gold glint crosses, and everything fades to black.
+  const yl = 560;
+  let html = `<div id="${b.id}-k" class="kick" style="position:absolute;left:0;right:0;top:${yl - 148}px;text-align:center;font-size:28px">${esc(b.kicker ?? '')}</div>
+<div id="${b.id}-tw" style="position:absolute;left:0;right:0;top:${yl - 108}px;text-align:center"><span id="${b.id}-tt" class="esTitle">${esc(b.title ?? 'Thanks for watching')}<i id="${b.id}-gl" class="esGlint"></i></span></div>
+<div id="${b.id}-ln" class="esLine" style="left:${960 - 260}px;top:${yl}px;width:520px"></div>`;
+  add(`#${b.id}-ln`, b.t + 0.35, 0.6, { scaleX: 0.001 }, { scaleX: 1 }, 'power3.inOut');
+  focusIn(`#${b.id}-tt`, b.t + 0.55, { y: 14, s: 0.97, blur: 14, dur: 0.6 });
+  fadeUp(`#${b.id}-k`, b.t + 0.8, { y: 10 });
+  add(`#${b.id}-gl`, b.t + 1.5, 1.0, { x: -160 }, { x: 1500 }, 'power2.inOut');   // all the way past the end of the line
+  set(`#${b.id}-gl`, b.t + 2.55, { opacity: 0 });
+  cue(b.t + 0.6, 'chime', { what: 'end slate', gain: -3 });
+  topHtml += `<div id="endBlack" style="position:absolute;inset:0;z-index:60;background:#000;opacity:0;pointer-events:none"></div>`;
+  add('#endBlack', D - 1.0, 0.95, { opacity: 0 }, { opacity: 1 }, 'power1.inOut');
+  b.until = D;
+  set(`#${b.id}`, b.t, { opacity: 1 });
+  add('#dim', b.t, 0.6, { opacity: 0 }, { opacity: 1 }, 'power2.out');
+  add('#scr', b.t, 0.6, { filter: 'blur(0px)' }, { filter: 'blur(6px)' }, 'power2.out');
+  return `<div id="${b.id}" class="ovl" style="z-index:9">${html}</div>`;
+};
 const beatHtml = beats.map(b => R[b.type](b)).join('\n');
 { // one shared dark backdrop for every takeover (instead of one heavy gradient per beat)
   tkWin.forEach(([a, b]) => {
     const opener = beats.find(o => o.tier === 'tko' && Math.abs(o.t - a) < 0.01);
-    if (a > 0.05 && opener?.type !== 'title') sweepAt(a - 0.02, 'whoosh');   // titles sweep themselves
+    if (a > 0.05 && opener?.type !== 'title') sweepAt(a - 0.02, BUB_ONLY && CARD_BEATS.has(opener?.type) ? null : 'whoosh');   // titles sweep themselves
     if (a <= 0.05) set('#tkbg', 0, { opacity: 1 }); else add('#tkbg', a, 0.05, { opacity: 0 }, { opacity: 1 }, 'none');
     const ender = beats.find(o => o.tier === 'tko' && Math.abs(o.until - b) < 0.01);
     if (ender && ender.exitKind === 'fade') { if (b < D - 0.05) add('#tkbg', b - 0.22, 0.22, { opacity: 1 }, { opacity: 0 }, 'power1.in'); }
@@ -736,8 +958,15 @@ ${BUB.ring === false ? '' : `<div id="bubRing" style="border-radius:${r + 7}px">
   let cur = { shape: BUB.shape ?? 'circle', scale: 1 };
   (BUB.states ?? []).forEach((s, k) => {
     const at = tm(s.at, 0, `bubble.states[${k}]`); if (at == null) return;
-    const nx = { shape: s.shape ?? cur.shape, scale: s.scale ?? (s.shape === 'squircle' ? 1.25 : 1) };
+    const nx = { shape: s.shape ?? cur.shape, scale: s.scale ?? (s.instant ? cur.scale : s.shape === 'squircle' ? 1.25 : 1), r: s.radius ?? (s.shape === 'circle' ? d / 2 : null) };
     const rad = sh => (sh === 'squircle' ? d * 0.27 : d / 2);
+    if (s.instant) {   // the footage's own bubble changes shape on this frame: switch the mask on the same frame, with the bubble sound
+      const r2v = nx.r ?? rad(nx.shape);
+      set('#bubClip', at, { borderRadius: r2v });
+      cue(at, 'morph', { x: 1750, what: `bubble -> ${nx.shape}`, gain: s.gain ?? 6 });
+      dryRows.push({ t: at, what: `bubble -> ${nx.shape} (instant, r ${r2v.toFixed(0)})`, said: said(at) });
+      cur = nx; return;
+    }
     add('#bubSz', at, 0.6, { scale: cur.scale }, { scale: nx.scale }, 'power3.inOut');
     add('#bubClip', at, 0.6, { borderRadius: rad(cur.shape) }, { borderRadius: rad(nx.shape) }, 'power3.inOut');
     if (BUB.ring !== false) add('#bubRing', at, 0.6, { borderRadius: rad(cur.shape) + 7 }, { borderRadius: rad(nx.shape) + 7 }, 'power3.inOut');
@@ -834,6 +1063,7 @@ ${scrHtml}
 <div id="dim"></div>
 <div id="tkbg"></div>
 <div id="sweep"><i class="s1"></i><i class="s2"></i></div>
+${topHtml}
 ${usesLeak ? '<div id="leak"><i class="l1"></i><i class="l2"></i><i class="l3"></i><div class="wh"></div></div>' : ''}
 ${beatHtml}
 <div id="caps">
@@ -871,10 +1101,11 @@ if (!existsSync(gsapLocal)) {
 }
 
 // ------------------------------------------------------------------ audio: voice + one sound per element (+ optional bed)
-const { renderStem, thin, wav } = await import(join(HERE, 'ryan-sfx.mjs'));
+const { renderStem, thin, wav, useReferenceBubbles } = await import(join(HERE, 'ryan-sfx.mjs'));
+if (REF_BUB) useReferenceBubbles(REF_NAMES.map(f => join(P, 'assets', 'sfx', f)));
 const SFX = plan.sfx ?? {};
 const cueList = SFX.enabled === false ? [] : thin(cues.filter(c => !(SFX.mute ?? []).includes(c.kind)));
-const stem = renderStem(cueList, D, { level: SFX.level ?? 0 });
+const stem = renderStem(cueList, D, { level: SFX.level ?? -5 });   // owner: element sounds -5 dB on Ryan edits
 wav(join(P, 'work', 'audio', 'sfx.wav'), stem.L, stem.R);
 const music = plan.music && plan.music !== false ? plan.music : null;
 if (music && !existsSync(join(P, music.src))) die(`missing music ${music.src}`);
@@ -900,7 +1131,7 @@ const measure = f => {
 // True-peak limiting: the limiter runs at 4x the sample rate, so it also catches inter-sample peaks (the old
 // sample-peak limiter let a -1.7 dBFS master reach -0.5 dBTP, and the AAC encode then lifted it to -0.6).
 // The ceiling leaves headroom for the encode; the gain is re-measured until the loudness lands on the target.
-const TPC = plan.truePeak ?? -2.0, LIM = Math.pow(10, TPC / 20).toFixed(3), mixOut = join(P, 'assets', 'audio', 'mix.wav');
+const TPC = plan.truePeak ?? -2.5, LIM = Math.pow(10, TPC / 20).toFixed(3), mixOut = join(P, 'assets', 'audio', 'mix.wav');
 let gain = LUFS - measure(premix).I, got = null;
 for (let pass = 0; pass < 3; pass++) {
   const ln = spawnSync('ffmpeg', ['-v', 'error', '-y', '-i', premix, '-af', `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=${LIM}:attack=2:release=50:level=false,aresample=48000`,

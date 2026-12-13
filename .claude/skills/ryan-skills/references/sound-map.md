@@ -30,8 +30,13 @@ synthesized versions below are used. Placement: Each sound's transient (`hit`) l
 | Green check / row done | `check` two marimba notes up a fourth | -13 | check pop | "yes" in sound |
 | Bubble grows / changes shape | `morph` airy swell + glint | -21 | the morph's settle | |
 | Takeover light sweep | `whoosh` | -15 | as the streaks cross | replaces the takeover's own whoosh |
+| Card rises from the bottom (title cards, compare phones, gold phone, chapter cards) | `bubble`: the reference's own three card pops (`assets/sfx/ref-bubble-1..3.wav`, used in order, the title's 3 cards 100 ms apart), else a synthesized up-gliding "bloop" | -15 | as the card starts to rise | the owner asked for "that exact sound"; it replaces every other sound on those cards (no zip, riser or whoosh) |
 
 ## Rules
+
+- Classic defaults (owner, 2026-11-26): `sfx.level` -5 dB on everything; the bubble on rising cards; no zips, and a
+  riser only into a white flash (the counter's flash keeps its riser; the title's does not); no music bed; true-peak
+  ceiling -2.5 dBTP and an Apple AAC remux. The `zip` row above is no longer used by default.
 
 - Levels (owner, 2026-11-26: "lower down a bit"): every kind sits 3-4 dB under the first version (pops,
   whooshes and ticks 4 dB). The table's numbers are the old ones; `KINDS` in `ryan-sfx.mjs` is the source.

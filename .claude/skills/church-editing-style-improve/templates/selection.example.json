@@ -1,0 +1,176 @@
+{
+ "_notes": "The approved Beyond Ordinary selection (references/selection.md). Each keep is found by its words (say) near a source second (near), then snapped to measured silence by snap-cuts.mjs. A tail over 0.22 s keeps a pause that lands. Replace the keeps for a new reel; keep the roles and the arc.",
+ "title": "Beyond Ordinary",
+ "sourceNote": "`2026-11-01 09-07-33.mp4`, Sunday service, HPCI North Caloocan. Sermon \"Mission Possible: Beyond Ordinary\" by Kuya Michael (Acts 9, Ananias), 23:00-82:00 of the recording.",
+ "source": "assets/footage/service.mp4",
+ "words": "assets/footage/service.words.json",
+ "handle": 0.5,
+ "mask": {
+  "from": 742,
+  "solid": 806,
+  "ink": "#0e2a30"
+ },
+ "palette": {
+  "ink": "#0e2a30"
+ },
+ "brand": {
+  "wordmark": "north.cal"
+ },
+ "spelling": {
+  "Ananayas": "Ananias"
+ },
+ "arc": {
+  "hook": "Everyone knows Paul, *but who first shared the gospel with him?*",
+  "context": "An ordinary disciple used by God to win an extraordinary man: Ananias.",
+  "tension": "\"Ananias knew Saul's past, God knew Saul's future.\"",
+  "point-1": "**Submission** over hesitation: obey despite fear.",
+  "point-2": "**Service** over spectatorship: go close to the persecutor.",
+  "point-3": "**Grace** over judgment: call the enemy family.",
+  "payoff": "\"From a persecutor, he became a preacher.\"",
+  "close": "Back to the opening's *ordinary*: \"To God, you are beyond ordinary.\" It is also the sermon's title."
+ },
+ "keeps": [
+  {
+   "id": "k01",
+   "role": "hook",
+   "why": "Everyone knows Paul: sets up the question",
+   "say": "Sikat talaga si Apostle Paul.",
+   "near": 2040,
+   "scale": 1.85,
+   "follow": false,
+   "x": 0.565
+  },
+  {
+   "id": "k02",
+   "role": "hook",
+   "why": "Open loop: who first shared the gospel with him?",
+   "say": "Pero, sino yung unang nag-share ng gospel sa kanya?",
+   "near": 2040,
+   "tail": 1.18,
+   "scale": 2.05
+  },
+  {
+   "id": "k03",
+   "role": "context",
+   "why": "Thesis: an ordinary disciple used by God to win an extraordinary man",
+   "say": "So there was an ordinary disciple that was used by God to win an extraordinary man.",
+   "near": 2100,
+   "scale": 2
+  },
+  {
+   "id": "k04",
+   "role": "context",
+   "why": "Partial answer: names Ananias",
+   "say": "And that is Ananias.",
+   "near": 2100,
+   "scale": 2.25
+  },
+  {
+   "id": "k05",
+   "role": "tension",
+   "why": "Stakes: Ananias knew Saul's past, God knew his future",
+   "say": "Ananias knew Saul's past, God knew Saul's future.",
+   "near": 3720,
+   "scale": 2.1
+  },
+  {
+   "id": "k06",
+   "role": "point-1",
+   "why": "Point 1 named",
+   "say": "Submission over hesitation.",
+   "near": 4260,
+   "scale": 2.15
+  },
+  {
+   "id": "k07",
+   "role": "point-1",
+   "why": "Point 1 felt: hesitant, but I will follow",
+   "say": "Sige, Lord, hesitant ako, pero susunod ako.",
+   "near": 4260,
+   "scale": 2.3
+  },
+  {
+   "id": "k08",
+   "role": "point-2",
+   "why": "Point 2 named",
+   "say": "Service over spectatorship.",
+   "near": 4320,
+   "scale": 2.1
+  },
+  {
+   "id": "k09",
+   "role": "point-2",
+   "why": "Point 2 felt: serve up close, not from afar",
+   "say": "Ito yung tipo na pag nagsaserve ka, hindi sa malayuan. Malapitan.",
+   "near": 4320,
+   "tail": 0.66,
+   "scale": 1.95,
+   "split": [
+    {
+     "at": "Malapitan",
+     "scale": 1.85,
+     "x": 0.57
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "role": "point-3",
+   "why": "Point 3 named",
+   "say": "Grace over judgment.",
+   "near": 4320,
+   "scale": 2.2
+  },
+  {
+   "id": "k11",
+   "role": "point-3",
+   "why": "Point 3 felt: he called the persecutor 'Brother Saul'",
+   "say": "He said, Brother Saul.",
+   "near": 4320,
+   "tail": 0.39,
+   "scale": 2.35
+  },
+  {
+   "id": "k12",
+   "role": "payoff",
+   "why": "Payoff: the persecutor became a preacher (closes the Saul past/future stakes)",
+   "say": "From a persecutor, he became a preacher.",
+   "near": 4740,
+   "tail": 0.68,
+   "fixStart": 4715.5,
+   "note": "A soft F under the threshold: the start is set by hand in the quiet gap",
+   "scale": 2.1
+  },
+  {
+   "id": "k13",
+   "role": "close",
+   "why": "Closes the opening loop: ordinary disciple -> to God you are beyond ordinary (sermon title)",
+   "say": "Kung feeling mo, you are just an ordinary person. To God, you are beyond ordinary.",
+   "near": 4800,
+   "tail": 0.45,
+   "scale": 2.05
+  }
+ ],
+ "alternates": [
+  {
+   "at": 4163.7,
+   "line": "\"Ananias saw a person, persecutor, God saw a preacher.\"",
+   "could": "k05 (shorter, but gives away the payoff)"
+  },
+  {
+   "at": 4364.5,
+   "line": "\"It is like saying to Paul or to Saul, you are one of us now.\" (7 s)",
+   "could": "k12, or as extra payoff for grace"
+  },
+  {
+   "at": 3063.3,
+   "line": "\"When God says Go, it is not a suggestion but a command.\"",
+   "could": "an \"obedience\" version of the reel"
+  },
+  {
+   "at": 4829,
+   "line": "\"One man is willing... He made himself available. One mission was accomplished...\"",
+   "could": "an alternate ending"
+  }
+ ]
+}

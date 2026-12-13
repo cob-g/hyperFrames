@@ -32,10 +32,15 @@ writing anchors. `--dry` prints every resolved time with the words spoken there.
 | `bubble` | `{ d: 290, margin: 40, corner: "br" }` | see below |
 | `captions` | on | `{ maxWords: 6, maxChars: 34, keywords: [], fixes: {}, enabled }` |
 | `beats` | `[]` | the designed moments, below |
-| `music` | none | `{ "src", "gainDb": -24 }` a licensed or local bed, looped and ducked under the voice |
-| `sfx` | on | `{ "level": 0, "mute": ["tick"], "enabled": true }` |
+| `music` | none | `{ "src", "gainDb": -24 }` a bed looped and ducked under the voice. The owner rejected music on Ryan edits: only a track he supplies |
+| `sfx` | on | `{ "level": -5, "mute": ["tick"], "enabled": true }` (owner: element sounds -5 dB) |
+| `bubbleCards` | true | the bubble pop on every card that rises from the bottom (title cards, compare phones, gold phone, chapter cards) |
+| `cardsOnlyBubble` | true | those cards make no other sound: no zip, riser or whoosh with them (owner: "only the bubble") |
+| `bubbleSource` | the reference | the reference's own three pops (`assets/sfx/ref-bubble-1..3.wav`, copied in from the private `raw-media/ryan-ref/`); `"synth"` = the synthesized lookalike |
 | `loudness` | -14 | integrated LUFS of the mix (YouTube); the build re-measures until it lands within 0.3 LU |
-| `truePeak` | -2 | true-peak ceiling (dBTP) of the 4x-oversampled limiter; the AAC encode adds up to ~1 dB, so the delivered file stays under -1 dBTP |
+| `truePeak` | -2.5 | true-peak ceiling (dBTP) of the 4x-oversampled limiter; remux with Apple AAC (`-c:a aac_at`) so the delivered file stays under -1 dBTP |
+
+The defaults ARE the Classic choices: leave these fields out unless the owner asks for something else.
 
 ### bubble
 
@@ -49,7 +54,10 @@ writing anchors. `--dry` prints every resolved time with the words spoken there.
   short side. The dry run warns when the crop leaves the frame.
 - `shape`: the starting shape, `"circle"` (default) or `"squircle"`; with `d`, `margin` and `face`
   this can sit exactly over a bubble already baked into the footage.
-- `states`: circle (screen leads) and squircle at `scale` (the presenter shows something to camera).
+- `states`: circle (screen leads) and squircle at `scale` (the presenter shows something to camera). For the
+  footage's own bubble, `{ "at", "shape", "radius"?, "instant": true }` switches the mask on that exact frame with the
+  bubble sound; `prep-ryan.mjs` writes these from the footage (Classic: rounded square, circle at 95.9 s, rounded
+  square radius 82 at 225.8 s).
 - `glow`: steady halo by default (the reference); `"voice"` follows the voice level; `"edge"` a tight lime
   glow on the bubble's own edge (for a kept, baked-in bubble); `false` none.
 - `ring`: `false` draws no ring (the footage's own ring is inside the crop). `radius`: exact corner radius.
@@ -69,7 +77,8 @@ captions (the dim + blur makes those unreadable; elsewhere the footage's own cap
 
 Every beat has `type`, `t` (start) and `until` (end; type default if omitted). Takeovers leave by
 `"exit"`: `"cut"` (default, back to the app), `"flash"` (light leak → white flash, riser + flash hit),
-`"drop"` (default when another takeover starts at `until`: falls ~240 px and blurs), `"fade"`. Tiers:
+`"drop"` (default when another takeover starts at `until`: falls ~240 px and blurs), `"gold"` (the scene softens
+and grows 4 % as the gold streaks cross: the exit for every takeover after the first minute), `"fade"`. Tiers:
 **takeover** (full dark scene; bubble and captions hide), **overlay** (card on the dimmed, blurred app),
 **pin** (small element on the live app).
 
@@ -84,10 +93,16 @@ Every beat has `type`, `t` (start) and `until` (end; type default if omitted). T
 | `timeline` | overlay | a career / story in steps | `kicker`, `title`, `nodes: [{icon, label, sub, at, labelAt, gold, chip: {text, at}, note: {text, at}}]` (`at` = the role word, `labelAt` = the company name) |
 | `chapters` | takeover | the agenda ("what I do, what I look for, how") | `kicker`, `title` (`*words*` in gold), `wall: [media…]` blurred strip drifting right to left (`wallSpeed` px/s, 70), `cards: [{icon, label, at}]` |
 | `callout` | pin | a product or brand is named | `icon`, `title`, `sub`, `pos: [x, y]` (pill centre), `arrowTo: [x, y]` (curved gold arrow) |
-| `section` | pin | a new chapter starts ("number one, motion control") | `n` ("01"), `icon`, `title`, `sub`, `pos` |
+| `section` | pin | a new chapter starts ("number one, motion control") | `n` ("01": the gold number badge), `icon`, `title`, `sub`, `pos`. For "step 1" wording leave `n` out and write `"Step 1 · Choose a clip"` as the title (Classic) |
 | `tip` | overlay | advice in pairs ("jacket for jacket") | `kicker` (TIP), `title`, `cols: [left, right]`, `rows: [{from, to, label, at}]` (icons) |
 | `flow` | takeover | "send it and two seconds later it's in the editor" | `left: {media, chip: {text, at, icon}}`, `right: {media, at}`, `timer: {text, at}`, `pill: {text, at, icon}` |
 | `payoff` | takeover | the result in money ("88 credits made $200") | `media`, `tags: []`, `coins: {text, label, at}`, `from`, `to`, `prefix`, `countAt`, `countDur` (1.2), `label`, `pill` |
+| `hub` | takeover | a feature list, "everything in one place" | `kicker`, `title` (`*gold*`, `\|` breaks), `hub` (centre label), `icon`, `items: [{icon, label, at}]` (3: left, right, below), `merge: {text, at}` (they fly into the hub, it lights, the pill lands). Classic: `"exit": "gold"` |
+| `checks` | overlay | details he points at in a result ("the shadow... the sign...") | `media` (the clip, framed in gold), `kicker`, `title`, `items: [{text, at}]` (ticked on their words, ≤ 5), `stamp: {text, at}` (his verdict) |
+| `prompt` | overlay | he reads a prompt or formula out | `kicker` ("Directions"), `icon`, `words: [{text, at, chip}]` (each types in on its word; `chip: true` = a gold token), `notes: [{token, text, at}]` under the bar |
+| `vault` | takeover | a saved collection, library or roster | `kicker`, `title`, `items: [{icon, label, at}]` (≤ 4 tiles drop into the vault), `lock: {text, at}`. Classic: `"exit": "gold"` |
+| `stairs` | takeover | a mid-video workflow in steps | `kicker`, `title`, `steps: [{icon, label, sub}]` (≤ 4, climbing a gold stair line), `each` (0.62 s). Never as the ending (owner: "a bit too much") |
+| `endslate` | pin | after the last complete line | `kicker` (the topic), `title` ("Thanks for watching"); runs to the end: dim, gold line, title, glint, fade to black. Anchor `"<last words>.>+0.3"` |
 
 Media fields take a path (`"assets/media/clip.mp4"`) or `{ "src", "mediaStart" }`. Images (png/jpg/webp)
 work everywhere; videos play from the beat's start. Takeovers and overlays of the same tier must not
@@ -96,6 +111,9 @@ overlap; back-to-back takeovers merge (no caption or bubble flash between them).
 Icons: sparkle, cart, shield, code, robot, play, search, list, check, x, clock, phone, dollar, chart,
 globe, bolt, user, mic, image, film, layers, rocket, trophy, shirt, jacket, hoodie, send, lock, star,
 wave, arrow (original line glyphs in `build-ryan.mjs`; add more there).
+
+Each takeover and overlay format is used once per video; `callout` and `section` pins may repeat
+(`qa-ryan.mjs` checks it). See [classic-recipe.md](classic-recipe.md) for which line fires which format.
 
 ## Output
 

@@ -1,142 +1,161 @@
 ---
 name: ryan-skills
-description: "Ryan-skills: edit a screen recording plus a facecam into a creator walkthrough in the style of Ryan's \"My AI UGC workflow\" video, in HyperFrames, 1920x1080. The app recording fills the frame; the presenter sits in a round facecam bubble bottom-right (lime ring, glow that follows the voice, grows into a rounded square when he shows something to camera); captions are one dark pill whose words light up as they are spoken; dark navy and gold motion graphics land on the exact word: a cold hook of results, a name title with a flash, animated money counters with a rising chart, Silver to Gold progress bars, red-X 'what I don't do' phones, a career timeline, numbered chapter cards, brand callouts with curved arrows, '01 SECTION' pills, tip cards, 'sent in 2 seconds' flows and a credits-to-cash payoff. Every animated element has its own synthesized sound (whoosh, pop, rising tick ladder, chime, cash, deny, check, fill, draw, morph) under a voice-first -14 LUFS mix. Graphics are front-loaded (8-10 in the first minute, then one every 1-2 minutes). Use for 'Ryan-skills', 'Ryan style', a YouTube tutorial or workflow walkthrough with a facecam bubble, a screen-recording explainer with word-by-word captions and animated counters or progress bars, creator, AI UGC, SaaS, side-hustle or income walkthroughs, or 'edit it like the Ryan video'."
+description: "Ryan-skills (the Classic style): edit a screen recording plus a facecam into a creator walkthrough in the style of Ryan's \"My AI UGC workflow\" video, in HyperFrames, 1920x1080, in one run that reproduces the owner-approved Classic edit (video-projects/ryan-full-edit/renders/Classic.mp4). The app recording fills the frame; the presenter's facecam bubble sits bottom-right (the footage's own lime-ringed bubble is kept and its shape changes are followed); captions are one dark pill whose words light up as spoken; dark navy and gold motion graphics land on the exact word: a cold hook of results, a name title with a white-flash exit, money counters with a rising chart, Silver to Gold progress, red-X 'what I don't do' phones, a career timeline, chapter cards, brand callouts with curved arrows, section pills, a feature hub, a realism checklist, the app's prompt typed word by word, a saved-assets vault, tip cards, and a simple 'Thanks for watching' end slate. Each graphic format appears once; later takeovers leave on a gold light. Every element has its own sound (the reference's own bubble pop on every rising card, no zips or risers), voice-first -14 LUFS, no music. Includes media prep (split, bubble detection, caption fixes) and a QA layer that checks the owner's rules after the build and the render. Use for 'Ryan-skills', 'Ryan style', 'Classic', 'edit it like the Ryan video', a YouTube tutorial or workflow walkthrough with a facecam bubble, a screen-recording explainer with word-by-word captions and animated counters, or creator, AI UGC, SaaS, side-hustle or income walkthroughs. For vertical Shorts/Reels in the same style use ryan-reels."
 ---
 
-# Ryan-skills
+# Ryan-skills (Classic)
 
-Screen recording + facecam bubble + word-by-word captions + dark/gold motion graphics, each with its own
-sound. Built from a teardown of Ryan's 17-minute "My AI UGC workflow" walkthrough
-([references/teardown.md](references/teardown.md)); everything here is original (code, icons, sounds),
-nothing from that video is copied.
+Screen recording + facecam bubble + word-by-word captions + dark/gold motion graphics, each with its own sound.
+Built from a teardown of Ryan's 17-minute "My AI UGC workflow" walkthrough ([references/teardown.md](references/teardown.md)),
+then refined over every owner note on the full edit. The approved result is **Classic**
+(`video-projects/ryan-full-edit/renders/Classic.mp4`, 7:45). This skill rebuilds Classic byte for byte from its plan,
+and its defaults are Classic's choices, so a new video gets the same style in one run:
+[references/classic-recipe.md](references/classic-recipe.md) is the beat sheet to copy.
 
 ## Why the style works
 
-1. **Front-loaded proof.** The first minute is a run of designed beats (name, a money counter, a progress
-   bar, "what I don't do", a career timeline, the chapter list), about one every 5 s. After that the
-   walkthrough breathes: about one beat every 1-2 minutes, mostly small pills.
+1. **Front-loaded proof.** The first minute is a run of 8 designed beats (results, name, a money counter, a status
+   bar, "what I don't do", the body of work, the backstory, the chapters), about one every 7 s.
 2. **Graphics follow words, not music.** Each label, chip, X and card lands on the word that names it.
-   Only 17 of 210 audio hits in the reference had a picture change: it is a speech edit.
-3. **One contrast flip.** The base is a bright, neutral app; every key fact flips to a dark navy card lit
-   with gold. The gold is the product's own accent, so graphics feel native to the app.
-4. **Constant anchors.** The face bubble (same corner, same size, same lime ring) and the caption pill
-   never move. Graphics vary; positions do not.
-5. **Three tiers, lightest first.** Takeover (numbers, names, lists) > overlay card on the dimmed app
-   (status, story, tips) > pin on the live app (brand callout, section pill).
-6. **A sound for every element.** Whoosh in, pop on chips, a rising tick ladder under counters, a chime or
-   cash on landing, deny on an X, check on done, all quietly under the voice.
-7. **Callback.** The opening money counter returns as the payoff near the end, with the same ladder.
+3. **One contrast flip.** The base is the bright app; every key fact flips to a dark navy card lit with gold.
+4. **Constant anchors.** The face bubble and the caption pill never move. Graphics vary; positions do not.
+5. **Three tiers, lightest first.** Takeover (numbers, names, lists) > overlay card on the dimmed app (status,
+   story, tips) > pin on the live app (brand callout, section pill).
+6. **Highlights keep coming.** After the first minute the walkthrough breathes (pins), but each real highlight
+   gets one designed takeover or overlay, about every 1.5-2 minutes, each in a format not seen before.
+7. **A sound for every element**, quietly under the voice; the reference's own bubble pop on every card that rises.
+8. **A clean exit.** Later takeovers leave on a gold light; the video ends on a simple end slate.
 
 ## Inputs
 
-- **Screen recording** (16:9; 1920x1080 or larger), **facecam** of the same take, and the **voice** (the
-  facecam's mic track or a separate WAV). Both videos must be in sync: record them together (OBS with two
-  outputs, or a recorder that saves screen and camera separately) or clap once on camera at the start.
-- Results to show (finished clips, screenshots), the product's accent colour, and the numbers the
-  presenter will say (so counters match the voice exactly).
-- Use the original exports of the results. If a clip has to be cropped out of a screen recording (an app's
-  player), crop 3 px INSIDE the player's edge and measure the edge rows and columns against the rows 12 px in:
-  any difference is the player's border, and it shows as a bright line along the card's edge, most of all on
-  dark clips (owner caught it on a night street clip).
-- **Footage that already has a bubble or captions burned in** (an earlier export): `screen.crop` cuts them
-  off (e.g. `[0, 0, 852, 479]` of a 1024x576 file: the top-left 16:9 area above the captions and left of the
-  bubble) and our captions go back on top. KEEP the footage's own bubble as it is (owner: "the raw has that,
-  leave that"): crop its exact pixels 1 px inside its ring (measure the ring box first), place them at the
-  raw's own size and corner, `"ring": false, "glow": "edge"`, `radius` a little rounder than the ring.
-  Never re-draw a ring around it, and never include app pixels outside the ring: over a dimmed app they
-  read as a pale halo. Tested on the
-  first minute of Ryan's raw (`video-projects/ryan-test-raw`).
+- **Ryan-style raw export** (the usual case): one 16:9 file with the app, the presenter's lime-ringed bubble
+  bottom-right and burned-in captions. `prep-ryan.mjs` finds the bubble, crops the 16:9 area above the captions and
+  left of the bubble, and keeps the bubble's own pixels (owner: "the raw has that, leave that").
+- **Separate screen + facecam** (16:9 screen 1920x1080+, a cam of the same take, the voice): stack them side by
+  side before cutting so every cut hits both (see "Separate files" below).
+- Results to show (finished clips, screenshots, original exports), the product's accent colour, and the numbers
+  the presenter says (counters must equal the voice).
+- Clips cut out of an app's player: crop 3 px INSIDE the player's edge (its border shows as a bright line on dark
+  clips; the QA flags it).
 
-## Workflow
+## One-run workflow
 
-1. **Project.** `npm run new-video -- <slug>`. Raw files stay untouched in `assets/media/`.
-2. **Sync and stack** (when screen and cam are separate files): put them side by side in one file so every
-   cut hits both at the same frame:
-   ```bash
-   ffmpeg -i assets/media/screen.mp4 -itsoffset <cam_offset> -i assets/media/cam.mp4 -filter_complex \
-     "[0:v]scale=1920:1080,setsar=1[s];[1:v]scale=-2:1080,setsar=1[c];[s][c]hstack[v]" \
-     -map "[v]" -map 1:a -c:v libx264 -crf 16 -c:a aac work/stack.mp4
-   ```
-3. **Clean the talk** with the kit's `cut-silences` then `cut-mistakes` on `work/stack.mp4` (review-gated,
-   their retimed transcript feeds step 5). Then split the cut file back:
-   `crop=1920:1080:0:0` → `assets/media/screen-cut.mp4`, `crop=iw-1920:1080:1920:0` →
-   `assets/media/cam-cut.mp4`, and the audio → `assets/audio/voice.wav`.
-4. **Transcribe** with the user's chosen provider (`docs/TOOLS-AND-API-KEYS.md`; local MLX Whisper works
-   offline) into `assets/transcript.json` with word timestamps. Reuse the retimed transcript from the
-   cutters when it exists; never mix original and cut timestamps.
-5. **Beat sheet.** Read the transcript and mark the moments (the "use it when" column of
-   [references/plan-format.md](references/plan-format.md)): every money or growth number, the name, a
-   status/goal, things he does not do, the backstory, the agenda, each product named, each new section,
-   each tip, each "it only takes X", and the final result. Aim for 8-10 beats in the first 60 s, then a
-   pill or callout at least every 2.5 minutes. Keep takeovers under ~9 s; the app and face carry the video.
-   Long walkthroughs: the big designed beats must not stop after the first minute (owner: "why are the graphics
-   only at the beginning"). Give each real highlight one takeover or overlay, about one every 1.5-2 minutes: a
-   feature list he names (`chapters` cards on each word), a striking result (`phones` with a badge), a roster or
-   list (`chapters`), a prompt or rule (`tip`); pins in between. Still a tutorial: never two takeovers in a row.
-6. **Plan.** Write `ryan-plan.json` (start from [templates/ryan-plan.example.json](templates/ryan-plan.example.json)).
-   Anchor every time to a spoken phrase, not a number, so beats land on the word. Set `accent` from the
-   product UI, `bubble.face` to frame the face, and `bubble.states` where he shows something to camera.
-7. **Dry run:** `node .agents/skills/ryan-skills/scripts/build-ryan.mjs <project> --dry` prints each beat
-   and part with the words spoken there. Read every line: a chip must appear on its own word, not an
-   earlier mention (use `#2`). Fix every warning.
-8. **Build** (without `--dry`), then `node scripts/preflight.mjs <project>` and `npx hyperframes lint`
-   from the project (both must be clean), preview in Studio, render a draft, and run the gates below.
+Run every step; each has a check. Commands are from the repo root; `P=video-projects/<slug>`.
+
+1. **Project.** `npm run new-video -- <slug>`; the raw goes to `$P/assets/media/raw.mp4` untouched.
+2. **Words.** Transcribe with the user's provider (`docs/TOOLS-AND-API-KEYS.md`; local MLX Whisper works offline),
+   then force-align so captions pop on the spoken frame:
+   `~/.cache/hyperframes/align-venv/bin/python -I .agents/skills/church-text-effect/scripts/align-words.py $P/assets/media/raw.mp4 <whisper.json> --out $P/work/transcript-aligned.json`.
+3. **Cut.** `cut-silences` (gap 0.55 s, breaths kept) on the aligned words → `work/raw.silenced.mp4`; then
+   `cut-mistakes` on that file and its retimed transcript. Read the whole transcript yourself too: retakes,
+   false starts, fillers before a restart, and an export that stops mid-sentence (end on the last complete line).
+   Record every decision in `work/CUT-REVIEW.md` and `work/approved-cuts.json`; intentional repetition stays.
+   The result: `work/raw.clean.mp4` + `work/source.mistakes-transcript.json` + `work/source.mistakes-edl.json`.
+4. **Prep.** Write `work/prep.json` with the brand spellings and spoken tokens, e.g.
+   `{ "spell": { "Vidora": "Vidorra", "Fedora": "Vidorra" }, "merge": [["at clip one", "@clip1"], ["at character", "@character"]] }`,
+   then `node .agents/skills/ryan-skills/scripts/prep-ryan.mjs $P`. It writes screen.mp4 (+5.6 s held tail for the
+   end slate), voice.wav, cam.mp4 (the bubble 1 px inside its ring), assets/transcript.json (fixed words), the
+   bubble's shape changes, and the plan's media fields. **Look at `work/prep-check.png`**: blue box = screen crop
+   (no burned captions, no bubble inside), red box = bubble crop (ring just inside).
+5. **Beat sheet.** Read the transcript and map it onto the Classic recipe
+   ([references/classic-recipe.md](references/classic-recipe.md)): the 8-beat first minute, a callout on the product
+   name, one designed takeover/overlay per highlight (hub, checks, prompt, vault, tip, flow, payoff), section pills
+   on numbered steps, callouts on claims and timings, the end slate. Every format once.
+6. **Plan.** Write the beats into `ryan-plan.json` ([references/plan-format.md](references/plan-format.md)). Anchor
+   every time to a spoken phrase (`"They have everything-0.1"`), never a bare number; a chip on its own word
+   (`#2` for a later mention). Later takeovers get `"exit": "gold"`.
+7. **Dry run.** `node .agents/skills/ryan-skills/scripts/build-ryan.mjs $P --dry` prints every beat and part with
+   the words spoken there. Read every line; fix every warning.
+8. **Build + QA.** `node .agents/skills/ryan-skills/scripts/build-ryan.mjs $P` then
+   `node .agents/skills/ryan-skills/scripts/qa-ryan.mjs $P`. Fix every ERROR (rebuild, rerun) and read every
+   warning. **Look at `work/qa/beats-sheet.png`**: one frame per beat, taken from the page itself.
+9. **Render**, from the project dir (`cd $P`): `npx hyperframes render . -o renders/<name>-render.mp4 --quality standard`
+   (a 7:45 edit takes ~7 min), then remux the mix with Apple AAC so the encode cannot push the peak over -1 dBTP:
+   `ffmpeg -i renders/<name>-render.mp4 -i assets/audio/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac_at -b:a 192k -ar 48000 -movflags +faststart -shortest renders/<name>.mp4`.
+10. **QA the render.** `node .agents/skills/ryan-skills/scripts/qa-ryan.mjs $P --render renders/<final>.mp4`
+    (black/white frames, one-frame pops, empty takeovers, loudness, peak), then look at the transition sheets and
+    strips in `work/qa/`. Record what was measured, watched and heard in `$P/VERIFY.md`.
+
+**Separate files** (no baked bubble): stack before cutting,
+`ffmpeg -i screen.mp4 -itsoffset <cam_offset> -i cam.mp4 -filter_complex "[0:v]scale=1920:1080,setsar=1[s];[1:v]scale=-2:1080,setsar=1[c];[s][c]hstack[v]" -map "[v]" -map 1:a -c:v libx264 -crf 16 -c:a aac work/stack.mp4`,
+cut that, split it back (`crop=1920:1080:0:0` → screen, `crop=iw-1920:1080:1920:0` → cam), then run prep-ryan with
+`"bubble": false` in `work/prep.json` and set `plan.cam` + `bubble.face` by hand.
 
 ## The style
 
 | Element | Spec |
 | --- | --- |
-| Canvas | 1920x1080, 30 fps; screen recording full frame (`fit: contain` for odd sizes) |
-| Palette | base = the app; graphics on #04060B with a gold glow (top) and navy glow (bottom); accent #FCD444 (sample from the product), edge #D9A00F, red #EF3E4F = no, green #2EC46B = done, bubble ring lime #A4CC74 |
-| Type | Inter 900 for titles, numbers (tabular) and labels; tracked uppercase gold kickers (0.32em); captions Inter 600 44 px |
-| Facecam bubble | 290 px circle or squircle (27 % radius), bottom-right 40 px in, 7 px lime ring, steady soft glow; part of the base layer: it never pops, shrinks or slides (owner: "the avatar animation should not be like that"); takeovers simply cover it, overlays dim the app under it; optional morph to a larger squircle when he shows something to camera |
-| Captions | one dark pill (rgba(38,39,43,.86), radius 16) 34 px above the bottom; ≤ 6 words / 34 chars; spoken words 100 %, unspoken 40 %; product names gold |
-| Motion | every entrance is a focus pull: blur 8-18 px → sharp, opacity, a short drift (cards 60 px up, chips 10 px), power3.out / expo.out, 0.4-0.75 s; never back.out or bounce (owner: "not as smooth as the reference"); the blur exists only while entering |
-| Takeover | the app CUTS to the dark takeover under a fast gold streak (crosses in ~0.2 s, whoosh); takeovers leave by a cut back to the app, the light-leak white flash (`exit: "flash"`), or, when another takeover follows, by dropping ~240 px out of frame as they blur (`drop`); the next takeover's cards rise from below the frame; captions hidden; the chapter wall drifts right to left |
-| Rise and settle (`riseIn`) | every card that comes up from below (title fan, chapter cards, compare phones) rises decelerating, travels PAST its spot, then eases back down onto it (owner: "smooth pop up coming down"). Measured on the reference by tracking card edges per frame: title cards rise ~0.46 s (power1.out) from below the frame, overshoot ~52 px, settle 0.4 s sine.inOut, then float up ~8 px; chapter cards rise 0.32 s (power2.out), overshoot ~60 px, settle 0.4 s; compare phones overshoot ~26 px. Verify a render by tracking the same edges on ours and the reference |
-| Frame-matched beats (first minute) | title: name letter by letter ~45 ms apart, four LARGE cards (320x532, a fan ~63 % of the width tucked under the name) rise from below with the outer cards first and their tilt easing out; counter: kicker, "$0" resolves from blur, ease-out count ~1.3 s, jagged gold chart revealed left→right through the second half, glow pulse on landing, label resolves word by word, dark pill, white-flash exit; compare: phones rise from below the frame, X stamps land at 2.3x blurred and snap in 0.2 s; phones: gold phone rises, side cards swing out from behind it, badge with ✦, then the sides blur away for an 8s–15s range slider with a running playhead and time; timeline: tile on the role word, company name sharpens on its own word; chapters: cards 410x253 at y 628 rise and settle; title band at y 330 over a dim, heavily blurred strip of separate 206x412 cards drifting right to left |
-| Opening (reference 0-3.3 s) | hook: the first card slowly pushes in; at each swap the next card lands on top oversized (1.3x), blurred and over-bright while a white light streak crosses the frame, then pops down to size and sharpens in ~0.3 s (owner: "the other card is popping down… with a white light sweep"), with a shutter tick; a low rumble bed under it all; name: gold streaks + rising zip, letters resolve one by one (R, RY, RYA, RYAN), cards rise, kicker last; exit: a warm light leak (orange → magenta → purple) blooms into a white flash on a riser + deep flash hit, then the app fades in from white (`exit: "flash"`, default for `title`; usable on any takeover). Owner: "get that transition like a white flash… and that sound instead of whooshing" |
-| Overlay | app dims to 42 % and blurs 6 px over 0.45 s; card 40 px radius focuses in (blur 14 → 0, 26 px rise, 0.65 s); timeline lines and dots run behind the tiles |
-| Pin | pill 118 px tall, gold disc icon, focuses in from 24 px above, then a gloss highlight sweeps across it; curved gold arrow draws in 0.45 s |
-| Counter | ease-out cubic over 1.6-2 s, per-frame text, gold chart line draws beneath, label and pill on their words, 1.08 bump on landing |
-| Sound | [references/sound-map.md](references/sound-map.md): one modern sampled sound per element (the kit's bundled SFX, layered and pitch-stepped; synthesized fallback), ducked, -14 LUFS, re-measured until it lands, through a 4x-oversampled true-peak limiter at -2 dBTP (headroom for the AAC encode) |
+| Canvas | 1920x1080, 30 fps; the screen recording full frame (`screen.crop` 16:9 for raw exports) |
+| Palette | graphics on #04060B with a gold glow (top) and navy glow (bottom); accent #FCD444 (sample from the product), edge #D9A00F, red #EF3E4F = no, green #2EC46B = done, bubble ring lime #A4CC74 |
+| Type | Inter 900 for titles, numbers (tabular) and labels; tracked uppercase gold kickers; captions Inter 600 44 px; `*word*` in titles = gold |
+| Facecam bubble | part of the base layer: never pops, shrinks or slides; takeovers cover it, overlays dim the app under it. A kept raw bubble: its own pixels, `ring: false`, `glow: "edge"`, its own size and corner, and its shape changes followed on the exact frame (`states` with `instant`, the bubble sound). A drawn bubble: 290 px circle, lime ring, steady glow |
+| Captions | one dark pill 34 px above the bottom; ≤ 6 words / 34 chars; spoken words 100 %, unspoken 40 %; brand names and prompt tokens gold |
+| Motion | every entrance a focus pull (blur → sharp, short drift, power3/expo out, 0.4-0.75 s); cards from below rise past their spot and settle back (`riseIn`); never bounce or back.out |
+| Takeover in | the app CUTS to the dark takeover under two gold streaks |
+| Takeover out | first minute: cut, `drop` into the next takeover, or the light-leak white flash (title, counter); after the first minute: `gold` (the scene softens and grows 4 % as gold streaks cross, the app is back behind them) |
+| Overlay | app dims and blurs 6 px over 0.45 s; card focuses in; fades out |
+| Pin | pill 118 px, gold disc icon, focuses in from above, gloss sweep; optional curved gold arrow |
+| Ending | `endslate`: the last frame dims (bubble stays), a gold line draws from the centre, "Thanks for watching" focuses in with a small kicker, one glint, fade to black. Nothing else (owner rejected the title again, a staircase recap, story endings) |
+| Sound | one sampled sound per element ([references/sound-map.md](references/sound-map.md)); the reference's own bubble pop on every rising card (title cards, compare phones, gold phone, chapter cards) and no other sound on them; no zips, no risers except into a white flash; effects -5 dB; no music; -14 LUFS, true peak ceiling -2.5 dBTP, Apple AAC |
 
-## Gates before delivery
+Frame-matched details of the first minute (measured on the reference, owner-checked): see the "Frame-matched"
+notes in [references/teardown.md](references/teardown.md) and the comments in `build-ryan.mjs` (hook swaps pop down
+oversized under a white streak; name letter by letter ~45 ms apart; title cards rise ~0.46 s, overshoot ~52 px,
+settle 0.4 s; counter ease-out ~1.3 s with the jagged gold chart; X stamps land at 2.3x in 0.2 s; chapter cards
+410x253 over a blurred wall drifting right to left).
 
-- Lint and preflight clean (0 errors, 0 warnings): media without an `id` renders frozen; too many heavy
-  CSS layers (blur filters, radial gradients) render black, which is why blurred backgrounds are made
-  offline and takeovers share one backdrop.
-- Dry run: every part lands on its own word; no beat overlaps; first-minute density 6-10.
-- Watch a 2 fps strip of the draft (`ffmpeg -i draft.mp4 -vf "fps=2,scale=320:-1,tile=6x8" strip_%02d.png`)
-  and full-size frames of every beat: no text over the chart line, card or bubble; no clipped titles;
-  chips uppercase; no caption flashes between back-to-back takeovers; the face is centred in the bubble.
-- Numbers on screen equal the numbers spoken.
-- Audio: `ffmpeg -i draft.mp4 -af ebur128=peak=true -f null -` gives about -14 LUFS and a peak below -1 dB;
-  look at a spectrogram of a counter: the tick ladder must be visible above the voice floor. Listen when an
-  audio-capable review is possible; record in VERIFY.md what was measured and what was heard.
+## The QA layer (qa-ryan.mjs)
+
+Run after every build and after the render; it exits 1 on any error and writes `work/qa/QA-REPORT.md`.
+
+| Check | Rule (the owner note or defect behind it) |
+| --- | --- |
+| S1-S6 page | nothing shows before its entrance; unique ids; real tween targets; no flicker; every video has an id; media present; no player borders on clips |
+| C1 words | the dry run is clean: every beat and part on its spoken words |
+| C2 formats | each graphic format once per video ("two animation be seen is off"); pins may repeat |
+| C3 first minute | 6-10 designed beats |
+| C4 pacing | a designed takeover/overlay at least every ~2.5 min after the first minute (error over 3.5 min: "why only at the beginning"); no takeovers back to back |
+| C5 exits | later takeovers leave on the gold light ("add an out transition"); takeovers under 9 s |
+| C6 ending | ends on the end slate, after the last word, with ~5 s to fade; no title or staircase after minute one |
+| C7 sound | no zips; risers only into a white flash; bubble pops on rising cards (the reference's own); effects ≤ -4 dB; no music |
+| C8 bubble | the plan follows the footage's own shape changes; a kept bubble has no drawn ring |
+| C9 numbers | every counter's value is spoken on it (values, not digit strings: "7:50 PM" is not $750) |
+| C10 layout | `hyperframes inspect` at every beat: no text spilling out of its box or the frame |
+| C11 look | `hyperframes snapshot` of every beat at its filled-in moment (all parts landed) → `work/qa/beats-sheet.png` (never sent to a vision API: `--describe false`) |
+| C13 freezes | a clip shorter than its beat freezes on its last frame: listed with how long (warning); fix by a longer or chained clip or a shorter beat |
+| K1-K2 | preflight passes; lint 0 errors (the generated-caption file-size warning is expected) |
+| R0-R6 render | duration; no black or stray white frames; no one-frame pops; no empty takeover; true peak < -1 dBTP, -14 ±1 LUFS; transition sheets + 2 fps strips to look at |
+
+Measurements are not a substitute for looking: read the beat sheet and the transition sheets, and say in VERIFY.md
+what was measured and what was watched or heard.
 
 ## Do not
 
-- Do not reuse the reference's footage, faces, UGC clips, logos or audio; the user's own recordings and
-  results go in.
+- Do not reuse the reference's footage, faces, UGC clips or logos. Its three bubble pops are the one exception the
+  owner asked for: they live only in the gitignored `raw-media/ryan-ref/` and each project's `assets/sfx/`.
 - Do not put graphics on music beats or invent numbers; every graphic is said.
-- Do not move the bubble or captions around; do not zoom the app (the reference never does).
-- No sound on progress-bar fills (owner: annoying); the fill is silent unless `"fillSound": true`.
-- Before showing a render, build reference-vs-ours 30 fps sheets of every beat in the first minute (same crop,
-  same time window) and fix any entrance, exit or layout that is not the same: the owner's standard is "the
-  replication of the reference's editing style; if an animation is not as smooth and polished, fix it".
-- Do not stack takeovers for more than ~9 s or fill the walkthrough with them; after the first minute use
-  pins and short overlays, plus one designed takeover at each real highlight (~every 1.5-2 minutes).
+- Do not move the bubble or captions; do not zoom the app; do not redraw a ring around the footage's own bubble.
+- Do not repeat a graphic format, end on anything but the end slate, or add music unless the owner supplies it.
+- No sound on progress-bar fills; no zips or risers on cards.
+- Do not stack takeovers over ~9 s or fill the walkthrough with them: it is still a tutorial.
 - Do not hand-edit `index.html`; change the plan and rebuild.
+- Never glob media into an ffmpeg `-i` (extra names become OUTPUTS and are overwritten); name one file.
 
 ## Files
 
-- [scripts/build-ryan.mjs](scripts/build-ryan.mjs): plan → `index.html` (one paused timeline), effects stem,
-  mix, `work/cues.json`; phrase-anchored times; `--dry` said-vs-shown report and warnings.
+- [scripts/build-ryan.mjs](scripts/build-ryan.mjs): plan → `index.html` (one paused timeline), effects stem, mix,
+  `work/cues.json`; phrase-anchored times; `--dry` said-vs-shown report and warnings.
+- [scripts/prep-ryan.mjs](scripts/prep-ryan.mjs): cut → screen/voice/cam, bubble box + shape changes, caption fixes,
+  the plan's media fields, `work/prep-check.png`.
+- [scripts/qa-ryan.mjs](scripts/qa-ryan.mjs): the check layer (build and render).
 - [scripts/ryan-sfx.mjs](scripts/ryan-sfx.mjs): the sound palette and stem renderer; `--palette <dir>` to audition.
-- [assets/ryan-kit.css](assets/ryan-kit.css): bubble, captions, tiers, cards, coins, phones, chips, pills.
-- [templates/ryan-plan.example.json](templates/ryan-plan.example.json): a 46 s plan that uses all 13 beat
-  types (the demo built and rendered when this skill was made).
+- [scripts/lift-ref-bubbles.py](scripts/lift-ref-bubbles.py): lifts the reference's three card pops into
+  `raw-media/ryan-ref/` (private, gitignored); the builder copies them into each project.
+- [assets/ryan-kit.css](assets/ryan-kit.css): bubble, captions, tiers, cards, phones, chips, pills, hub, checks,
+  prompt bar, vault, stairs, end slate.
+- [references/classic-recipe.md](references/classic-recipe.md): Classic's 22 beats, what triggered each, and the
+  recipe for a new video.
 - [references/plan-format.md](references/plan-format.md): every field and beat type.
 - [references/sound-map.md](references/sound-map.md): the sound for each element, levels, mix rules.
 - [references/teardown.md](references/teardown.md): the measured and watched breakdown of the reference.
+- [templates/ryan-plan.example.json](templates/ryan-plan.example.json): a 46 s demo plan (the first-minute types).

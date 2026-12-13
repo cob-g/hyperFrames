@@ -1,0 +1,344 @@
+<template id="s2-start-template">
+  <div id="s2-start-art" data-composition-id="s2-start" data-width="1920" data-height="1080">
+    <style>
+      #s2-start-art {
+        position: absolute;
+        inset: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        color: #F8FCFF;
+        background: #001D43;
+        font-family: Inter, sans-serif;
+      }
+      #s2-start-art .s2-light {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        background: radial-gradient(ellipse at 32% 43%, #003877 0%, #00387700 66%);
+      }
+      #s2-start-art .s2-chapter {
+        position: absolute;
+        inset: 0;
+        padding: 303px 180px 0;
+      }
+      #s2-start-art .s2-index {
+        margin: 0 0 20px 6px;
+        color: #00B0F3;
+        font: 600 28px/1 Inter, sans-serif;
+        letter-spacing: 3px;
+      }
+      #s2-start-art .s2-question,
+      #s2-start-art .s2-answer {
+        margin: 0;
+        font: 700 96px/1.04 Outfit, sans-serif;
+        letter-spacing: -3px;
+      }
+      #s2-start-art .s2-answer {
+        margin-top: 55px;
+        color: #00B0F3;
+        font-size: 150px;
+        letter-spacing: -4px;
+      }
+      #s2-start-art .s2-index,
+      #s2-start-art .s2-question,
+      #s2-start-art .s2-answer,
+      #s2-start-art .s2-listing {
+        opacity: 0;
+      }
+      #s2-start-art .s2-listing {
+        position: absolute;
+        top: 263px;
+        left: 1150px;
+        width: 488px;
+        padding: 20px 20px 22px;
+        border: 1px solid #7ED8FF64;
+        border-radius: 26px;
+        background: #003877D9;
+        box-shadow: 0 16px 40px #00122955;
+        transform-origin: 42% 60%;
+      }
+      #s2-start-art .s2-property-photo {
+        display: block;
+        width: 100%;
+        height: 184px;
+        border-radius: 14px;
+        object-fit: cover;
+      }
+      #s2-start-art .s2-property-details {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        padding: 16px 2px 12px;
+      }
+      #s2-start-art .s2-price {
+        font: 700 46px/1.05 Outfit, sans-serif;
+        letter-spacing: -1px;
+        font-variant-numeric: tabular-nums;
+      }
+      #s2-start-art .s2-bed {
+        color: #B8D0E8;
+        font-size: 24px;
+        font-weight: 500;
+      }
+      #s2-start-art .s2-figure-tag {
+        display: inline-block;
+        padding: 8px 16px;
+        border-radius: 999px;
+        color: #FFD38A;
+        background: #5A3F0E;
+        font: 600 20px/1 Inter, sans-serif;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+      }
+      #s2-start-art .s2-browser {
+        position: absolute;
+        z-index: 2;
+        top: 76px;
+        left: 50%;
+        width: 1128px;
+        height: 794px;
+        transform: translateX(-50%);
+        overflow: hidden;
+        opacity: 0;
+        border: 1px solid #B8D0E8;
+        border-radius: 28px;
+        background: #F4F9FE;
+        box-shadow: 0 23px 64px #00122975;
+      }
+      #s2-start-art .s2-app-viewport {
+        position: absolute;
+        inset: 17px 4px 3px;
+        overflow: hidden;
+        border-radius: 0 0 23px 23px;
+        background: #F8FCFF;
+      }
+      #s2-start-art .s2-app-camera {
+        position: absolute;
+        top: 0;
+        left: calc(50% - 559px);
+        width: 1118px;
+        aspect-ratio: 3840 / 2652;
+        transform-origin: 50% 0;
+      }
+      #s2-start-art .s2-plate {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      #s2-start-art .s2-ring {
+        position: absolute;
+        left: calc(var(--plate-x) * 100% / 3840);
+        top: calc(var(--plate-y) * 100% / 2652);
+        width: calc(var(--plate-w) * 100% / 3840);
+        height: calc(var(--plate-h) * 100% / 2652);
+        opacity: 0;
+        border: 2.8px solid #008AFA;
+        border-radius: 9px;
+        box-shadow: 0 0 0 1.4px #fff, 0 0 10px #00B0F368;
+        pointer-events: none;
+      }
+      #s2-start-art .s2-ring-nav {
+        border-width: 4px;
+        box-shadow: 0 0 0 2px #fff, 0 0 12px #00B0F380;
+      }
+      #s2-start-art .s2-thread-art {
+        position: absolute;
+        z-index: 3;
+        inset: 0;
+        opacity: 0;
+        overflow: visible;
+        pointer-events: none;
+      }
+      #s2-start-art .s2-thread {
+        fill: none;
+        stroke: #00B0F3;
+        stroke-width: 4px;
+        stroke-linecap: round;
+        filter: drop-shadow(0 0 8px #00B0F3);
+      }
+      #s2-start-art .s2-thread-point {
+        fill: #7ED8FF;
+        filter: drop-shadow(0 0 8px #00B0F3);
+      }
+      #s2-start-art .s2-host {
+        position: absolute;
+        z-index: 4;
+        top: 108px;
+        left: 1431px;
+        width: 150px;
+        height: 150px;
+        opacity: 0;
+        border-radius: 50%;
+        background: #001D43;
+        box-shadow: 0 9px 27px #001D435E;
+      }
+      #s2-start-art .s2-host-portrait {
+        position: relative;
+        display: block;
+        width: 100%;
+        height: 100%;
+        border: 3px solid #00B0F3;
+        border-radius: 50%;
+      }
+      #s2-start-art .s2-host-glow {
+        position: absolute;
+        inset: 0;
+        opacity: 0;
+        border-radius: 50%;
+        box-shadow: 0 0 0 3px #7ED8FF80, 0 0 20px #7ED8FFC9;
+      }
+    </style>
+
+    <div class="s2-light" data-layout-allow-overflow aria-hidden="true"></div>
+    <div class="s2-chapter" data-layout-allow-overflow>
+      <p class="s2-index">01</p>
+      <h1 class="s2-question">Where do I start?</h1>
+      <p class="s2-answer">With you.</p>
+      <div class="s2-listing">
+        <img class="s2-property-photo" src="assets/photo/banksia-front.jpg" alt="Front of the Banksia Street weatherboard house" />
+        <div class="s2-property-details">
+          <span class="s2-price">$720,000</span>
+          <span class="s2-bed">3 bed</span>
+        </div>
+        <span class="s2-figure-tag">Illustrative figures</span>
+      </div>
+    </div>
+
+    <div class="s2-browser">
+      <div class="s2-app-viewport">
+        <div class="s2-app-camera" data-layout-allow-overflow>
+          <img class="s2-plate" src="assets/plates/situation.png" width="3840" height="2652" alt="Proptix Situation step" />
+          <!-- Ring coordinates are in pixels of the original 3840 × 2652 plate. -->
+          <div class="s2-ring s2-ring-nav" style="--plate-x: 1387; --plate-y: 72; --plate-w: 89; --plate-h: 99"></div>
+          <div class="s2-ring" data-s2-row="goal" style="--plate-x: 221; --plate-y: 1768; --plate-w: 3578; --plate-h: 96"></div>
+          <div class="s2-ring" data-s2-row="capital" style="--plate-x: 221; --plate-y: 1424; --plate-w: 3578; --plate-h: 96"></div>
+          <div class="s2-ring" data-s2-row="time" style="--plate-x: 221; --plate-y: 1310; --plate-w: 3578; --plate-h: 96"></div>
+          <div class="s2-ring" data-s2-row="confidence" style="--plate-x: 221; --plate-y: 1655; --plate-w: 3578; --plate-h: 96"></div>
+        </div>
+      </div>
+    </div>
+
+    <svg class="s2-thread-art" viewBox="0 0 1920 1080" width="1920" height="1080" aria-hidden="true">
+      <defs>
+        <path class="s2-thread-chapter-geometry" d="M-24 483H1012C1106 483 1150 497 1220 484S1514 420 1726 391" />
+      </defs>
+      <path class="s2-thread" d="M-24 483H1012C1106 483 1150 497 1220 484S1514 420 1726 391C1825 376 1751 215 1574 215Q1524 215 1524 167V104Q1524 76 1496 76H424Q396 76 396 104V842Q396 870 424 870H1496Q1524 870 1524 842V215" />
+      <circle class="s2-thread-point" r="4" />
+    </svg>
+
+    <div class="s2-host" role="img" aria-label="Host placeholder">
+      <div class="s2-host-glow"></div>
+      <svg class="s2-host-portrait" viewBox="0 0 144 144" aria-hidden="true">
+        <defs>
+          <clipPath id="s2-host-circle"><circle cx="72" cy="72" r="72" /></clipPath>
+          <radialGradient id="s2-host-light" cx="50%" cy="34%" r="72%">
+            <stop offset="0" stop-color="#003877" />
+            <stop offset="1" stop-color="#001D43" />
+          </radialGradient>
+        </defs>
+        <g clip-path="url(#s2-host-circle)">
+          <rect width="144" height="144" fill="url(#s2-host-light)" />
+          <circle cx="72" cy="54" r="24" fill="#B8D0E8" />
+          <path d="M20 148V128C20 101 43 88 72 88S124 101 124 128V148Z" fill="#B8D0E8" />
+        </g>
+      </svg>
+    </div>
+
+    <script>
+      (() => {
+        const SLOT = 19;
+        const at = (absolute) => absolute - 45;
+        const scene = document.getElementById('s2-start-art');
+        const get = (selector) => scene.querySelector(selector);
+        const tl = gsap.timeline({ paused: true });
+        const light = get('.s2-light');
+        const chapter = get('.s2-chapter');
+        const question = get('.s2-question');
+        const listing = get('.s2-listing');
+        const browser = get('.s2-browser');
+        const camera = get('.s2-app-camera');
+        const host = get('.s2-host');
+        const hostGlow = get('.s2-host-glow');
+        const threadArt = get('.s2-thread-art');
+        const thread = get('.s2-thread');
+        const threadPoint = get('.s2-thread-point');
+        const listingEnd = get('.s2-thread-chapter-geometry').getTotalLength();
+        const frameEnd = thread.getTotalLength();
+        const line = { tail: 0, head: 1001 }; // starts drawn: continues Scene 01's line
+
+        function drawThread() {
+          thread.style.strokeDasharray = `${line.head - line.tail} ${frameEnd}`;
+          thread.style.strokeDashoffset = `${-line.tail}`;
+          const head = thread.getPointAtLength(line.head);
+          threadPoint.setAttribute('cx', head.x);
+          threadPoint.setAttribute('cy', head.y);
+        }
+        drawThread();
+
+        tl.to(light, { opacity: 0.59, scale: 1.04, duration: 4.5, ease: 'sine.inOut' }, at(45.12));
+        tl.set(threadArt, { opacity: 1 }, 0);
+        tl.to(line, { tail: 209, duration: 0.78, ease: 'sine.inOut', onUpdate: drawThread }, at(45.42));
+        tl.to(threadPoint, { opacity: 0, duration: 0.35, ease: 'sine.out' }, at(45.70));
+        tl.fromTo(get('.s2-index'), { x: -18 }, { x: 0, opacity: 1, duration: 0.35, ease: 'expo.out' }, at(45.25));
+        tl.fromTo(question, { y: 20 }, { y: 0, opacity: 1, duration: 0.42, ease: 'power3.out' }, at(45.32));
+        tl.to(chapter, { x: 6, duration: 3.76, ease: 'sine.inOut' }, at(45.70));
+        tl.fromTo(listing, { x: 40, y: 16, scale: 0.95, rotation: -1.8 }, {
+          x: 0, y: 0, scale: 1, rotation: 0, opacity: 0.94, duration: 0.39, ease: 'back.out(1.4)',
+        }, at(49.68));
+        tl.to(threadPoint, { opacity: 0.93, duration: 0.12, ease: 'sine.out' }, at(49.94));
+        tl.to(line, { head: listingEnd, duration: 0.5, ease: 'sine.inOut', onUpdate: drawThread }, at(49.96));
+        tl.to(listing, { opacity: 0.66, y: 8, duration: 0.47, ease: 'sine.inOut' }, at(50.22));
+        tl.to(listing, { y: 1, duration: 1.37, ease: 'sine.inOut' }, at(50.69));
+        tl.to(question, { opacity: 0.71, duration: 0.36, ease: 'sine.out' }, at(50.62));
+        tl.fromTo(get('.s2-answer'), { scale: 0.94, transformOrigin: 'left center' }, {
+          opacity: 1, scale: 1, duration: 0.4, ease: 'expo.out',
+        }, at(50.62));
+
+        // Keep one visible section of the thread as its head rounds the browser rim.
+        tl.to(line, { head: frameEnd, duration: 0.88, ease: 'power1.inOut', onUpdate: drawThread }, at(52.20));
+        tl.to(line, { tail: listingEnd + 430, duration: 0.74, ease: 'sine.inOut', onUpdate: drawThread }, at(52.24));
+        tl.to(chapter, { opacity: 0, y: -13, duration: 0.30, ease: 'power2.in' }, at(52.27));
+        tl.fromTo(browser, { clipPath: 'inset(0px 0px 790px 0px round 28px)' }, {
+          clipPath: 'inset(0px 0px 0px 0px round 28px)', opacity: 1, duration: 0.72, ease: 'power2.out',
+        }, at(52.40));
+        tl.set(browser, { clipPath: 'none' }, at(53.12));
+        tl.to(threadArt, { opacity: 0, duration: 0.25, ease: 'sine.out' }, at(52.99));
+        tl.fromTo(host, { x: 16, scale: 0.92 }, {
+          x: 0, scale: 1, opacity: 1, duration: 0.39, ease: 'power3.out',
+        }, at(52.89));
+
+        function highlight(ring, hit, release) {
+          tl.to(ring, { opacity: 1, duration: 0.13, ease: 'expo.out' }, at(hit));
+          tl.to(ring, { opacity: 0, duration: 0.23, ease: 'sine.inOut' }, at(release));
+        }
+        highlight(get('.s2-ring-nav'), 52.60, 53.68);
+        highlight(get('[data-s2-row="goal"]'), 55.90, 56.58);
+        highlight(get('[data-s2-row="capital"]'), 56.82, 57.92);
+        highlight(get('[data-s2-row="time"]'), 58.60, 59.43);
+        highlight(get('[data-s2-row="confidence"]'), 60.38, 61.20);
+
+        const push = { duration: 1.69, ease: 'sine.inOut' };
+        tl.to(browser, { width: 1638, ...push }, at(54.18));
+        tl.to(camera, { scale: 1.445, y: -235, ...push }, at(54.18));
+        tl.to(host, { x: 200, y: -26, ...push }, at(54.18));
+        tl.to(camera, { y: -231, duration: 5.12, ease: 'sine.inOut' }, at(55.87));
+
+        const pull = { duration: 1.32, ease: 'sine.inOut' };
+        tl.to(browser, { width: 1128, ...pull }, at(60.99));
+        tl.to(camera, { scale: 1, y: 0, ...pull }, at(60.99));
+        tl.to(host, { x: 0, y: 0, ...pull }, at(60.99));
+        tl.to(light, { scale: 1.065, opacity: 0.50, duration: 6.5, ease: 'sine.inOut' }, at(57.50));
+
+        for (const hit of [52.60, 55.42, 56.70, 58.24, 59.60]) {
+          tl.to(hostGlow, { opacity: 0.88, duration: 0.27, ease: 'sine.out' }, at(hit));
+          tl.to(hostGlow, { opacity: 0, duration: 0.52, ease: 'sine.inOut' }, at(hit + 0.27));
+        }
+
+        tl.to({}, { duration: SLOT }, 0);
+        window.__timelines = window.__timelines || {};
+        window.__timelines['s2-start'] = tl;
+      })();
+    </script>
+  </div>
+</template>

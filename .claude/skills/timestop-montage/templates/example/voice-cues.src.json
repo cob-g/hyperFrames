@@ -1,0 +1,257 @@
+{
+ "note": "Hero lines (kind hero) and announcer calls (kind call). src = voiced region on the separated voice stem; at = output time; words = [word, source time]; key = the word that gets the glow. Only type lines whose wording is confirmed.",
+ "cues": [
+  {
+   "id": "trap",
+   "kind": "hero",
+   "src": [
+    625.96,
+    629.2
+   ],
+   "at": 0.9,
+   "gain": 1.0,
+   "text": "Who will have the fortune of stepping on my trap?",
+   "key": "trap?",
+   "words": [
+    [
+     "Who",
+     625.96
+    ],
+    [
+     "will",
+     626.12
+    ],
+    [
+     "have",
+     626.3
+    ],
+    [
+     "the",
+     626.55
+    ],
+    [
+     "fortune",
+     626.77
+    ],
+    [
+     "of",
+     627.29
+    ],
+    [
+     "stepping",
+     627.51
+    ],
+    [
+     "on",
+     628.2
+    ],
+    [
+     "my",
+     628.37
+    ],
+    [
+     "trap?",
+     628.54
+    ]
+   ]
+  },
+  {
+   "id": "waves",
+   "kind": "hero",
+   "src": [
+    255.79,
+    258.42
+   ],
+   "at": 5.0,
+   "gain": 1.0,
+   "text": "How many waves of attack can you survive?",
+   "key": "survive?",
+   "words": [
+    [
+     "How",
+     255.8
+    ],
+    [
+     "many",
+     255.95
+    ],
+    [
+     "waves",
+     256.26
+    ],
+    [
+     "of",
+     256.69
+    ],
+    [
+     "attack",
+     256.86
+    ],
+    [
+     "can",
+     257.44
+    ],
+    [
+     "you",
+     257.68
+    ],
+    [
+     "survive?",
+     257.95
+    ]
+   ]
+  },
+  {
+   "id": "perfect",
+   "kind": "call",
+   "src": [
+    278.02,
+    279.07
+   ],
+   "at": 19.55,
+   "gain": 0.75
+  },
+  {
+   "id": "spree",
+   "kind": "call",
+   "src": [
+    314.45,
+    315.75
+   ],
+   "at": 22.95,
+   "gain": 0.75
+  },
+  {
+   "id": "lurk",
+   "kind": "hero",
+   "src": [
+    362.92,
+    365.44
+   ],
+   "at": 24.4,
+   "gain": 1.0,
+   "text": "I feel power lurking within me.",
+   "key": "power",
+   "words": [
+    [
+     "I",
+     362.92
+    ],
+    [
+     "feel",
+     363.12
+    ],
+    [
+     "power",
+     363.4
+    ],
+    [
+     "lurking",
+     364.0
+    ],
+    [
+     "within",
+     364.84
+    ],
+    [
+     "me.",
+     365.2
+    ]
+   ]
+  },
+  {
+   "id": "instant",
+   "kind": "call",
+   "src": [
+    398.4,
+    399.8
+   ],
+   "at": 30.05,
+   "gain": 0.7
+  },
+  {
+   "id": "unstop",
+   "kind": "call",
+   "src": [
+    419.45,
+    421.12
+   ],
+   "at": 33.1,
+   "gain": 0.7
+  },
+  {
+   "id": "double",
+   "kind": "call",
+   "src": [
+    421.63,
+    423.91
+   ],
+   "at": 43.35,
+   "gain": 0.8
+  },
+  {
+   "id": "godlike",
+   "kind": "call",
+   "src": [
+    517.79,
+    519.52
+   ],
+   "at": 46.6,
+   "gain": 0.8
+  },
+  {
+   "id": "legendary",
+   "kind": "call",
+   "src": [
+    558.98,
+    560.59
+   ],
+   "at": 49.45,
+   "gain": 0.85
+  },
+  {
+   "id": "abyss",
+   "kind": "hero",
+   "src": [
+    568.28,
+    570.22
+   ],
+   "at": 52.35,
+   "gain": 1.0
+  },
+  {
+   "id": "forms",
+   "kind": "hero",
+   "src": [
+    757.8,
+    761.53
+   ],
+   "at": 54.5,
+   "gain": 1.0,
+   "text": "...more than one form. So do I.",
+   "key": "So do I.",
+   "words": [
+    [
+     "\u2026more",
+     758.86
+    ],
+    [
+     "than",
+     759.3
+    ],
+    [
+     "one",
+     759.74
+    ],
+    [
+     "form.",
+     760.07
+    ],
+    [
+     "So do I.",
+     760.82
+    ]
+   ]
+  }
+ ]
+}

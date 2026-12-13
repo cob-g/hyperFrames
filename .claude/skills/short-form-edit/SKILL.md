@@ -254,7 +254,8 @@ human reactions where they support the story.
    audio. Animate the footage wrapper. Deterministic canvas or CSS 3D is fine;
    use genuine rendered 3D when the metaphor needs it. The framework is a tool,
    not an aesthetic. Preserve editable source.
-4. Source or generate an instrumental bed with clear narration space. Save its
+4. Use [sound-design](../sound-design/SKILL.md) for the local sound library and
+   soundtrack finishing workflow. Source or generate an instrumental bed with clear narration space. Save its
    provenance. Normalize the voice before mixing; start the bed roughly 14-20 dB
    below voice, then adjust to the actual track. Duck under speech, fade cleanly,
    and measure the final mix. Aim around -16 LUFS and <= -1 dBTP, adapting to
