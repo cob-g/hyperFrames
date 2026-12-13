@@ -1,0 +1,6 @@
+{"id": "mixer.setStrip", "params": {"strip": "A1", "muted": true}}
+{"id": "mixer.setStrip", "params": {"strip": "A2", "muted": false}}
+{"id": "mixer.setStrip", "params": {"strip": "A3", "muted": true}}
+{"id": "mixer.setStrip", "params": {"strip": "A4", "muted": true}}
+{"id": "mixer.setStrip", "params": {"strip": "A5", "muted": true}}
+{"id": "mixer.setStrip", "params": {"strip": "A6", "muted": true}}

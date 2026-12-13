@@ -1,0 +1,219 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S05 Five Launch lessons</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  /* gag: the garish challenge banner */
+  #gag { position: absolute; left: 300px; top: 300px; width: 1320px; height: 480px; }
+  #burst { position: absolute; left: 330px; top: -90px; }
+  #banner { position: absolute; left: 70px; top: 160px; font: 400 128px/1 var(--loud); color: #1b0e08; background: var(--warm); padding: 30px 54px 22px; border-radius: 16px; white-space: nowrap;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .5), 0 0 0 8px #ffb27a; transform: rotate(-7deg); }
+  .stk { position: absolute; font: 400 54px/1 var(--loud); color: #1b0e08; background: #ffd166; padding: 16px 26px 12px; border-radius: 12px; white-space: nowrap; box-shadow: 0 12px 30px rgba(0, 0, 0, .4); }
+  #headline { left: 192px; top: 340px; width: 1400px; font: 500 76px/1.12 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+
+  /* giant numbered list on a tilted plane */
+  #listWrap { position: absolute; inset: 0; perspective: 1700px; perspective-origin: 50% 30%; }
+  #plane { position: absolute; left: 210px; top: 0; width: 1500px; height: 1080px; transform-style: preserve-3d; }
+  #track { position: absolute; left: 0; top: 0; width: 1500px; transform-style: preserve-3d; }
+  .lrow { position: absolute; left: 0; height: 240px; width: 1500px; display: flex; align-items: center; gap: 46px; }
+  .lrow .n { flex: none; width: 290px; font: 800 240px/1 var(--sans); letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 3px rgba(185, 154, 240, .6); text-align: right; }
+  .lrow .t { font: 500 64px/1.05 var(--sans); letter-spacing: -.02em; white-space: nowrap; opacity: 0; }
+  .lrow .t b { font-weight: 800; color: var(--violet-ink); }
+  #pin { position: absolute; left: 1050px; top: 22px; display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 40px; background: var(--violet); font: 600 36px/1 var(--sans); white-space: nowrap; box-shadow: 0 12px 30px rgba(0, 0, 0, .45); opacity: 0; }
+  #frameBox { position: absolute; left: 0; top: 0; }
+  #fwLabel { position: absolute; left: 450px; top: 112px; opacity: 0; }
+
+  .bubble { left: 230px; top: 760px; }
+
+  /* two tracks: Launch, and the opportunity that keeps moving */
+  .trk { position: absolute; left: 192px; width: 1536px; height: 160px; }
+  .trk .lab { position: absolute; left: 0; top: 50px; font: 800 52px/1 var(--sans); letter-spacing: -.02em; }
+  .trk .line { position: absolute; left: 430px; right: 20px; top: 78px; height: 8px; border-radius: 4px; background: rgba(169, 179, 204, .3); transform-origin: 0 50%; }
+  .trk .fillb { position: absolute; left: 430px; top: 78px; height: 8px; width: 0; border-radius: 4px; background: var(--violet-ink); }
+  .node { position: absolute; top: 50px; width: 64px; height: 64px; margin-left: -32px; border-radius: 50%; background: var(--navy-2); border: 4px solid var(--violet-ink); box-sizing: border-box; display: flex; align-items: center; justify-content: center; font: 800 36px/1 var(--sans); }
+  .node .nf { position: absolute; inset: -4px; border-radius: 50%; background: var(--violet); transform: scale(0); }
+  .node b { position: relative; }
+  #trkA { top: 250px; } #trkB { top: 620px; }
+  #you { position: absolute; left: 430px; top: -42px; margin-left: -62px; width: 124px; display: flex; flex-direction: column; align-items: center; opacity: 0; }
+  #you span { font: 700 36px/1 var(--sans); background: var(--violet-ink); color: #0a1430; padding: 10px 18px; border-radius: 30px; }
+  #you i { width: 0; height: 0; border: 12px solid transparent; border-top: 16px solid var(--violet-ink); }
+  #opp { position: absolute; left: 430px; top: -6px; margin-left: -40px; width: 390px; height: 176px; box-sizing: border-box; padding: 26px 30px; opacity: 0; }
+  #opp .hd { display: flex; align-items: center; gap: 18px; font: 600 40px/1 var(--sans); }
+  #opp .hd i { width: 54px; height: 54px; border-radius: 14px; background: var(--violet); display: flex; align-items: center; justify-content: center; }
+  #opp .bar { margin-top: 26px; height: 16px; border-radius: 8px; background: rgba(169, 179, 204, .3); overflow: hidden; }
+  #opp .bar b { display: block; height: 100%; width: 25%; background: var(--violet-ink); border-radius: 8px; }
+  #supp { position: absolute; top: 470px; opacity: 0; }
+  .tagp { position: absolute; display: flex; align-items: center; gap: 18px; padding: 22px 34px; border-radius: 60px; }
+  .tagp i { width: 22px; height: 22px; border-radius: 50%; background: var(--violet-ink); box-shadow: 0 0 18px rgba(185, 154, 240, .9); }
+  #tracksTag { left: 192px; top: 900px; }
+</style>
+</head>
+<body>
+<div class="stage" id="s05" data-composition-id="s05" data-start="0" data-duration="38.4667" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate"><video id="v-d14" src="media/desk-D14.mp4" data-start="28.6333" data-duration="1.6334" data-track-index="1" muted playsinline></video></div>
+
+  <!-- gag: not another seven-day challenge -->
+  <div id="gag">
+    <svg id="burst" width="700" height="700" viewBox="-350 -350 700 700" style="opacity:0"><path id="burstPath" fill="#ffb27a" opacity=".9"/></svg>
+    <div id="banner" style="opacity:0">7-DAY CHALLENGE!!!</div>
+    <div class="stk" id="st1" style="left:40px;top:20px;transform:rotate(-12deg);opacity:0">DAY 1 OF 7</div>
+    <div class="stk" id="st2" style="left:1010px;top:380px;transform:rotate(9deg);opacity:0">NO DAYS OFF!</div>
+  </div>
+  <div class="abs" id="headline"><span>A</span><span class="em">short</span><span class="em">activation</span><span class="em">sequence,</span><span>not</span><span>another</span><span>seven-day</span><span>challenge.</span></div>
+
+  <!-- five Launch lessons -->
+  <div id="listWrap" style="opacity:0">
+    <div id="plane"><div id="track">
+      <div class="lrow" id="l1" style="top:350px"><div class="n">01</div><div class="t">Welcome to <b>Operator</b></div></div>
+      <div class="lrow" id="l2" style="top:620px"><div class="n">02</div><div class="t">Confirm your strategy and readiness</div></div>
+      <div class="lrow" id="l3" style="top:890px"><div class="n">03</div><div class="t">Your 90-day execution plan</div></div>
+      <div class="lrow" id="l4" style="top:1160px"><div class="n">04</div><div class="t"><b>Orbit:</b> weekly work and accountability</div></div>
+      <div class="lrow" id="l5" style="top:1430px"><div class="n">05</div><div class="t">Activate your first actions</div></div>
+      <div id="pin" style="top:400px"><svg width="26" height="34" viewBox="0 0 26 34"><path d="M13 33 C13 33 2 19 2 12 A11 11 0 0 1 24 12 C24 19 13 33 13 33 Z" fill="#f4f6fb"/><circle cx="13" cy="12" r="4.5" fill="#8454c0"/></svg>You are here</div>
+    </div></div>
+  </div>
+  <svg id="frameBox" width="1920" height="1080" viewBox="0 0 1920 1080"><rect id="fwRect" x="420" y="150" width="1100" height="800" rx="40" fill="none" stroke="#b99af0" stroke-width="6" opacity="0"/></svg>
+  <div class="abs kicker" id="fwLabel" style="background:#0c1838;padding:6px 18px">Framework</div>
+
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+
+  <!-- not a waiting room: Launch and the live opportunity move together -->
+  <div id="tracks" class="fill" style="opacity:0">
+    <div class="trk" id="trkA"><div class="lab">Launch</div><div class="line"></div><div class="fillb" id="fillA"></div>
+      <div class="node" style="left:430px"><i class="nf"></i><b>1</b></div><div class="node" style="left:701px"><i class="nf"></i><b>2</b></div>
+      <div class="node" style="left:972px"><i class="nf"></i><b>3</b></div><div class="node" style="left:1243px"><i class="nf"></i><b>4</b></div>
+      <div class="node" style="left:1514px"><i class="nf"></i><b>5</b></div>
+      <div id="you"><span>You</span><i></i></div></div>
+    <div class="trk" id="trkB"><div class="lab" style="font-size:44px;top:56px">Your deal</div><div class="line"></div><div class="fillb" id="fillB"></div>
+      <div class="glass" id="opp" style="border-radius:22px"><div class="hd"><i><svg width="30" height="30" viewBox="0 0 100 100"><path d="M14 46 L50 14 L86 46 V88 H14 Z" fill="none" stroke="#f4f6fb" stroke-width="10" stroke-linejoin="round"/></svg></i>Opportunity</div><div class="bar"><b id="oppBar"></b></div></div></div>
+    <div class="tagp glass" id="supp"><i></i><span class="label">Support</span></div>
+    <svg class="abs" style="left:0;top:0" width="1920" height="1080"><path id="suppLink" d="M0 0" fill="none" stroke="#b99af0" stroke-width="5" stroke-dasharray="6 12" stroke-linecap="round" opacity="0"/></svg>
+    <div class="abs illustration-tag" id="tracksTag" style="opacity:0">Illustration</div>
+  </div>
+
+  <svg class="cursor" id="cur" viewBox="0 0 50 70" style="opacity:0"><path d="M6 4 L6 52 L18 41 L26 60 L34 56 L26 38 L42 38 Z" fill="#fff" stroke="#0a1430" stroke-width="3.2" stroke-linejoin="round"/></svg>
+  <div class="ripple" id="rip"></div>
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s05", O = 166.6, D = 38.4667;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  // ---- gag: "7-DAY CHALLENGE!!!" slams in and gets swiped away before the lesson starts
+  let d = ""; for (let i = 0; i < 28; i++) { const a = (i / 28) * Math.PI * 2, r = i % 2 ? 190 : 330; d += (i ? "L" : "M") + (Math.cos(a) * r).toFixed(1) + " " + (Math.sin(a) * r).toFixed(1) + " "; }
+  document.getElementById("burstPath").setAttribute("d", d + "Z");
+  const s0 = 0.06;
+  tl.fromTo("#banner", { opacity: 0, scale: 1.7 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.out" }, s0);
+  tl.fromTo("#burst", { opacity: 0, scale: 0.3, rotation: -20 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.3, ease: "back.out(1.6)" }, s0 + 0.05);
+  tl.to("#burst", { rotation: 14, duration: 1.4, ease: "none" }, s0 + 0.35);
+  tl.fromTo("#gag", { x: 0 }, { keyframes: [{ x: -14, duration: 0.04 }, { x: 12, duration: 0.05 }, { x: -6, duration: 0.05 }, { x: 0, duration: 0.06 }] }, s0 + 0.18);
+  tl.fromTo("#st1", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.16, ease: "power4.out" }, s0 + 0.32);
+  tl.fromTo("#st2", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.16, ease: "power4.out" }, s0 + 0.46);
+  const sw = h(K.p5_this) - 0.12;
+  tl.set("#cur", { opacity: 1, x: 1800, y: 1000 }, 0.55);
+  P.cursorTo(tl, "#cur", 0.57, 1450, 560, 0.62);
+  P.click(tl, "#cur", "#rip", sw - 0.07);
+  tl.set("#rip", { x: 1450, y: 560 }, 0);
+  tl.to("#gag", { x: 1500, rotation: 9, opacity: 0, filter: "blur(12px)", duration: 0.2, ease: "power3.in" }, sw);
+  tl.to("#cur", { x: 2000, y: 520, duration: 0.2, ease: "power3.in" }, sw);
+  tl.set("#cur", { opacity: 0 }, sw + 0.22);
+
+  // what remains: the headline
+  gsap.set("#headline span", { opacity: 0 });
+  tl.fromTo("#headline span", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out", stagger: 0.06, immediateRender: false }, sw + 0.22);
+  const five = h(K.p5_five);
+  tl.to("#headline", { opacity: 0, y: -110, scale: 0.8, duration: 0.42, ease: "power3.in", transformOrigin: "0 0" }, five + 0.55);
+
+  // ---- the giant numbered list: one row per lesson, landing on its words, with depth blur
+  gsap.set("#plane", { rotationX: 34, transformOrigin: "50% 470px" });
+  const rows = ["#l1", "#l2", "#l3", "#l4", "#l5"];
+  const focus = (i, t, dur) => {
+    tl.to("#track", { y: -270 * i, duration: dur, ease: "power3.inOut" }, t);
+    rows.forEach((r, j) => {
+      const dd = Math.abs(j - i);
+      tl.to(r, { filter: "blur(" + Math.min(dd * 3.5, 10) + "px)", opacity: dd === 0 ? 1 : Math.max(0.28, 0.75 - dd * 0.18), duration: dur, ease: "power2.inOut" }, t);
+    });
+  };
+  tl.set("#listWrap", { opacity: 1 }, five);
+  gsap.set("#track", { y: 420 });
+  tl.fromTo(".lrow", { opacity: 0, z: -200 }, { opacity: 0.6, z: 0, duration: 0.5, ease: "power3.out", stagger: 0.07, immediateRender: false }, five);
+  focus(0, five + 0.55, 1.1);
+  const land = (r, t) => {
+    tl.to(r + " .n", { color: "#b99af0", webkitTextStrokeColor: "rgba(185,154,240,0)", duration: 0.3, ease: "power2.out" }, t);
+    tl.fromTo(r + " .t", { opacity: 0, x: -50 }, { opacity: 1, x: 0, duration: 0.4, ease: "expo.out", immediateRender: false }, t);
+  };
+  land("#l1", h(K.p5_first));
+  tl.fromTo("#pin", { opacity: 0, y: -40, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.37, ease: "back.out(1.8)" }, h(K.p5_here));
+  tl.to("#pin", { y: -10, duration: 0.5, ease: "sine.inOut", repeat: 5, yoyo: true }, h(K.p5_here) + 0.4);
+  [[1, K.p5_next, K.p5_confirm], [2, K.p5_then, K.p5_90], [3, K.p5_after, K.p5_orbit], [4, K.p5_finally, K.p5_activate]].forEach(([i, mv, w]) => {
+    focus(i, h(mv), 0.9);
+    land(rows[i], h(w));
+  });
+  // "agree what should happen next": the camera eases back; "These lessons are a framework": the whole list
+  tl.to("#track", { y: -940, duration: 2.0, ease: "power2.inOut" }, g(191.63));
+  tl.to("#plane", { rotationX: 22, scale: 0.86, duration: 2.0, ease: "power2.inOut" }, g(191.63));
+  const these = h(K.p5_these);
+  tl.to("#track", { y: -540, duration: 0.9, ease: "power3.inOut" }, these);
+  tl.to("#plane", { rotationX: 10, scale: 0.58, y: 70, duration: 0.9, ease: "power3.inOut" }, these);
+  rows.forEach((r) => tl.to(r, { filter: "blur(0px)", opacity: 1, duration: 0.7, ease: "power2.out" }, these));
+  const fw = h(K.p5_framework);
+  const R = document.getElementById("fwRect"), RL = 2 * (1100 + 800);
+  gsap.set(R, { strokeDasharray: RL + " " + (RL + 40), strokeDashoffset: RL });
+  tl.set(R, { opacity: 1 }, fw - 0.5);
+  tl.to(R, { strokeDashoffset: 0, duration: 0.6, ease: "power2.inOut" }, fw - 0.5);
+  // short pop: it has to finish before the cut to D14 at 28.633 s, or its tail re-shows the label after the hide
+  P.pop(tl, "#fwLabel", fw, { to: { duration: 0.25 } });
+  tl.set(["#listWrap", "#frameBox", "#fwLabel"], { opacity: 0 }, g(195.2333));
+
+  // ---- bubble on the desk: the doubt the next line answers
+  P.bubble(tl, document.getElementById("bub"), "So I wait till Lesson 5?", g(195.2333) + 0.04, null);
+  tl.set("#bub", { opacity: 0 }, g(196.8667));
+
+  // ---- "They are not a waiting room": Launch and your deal move at the same time
+  const tr = g(196.8667);
+  tl.set("#tracks", { opacity: 1 }, tr);
+  tl.fromTo("#trkA .line", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power3.out" }, tr);
+  P.slide(tl, "#trkA .lab", tr, -40, 0, "expo.out");
+  tl.fromTo("#trkA .node", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.8)", stagger: 0.07 }, tr + 0.1);
+  tl.fromTo("#you", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.36, ease: "back.out(1.8)" }, tr + 0.55);
+  const wr = h(K.p5_waiting);
+  tl.fromTo("#trkB .line", { scaleX: 0 }, { scaleX: 1, duration: 0.55, ease: "power3.out" }, wr);
+  P.slide(tl, "#trkB .lab", wr, -40, 0, "expo.out");
+  const op = h(K.p5_opportunity);
+  P.pop(tl, "#opp", op);
+  tl.fromTo("#tracksTag", { opacity: 0 }, { opacity: 1, duration: 0.3 }, op + 0.2);
+  const kp = h(K.p5_keep);
+  tl.to("#opp", { x: 560, duration: 1.4, ease: "power2.inOut" }, kp);
+  tl.to("#fillB", { width: 560, duration: 1.4, ease: "power2.inOut" }, kp);
+  tl.to("#oppBar", { width: "70%", duration: 1.4, ease: "power2.inOut" }, kp);
+  const sp = h(K.p5_support);
+  gsap.set("#supp", { left: 1080 });
+  tl.set("#suppLink", { attr: { d: "M1230 560 C1230 590 1250 600 1250 640" }, opacity: 1 }, sp);
+  P.pop(tl, "#supp", sp);
+  const cl = h(K.p5_completelaunch);
+  const nodes = gsap.utils.toArray("#trkA .node");
+  nodes.forEach((n, i) => {
+    tl.to("#you", { x: 271 * i, duration: 0.14, ease: "power2.out" }, cl + i * 0.13);
+    tl.to(n.querySelector(".nf"), { scale: 1, duration: 0.16, ease: "back.out(2)" }, cl + i * 0.13 + 0.04);
+  });
+  tl.to("#fillA", { width: 1084, duration: 0.56, ease: "none" }, cl);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

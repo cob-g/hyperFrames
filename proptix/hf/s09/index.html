@@ -1,0 +1,210 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S09 Weekly rhythm</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  .bubble { left: 1040px; top: 770px; }
+  #headline { left: 610px; top: 410px; width: 700px; text-align: center; font: 500 54px/1.14 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+
+  /* calendar packed with meetings */
+  #cal { left: 300px; top: 180px; width: 1320px; height: 760px; box-sizing: border-box; padding: 34px 40px; }
+  .dcol { position: absolute; top: 120px; width: 232px; height: 600px; }
+  .dcol .dh { font: 600 38px/1 var(--sans); color: var(--mist); text-align: center; margin-bottom: 18px; }
+  .mt { position: absolute; left: 6px; right: 6px; height: 74px; border-radius: 12px; background: rgba(169, 179, 204, .32); border-left: 6px solid rgba(169, 179, 204, .8); }
+  .mt.keep { background: rgba(132, 84, 192, .55); border-left-color: var(--violet-ink); }
+
+  /* the loop */
+  #loop { position: absolute; inset: 0; transform-origin: 50% 55%; }
+  .nd { position: absolute; width: 440px; height: 116px; margin: -58px 0 0 -220px; box-sizing: border-box; border-radius: 26px; display: flex; align-items: center; gap: 20px; padding: 0 28px; }
+  .nd .no { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--violet); display: flex; align-items: center; justify-content: center; font: 800 34px/1 var(--sans); }
+  .nd .t { font: 700 40px/1.05 var(--sans); letter-spacing: -.015em; }
+  #n1 { left: 520px; top: 320px; } #n2 { left: 1400px; top: 320px; } #n3 { left: 1400px; top: 800px; } #n4 { left: 520px; top: 800px; }
+  .dt { position: absolute; left: 960px; width: 560px; margin-left: -280px; display: flex; justify-content: center; }
+  .dt span { display: flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 40px; font: 500 38px/1 var(--sans); background: rgba(132, 84, 192, .3); border: 2px solid rgba(185, 154, 240, .55); white-space: nowrap; }
+  #pulse { filter: drop-shadow(0 0 12px #b99af0); }
+
+  /* activity graph */
+  #graph { position: absolute; inset: 0; }
+  #gsvg path { fill: none; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; }
+  .glab { position: absolute; font: 600 40px/1 var(--sans); white-space: nowrap; opacity: 0; }
+  .glab.loudw { font: 400 56px/1 var(--loud); text-transform: uppercase; color: #1b0e08; background: var(--warm); padding: 12px 20px 8px; border-radius: 10px; transform: rotate(-4deg); }
+
+  /* measurable progress */
+  #prog { position: absolute; inset: 0; }
+  #psvg path { fill: none; stroke: var(--violet-ink); stroke-width: 8; stroke-linecap: round; stroke-linejoin: round; }
+  #pages { position: absolute; left: 1380px; top: 330px; width: 300px; height: 360px; }
+  #pages i { position: absolute; width: 230px; height: 300px; border-radius: 12px; background: #c9cfdf; box-shadow: 0 10px 24px rgba(0, 0, 0, .4); }
+
+  .checklist { }
+</style>
+</head>
+<body>
+<div class="stage" id="s09" data-composition-id="s09" data-start="0" data-duration="39.6333" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate"><video id="v-d20" src="media/desk-D20.mp4" data-start="0" data-duration="2.6333" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-d20b" src="media/desk-D20b.mp4" data-start="8.4" data-duration="1.7" data-track-index="1" muted playsinline></video></div>
+
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+
+  <!-- a week packed with meetings pops down to four blocks -->
+  <div class="abs glass" id="cal" style="opacity:0"></div>
+
+  <!-- review, act, report, repeat -->
+  <div id="loop" style="opacity:0">
+    <div class="abs" id="headline" style="opacity:0"><span>Review</span><span>your</span><span>work,</span><span>act</span><span>on</span><span>priorities,</span><span>report</span><span>evidence,</span><span class="em">repeat.</span></div>
+    <svg class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+      <path id="circuit" d="M520 320 H1400 V800 H520 Z" fill="none" stroke="rgba(185,154,240,.45)" stroke-width="5" stroke-dasharray="4 14" stroke-linejoin="round"/>
+      <circle id="pulse" r="14" fill="#f4f6fb" opacity="0"/>
+    </svg>
+    <div class="nd glass" id="n1" style="opacity:0"><div class="no">1</div><div class="t">Most important action</div></div>
+    <div class="nd glass" id="n2" style="opacity:0"><div class="no">2</div><div class="t">Research and follow-up</div></div>
+    <div class="nd glass" id="n3" style="opacity:0"><div class="no">3</div><div class="t">The right session</div></div>
+    <div class="nd glass" id="n4" style="opacity:0"><div class="no">4</div><div class="t">Review the evidence</div></div>
+    <div class="dt" id="d3a" style="top:420px;opacity:0"><span>A decision</span></div>
+    <div class="dt" id="d3b" style="top:520px;opacity:0"><span>A second view</span></div>
+    <div class="dt" id="d3c" style="top:620px;opacity:0"><span>Specialist input</span></div>
+    <div class="dt" id="d4a" style="top:420px;opacity:0"><span>Done</span></div>
+    <div class="dt" id="d4b" style="top:520px;opacity:0"><span>Blocked</span></div>
+    <div class="dt" id="d4c" style="top:620px;opacity:0"><span>Comes next</span></div>
+  </div>
+
+  <!-- sustainable rhythm vs a frantic burst and two weeks of silence -->
+  <div id="graph" style="opacity:0">
+    <svg id="gsvg" class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+      <path d="M200 760 H1720" stroke="rgba(169,179,204,.35)" style="stroke-width:3"/>
+      <path id="gp1" stroke="#b99af0"/><path id="gp2" stroke="#ff7a4d"/><path id="gp3" stroke="#a9b3cc"/><path id="gp4" stroke="#b99af0"/>
+    </svg>
+    <div class="glab" id="gl1" style="left:220px;top:400px;color:#b99af0">Steady rhythm</div>
+    <div class="glab loudw" id="gl2" style="left:690px;top:250px">Frantic!!</div>
+    <div class="glab" id="gl3" style="left:1100px;top:792px;color:#a9b3cc">Two weeks of silence</div><!-- below the baseline: the returning pulse rises from x 1460 above it -->
+  </div>
+
+  <!-- measurable progress -->
+  <div id="prog" style="opacity:0">
+    <svg id="psvg" class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+      <path d="M220 820 H1700" style="stroke:rgba(169,179,204,.35);stroke-width:3"/>
+      <path id="stair" d="M240 800 L420 800 L420 700 L620 700 L620 600 L820 600 L820 500 L1020 500 L1020 400 L1220 400 L1220 300"/>
+      <g id="mdots" fill="#f4f6fb"><circle cx="420" cy="700" r="13"/><circle cx="620" cy="600" r="13"/><circle cx="820" cy="500" r="13"/><circle cx="1020" cy="400" r="13"/><circle cx="1220" cy="300" r="13"/></g>
+    </svg>
+    <div class="abs" id="mp" style="left:240px;top:250px;font:800 64px/1 var(--sans);letter-spacing:-.03em;opacity:0">Measurable <span style="color:#b99af0">progress</span></div>
+    <div id="pages" style="opacity:0"><i style="left:0;top:40px;transform:rotate(-8deg)"></i><i style="left:30px;top:20px;transform:rotate(3deg)"></i><i style="left:60px;top:0;transform:rotate(-2deg)"></i></div>
+  </div>
+
+  <!-- checklist from scene 08 leaves the corner -->
+  <div class="checklist" id="check">
+    <div class="panel glass" id="ckPanel"></div>
+    <div class="row"><div class="box"><i class="fillv" style="transform:scale(1)"></i><svg width="44" height="44" viewBox="0 0 100 100"><path d="m20 54 20 20 42-48" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt">I know what Operator is for</div></div>
+    <div class="row"><div class="box"><i class="fillv" style="transform:scale(1)"></i><svg width="44" height="44" viewBox="0 0 100 100"><path d="m20 54 20 20 42-48" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt">I know where my work lives</div></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I've reviewed my profile</div></div>
+  </div>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s09", O = 315.8667, D = 39.6333;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  tl.to("#check .txt", { x: 40, opacity: 0, duration: 0.3, ease: "power2.in", stagger: 0.05 }, 0.35);
+  tl.to("#ckPanel", { scaleX: 0.135, duration: 0.4, ease: "power3.inOut" }, 0.45);
+  tl.to("#check", { opacity: 0, x: 30, duration: 0.3, ease: "power2.in" }, 0.75);
+  P.bubble(tl, document.getElementById("bub"), "So... meetings all week?", 0.06, null);
+
+  // ---- calendar: a week of meetings, then four blocks
+  const cal = document.getElementById("cal");
+  const days = ["Mon", "Tue", "Wed", "Thu", "Fri"], slots = [[0, 1, 3, 5, 6], [0, 2, 3, 4, 6], [1, 2, 4, 5], [0, 1, 3, 4, 6], [0, 2, 3, 5]];
+  const keep = { "0-1": 1, "1-3": 1, "2-4": 1, "4-2": 1 };
+  days.forEach((d, i) => {
+    const c = document.createElement("div"); c.className = "dcol"; c.style.left = (40 + i * 250) + "px"; c.innerHTML = '<div class="dh">' + d + "</div>";
+    slots[i].forEach((sl) => { const m = document.createElement("i"); m.className = "mt" + (keep[i + "-" + sl] ? " keep" : ""); m.style.top = (60 + sl * 80) + "px"; c.appendChild(m); });
+    cal.appendChild(c);
+  });
+  const c1 = g(318.5);
+  tl.set("#bub", { opacity: 0 }, c1);
+  tl.set("#cal", { opacity: 1 }, c1);
+  tl.fromTo("#cal", { scale: 0.94 }, { scale: 1, duration: 0.4, ease: "power3.out" }, c1);
+  tl.fromTo("#cal .mt", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.18, ease: "back.out(2)", stagger: { each: 0.028, from: "random" } }, c1 + 0.05);
+  const pd = h(K.p9_active);
+  tl.to("#cal .mt:not(.keep)", { opacity: 0, scale: 0.3, duration: 0.25, ease: "power2.in", stagger: { each: 0.015, from: "random" } }, pd);
+  tl.to("#cal .mt.keep", { scale: 1.08, boxShadow: "0 0 30px rgba(132,84,192,.8)", duration: 0.3, ease: "back.out(2)" }, pd + 0.35);
+
+  // ---- the four blocks become a loop with a travelling pulse
+  const c2 = h(K.p9_start);
+  tl.to("#cal", { opacity: 0, scale: 0.9, duration: 0.3, ease: "power2.in" }, c2);
+  tl.set("#loop", { opacity: 1 }, c2);
+  gsap.set("#headline span", { opacity: 0 });
+  tl.set("#headline", { opacity: 1 }, c2);
+  tl.fromTo("#headline span", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", stagger: 0.05, immediateRender: false }, c2 + 0.05);
+  tl.fromTo("#circuit", { opacity: 0 }, { opacity: 1, duration: 0.5 }, c2 + 0.1);
+  const nodes = [["#n1", K.p9_most], ["#n2", K.p9_research], ["#n3", K.p9_session], ["#n4", K.p9_review]];
+  nodes.forEach(([s, w]) => P.pop(tl, s, h(w)));
+  // pulse travels the loop (seekable proxy, finite)
+  const cir = document.getElementById("circuit"), CL = cir.getTotalLength(), pv = { v: 0 };
+  const pplace = () => { const p = cir.getPointAtLength((pv.v % 1) * CL); gsap.set("#pulse", { attr: { cx: p.x, cy: p.y } }); };
+  pplace();
+  tl.set("#pulse", { opacity: 1 }, h(K.p9_most) + 0.3);
+  tl.fromTo(pv, { v: 0 }, { v: 4, duration: g(341.7333) - h(K.p9_most) - 0.3, ease: "none", onUpdate: pplace, immediateRender: false }, h(K.p9_most) + 0.3);
+  // camera leans toward the active node
+  const lean = [[h(K.p9_most), -120, 90], [h(K.p9_research), 120, 90], [h(K.p9_session), 120, -90], [h(K.p9_review), -120, -90]];
+  lean.forEach(([t, x, y]) => tl.to("#loop", { x: x, y: y, scale: 1.06, duration: 0.8, ease: "power3.inOut" }, t - 0.25));
+  tl.set("#headline", { opacity: 0 }, g(324.2667));
+  // details in the middle of the loop
+  [["#d3a", K.p9_decision], ["#d3b", K.p9_second], ["#d3c", K.p9_specialist], ["#d4a", K.p9_done], ["#d4b", K.p9_blocked], ["#d4c", K.p9_comes]].forEach(([s, w]) => P.pop(tl, s, h(w)));
+  tl.to(["#d3a", "#d3b", "#d3c"], { opacity: 0, duration: 0.25 }, h(K.p9_review) - 0.05);
+  // the desk cutaway on "targeted property research" hides the loop for 1.7 s
+  tl.set("#loop", { opacity: 0 }, g(324.2667));
+  tl.set("#loop", { opacity: 1 }, g(325.9667));
+
+  // ---- graph: steady rhythm, a frantic burst, two weeks of silence, the pulse returns
+  const c3 = g(341.7333);
+  tl.set("#loop", { opacity: 0 }, c3);
+  tl.set("#graph", { opacity: 1 }, c3);
+  const wave = (x0, x1, amp, per, y0) => { let d = "M" + x0 + " " + y0; for (let x = x0; x <= x1; x += 6) d += " L" + x + " " + (y0 - amp * Math.max(0, Math.sin((x - x0) / per * Math.PI * 2)) ** 3).toFixed(1); return d; };
+  const R = (n) => { let a = 7 * n + 3; return () => { a = (a * 9301 + 49297) % 233280; return a / 233280; }; };
+  const rnd = R(5); let fd = "M700 760"; for (let x = 700; x <= 1100; x += 14) fd += " L" + x + " " + (760 - 40 - rnd() * 430).toFixed(1) + " L" + (x + 7) + " 760";
+  document.getElementById("gp1").setAttribute("d", wave(200, 700, 150, 125, 760));
+  document.getElementById("gp2").setAttribute("d", fd);
+  document.getElementById("gp3").setAttribute("d", "M1100 760 H1460");
+  document.getElementById("gp4").setAttribute("d", wave(1460, 1720, 150, 125, 760));
+  ["#gp1", "#gp2", "#gp3", "#gp4"].forEach((s) => { const L = document.querySelector(s).getTotalLength(); gsap.set(s, { strokeDasharray: L + " " + (L + 40), strokeDashoffset: L }); });
+  tl.to("#gp1", { strokeDashoffset: 0, duration: 2.4, ease: "none" }, h(K.p9_sustainable));
+  P.slide(tl, "#gl1", h(K.p9_sustainable), -30, 0);
+  tl.to("#gp2", { strokeDashoffset: 0, duration: 1.5, ease: "none" }, h(K.p9_frantic));
+  tl.fromTo("#gl2", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power4.out" }, h(K.p9_frantic));
+  tl.fromTo("#graph", { x: 0 }, { keyframes: [{ x: -10, duration: 0.05 }, { x: 8, duration: 0.05 }, { x: -6, duration: 0.05 }, { x: 4, duration: 0.05 }, { x: 0, duration: 0.05 }] }, h(K.p9_frantic) + 0.3);
+  tl.to("#gp3", { strokeDashoffset: 0, duration: 1.8, ease: "none" }, h(K.p9_two));
+  P.slide(tl, "#gl3", h(K.p9_two) + 0.2, 0, 20);
+  tl.to("#gl2", { opacity: 0.35, duration: 0.4 }, h(K.p9_two));
+  tl.to("#gp4", { strokeDashoffset: 0, duration: 1.2, ease: "none" }, h(K.p9_purpose) - 0.6);
+
+  // ---- accountability makes measurable progress (not reporting for its own sake)
+  const c4 = h(K.p9_purpose) + 0.65;
+  tl.to("#graph", { opacity: 0, duration: 0.3 }, c4 - 0.3);
+  tl.set("#prog", { opacity: 1 }, c4);
+  const st = document.getElementById("stair"), SL = st.getTotalLength();
+  gsap.set(st, { strokeDasharray: SL + " " + (SL + 40), strokeDashoffset: SL });
+  tl.to(st, { strokeDashoffset: 0, duration: 2.6, ease: "power1.inOut" }, c4);
+  tl.fromTo("#mdots circle", { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.25, ease: "back.out(2.5)", stagger: 0.5 }, c4 + 0.45);
+  P.slide(tl, "#mp", h(K.p9_measurable), -40, 0, "expo.out");
+  const nt = h(K.p9_not);
+  tl.fromTo("#pages", { opacity: 0, y: 30 }, { opacity: 0.8, y: 0, duration: 0.35, ease: "power3.out" }, nt);
+  tl.to("#pages", { opacity: 0.12, y: 50, filter: "blur(4px)", duration: 0.9, ease: "power2.in" }, h(K.p9_reporting) + 0.5);
+  tl.fromTo("#prog", { scale: 1 }, { scale: 1.03, duration: D - c4, ease: "power1.inOut" }, c4);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

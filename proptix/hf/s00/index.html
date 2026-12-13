@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S00 Cold open</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  #titleGroup { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; }
+  #title { font: 800 132px/1 var(--sans); letter-spacing: -.04em; display: flex; gap: 34px; }
+  #title .op { color: var(--violet-ink); }
+  #sub { display: flex; gap: 30px; font: 300 46px/1 var(--sans); color: var(--mist); }
+  #sub .hl { color: var(--white); font-weight: 500; }
+  #tglow { position: absolute; left: 50%; top: 50%; width: 1500px; height: 760px; margin: -380px 0 0 -750px; border-radius: 50%;
+    background: radial-gradient(ellipse at center, rgba(132, 84, 192, .42) 0%, rgba(60, 12, 132, .18) 40%, transparent 70%); }
+  /* the light page sits in the lesson's navy world: a lighter vignette while it is on screen */
+  #pageVignette { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 85% 80% at 50% 55%, transparent 60%, rgba(5, 10, 24, .35) 100%); }
+</style>
+</head>
+<body>
+<div class="stage" id="s00" data-composition-id="s00" data-start="0" data-duration="10.6" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <!-- EffectCraft: 3D glide over the light-mode proptix.ai hero, content floating off the page -->
+  <div class="plate" id="glideWrap">
+    <video id="v-glide" src="media/glide.mp4" data-start="0" data-duration="8.4" data-track-index="1" muted playsinline></video>
+    <div id="pageVignette"></div>
+  </div>
+
+  <div id="tglow" style="opacity:0"></div>
+  <div id="titleGroup">
+    <div id="title"><span class="w">Welcome</span><span class="w">to</span><span class="w op">Operator</span></div>
+    <div id="sub"><span class="s">Your strategy.</span><span class="s">Your plan.</span><span class="s hl">Your next move.</span></div>
+  </div>
+
+  <div class="vignette" id="vig"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s00", D = 10.6;
+  const P = window.PX;
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+  gsap.set(["#title .w", "#sub .s"], { opacity: 0 });
+
+  // The page stays clean and bright while it glides (the navy vignette is lighter over it)
+  tl.fromTo("#vig", { opacity: 0.35 }, { opacity: 1, duration: 1.6, ease: "power2.inOut" }, 6.4);
+  // After the line ends, the page eases into soft focus and falls away into the navy (riser underneath)
+  tl.to("#glideWrap", { opacity: 0, filter: "blur(10px)", scale: 0.97, duration: 1.55, ease: "power2.inOut" }, 6.4);
+
+  // Title hit (riser into the soft hit) and the subline
+  const T = 8.27;
+  tl.fromTo("#tglow", { opacity: 0, scale: 0.55 }, { opacity: 1, scale: 1, duration: 0.7, ease: "power3.out" }, T - 0.04);
+  tl.fromTo("#title .w", { opacity: 0, y: 46, filter: "blur(14px)" }, { opacity: 1, y: 0, filter: "blur(0px)", duration: 0.42, ease: "power3.out", stagger: 0.07 }, T);
+  tl.fromTo("#sub .s", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.38, ease: "power2.out", stagger: 0.22 }, T + 0.36);
+  tl.fromTo("#titleGroup", { scale: 1 }, { scale: 1.035, duration: 2.0, ease: "power1.inOut" }, T);
+  // Push through the title into the desk (scene 01)
+  tl.to("#titleGroup", { scale: 1.32, opacity: 0, filter: "blur(16px)", duration: 0.3, ease: "power2.in" }, D - 0.3);
+  tl.to("#tglow", { opacity: 0, scale: 1.4, duration: 0.3, ease: "power2.in" }, D - 0.3);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

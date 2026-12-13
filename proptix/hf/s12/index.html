@@ -1,0 +1,183 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S12 Before Lesson 2</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  #dim { position: absolute; inset: 0; background: #070e24; opacity: 0; }
+  .checklist .row .glow { position: absolute; right: -16px; left: -30px; top: -6px; bottom: -6px; border-radius: 16px; background: rgba(132, 84, 192, .35); border-right: 6px solid var(--violet-ink); opacity: 0; }
+  .side12 { position: absolute; display: flex; align-items: center; gap: 16px; padding: 18px 30px; border-radius: 50px; opacity: 0; }
+  .side12 i { width: 18px; height: 18px; border-radius: 50%; background: var(--violet-ink); }
+  .bubble { left: 220px; top: 170px; }
+
+  /* ten new tasks (the "not" thing) */
+  #todo { left: 300px; top: 300px; width: 1320px; height: 470px; box-sizing: border-box; padding: 40px 50px; border-radius: 22px; background: var(--warm); transform: rotate(-3deg); box-shadow: 0 24px 60px rgba(0, 0, 0, .5); }
+  #todo .tt { font: 400 60px/1 var(--loud); color: #1b0e08; margin-bottom: 26px; text-transform: uppercase; }
+  #todo ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 22px 30px; }
+  #todo li { display: flex; align-items: center; gap: 14px; font: 400 36px/1.1 var(--loud); color: #1b0e08; text-transform: uppercase; white-space: nowrap; }
+  #todo li::before { content: ""; width: 34px; height: 34px; border: 4px solid #1b0e08; border-radius: 8px; box-sizing: border-box; flex: none; }
+  #headline { left: 192px; top: 140px; width: 1536px; font: 500 66px/1.1 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+  #act { left: 560px; top: 360px; width: 800px; height: 330px; box-sizing: border-box; padding: 44px 54px; border-radius: 28px; }
+  #act .k { font: 600 36px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--violet-ink); }
+  #act .t { font: 800 62px/1.05 var(--sans); letter-spacing: -.03em; margin-top: 18px; }
+  #act .s1 { font: 500 44px/1.1 var(--sans); margin-top: 22px; opacity: 0; }
+  #act .s2 { font: 500 38px/1.1 var(--sans); color: var(--mist); margin-top: 12px; opacity: 0; }
+  #owner { position: absolute; right: -30px; top: -30px; padding: 14px 26px; border-radius: 40px; background: var(--violet); font: 700 36px/1 var(--sans); box-shadow: 0 12px 30px rgba(0, 0, 0, .4); opacity: 0; white-space: nowrap; }
+  #l2 { left: 1040px; top: 300px; width: 690px; height: 380px; box-sizing: border-box; padding: 44px 50px; border-radius: 28px; }
+  #l2 .k { font: 600 36px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--violet-ink); }
+  #l2 .t { font: 800 58px/1.08 var(--sans); letter-spacing: -.03em; margin-top: 18px; }
+  .ch12 { position: absolute; display: flex; align-items: center; gap: 14px; padding: 16px 28px; border-radius: 40px; font: 600 38px/1 var(--sans); white-space: nowrap; opacity: 0; }
+  #actTag { left: 192px; top: 900px; }
+
+  /* callback: the cold-open page, receding */
+  #cb { position: absolute; left: 360px; top: 160px; width: 1200px; height: 675px; border-radius: 24px; overflow: hidden; box-shadow: 0 40px 100px rgba(0, 0, 0, .6); }
+  #cb video { width: 1200px; height: 675px; object-fit: cover; display: block; }
+  #loopI { position: absolute; left: 760px; top: 250px; width: 400px; height: 400px; }
+  #loopL { left: 0; right: 0; top: 700px; text-align: center; font: 800 64px/1 var(--sans); letter-spacing: -.03em; }
+
+  /* decisions made */
+  #dm { left: 192px; top: 380px; width: 560px; height: 300px; box-sizing: border-box; padding: 40px 50px; border-radius: 28px; }
+  #dm .k { font: 600 40px/1 var(--sans); color: var(--violet-ink); }
+  #dm .n { font: 800 170px/1 var(--sans); letter-spacing: -.05em; margin-top: 14px; }
+</style>
+</head>
+<body>
+<div class="stage" id="s12" data-composition-id="s12" data-start="0" data-duration="45.4667" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate" id="pl25"><video id="v-d25" src="media/desk-D25.mp4" data-start="0" data-duration="4.3667" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-d26" src="media/desk-D26.mp4" data-start="42.9" data-duration="2.5667" data-track-index="1" muted playsinline></video></div>
+  <div id="dim"></div>
+
+  <div class="side12 glass" id="askH"><i></i><span class="label">Where to ask for help</span></div>
+  <div class="side12 glass" id="qres"><i></i><span class="label">Questions to resolve</span></div>
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+
+  <div class="abs" id="todo" style="opacity:0"><div class="tt">My new to-do list</div>
+    <ul><li id="i0">Rewatch module 3</li><li id="i1">Colour-code a spreadsheet</li><li id="i2">Read six more articles</li><li id="i3">Join three webinars</li><li id="i4">Reorganise folders</li>
+      <li id="i5">Research every suburb</li><li id="i6">Update the vision board</li><li id="i7">Watch the Q&amp;A replays</li><li id="i8">Build a new tracker</li><li id="i9">Plan the plan</li></ul></div>
+  <div class="abs" id="headline" style="opacity:0"><span>One</span><span class="em">clear</span><span class="em">next</span><span class="em">step,</span><span>not</span><span>ten</span><span>new</span><span>tasks.</span></div>
+  <div class="abs glass" id="act" style="opacity:0"><div class="k">One near-term action</div><div class="t">Something you can own</div>
+    <div class="s1" id="s1">Obtain the missing estimate</div><div class="s2" id="s2">or clarify your buying capacity</div><div id="owner">Owner: You</div></div>
+  <div class="abs glass" id="l2" style="opacity:0"><div class="k">Lesson 2</div><div class="t">Confirm Your Strategy &amp; Readiness</div></div>
+  <div class="ch12 glass" id="c90" style="left:1080px;top:720px"><svg width="30" height="30" viewBox="0 0 100 100"><path d="M20 90 V12 M20 16 H80 L68 34 L80 52 H20" fill="none" stroke="#b99af0" stroke-width="10" stroke-linejoin="round"/></svg>90-day plan</div>
+  <div class="ch12" id="cRe" style="left:1400px;top:720px;background:var(--violet)"><svg width="30" height="30" viewBox="0 0 100 100"><path d="m14 54 22 22 50-54" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>Realistic</div>
+  <div class="abs illustration-tag" id="actTag" style="opacity:0">Illustration</div>
+
+  <div id="cbWrap" style="opacity:0;position:absolute;inset:0;perspective:1600px"><div id="cb"><video id="v-glide" src="media/glide-cb.mp4" data-start="33.85" data-duration="4.2" data-track-index="2" muted playsinline></video><i id="cbDim" style="position:absolute;inset:0;background:#02050f;opacity:0"></i></div></div>
+  <svg id="loopI" viewBox="0 0 100 100" style="opacity:0"><path id="lp" d="M50 12 A38 38 0 1 1 15 64" fill="none" stroke="#b99af0" stroke-width="7" stroke-linecap="round"/><path d="M6 52 L15 66 L28 57" fill="none" stroke="#b99af0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="abs" id="loopL" style="opacity:0">A repeatable way</div>
+
+  <div class="abs glass" id="dm" style="opacity:0"><div class="k">Decisions made</div><div class="n tab" id="dmn">0</div></div>
+
+  <!-- the checklist: two boxes ticked; box 3 is the viewer's -->
+  <div class="checklist" id="check" style="opacity:0">
+    <div class="panel glass" id="ckPanel"></div>
+    <div class="row" id="ck1"><i class="glow"></i><div class="box"><i class="fillv" style="transform:scale(1)"></i><svg width="44" height="44" viewBox="0 0 100 100"><path d="m20 54 20 20 42-48" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt">I know what Operator is for</div></div>
+    <div class="row" id="ck2"><i class="glow"></i><div class="box"><i class="fillv" style="transform:scale(1)"></i><svg width="44" height="44" viewBox="0 0 100 100"><path d="m20 54 20 20 42-48" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt">I know where my work lives</div></div>
+    <div class="row" id="ck3"><i class="glow"></i><div class="box" id="box3"><i class="fillv"></i></div><div class="txt">I've reviewed my profile</div></div>
+  </div>
+
+  <svg class="cursor" id="cur" viewBox="0 0 50 70" style="opacity:0"><path d="M6 4 L6 52 L18 41 L26 60 L34 56 L26 38 L42 38 Z" fill="#fff" stroke="#0a1430" stroke-width="3.2" stroke-linejoin="round"/></svg>
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s12", O = 433.9, D = 45.4667;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  // ---- the checklist arrives (two boxes ticked), then moves to centre
+  const ck = 0.15;
+  tl.set("#check", { opacity: 1 }, ck);
+  tl.fromTo("#ckPanel", { scaleX: 0.08, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.4, ease: "power3.out" }, ck);
+  tl.fromTo("#check .box", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.8)", stagger: 0.07 }, ck + 0.04);
+  tl.fromTo("#check .txt", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.36, ease: "power3.out", stagger: 0.07 }, ck + 0.1);
+  const mv = h(K.p12_before) + 0.25;
+  tl.to("#check", { x: -390, y: 360, scale: 1.4, transformOrigin: "100% 0%", duration: 1.0, ease: "power3.inOut" }, mv);
+  tl.to("#dim", { opacity: 0.82, duration: 1.0, ease: "power2.inOut" }, mv);
+  tl.to("#pl25", { filter: "blur(6px)", duration: 1.0 }, mv);
+  // rows light with the narration
+  const glow = (r, t) => { tl.to(r + " .glow", { opacity: 1, duration: 0.3 }, t); };
+  const unglow = (r, t) => tl.to(r + " .glow", { opacity: 0, duration: 0.3 }, t);
+  glow("#ck1", h(K.p12_operator));
+  unglow("#ck1", h(K.p12_where)); glow("#ck2", h(K.p12_where));
+  gsap.set("#askH", { left: 470, top: 860 });
+  P.pop(tl, "#askH", h(K.p12_ask));
+  unglow("#ck2", h(K.p12_review)); glow("#ck3", h(K.p12_review));
+  tl.fromTo("#box3", { scale: 1 }, { scale: 1.16, duration: 0.4, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, h(K.p12_review) + 0.2);
+  gsap.set("#qres", { left: 1030, top: 860 });
+  P.pop(tl, "#qres", h(K.p12_outstanding));
+  const out1 = g(448.95);
+  tl.to(["#check", "#askH", "#qres"], { opacity: 0, y: "-=40", duration: 0.35, ease: "power2.in" }, out1);
+
+  // ---- bubble, then ten new tasks collapse to one near-term action
+  P.bubble(tl, document.getElementById("bub"), "Ten more tasks, right?", g(449.0), h(K.p12_you) - 0.05);
+  const td = h(K.p12_you);
+  tl.fromTo("#todo", { opacity: 0, scale: 1.5 }, { opacity: 1, scale: 1, duration: 0.2, ease: "power4.out" }, td);
+  tl.fromTo("#todo li", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.12, stagger: 0.05 }, td + 0.1);
+  const one = h(K.p12_one);
+  for (let i = 0; i < 10; i++) tl.to("#i" + i, { x: (i % 2 ? 1 : -1) * (500 + i * 30), y: (i % 3 - 1) * 260, rotation: (i % 2 ? 1 : -1) * 25, opacity: 0, duration: 0.42, ease: "power3.in" }, one + i * 0.03);
+  tl.to("#todo", { scaleX: 0.6, scaleY: 0.55, opacity: 0, duration: 0.4, ease: "power3.in" }, one + 0.3);
+  tl.fromTo("#act", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.5)" }, one + 0.55);
+  tl.fromTo("#actTag", { opacity: 0 }, { opacity: 1, duration: 0.3 }, one + 0.7);
+  gsap.set("#headline span", { opacity: 0 });
+  tl.set("#headline", { opacity: 1 }, one + 0.7);
+  tl.fromTo("#headline span", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out", stagger: 0.06, immediateRender: false }, one + 0.75);
+  P.pop(tl, "#owner", h(K.p12_own));
+  P.slide(tl, "#s1", h(K.p12_estimate), -30, 0, "expo.out");
+  P.slide(tl, "#s2", h(K.p12_clarifying), -30, 0, "expo.out");
+
+  // ---- Lesson 2
+  const l2 = h(K.p12_lessonw);
+  tl.to("#headline", { opacity: 0, y: -30, duration: 0.3, ease: "power2.in" }, l2 - 0.2);
+  tl.to("#act", { x: -380, scale: 0.9, duration: 0.6, ease: "power3.inOut" }, l2 - 0.1);
+  tl.fromTo("#l2", { opacity: 0, x: 400 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, l2);
+  P.pop(tl, "#c90", h(K.p12_90));
+  P.pop(tl, "#cRe", h(K.p12_realistic));
+
+  // ---- callback: you aren't measured by the content you consume (the cold-open page recedes)
+  const cb = g(467.85);
+  tl.to(["#act", "#l2", "#c90", "#cRe", "#actTag"], { opacity: 0, duration: 0.35, ease: "power2.in" }, cb - 0.1);
+  tl.set("#cbWrap", { opacity: 1 }, cb);
+  tl.fromTo("#cb", { opacity: 0, rotationX: 0, scale: 0.92, z: 0 }, { opacity: 0.95, rotationX: 22, scale: 0.86, duration: 0.6, ease: "power3.out" }, cb);
+  // no CSS filter here: a filter on this 3D-transformed video container renders the video black (seen in the v1 render)
+  tl.to("#cb", { z: -900, opacity: 0, duration: 3.2, ease: "power2.in" }, h(K.p12_measured));
+  tl.to("#cbDim", { opacity: 0.4, duration: 3.2, ease: "power2.in" }, h(K.p12_measured));
+  // "a repeatable way to make sound property decisions"
+  const lw = h(K.p12_building);
+  const LP = document.getElementById("lp");
+  tl.set("#loopI", { opacity: 1 }, lw);
+  tl.fromTo(LP, { strokeDasharray: "210 250", strokeDashoffset: 210 }, { strokeDashoffset: 0, duration: 0.8, ease: "power2.out" }, lw);
+  tl.to("#loopI", { rotation: 360, duration: 4.3, ease: "power1.inOut" }, lw + 0.5);
+  P.slide(tl, "#loopL", h(K.p12_repeatable), 0, 30, "expo.out");
+  tl.set(["#loopI", "#loopL", "#dim"], { opacity: 0 }, g(476.8));
+
+  // ---- desk: Decisions made: 1; box 3 pulses under the cursor
+  const dc = g(476.8);
+  tl.fromTo("#dm", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.42, ease: "back.out(1.7)" }, dc);
+  P.count(tl, document.getElementById("dmn"), 0, 1, dc + 0.25, 0.3, "power2.out");
+  tl.fromTo("#dmn", { scale: 1 }, { keyframes: [{ scale: 1.25, duration: 0.12 }, { scale: 1, duration: 0.3, ease: "back.out(2)" }] }, dc + 0.55);
+  tl.set("#check", { opacity: 1, x: 0, y: 0, scale: 1 }, dc + 0.3);
+  tl.set(["#ck1 .glow", "#ck2 .glow", "#ck3 .glow"], { opacity: 0 }, dc + 0.3);
+  tl.fromTo("#check", { x: 60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "power3.out", immediateRender: false }, dc + 0.3);
+  const mfw = h(K.p12_move);
+  tl.set("#cur", { opacity: 1, x: 1500, y: 700 }, mfw - 0.7);
+  P.cursorTo(tl, "#cur", mfw - 0.68, 1690, 300, 0.7, "power2.inOut");
+  tl.to("#ck3 .glow", { opacity: 1, duration: 0.3 }, mfw);
+  tl.fromTo("#box3", { scale: 1, boxShadow: "0 0 0 rgba(185,154,240,0)" }, { scale: 1.18, boxShadow: "0 0 34px rgba(185,154,240,1)", duration: 0.45, yoyo: true, repeat: 1, ease: "sine.inOut", immediateRender: false }, mfw);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

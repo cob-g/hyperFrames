@@ -1,0 +1,540 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "transcribe/part10/transcript.json",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.2,
+   "end": 0.28,
+   "nucleus": 0.26
+  },
+  {
+   "text": "fastest",
+   "start": 0.38,
+   "end": 0.88,
+   "nucleus": 0.48
+  },
+  {
+   "text": "way",
+   "start": 0.92,
+   "end": 1.14,
+   "nucleus": 1.0
+  },
+  {
+   "text": "to",
+   "start": 1.24,
+   "end": 1.32,
+   "nucleus": 1.3
+  },
+  {
+   "text": "make",
+   "start": 1.36,
+   "end": 1.54,
+   "nucleus": 1.4
+  },
+  {
+   "text": "support",
+   "start": 1.56,
+   "end": 1.9,
+   "nucleus": 1.6
+  },
+  {
+   "text": "useful",
+   "start": 2.0,
+   "end": 2.34,
+   "nucleus": 2.0
+  },
+  {
+   "text": "is",
+   "start": 2.54,
+   "end": 2.62,
+   "nucleus": 2.54
+  },
+  {
+   "text": "to",
+   "start": 2.66,
+   "end": 2.72,
+   "nucleus": 2.7
+  },
+  {
+   "text": "arrive",
+   "start": 2.8,
+   "end": 3.2,
+   "nucleus": 2.8
+  },
+  {
+   "text": "with",
+   "start": 3.2,
+   "end": 3.3,
+   "nucleus": 3.22
+  },
+  {
+   "text": "a",
+   "start": 3.32,
+   "end": 3.34,
+   "nucleus": 3.32
+  },
+  {
+   "text": "clear",
+   "start": 3.44,
+   "end": 3.82,
+   "nucleus": 3.66
+  },
+  {
+   "text": "question.",
+   "start": 3.9,
+   "end": 4.34,
+   "nucleus": 3.94
+  },
+  {
+   "text": "A",
+   "start": 5.28,
+   "end": 5.3,
+   "nucleus": 5.28
+  },
+  {
+   "text": "sourcing",
+   "start": 5.4,
+   "end": 5.94,
+   "nucleus": 5.48
+  },
+  {
+   "text": "or",
+   "start": 6.0,
+   "end": 6.08,
+   "nucleus": 6.0
+  },
+  {
+   "text": "feasibility",
+   "start": 6.14,
+   "end": 6.68,
+   "nucleus": 6.16
+  },
+  {
+   "text": "problem",
+   "start": 6.74,
+   "end": 7.1,
+   "nucleus": 6.84
+  },
+  {
+   "text": "may",
+   "start": 7.32,
+   "end": 7.44,
+   "nucleus": 7.36
+  },
+  {
+   "text": "belong",
+   "start": 7.48,
+   "end": 7.78,
+   "nucleus": 7.52
+  },
+  {
+   "text": "in",
+   "start": 7.86,
+   "end": 7.94,
+   "nucleus": 7.86
+  },
+  {
+   "text": "deal",
+   "start": 8.02,
+   "end": 8.22,
+   "nucleus": 8.1
+  },
+  {
+   "text": "clinic.",
+   "start": 8.28,
+   "end": 8.58,
+   "nucleus": 8.38
+  },
+  {
+   "text": "A",
+   "start": 9.58,
+   "end": 9.6,
+   "nucleus": 9.58
+  },
+  {
+   "text": "strategic",
+   "start": 9.66,
+   "end": 10.2,
+   "nucleus": 9.8
+  },
+  {
+   "text": "change",
+   "start": 10.26,
+   "end": 10.66,
+   "nucleus": 10.36
+  },
+  {
+   "text": "may",
+   "start": 10.98,
+   "end": 11.1,
+   "nucleus": 11.02
+  },
+  {
+   "text": "need",
+   "start": 11.16,
+   "end": 11.3,
+   "nucleus": 11.2
+  },
+  {
+   "text": "a",
+   "start": 11.34,
+   "end": 11.36,
+   "nucleus": 11.34
+  },
+  {
+   "text": "strategy",
+   "start": 11.44,
+   "end": 11.86,
+   "nucleus": 11.58
+  },
+  {
+   "text": "review.",
+   "start": 11.96,
+   "end": 12.24,
+   "nucleus": 12.0
+  },
+  {
+   "text": "Funding,",
+   "start": 13.3,
+   "end": 13.74,
+   "nucleus": 13.36
+  },
+  {
+   "text": "planning,",
+   "start": 14.0,
+   "end": 14.58,
+   "nucleus": 14.16
+  },
+  {
+   "text": "legal",
+   "start": 14.76,
+   "end": 15.14,
+   "nucleus": 14.84
+  },
+  {
+   "text": "or",
+   "start": 15.28,
+   "end": 15.36,
+   "nucleus": 15.28
+  },
+  {
+   "text": "construction",
+   "start": 15.4,
+   "end": 15.94,
+   "nucleus": 15.44
+  },
+  {
+   "text": "issues",
+   "start": 15.98,
+   "end": 16.3,
+   "nucleus": 15.98
+  },
+  {
+   "text": "may",
+   "start": 16.64,
+   "end": 16.76,
+   "nucleus": 16.68
+  },
+  {
+   "text": "require",
+   "start": 16.82,
+   "end": 17.22,
+   "nucleus": 16.86
+  },
+  {
+   "text": "the",
+   "start": 17.24,
+   "end": 17.32,
+   "nucleus": 17.3
+  },
+  {
+   "text": "relevant",
+   "start": 17.38,
+   "end": 17.74,
+   "nucleus": 17.44
+  },
+  {
+   "text": "qualified",
+   "start": 17.78,
+   "end": 18.22,
+   "nucleus": 17.82
+  },
+  {
+   "text": "specialist.",
+   "start": 18.26,
+   "end": 18.8,
+   "nucleus": 18.36
+  },
+  {
+   "text": "Platform",
+   "start": 19.8,
+   "end": 20.28,
+   "nucleus": 19.94
+  },
+  {
+   "text": "access",
+   "start": 20.36,
+   "end": 20.78,
+   "nucleus": 20.36
+  },
+  {
+   "text": "or",
+   "start": 20.86,
+   "end": 20.92,
+   "nucleus": 20.86
+  },
+  {
+   "text": "usability",
+   "start": 21.04,
+   "end": 21.56,
+   "nucleus": 21.04
+  },
+  {
+   "text": "issues",
+   "start": 21.66,
+   "end": 22.02,
+   "nucleus": 21.66
+  },
+  {
+   "text": "are",
+   "start": 22.14,
+   "end": 22.28,
+   "nucleus": 22.14
+  },
+  {
+   "text": "technical",
+   "start": 22.34,
+   "end": 22.8,
+   "nucleus": 22.46
+  },
+  {
+   "text": "support",
+   "start": 22.86,
+   "end": 23.2,
+   "nucleus": 22.92
+  },
+  {
+   "text": "questions.",
+   "start": 23.22,
+   "end": 23.72,
+   "nucleus": 23.26
+  },
+  {
+   "text": "Wherever",
+   "start": 24.72,
+   "end": 25.06,
+   "nucleus": 24.78
+  },
+  {
+   "text": "possible,",
+   "start": 25.12,
+   "end": 25.6,
+   "nucleus": 25.2
+  },
+  {
+   "text": "bring",
+   "start": 25.76,
+   "end": 25.96,
+   "nucleus": 25.84
+  },
+  {
+   "text": "the",
+   "start": 25.98,
+   "end": 26.06,
+   "nucleus": 26.04
+  },
+  {
+   "text": "property",
+   "start": 26.1,
+   "end": 26.48,
+   "nucleus": 26.24
+  },
+  {
+   "text": "record,",
+   "start": 26.54,
+   "end": 27.04,
+   "nucleus": 26.6
+  },
+  {
+   "text": "your",
+   "start": 27.42,
+   "end": 27.54,
+   "nucleus": 27.42
+  },
+  {
+   "text": "current",
+   "start": 27.56,
+   "end": 27.84,
+   "nucleus": 27.64
+  },
+  {
+   "text": "assumptions,",
+   "start": 27.86,
+   "end": 28.5,
+   "nucleus": 27.86
+  },
+  {
+   "text": "the",
+   "start": 28.92,
+   "end": 29.0,
+   "nucleus": 28.98
+  },
+  {
+   "text": "documents",
+   "start": 29.04,
+   "end": 29.44,
+   "nucleus": 29.08
+  },
+  {
+   "text": "you",
+   "start": 29.46,
+   "end": 29.54,
+   "nucleus": 29.46
+  },
+  {
+   "text": "have",
+   "start": 29.62,
+   "end": 30.0,
+   "nucleus": 29.72
+  },
+  {
+   "text": "and",
+   "start": 30.18,
+   "end": 30.4,
+   "nucleus": 30.18
+  },
+  {
+   "text": "the",
+   "start": 30.44,
+   "end": 30.52,
+   "nucleus": 30.5
+  },
+  {
+   "text": "decision",
+   "start": 30.56,
+   "end": 30.98,
+   "nucleus": 30.6
+  },
+  {
+   "text": "you",
+   "start": 31.02,
+   "end": 31.12,
+   "nucleus": 31.02
+  },
+  {
+   "text": "are",
+   "start": 31.14,
+   "end": 31.22,
+   "nucleus": 31.14
+  },
+  {
+   "text": "trying",
+   "start": 31.22,
+   "end": 31.5,
+   "nucleus": 31.38
+  },
+  {
+   "text": "to",
+   "start": 31.52,
+   "end": 31.56,
+   "nucleus": 31.54
+  },
+  {
+   "text": "make.",
+   "start": 31.62,
+   "end": 31.88,
+   "nucleus": 31.68
+  },
+  {
+   "text": "Your",
+   "start": 32.6,
+   "end": 32.76,
+   "nucleus": 32.6
+  },
+  {
+   "text": "support",
+   "start": 32.8,
+   "end": 33.14,
+   "nucleus": 32.86
+  },
+  {
+   "text": "team",
+   "start": 33.16,
+   "end": 33.42,
+   "nucleus": 33.28
+  },
+  {
+   "text": "can",
+   "start": 33.48,
+   "end": 33.6,
+   "nucleus": 33.52
+  },
+  {
+   "text": "then",
+   "start": 33.62,
+   "end": 33.74,
+   "nucleus": 33.66
+  },
+  {
+   "text": "focus",
+   "start": 33.82,
+   "end": 34.16,
+   "nucleus": 33.9
+  },
+  {
+   "text": "on",
+   "start": 34.22,
+   "end": 34.3,
+   "nucleus": 34.22
+  },
+  {
+   "text": "the",
+   "start": 34.32,
+   "end": 34.4,
+   "nucleus": 34.38
+  },
+  {
+   "text": "real",
+   "start": 34.48,
+   "end": 34.72,
+   "nucleus": 34.54
+  },
+  {
+   "text": "constraint",
+   "start": 34.78,
+   "end": 35.28,
+   "nucleus": 34.84
+  },
+  {
+   "text": "instead",
+   "start": 35.7,
+   "end": 36.02,
+   "nucleus": 35.7
+  },
+  {
+   "text": "of",
+   "start": 36.04,
+   "end": 36.12,
+   "nucleus": 36.04
+  },
+  {
+   "text": "reconstructing",
+   "start": 36.34,
+   "end": 36.94,
+   "nucleus": 36.38
+  },
+  {
+   "text": "the",
+   "start": 36.94,
+   "end": 37.02,
+   "nucleus": 36.98
+  },
+  {
+   "text": "background.",
+   "start": 37.02,
+   "end": 37.48,
+   "nucleus": 37.08
+  }
+ ]
+}

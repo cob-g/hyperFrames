@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S13 End screen</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  #dim { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 80% at 40% 55%, rgba(7, 14, 36, .78), rgba(5, 10, 24, .92)); opacity: 0; }
+  #kick { left: 192px; top: 420px; }
+  #body { left: 192px; top: 480px; width: 1160px; font: 500 50px/1.22 var(--sans); letter-spacing: -.015em; }
+  #body b { font-weight: 800; color: var(--violet-ink); }
+  #next { left: 192px; top: 820px; display: flex; align-items: center; gap: 20px; padding: 20px 34px 20px 24px; border-radius: 60px; }
+  #next .ar { width: 56px; height: 56px; border-radius: 50%; background: var(--violet); display: flex; align-items: center; justify-content: center; }
+  #next span { font: 600 44px/1 var(--sans); white-space: nowrap; }
+  #next span b { font-weight: 800; }
+</style>
+</head>
+<body>
+<div class="stage" id="s13" data-composition-id="s13" data-start="0" data-duration="6.0333" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate" id="pl"><video id="v-d26b" src="media/desk-D26.mp4" data-start="0" data-duration="6.0333" data-media-start="2.5667" data-track-index="1" muted playsinline></video></div>
+  <div id="dim"></div>
+
+  <div class="abs kicker" id="kick" style="opacity:0">Complete this action</div>
+  <div class="abs" id="body" style="opacity:0">Review the information in your Proptix <b>Situation &amp; Strategy</b> profile. Update what has changed and make a note of anything you need to confirm.</div>
+  <div class="abs glass" id="next" style="opacity:0"><div class="ar"><svg width="30" height="30" viewBox="0 0 100 100"><path d="M10 50 H78 M52 22 L84 50 L52 78" fill="none" stroke="#fff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span>Next: <b>Lesson 2</b>, Confirm Your Strategy &amp; Readiness</span></div>
+
+  <!-- box 3 is still empty: the viewer's job -->
+  <div class="checklist" id="check">
+    <div class="panel glass" id="ckPanel"></div>
+    <div class="row"><div class="box"><i class="fillv" style="transform:scale(1)"></i><svg width="44" height="44" viewBox="0 0 100 100"><path d="m20 54 20 20 42-48" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt">I know what Operator is for</div></div>
+    <div class="row"><div class="box"><i class="fillv" style="transform:scale(1)"></i><svg width="44" height="44" viewBox="0 0 100 100"><path d="m20 54 20 20 42-48" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="txt">I know where my work lives</div></div>
+    <div class="row" id="ck3"><div class="box" id="box3"><i class="fillv"></i></div><div class="txt">I've reviewed my profile</div></div>
+  </div>
+  <svg class="cursor" id="cur" viewBox="0 0 50 70"><path d="M6 4 L6 52 L18 41 L26 60 L34 56 L26 38 L42 38 Z" fill="#fff" stroke="#0a1430" stroke-width="3.2" stroke-linejoin="round"/></svg>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s13", D = 6.0333;
+  const P = window.PX;
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+  // the cursor keeps hovering over box 3 (carried over from scene 12), then drifts aside
+  gsap.set("#cur", { x: 1690, y: 300 });
+  tl.to("#cur", { x: 1600, y: 420, opacity: 0, duration: 1.0, ease: "power2.inOut" }, 2.4);
+  // the desk dims and softens; the action and the next lesson land on the soft hit
+  tl.to("#dim", { opacity: 1, duration: 0.6, ease: "power2.inOut" }, 0.0);
+  tl.to("#pl", { filter: "blur(7px)", duration: 0.6 }, 0.0);
+  P.slide(tl, "#kick", 0.05, -40, 0, "expo.out");
+  tl.fromTo("#body", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.6, ease: "power3.out" }, 0.18);
+  tl.fromTo("#next", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out" }, 0.75);
+  // box 3 pulses to the last frame (finite repeats)
+  tl.fromTo("#box3", { scale: 1, boxShadow: "0 0 0 rgba(185,154,240,0)" }, { scale: 1.16, boxShadow: "0 0 36px rgba(185,154,240,1)", duration: 0.5, yoyo: true, repeat: 11, ease: "sine.inOut" }, 0);
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

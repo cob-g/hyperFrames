@@ -1,0 +1,174 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S07 Journey layers</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  .bubble { left: 1060px; top: 210px; }
+  #headline { left: 192px; top: 140px; width: 1536px; font: 500 58px/1.12 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+
+  /* three glass layers floating apart in depth */
+  #stage3 { position: absolute; inset: 0; perspective: 1600px; perspective-origin: 50% 40%; }
+  #stack { position: absolute; left: 330px; top: 380px; width: 1260px; height: 600px; transform-style: preserve-3d; }
+  .layer { position: absolute; left: 0; top: 160px; width: 1260px; height: 210px; box-sizing: border-box; padding: 0 48px; display: flex; align-items: center; gap: 36px; border-radius: 30px; }
+  .layer .ic { flex: none; width: 110px; height: 110px; border-radius: 26px; display: flex; align-items: center; justify-content: center; background: var(--violet); }
+  .layer .k { font: 600 40px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--violet-ink); margin-bottom: 14px; }
+  .layer .v { font: 800 64px/1 var(--sans); letter-spacing: -.03em; white-space: nowrap; }
+  .layer .sub { margin-left: auto; display: flex; gap: 12px; align-items: center; }
+  .pill7 { display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 40px; background: rgba(132, 84, 192, .35); border: 2px solid rgba(185, 154, 240, .6); font: 500 36px/1 var(--sans); white-space: nowrap; }
+  .ltr { width: 62px; height: 72px; border-radius: 14px; background: rgba(132, 84, 192, .45); border: 2px solid var(--violet-ink); display: flex; align-items: center; justify-content: center; font: 800 44px/1 var(--sans); }
+
+  /* gag: competing progress bars */
+  #race { position: absolute; left: 330px; top: 300px; width: 1260px; transform: rotate(-3deg); }
+  .rb { position: relative; height: 130px; margin-bottom: 40px; border-radius: 16px; background: rgba(255, 122, 77, .18); overflow: hidden; }
+  .rb b { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background: var(--warm); border-radius: 16px; }
+  .rb span { position: absolute; left: 30px; top: 30px; font: 400 64px/1 var(--loud); color: #1b0e08; text-transform: uppercase; }
+  .rb em { position: absolute; right: 30px; top: 30px; font: 400 64px/1 var(--loud); color: var(--warm-light); font-style: normal; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+
+  /* example: Operator in Orbit with two properties */
+  #tagOO { left: 192px; top: 170px; font: 800 52px/1; }
+  .pc { position: absolute; width: 680px; height: 200px; box-sizing: border-box; padding: 30px 40px; border-radius: 26px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .pc .hd { display: flex; align-items: center; gap: 20px; font: 800 48px/1 var(--sans); }
+  .pc .hd i { width: 60px; height: 60px; border-radius: 16px; background: var(--violet); display: flex; align-items: center; justify-content: center; }
+  .pc .st { display: flex; align-items: center; gap: 16px; font: 500 38px/1 var(--sans); color: var(--violet-ink); }
+  .pc .na { position: absolute; left: 40px; bottom: -78px; display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 40px; background: var(--violet); font: 600 36px/1 var(--sans); opacity: 0; white-space: nowrap; }
+  #pcA { left: 192px; top: 340px; } #pcB { left: 192px; top: 600px; }
+  #exTag { left: 192px; top: 880px; }
+</style>
+</head>
+<body>
+<div class="stage" id="s07" data-composition-id="s07" data-start="0" data-duration="37.7333" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate"><video id="v-d16" src="media/desk-D16.mp4" data-start="0" data-duration="2.4333" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-d17" src="media/desk-D17.mp4" data-start="25.8333" data-duration="6.8334" data-track-index="1" muted playsinline></video></div>
+
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+  <div class="abs" id="headline" style="opacity:0"><span>Your</span><span>level,</span><span>your</span><span>experience</span><span>and</span><span>your</span><span>property</span><span>stage</span><span>are</span><span class="em">different</span><span class="em">things.</span></div>
+
+  <div id="stage3" style="opacity:0"><div id="stack">
+    <div class="layer glass" id="L3"><div class="ic"><svg width="56" height="56" viewBox="0 0 100 100"><path d="M14 46 L50 14 L86 46 V88 H14 Z" fill="none" stroke="#f4f6fb" stroke-width="9" stroke-linejoin="round"/></svg></div>
+      <div><div class="k">Property work</div><div class="v">STRIDE + records</div></div>
+      <div class="sub" id="stride"><div class="ltr">S</div><div class="ltr">T</div><div class="ltr">R</div><div class="ltr">I</div><div class="ltr">D</div><div class="ltr">E</div></div></div>
+    <div class="layer glass" id="L2"><div class="ic"><svg width="60" height="60" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="42" ry="18" fill="none" stroke="#f4f6fb" stroke-width="7"/><circle cx="50" cy="50" r="12" fill="#f4f6fb"/><circle cx="88" cy="46" r="7" fill="#f4f6fb"/></svg></div>
+      <div><div class="k">Experience</div><div class="v">Launch, then Orbit</div></div>
+      <div class="sub"><div class="pill7" id="ec" style="opacity:0">Enterprise Circle</div></div></div>
+    <div class="layer glass" id="L1"><div class="ic"><svg width="56" height="56" viewBox="0 0 100 100"><path d="M50 8 L86 22 V50 C86 72 70 86 50 94 C30 86 14 72 14 50 V22 Z" fill="none" stroke="#f4f6fb" stroke-width="8" stroke-linejoin="round"/><path d="m34 52 12 12 22-24" fill="none" stroke="#f4f6fb" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div><div class="k">Membership</div><div class="v">Operator</div></div>
+      <div class="sub"><div class="pill7" id="sup7" style="opacity:0">Support available</div></div></div>
+  </div></div>
+
+  <div id="race" style="opacity:0">
+    <div class="rb" id="rb1"><b></b><span>Membership</span><em id="p1">0%</em></div>
+    <div class="rb" id="rb2"><b></b><span>Experience</span><em id="p2">0%</em></div>
+    <div class="rb" id="rb3"><b></b><span>Property</span><em id="p3">0%</em></div>
+  </div>
+  <div id="flash"></div>
+
+  <div id="ex" class="fill" style="opacity:0">
+    <div class="tagp glass abs" id="tagOO" style="display:flex;align-items:center;gap:18px;padding:22px 34px;border-radius:60px;opacity:0"><svg width="40" height="40" viewBox="0 0 100 100"><ellipse cx="50" cy="50" rx="44" ry="20" fill="none" stroke="#b99af0" stroke-width="8"/><circle cx="50" cy="50" r="13" fill="#f4f6fb"/></svg><span class="label" style="font-weight:800">Operator, in Orbit</span></div>
+    <div class="pc glass" id="pcA" style="opacity:0"><div class="hd"><i><svg width="34" height="34" viewBox="0 0 100 100"><path d="M14 46 L50 14 L86 46 V88 H14 Z" fill="none" stroke="#f4f6fb" stroke-width="10" stroke-linejoin="round"/></svg></i>Property A</div>
+      <div class="st"><svg width="38" height="38" viewBox="0 0 100 100"><circle cx="42" cy="42" r="28" fill="none" stroke="#b99af0" stroke-width="10"/><path d="M63 63 L88 88" stroke="#b99af0" stroke-width="12" stroke-linecap="round"/></svg>Under investigation</div>
+      <div class="na"><svg width="28" height="28" viewBox="0 0 100 100"><path d="M10 50 H80 M55 22 L85 50 L55 78" fill="none" stroke="#f4f6fb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>Next action</div></div>
+    <div class="pc glass" id="pcB" style="opacity:0"><div class="hd"><i><svg width="34" height="34" viewBox="0 0 100 100"><path d="M14 46 L50 14 L86 46 V88 H14 Z" fill="none" stroke="#f4f6fb" stroke-width="10" stroke-linejoin="round"/></svg></i>Property B</div>
+      <div class="st" style="white-space:nowrap"><div style="width:150px;flex:none;height:16px;border-radius:8px;background:rgba(169,179,204,.3);overflow:hidden"><b id="pbBar" style="display:block;height:100%;width:0;background:#b99af0"></b></div>Moving toward delivery</div>
+      <div class="na"><svg width="28" height="28" viewBox="0 0 100 100"><path d="M10 50 H80 M55 22 L85 50 L55 78" fill="none" stroke="#f4f6fb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>Next action</div></div>
+    <div class="abs illustration-tag" id="exTag" style="opacity:0">Illustration</div>
+  </div>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s07", O = 241.0, D = 37.7333;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  // ---- bubble on the desk before "It's helpful to separate three different ideas"
+  P.bubble(tl, document.getElementById("bub"), "Wait, which level am I?", 0.1, null);
+  const c1 = g(243.4333);
+  tl.set("#bub", { opacity: 0 }, c1);
+
+  // ---- three layers: stacked, then separated in depth; rack focus follows the narration
+  tl.set("#stage3", { opacity: 1 }, c1);
+  gsap.set("#stack", { rotationX: 44, rotationZ: -4 });
+  const Ls = ["#L1", "#L2", "#L3"];
+  Ls.forEach((s, i) => gsap.set(s, { z: -i * 14 }));
+  tl.fromTo("#stack", { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out" }, c1);
+  const sp = h(K.p7_three);
+  // float apart: each layer lifts to its own depth and height
+  Ls.forEach((s, i) => tl.to(s, { z: 260 - i * 260, y: -170 + i * 190, duration: 1.1, ease: "power3.inOut" }, sp));
+  tl.to("#stack", { rotationX: 24, rotationZ: -2, duration: 1.1, ease: "power3.inOut" }, sp);
+  const focus = (i, t) => Ls.forEach((s, j) => tl.to(s, { filter: j === i ? "blur(0px)" : "blur(5px)", opacity: j === i ? 1 : 0.42, duration: 0.45, ease: "power2.out" }, t));
+  focus(0, h(K.p7_operator));
+  tl.to("#stack", { y: 110, duration: 0.8, ease: "power3.inOut" }, h(K.p7_operator) - 0.2);
+  P.pop(tl, "#sup7", h(K.p7_support));
+  focus(1, h(K.p7_launch));
+  tl.to("#stack", { y: -60, duration: 0.8, ease: "power3.inOut" }, h(K.p7_launch) - 0.2);
+  P.pop(tl, "#ec", h(K.p7_enterprise));
+  focus(2, h(K.p7_stride));
+  tl.to("#stack", { y: -250, duration: 0.8, ease: "power3.inOut" }, h(K.p7_stride) - 0.2);
+  tl.fromTo("#stride .ltr", { opacity: 0, y: 20, scale: 0.5 }, { opacity: 1, y: 0, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.07 }, h(K.p7_stride) + 0.05);
+  // "investment and deal work": all three in view
+  Ls.forEach((s) => tl.to(s, { filter: "blur(0px)", opacity: 1, duration: 0.5 }, h(K.p7_investment)));
+  tl.to("#stack", { y: 40, scale: 0.86, duration: 1.0, ease: "power3.inOut" }, h(K.p7_investment));
+  // the scene headline sums up the three layers
+  gsap.set("#headline span", { opacity: 0 });
+  tl.set("#headline", { opacity: 1 }, h(K.p7_investment));
+  tl.fromTo("#headline span", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out", stagger: 0.05, immediateRender: false }, h(K.p7_investment) + 0.2);
+  tl.set("#headline", { opacity: 0 }, h(K.p7_these));
+  tl.set("#stage3", { opacity: 0 }, h(K.p7_these));
+
+  // ---- gag: "These are not competing progress bars" — three bars race, freeze, rotate into the layers
+  const gs = h(K.p7_these);
+  tl.set("#race", { opacity: 1 }, gs);
+  tl.fromTo(".rb", { opacity: 0, x: -80 }, { opacity: 1, x: 0, duration: 0.2, ease: "power4.out", stagger: 0.06 }, gs);
+  const fr = h(K.p7_bars) + 0.4;
+  const plan = [[["30%", 0.5], ["35%", 0.4], ["74%", 0.6], ["81%", fr - gs - 1.5 - 0.2]], [["52%", 0.5], ["58%", 0.5], ["61%", 0.5], ["92%", fr - gs - 1.5 - 0.2]], [["18%", 0.6], ["66%", 0.4], ["70%", 0.5], ["77%", fr - gs - 1.5 - 0.2]]];
+  plan.forEach((steps, i) => {
+    let t = gs + 0.2; const pr = { v: 0 }, el = document.getElementById("p" + (i + 1));
+    steps.forEach(([w, d]) => {
+      tl.to("#rb" + (i + 1) + " b", { width: w, duration: d, ease: "power2.inOut" }, t);
+      tl.to(pr, { v: parseFloat(w), duration: d, ease: "power2.inOut", onUpdate: () => { el.textContent = Math.round(pr.v) + "%"; } }, t);
+      t += d;
+    });
+  });
+  // freeze: a white flash, the bars desaturate
+  tl.fromTo("#flash", { opacity: 0.55 }, { opacity: 0, duration: 0.25, ease: "power2.out", immediateRender: false }, fr);
+  tl.to("#race", { filter: "saturate(0.2) brightness(0.8)", duration: 0.1 }, fr);
+  // rotate into three layers
+  tl.to(".rb", { rotationX: 70, scaleX: 0.9, opacity: 0, duration: 0.42, ease: "power3.in", stagger: 0.05, transformPerspective: 1200 }, fr + 0.12);
+  tl.set("#race", { opacity: 0 }, g(266.8333));
+
+  // ---- desk: an Operator in Orbit with two properties at different stages
+  const c3 = g(266.8333);
+  tl.set("#ex", { opacity: 1 }, c3);
+  P.pop(tl, "#tagOO", h(K.p7_orbit2));
+  P.slide(tl, "#pcA", h(K.p7_investigation), -60, 0);
+  P.slide(tl, "#pcB", h(K.p7_delivery), -60, 0);
+  tl.to("#pbBar", { width: "82%", duration: 1.2, ease: "power2.out" }, h(K.p7_delivery) + 0.2);
+  tl.fromTo("#exTag", { opacity: 0 }, { opacity: 1, duration: 0.3 }, h(K.p7_investigation) + 0.3);
+  // navy: make those realities visible, each with the right next action
+  const c4 = g(273.6667);
+  tl.to("#tagOO", { x: 560, duration: 0.6, ease: "power3.inOut" }, c4);
+  tl.to("#pcA", { x: 120, y: 20, duration: 0.6, ease: "power3.inOut" }, c4);
+  tl.to("#pcB", { x: 846, y: -240, duration: 0.6, ease: "power3.inOut" }, c4);
+  tl.to(["#pcA", "#pcB"], { boxShadow: "0 0 0 3px rgba(185,154,240,.9), 0 0 70px rgba(132,84,192,.6)", duration: 0.4 }, h(K.p7_visible));
+  tl.fromTo(".pc .na", { opacity: 0, y: -20 }, { opacity: 1, y: 0, duration: 0.36, ease: "back.out(1.8)", stagger: 0.15 }, h(K.p7_right));
+  tl.fromTo("#ex", { scale: 1 }, { scale: 1.03, duration: D - c4, ease: "power1.inOut" }, c4);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

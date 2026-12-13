@@ -1,0 +1,66 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "transcribe/cold-open/transcript.json",
+ "words": [
+  {
+   "text": "You",
+   "start": 0.28,
+   "end": 0.42,
+   "nucleus": 0.28
+  },
+  {
+   "text": "aren't",
+   "start": 0.76,
+   "end": 1.02,
+   "nucleus": 0.76
+  },
+  {
+   "text": "measured",
+   "start": 1.16,
+   "end": 1.56,
+   "nucleus": 1.22
+  },
+  {
+   "text": "by",
+   "start": 1.62,
+   "end": 1.76,
+   "nucleus": 1.72
+  },
+  {
+   "text": "the",
+   "start": 1.78,
+   "end": 1.86,
+   "nucleus": 1.82
+  },
+  {
+   "text": "amount",
+   "start": 1.9,
+   "end": 2.24,
+   "nucleus": 1.9
+  },
+  {
+   "text": "of",
+   "start": 2.28,
+   "end": 2.34,
+   "nucleus": 2.28
+  },
+  {
+   "text": "content",
+   "start": 2.46,
+   "end": 3.08,
+   "nucleus": 2.64
+  },
+  {
+   "text": "you",
+   "start": 3.18,
+   "end": 3.26,
+   "nucleus": 3.18
+  },
+  {
+   "text": "consume.",
+   "start": 3.28,
+   "end": 3.8,
+   "nucleus": 3.32
+  }
+ ]
+}

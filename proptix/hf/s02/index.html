@@ -1,0 +1,229 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S02 Execution</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  #bub { left: 220px; top: 730px; }
+  #exec { left: 192px; top: 400px; }
+  #playlist { position: absolute; left: 930px; top: 300px; width: 640px; transform: rotate(-6deg); transform-origin: 50% 50%; }
+  #playlist .loud { display: block; width: max-content; white-space: nowrap; margin-bottom: 22px; position: relative; font-size: 60px; }
+  #playlist .loud .sel { position: absolute; inset: -6px; border-radius: 14px; border: 5px solid var(--violet-ink); opacity: 0; }
+  #selRect { left: 890px; top: 250px; width: 10px; height: 10px; border: 3px dashed var(--violet-ink); background: rgba(132, 84, 192, .16); border-radius: 6px; transform-origin: 0 0; }
+  #headline { left: 192px; top: 420px; width: 1400px; font: 500 76px/1.12 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+    .tagp { position: absolute; display: flex; align-items: center; gap: 18px; padding: 22px 34px; border-radius: 60px; }
+  .tagp i { width: 22px; height: 22px; border-radius: 50%; background: var(--violet-ink); box-shadow: 0 0 18px rgba(185, 154, 240, .9); }
+  .slot { position: absolute; top: 300px; width: 520px; height: 326px; border-radius: 22px; border: 3px dashed rgba(185, 154, 240, .45); }
+  .strip { position: absolute; inset: 0; border-radius: 22px; background-size: cover; background-position: center; background-color: #1b1c22; box-shadow: 0 0 0 2px rgba(185, 154, 240, .35), 0 30px 60px rgba(0, 0, 0, .5); }
+  .slot .label { position: absolute; left: 0; right: 0; top: 356px; text-align: center; }
+  #sl1 { left: 144px; } #sl2 { left: 700px; } #sl3 { left: 1256px; }
+  #stamp1 { position: absolute; right: -34px; top: -34px; width: 120px; height: 120px; border-radius: 50%; border: 8px solid var(--violet-ink); background: rgba(60, 12, 132, .85); display: flex; align-items: center; justify-content: center; }
+  .def { position: absolute; inset: 0; background-size: cover; background-position: center; }
+  .def .shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8, 15, 38, .93) 0%, rgba(8, 15, 38, .7) 50%, rgba(8, 15, 38, .3) 100%); }
+  .def .kicker { position: absolute; left: 192px; top: 190px; }
+  .def .big { position: absolute; left: 192px; font: 800 132px/1 var(--sans); letter-spacing: -.045em; }
+  #meter { left: 260px; top: 330px; width: 700px; height: 470px; }
+  #tray { left: 1040px; top: 330px; width: 620px; height: 470px; }
+  #doc { position: absolute; left: 160px; top: 50px; width: 300px; height: 340px; border-radius: 14px; background: #e9ecf5; box-shadow: 0 16px 34px rgba(0, 0, 0, .45); }
+  #doc i { position: absolute; left: 34px; height: 14px; border-radius: 7px; background: #b8c0d6; }
+  #stamp2 { position: absolute; left: 175px; top: 170px; padding: 12px 22px; border: 6px solid var(--violet); border-radius: 12px; color: var(--violet); font: 800 44px/1 var(--sans); letter-spacing: .06em; text-transform: uppercase; background: rgba(233, 236, 245, .3); }
+  #qcard { left: 310px; top: 220px; width: 1300px; padding: 46px 60px; box-sizing: border-box; text-align: center; font: 500 64px/1.1 var(--sans); letter-spacing: -.02em; }
+  .opt { position: absolute; top: 560px; width: 560px; height: 150px; border-radius: 28px; display: flex; align-items: center; justify-content: center; font: 500 52px/1 var(--sans); }
+  #opt1 { left: 330px; } #opt2 { left: 1030px; }
+  .opt .hl { position: absolute; inset: 0; border-radius: 28px; border: 5px solid var(--violet-ink); background: rgba(132, 84, 192, .28); opacity: 0; }
+  #both { left: 610px; top: 690px; width: 700px; height: 150px; display: flex; align-items: center; justify-content: center; border: 9px double var(--violet-ink); border-radius: 18px;
+    color: var(--white); background: rgba(60, 12, 132, .9); font: 800 84px/1 var(--sans); letter-spacing: .02em; text-transform: uppercase; box-shadow: 0 0 80px rgba(132, 84, 192, .6); }
+</style>
+</head>
+<body>
+<div class="stage" id="s02" data-composition-id="s02" data-start="0" data-duration="43.9333" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate"><video id="v-desk-D7" src="media/desk-D7.mp4" data-start="0" data-duration="3.7" data-media-start="0.0167" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-macroB" src="media/macroB.mp4" data-start="8.3333" data-duration="5.1" data-track-index="1" muted playsinline></video></div>
+
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+
+  <!-- execution, not watching more content -->
+  <div class="abs word-xl" id="exec" style="opacity:0">Execution</div>
+  <div id="playlist">
+    <span class="loud" id="pl1" style="opacity:0">Lesson 45 of 212<i class="sel"></i></span>
+    <span class="loud" id="pl2" style="opacity:0">Lesson 46 of 212<i class="sel"></i></span>
+    <span class="loud" id="pl3" style="opacity:0">Lesson 47 of 212<i class="sel"></i></span>
+  </div>
+  <div class="abs" id="selRect" style="opacity:0"></div>
+  <div class="abs" id="headline"><span>Move</span><span>from</span><span>good</span><span>intentions</span><span>to</span><span>consistent,</span><span class="em">evidence-led</span><span class="em">action.</span></div>
+
+  <!-- tags on the real screen recording -->
+  <div class="tagp glass" id="tg1" style="left:330px;top:290px;opacity:0"><i></i><span class="label">Strategy</span></div>
+  <div class="tagp glass" id="tg2" style="left:1070px;top:500px;opacity:0"><i></i><span class="label">Opportunities</span></div>
+  <div class="tagp glass" id="tg3" style="left:560px;top:760px;opacity:0"><i></i><span class="label">Rhythm</span></div>
+
+  <!-- three strips: clarity, action, evidence -->
+  <div id="strips" class="fill" style="opacity:0">
+    <div class="slot" id="sl1"><div class="strip" style="background-image:url(media/card-clarity.jpg)"></div><div class="label">Clarity</div></div>
+    <div class="slot" id="sl2"><div class="strip" style="background-image:url(media/card-action.jpg)"></div><div class="label">Action</div></div>
+    <div class="slot" id="sl3"><div class="strip" style="background-image:url(media/card-evidence.jpg)"></div><div class="label">Evidence</div>
+      <div id="stamp1" style="opacity:0"><svg width="70" height="70" viewBox="0 0 100 100" fill="none" stroke="#f4f6fb" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><path d="m20 54 20 20 42-48"/></svg></div></div>
+  </div>
+
+  <!-- one definition at a time -->
+  <div class="def" id="defC" style="opacity:0;background-image:url(media/def-clarity.jpg)"><div class="shade"></div><div class="kicker">Clarity</div>
+    <div class="big" id="c1" style="top:390px;opacity:0">What deal.</div><div class="big" id="c2" style="top:540px;opacity:0">And why.</div></div>
+  <div class="def" id="defA" style="opacity:0;background-image:url(media/def-action.jpg)"><div class="shade"></div><div class="kicker">Action</div>
+    <div class="big" id="a1" style="top:390px;opacity:0">Specific.</div><div class="big" id="a2" style="top:540px;opacity:0">Realistic.</div></div>
+  <div class="def" id="defE" style="opacity:0;background-image:url(media/def-evidence.jpg)"><div class="shade"></div><div class="kicker">Evidence</div>
+    <div id="eWords"><div class="big" id="e1" style="top:390px;opacity:0">Investigated.</div><div class="big" id="e2" style="top:540px;opacity:0">Completed.</div></div>
+    <div class="abs glass" id="meter" style="opacity:0">
+      <svg class="abs" style="left:75px;top:30px" width="550" height="320" viewBox="0 0 500 290">
+        <path d="M40 260 A210 210 0 0 1 460 260" fill="none" stroke="rgba(169,179,204,.35)" stroke-width="34" stroke-linecap="round"/>
+        <path d="M350 80 A210 210 0 0 1 460 260" fill="none" stroke="#ff7a4d" stroke-width="34" stroke-linecap="round"/>
+        <g id="needle"><path d="M250 260 L250 70" stroke="#f4f6fb" stroke-width="12" stroke-linecap="round"/></g>
+        <circle cx="250" cy="260" r="22" fill="#f4f6fb"/></svg>
+      <div class="label" style="position:absolute;left:0;right:0;top:370px;text-align:center;color:#ffb27a">Busy</div></div>
+    <div class="abs glass" id="tray" style="opacity:0">
+      <div id="doc"><i style="top:40px;width:150px"></i><i style="top:76px;width:190px"></i><i style="top:112px;width:120px"></i><i style="top:148px;width:170px"></i></div>
+      <div id="stamp2" style="opacity:0">✓ Evidence</div>
+      <div class="label" style="position:absolute;left:0;right:0;top:405px;text-align:center">Evidence</div></div>
+  </div>
+
+  <!-- decision beat -->
+  <div id="decision" class="fill" style="opacity:0">
+    <div class="abs glass" id="qcard">Walking away from a deal: progress?</div>
+    <div class="opt glass" id="opt1" style="opacity:0"><i class="hl"></i>Progress a deal</div>
+    <div class="opt glass" id="opt2" style="opacity:0"><i class="hl"></i>Walk away</div>
+    <div class="abs" id="both" style="opacity:0">Both count</div>
+  </div>
+
+  <!-- corner checklist (collapses to its three boxes) -->
+  <div class="checklist" id="check">
+    <div class="panel glass" id="ckPanel"></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I know what Operator is for</div></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I know where my work lives</div></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I've reviewed my profile</div></div>
+  </div>
+
+  <svg class="cursor" id="cur" viewBox="0 0 50 70" style="opacity:0"><path d="M6 4 L6 52 L18 41 L26 60 L34 56 L26 38 L42 38 Z" fill="#fff" stroke="#0a1430" stroke-width="3.2" stroke-linejoin="round"/></svg>
+  <div class="ripple" id="rip"></div>
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s02", O = 47.2667, D = 43.9333;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+  gsap.set("#headline span", { opacity: 0 });
+
+  // Bubble in the pause before "The Operator experience is about execution"
+  P.bubble(tl, document.getElementById("bub"), "So... more videos to watch?", g(K.p2_the) - 1.75, h(K.p2_execution) - 0.3);
+  // Checklist collapses to its boxes
+  // the checklist leaves the corner until a box ticks (scene 03)
+  tl.to("#check .txt", { x: 40, opacity: 0, duration: 0.3, ease: "power2.in", stagger: 0.05 }, 2.05);
+  tl.to("#ckPanel", { scaleX: 0.135, duration: 0.42, ease: "power3.inOut" }, 2.15);
+  tl.to("#check", { opacity: 0, x: 30, duration: 0.35, ease: "power2.in" }, 2.45);
+
+  // "Execution" lands on the word; the not-thing stacks up beside it
+  P.slide(tl, "#exec", h(K.p2_execution), -90, 0, "expo.out");
+  const gag0 = h(K.p2_execution) + 0.5;
+  ["#pl1", "#pl2", "#pl3"].forEach((s, i) => tl.fromTo(s, { opacity: 0, scale: 1.45, y: -40 }, { opacity: 1, scale: 1, y: 0, duration: 0.2, ease: "power4.out" }, gag0 + i * 0.12));
+  // the cursor selects all on "not watching more content"
+  tl.set("#cur", { opacity: 1, x: 1780, y: 1000 }, gag0 + 0.2);
+  P.cursorTo(tl, "#cur", gag0 + 0.22, 890, 250, 0.42);
+  const sel = h(K.p2_not);
+  tl.set("#selRect", { opacity: 1, width: 10, height: 10 }, sel);
+  tl.to("#selRect", { width: 720, height: 420, duration: 0.62, ease: "power2.inOut" }, sel);
+  P.cursorTo(tl, "#cur", sel, 1610, 650, 0.62, "power2.inOut");
+  ["#pl1", "#pl2", "#pl3"].forEach((s, i) => tl.to(s + " .sel", { opacity: 1, duration: 0.08 }, sel + 0.18 + i * 0.14));
+  // delete: click, then a six-frame swipe
+  const sw = g(K.p2_content_end) - 0.02;
+  P.click(tl, "#cur", "#rip", sw - 0.07);
+  tl.set("#rip", { x: 1610, y: 650 }, 0);
+  tl.to(["#playlist", "#selRect"], { x: 1350, rotation: 10, opacity: 0, filter: "blur(10px)", duration: 0.2, ease: "power3.in" }, sw);
+  tl.to("#cur", { x: 2000, y: 600, duration: 0.2, ease: "power3.in" }, sw);
+  tl.set("#cur", { opacity: 0 }, sw + 0.22);
+  // what remains: the headline
+  tl.to("#exec", { opacity: 0, y: -120, scale: 0.4, duration: 0.3, ease: "power3.in", transformOrigin: "0 0" }, sw + 0.12);
+  tl.fromTo("#headline span", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.34, ease: "power3.out", stagger: 0.06 }, sw + 0.3);
+  tl.set("#headline", { opacity: 0 }, g(55.6));
+
+  // Real screen recording, tilted: strategy, opportunities, rhythm
+  [["#tg1", K.p2_strategy], ["#tg2", K.p2_opps], ["#tg3", K.p2_rhythm]].forEach(([s, t]) => P.pop(tl, s, h(t)));
+  tl.set(["#tg1", "#tg2", "#tg3"], { opacity: 0 }, g(60.7));
+
+  // Three strips
+  P.show(tl, "#strips", g(60.7), h(K.p2_claritymeans) + 0.45);
+  tl.fromTo(".slot", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.36, ease: "back.out(1.4)", stagger: 0.06 }, h(K.p2_three));
+  gsap.set(".slot .strip, .slot .label", { opacity: 0 });
+  [["#sl1", K.p2_clarity], ["#sl2", K.p2_action], ["#sl3", K.p2_evidence]].forEach(([s, t]) => {
+    tl.fromTo(s + " .strip", { opacity: 0, y: 90, clipPath: "inset(100% 0% 0% 0%)" }, { opacity: 1, y: 0, clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power3.out" }, h(t));
+    tl.to(s, { borderColor: "rgba(185,154,240,0)", duration: 0.2 }, h(t) + 0.2);
+    P.slide(tl, s + " .label", h(t) + 0.08, 0, 24, "power2.out");
+  });
+  const st1 = g(K.p2_evidence_end) + 0.06;
+  tl.fromTo("#stamp1", { opacity: 0, scale: 2.4, rotation: -30 }, { opacity: 1, scale: 1, rotation: -10, duration: 0.12, ease: "power4.in" }, st1);
+  tl.fromTo("#sl3", { y: 0 }, { keyframes: [{ y: 8, duration: 0.05 }, { y: 0, duration: 0.18, ease: "power2.out" }] }, st1 + 0.12);
+  tl.fromTo("#strips", { scale: 1 }, { scale: 1.035, duration: 5.6, ease: "power1.inOut" }, g(60.7));
+
+  // Definitions, one at a time
+  const wipe = (s, t0, fromInset) => { tl.set(s, { opacity: 1 }, t0); tl.fromTo(s, { clipPath: fromInset }, { clipPath: "inset(0px 0px 0px 0px)", duration: 0.45, ease: "power3.inOut" }, t0); };
+  wipe("#defC", h(K.p2_claritymeans), "inset(300px 1256px 454px 144px)");
+  P.slide(tl, "#c1", h(K.p2_deal), -60, 0, "expo.out");
+  P.slide(tl, "#c2", h(K.p2_why), -60, 0, "expo.out");
+  wipe("#defA", h(K.p2_actionmeans), "inset(0px 0px 0px 1920px)");
+  P.slide(tl, "#a1", h(K.p2_specific), -60, 0, "expo.out");
+  P.slide(tl, "#a2", h(K.p2_realistic), -60, 0, "expo.out");
+  tl.set("#defC", { opacity: 0 }, h(K.p2_actionmeans) + 0.5);
+  wipe("#defE", h(K.p2_evidencemeans), "inset(0px 0px 0px 1920px)");
+  tl.set("#defA", { opacity: 0 }, h(K.p2_evidencemeans) + 0.5);
+  P.slide(tl, "#e1", h(K.p2_investigated), -60, 0, "expo.out");
+  P.slide(tl, "#e2", h(K.p2_completed), -60, 0, "expo.out");
+  ["#defC", "#defA", "#defE"].forEach((s, i) => tl.fromTo(s, { backgroundSize: "100%" }, { backgroundSize: "106%", duration: 4.2, ease: "power1.inOut" }, [h(K.p2_claritymeans), h(K.p2_actionmeans), h(K.p2_evidencemeans)][i]));
+  // rather than relying on how busy you felt: busy meter maxes out, the evidence gets stamped
+  const ra = h(K.p2_rather);
+  tl.to("#eWords", { y: -170, scale: 0.6, opacity: 0.0, duration: 0.4, ease: "power3.inOut", transformOrigin: "0 0" }, ra);
+  P.slide(tl, "#meter", ra + 0.05, -80, 0);
+  P.slide(tl, "#tray", ra + 0.15, 80, 0);
+  gsap.set("#needle", { svgOrigin: "250 260", rotation: -82 });
+  tl.fromTo("#needle", { rotation: -82 }, { rotation: -55, duration: 0.5, ease: "power2.out", svgOrigin: "250 260" }, ra + 0.3);
+  tl.to("#needle", { rotation: 84, duration: 0.42, ease: "back.out(2.2)" }, h(K.p2_busy));
+  tl.to("#needle", { keyframes: [{ rotation: 78, duration: 0.08 }, { rotation: 86, duration: 0.08 }, { rotation: 81, duration: 0.1 }] }, h(K.p2_busy) + 0.45);
+  const st2 = g(K.p2_felt_end) + 0.08;
+  tl.fromTo("#stamp2", { opacity: 0, scale: 2.4, rotation: -26 }, { opacity: 1, scale: 1, rotation: -9, duration: 0.12, ease: "power4.in" }, st2);
+  tl.fromTo("#doc", { y: 0 }, { keyframes: [{ y: 8, duration: 0.05 }, { y: 0, duration: 0.2, ease: "power2.out" }] }, st2 + 0.12);
+  tl.to("#meter", { opacity: 0.35, duration: 0.4, ease: "power2.out" }, st2 + 0.15);
+
+  // Decision beat: walking away from a deal, progress?
+  const q = h(K.p2_some);
+  P.show(tl, "#decision", q);
+  tl.set("#defE", { opacity: 0 }, q + 0.02);
+  tl.fromTo("#qcard", { opacity: 0, y: -40, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "power3.out" }, q);
+  P.pop(tl, "#opt1", h(K.p2_progress));
+  P.pop(tl, "#opt2", h(K.p2_decide));
+  tl.set("#cur", { opacity: 1, x: 1500, y: 1000, rotation: 0, scale: 1 }, h(K.p2_progress) + 0.3);
+  P.cursorTo(tl, "#cur", h(K.p2_progress) + 0.32, 640, 650, 0.6);
+  tl.to("#opt1 .hl", { opacity: 1, duration: 0.15 }, h(K.p2_progress) + 0.85);
+  tl.to("#opt1 .hl", { opacity: 0, duration: 0.2 }, h(K.p2_risk) - 0.1);
+  P.cursorTo(tl, "#cur", h(K.p2_risk) - 0.1, 960, 700, 0.7, "power2.inOut");
+  P.cursorTo(tl, "#cur", h(K.p2_decide) + 0.2, 1290, 650, 0.55);
+  tl.to("#opt2 .hl", { opacity: 1, duration: 0.15 }, h(K.p2_decide) + 0.7);
+  P.cursorTo(tl, "#cur", h(K.p2_both) - 0.75, 980, 690, 0.6, "power2.inOut");
+  tl.to("#opt1 .hl", { opacity: 1, duration: 0.1 }, h(K.p2_both) - 0.04);
+  tl.fromTo("#both", { opacity: 0, scale: 2.3, rotation: -18 }, { opacity: 1, scale: 1, rotation: -6, duration: 0.12, ease: "power4.in" }, h(K.p2_both) - 0.12);
+  tl.fromTo(["#opt1", "#opt2"], { y: 0 }, { keyframes: [{ y: 10, duration: 0.05 }, { y: 0, duration: 0.22, ease: "power2.out" }] }, h(K.p2_both));
+  tl.to("#cur", { x: 1240, y: 900, duration: 0.6, ease: "power2.out" }, h(K.p2_both) + 0.4);
+  tl.fromTo("#decision", { scale: 1 }, { scale: 1.03, duration: D - q, ease: "power1.inOut" }, q);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

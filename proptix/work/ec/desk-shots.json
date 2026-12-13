@@ -1,0 +1,149 @@
+{
+ "shots": [
+  {
+   "name": "D1 establish",
+   "start": 10.6,
+   "end": 15.8
+  },
+  {
+   "name": "D2 shoulder",
+   "start": 29.4,
+   "end": 31.1
+  },
+  {
+   "name": "D3 notebook",
+   "start": 32.0,
+   "end": 33.5
+  },
+  {
+   "name": "D4 voice puck",
+   "start": 34.4,
+   "end": 36.4
+  },
+  {
+   "name": "D5 push-screen",
+   "start": 37.35,
+   "end": 39.65
+  },
+  {
+   "name": "D6 three-quarter",
+   "start": 43.1,
+   "end": 47.25
+  },
+  {
+   "name": "D7 close-bubble",
+   "start": 47.25,
+   "end": 51.0
+  },
+  {
+   "name": "D8 s03-open",
+   "start": 91.2,
+   "end": 93.9
+  },
+  {
+   "name": "D9a sidebar-front",
+   "start": 93.9,
+   "end": 102.2333
+  },
+  {
+   "name": "D9b sidebar-high",
+   "start": 102.2333,
+   "end": 110.6333
+  },
+  {
+   "name": "D9c sidebar-low",
+   "start": 110.6333,
+   "end": 122.8667
+  },
+  {
+   "name": "D10 trophy-edge",
+   "start": 122.8667,
+   "end": 126.0
+  },
+  {
+   "name": "D11a s03-drift",
+   "start": 126.0,
+   "end": 129.3667
+  },
+  {
+   "name": "D11b s03-quickly",
+   "start": 129.3667,
+   "end": 131.4
+  },
+  {
+   "name": "D12 s04-push",
+   "start": 138.5333,
+   "end": 144.9
+  },
+  {
+   "name": "D13 s04-puck",
+   "start": 154.5,
+   "end": 157.7333
+  },
+  {
+   "name": "D14 s05-bubble",
+   "start": 195.2333,
+   "end": 196.8667
+  },
+  {
+   "name": "D15 s06-participate",
+   "start": 216.8333,
+   "end": 221.4333
+  },
+  {
+   "name": "D16 s07-bubble",
+   "start": 241.0,
+   "end": 243.4333
+  },
+  {
+   "name": "D17 s07-example",
+   "start": 266.8333,
+   "end": 273.6667
+  },
+  {
+   "name": "D19 s08-tools",
+   "start": 312.1333,
+   "end": 315.8667
+  },
+  {
+   "name": "D20 s09-bubble",
+   "start": 315.8667,
+   "end": 318.5
+  },
+  {
+   "name": "D20b s09-research",
+   "start": 324.2667,
+   "end": 325.9667
+  },
+  {
+   "name": "D21 s10-bubble",
+   "start": 355.5,
+   "end": 360.3
+  },
+  {
+   "name": "D22 s10-bring",
+   "start": 380.4667,
+   "end": 382.9667
+  },
+  {
+   "name": "D23 s11-pushin",
+   "start": 394.5333,
+   "end": 401.3333
+  },
+  {
+   "name": "D24 s11-pullback",
+   "start": 428.8,
+   "end": 433.9
+  },
+  {
+   "name": "D25 s12-open",
+   "start": 433.9,
+   "end": 438.2667
+  },
+  {
+   "name": "D26 s12-final",
+   "start": 476.8,
+   "end": 485.4
+  }
+ ]
+}

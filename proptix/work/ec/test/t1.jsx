@@ -1,0 +1,18 @@
+var comp = app.project.items.addComp("T1", 1920, 1080, 1, 4, 30);
+comp.bgColor = [0.03,0.05,0.12];
+var f = app.project.importFile(new ImportOptions(new File("/Users/cob/HyperFrames/proptix/work/web-png/step-3.png")));
+var L = comp.layers.add(f);
+L.threeDLayer = true;
+L.property("Transform").property("X Rotation").setValue(-60);
+L.property("Transform").property("Scale").setValue([180,180,180]);
+L.motionBlur = true;
+var cam = comp.layers.addCamera("Cam", [960,540]);
+cam.property("Transform").property("Position").setValueAtTime(0, [960, 200, -1400]);
+cam.property("Transform").property("Position").setValueAtTime(4, [960, 900, -1100]);
+cam.property("Camera Options").property("Depth of Field").setValue(1);
+cam.property("Camera Options").property("Focus Distance").setValue(1300);
+cam.property("Camera Options").property("Aperture").setValue(120);
+comp.motionBlur = true;
+writeLn("layers " + comp.numLayers + " name " + comp.name);
+app.project.save(new File("/Users/cob/HyperFrames/proptix/work/ec/test/t1.ecproj"));
+"ok";

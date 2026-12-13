@@ -1,0 +1,516 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "transcribe/part07/transcript.json",
+ "words": [
+  {
+   "text": "It's",
+   "start": 0.26,
+   "end": 0.4,
+   "nucleus": 0.26
+  },
+  {
+   "text": "helpful",
+   "start": 0.44,
+   "end": 0.86,
+   "nucleus": 0.5
+  },
+  {
+   "text": "to",
+   "start": 0.92,
+   "end": 1.0,
+   "nucleus": 0.98
+  },
+  {
+   "text": "separate",
+   "start": 1.1,
+   "end": 1.6,
+   "nucleus": 1.18
+  },
+  {
+   "text": "three",
+   "start": 1.72,
+   "end": 2.08,
+   "nucleus": 1.96
+  },
+  {
+   "text": "different",
+   "start": 2.22,
+   "end": 2.6,
+   "nucleus": 2.28
+  },
+  {
+   "text": "ideas.",
+   "start": 2.76,
+   "end": 3.2,
+   "nucleus": 2.76
+  },
+  {
+   "text": "Operator",
+   "start": 3.98,
+   "end": 4.56,
+   "nucleus": 3.98
+  },
+  {
+   "text": "is",
+   "start": 4.8,
+   "end": 4.9,
+   "nucleus": 4.8
+  },
+  {
+   "text": "your",
+   "start": 4.96,
+   "end": 5.08,
+   "nucleus": 4.96
+  },
+  {
+   "text": "membership",
+   "start": 5.12,
+   "end": 5.56,
+   "nucleus": 5.18
+  },
+  {
+   "text": "level",
+   "start": 5.62,
+   "end": 5.88,
+   "nucleus": 5.68
+  },
+  {
+   "text": "and",
+   "start": 6.12,
+   "end": 6.3,
+   "nucleus": 6.12
+  },
+  {
+   "text": "determines",
+   "start": 6.34,
+   "end": 6.84,
+   "nucleus": 6.38
+  },
+  {
+   "text": "the",
+   "start": 6.9,
+   "end": 6.98,
+   "nucleus": 6.96
+  },
+  {
+   "text": "support",
+   "start": 7.04,
+   "end": 7.58,
+   "nucleus": 7.1
+  },
+  {
+   "text": "available",
+   "start": 7.66,
+   "end": 8.12,
+   "nucleus": 7.66
+  },
+  {
+   "text": "to",
+   "start": 8.16,
+   "end": 8.22,
+   "nucleus": 8.2
+  },
+  {
+   "text": "you.",
+   "start": 8.3,
+   "end": 8.42,
+   "nucleus": 8.3
+  },
+  {
+   "text": "Launch",
+   "start": 9.26,
+   "end": 9.6,
+   "nucleus": 9.34
+  },
+  {
+   "text": "and",
+   "start": 9.7,
+   "end": 9.82,
+   "nucleus": 9.7
+  },
+  {
+   "text": "orbit",
+   "start": 9.98,
+   "end": 10.32,
+   "nucleus": 9.98
+  },
+  {
+   "text": "describe",
+   "start": 10.46,
+   "end": 10.96,
+   "nucleus": 10.5
+  },
+  {
+   "text": "where",
+   "start": 11.08,
+   "end": 11.34,
+   "nucleus": 11.16
+  },
+  {
+   "text": "you",
+   "start": 11.4,
+   "end": 11.52,
+   "nucleus": 11.4
+  },
+  {
+   "text": "are",
+   "start": 11.6,
+   "end": 11.78,
+   "nucleus": 11.6
+  },
+  {
+   "text": "in",
+   "start": 11.9,
+   "end": 11.96,
+   "nucleus": 11.9
+  },
+  {
+   "text": "the",
+   "start": 11.98,
+   "end": 12.06,
+   "nucleus": 12.04
+  },
+  {
+   "text": "enterprise",
+   "start": 12.18,
+   "end": 12.7,
+   "nucleus": 12.18
+  },
+  {
+   "text": "circle",
+   "start": 12.74,
+   "end": 13.08,
+   "nucleus": 12.82
+  },
+  {
+   "text": "experience.",
+   "start": 13.12,
+   "end": 13.84,
+   "nucleus": 13.12
+  },
+  {
+   "text": "Stride",
+   "start": 14.82,
+   "end": 15.4,
+   "nucleus": 15.24
+  },
+  {
+   "text": "and",
+   "start": 15.66,
+   "end": 15.82,
+   "nucleus": 15.66
+  },
+  {
+   "text": "your",
+   "start": 15.86,
+   "end": 15.98,
+   "nucleus": 15.86
+  },
+  {
+   "text": "individual",
+   "start": 16.02,
+   "end": 16.44,
+   "nucleus": 16.02
+  },
+  {
+   "text": "property",
+   "start": 16.48,
+   "end": 16.76,
+   "nucleus": 16.54
+  },
+  {
+   "text": "records",
+   "start": 16.82,
+   "end": 17.24,
+   "nucleus": 16.86
+  },
+  {
+   "text": "describe",
+   "start": 17.6,
+   "end": 18.1,
+   "nucleus": 17.64
+  },
+  {
+   "text": "the",
+   "start": 18.1,
+   "end": 18.2,
+   "nucleus": 18.18
+  },
+  {
+   "text": "investment",
+   "start": 18.24,
+   "end": 18.82,
+   "nucleus": 18.24
+  },
+  {
+   "text": "and",
+   "start": 18.88,
+   "end": 19.0,
+   "nucleus": 18.88
+  },
+  {
+   "text": "deal",
+   "start": 19.06,
+   "end": 19.26,
+   "nucleus": 19.12
+  },
+  {
+   "text": "work",
+   "start": 19.32,
+   "end": 19.54,
+   "nucleus": 19.4
+  },
+  {
+   "text": "you're",
+   "start": 19.6,
+   "end": 19.74,
+   "nucleus": 19.6
+  },
+  {
+   "text": "doing.",
+   "start": 19.76,
+   "end": 20.04,
+   "nucleus": 19.8
+  },
+  {
+   "text": "These",
+   "start": 20.68,
+   "end": 21.08,
+   "nucleus": 20.76
+  },
+  {
+   "text": "are",
+   "start": 21.24,
+   "end": 21.4,
+   "nucleus": 21.24
+  },
+  {
+   "text": "not",
+   "start": 21.6,
+   "end": 22.0,
+   "nucleus": 21.72
+  },
+  {
+   "text": "competing",
+   "start": 22.36,
+   "end": 22.92,
+   "nucleus": 22.42
+  },
+  {
+   "text": "progress",
+   "start": 22.98,
+   "end": 23.38,
+   "nucleus": 23.06
+  },
+  {
+   "text": "bars.",
+   "start": 23.44,
+   "end": 23.76,
+   "nucleus": 23.5
+  },
+  {
+   "text": "You",
+   "start": 24.5,
+   "end": 24.58,
+   "nucleus": 24.5
+  },
+  {
+   "text": "can",
+   "start": 24.6,
+   "end": 24.72,
+   "nucleus": 24.64
+  },
+  {
+   "text": "be",
+   "start": 24.74,
+   "end": 24.8,
+   "nucleus": 24.78
+  },
+  {
+   "text": "an",
+   "start": 24.88,
+   "end": 24.96,
+   "nucleus": 24.88
+  },
+  {
+   "text": "operator",
+   "start": 25.06,
+   "end": 25.56,
+   "nucleus": 25.06
+  },
+  {
+   "text": "in",
+   "start": 25.68,
+   "end": 25.76,
+   "nucleus": 25.68
+  },
+  {
+   "text": "orbit",
+   "start": 25.84,
+   "end": 26.14,
+   "nucleus": 25.84
+  },
+  {
+   "text": "with",
+   "start": 26.42,
+   "end": 26.56,
+   "nucleus": 26.46
+  },
+  {
+   "text": "one",
+   "start": 26.7,
+   "end": 26.84,
+   "nucleus": 26.7
+  },
+  {
+   "text": "property",
+   "start": 26.9,
+   "end": 27.18,
+   "nucleus": 26.98
+  },
+  {
+   "text": "under",
+   "start": 27.28,
+   "end": 27.44,
+   "nucleus": 27.28
+  },
+  {
+   "text": "investigation",
+   "start": 27.48,
+   "end": 28.24,
+   "nucleus": 27.48
+  },
+  {
+   "text": "and",
+   "start": 28.44,
+   "end": 28.54,
+   "nucleus": 28.44
+  },
+  {
+   "text": "another",
+   "start": 28.56,
+   "end": 28.9,
+   "nucleus": 28.56
+  },
+  {
+   "text": "already",
+   "start": 29.08,
+   "end": 29.4,
+   "nucleus": 29.08
+  },
+  {
+   "text": "moving",
+   "start": 29.48,
+   "end": 29.78,
+   "nucleus": 29.52
+  },
+  {
+   "text": "toward",
+   "start": 29.82,
+   "end": 30.06,
+   "nucleus": 29.86
+  },
+  {
+   "text": "delivery.",
+   "start": 30.1,
+   "end": 30.44,
+   "nucleus": 30.12
+  },
+  {
+   "text": "The",
+   "start": 31.34,
+   "end": 31.42,
+   "nucleus": 31.4
+  },
+  {
+   "text": "aim",
+   "start": 31.58,
+   "end": 31.76,
+   "nucleus": 31.58
+  },
+  {
+   "text": "is",
+   "start": 31.82,
+   "end": 31.9,
+   "nucleus": 31.82
+  },
+  {
+   "text": "to",
+   "start": 31.94,
+   "end": 32.02,
+   "nucleus": 32.0
+  },
+  {
+   "text": "make",
+   "start": 32.06,
+   "end": 32.24,
+   "nucleus": 32.1
+  },
+  {
+   "text": "those",
+   "start": 32.26,
+   "end": 32.44,
+   "nucleus": 32.3
+  },
+  {
+   "text": "realities",
+   "start": 32.48,
+   "end": 32.96,
+   "nucleus": 32.52
+  },
+  {
+   "text": "visible",
+   "start": 33.04,
+   "end": 33.46,
+   "nucleus": 33.12
+  },
+  {
+   "text": "and",
+   "start": 33.72,
+   "end": 33.82,
+   "nucleus": 33.72
+  },
+  {
+   "text": "give",
+   "start": 33.88,
+   "end": 34.04,
+   "nucleus": 33.92
+  },
+  {
+   "text": "each",
+   "start": 34.16,
+   "end": 34.36,
+   "nucleus": 34.16
+  },
+  {
+   "text": "opportunity",
+   "start": 34.42,
+   "end": 34.94,
+   "nucleus": 34.42
+  },
+  {
+   "text": "the",
+   "start": 35.1,
+   "end": 35.18,
+   "nucleus": 35.16
+  },
+  {
+   "text": "right",
+   "start": 35.3,
+   "end": 35.56,
+   "nucleus": 35.44
+  },
+  {
+   "text": "next",
+   "start": 35.6,
+   "end": 35.84,
+   "nucleus": 35.64
+  },
+  {
+   "text": "action.",
+   "start": 35.92,
+   "end": 36.22,
+   "nucleus": 35.92
+  }
+ ]
+}
