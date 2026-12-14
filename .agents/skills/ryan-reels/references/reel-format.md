@@ -1,5 +1,8 @@
 # ryan-reels formats
 
+`work/reel.json` (the cut) is shared by both layouts. The default layout's plan is `split-plan.json`
+([split-format.md](split-format.md)); `reel-plan.json` below is the **legacy card layout** (Shorts 04-07 of batch 1).
+
 ## work/reel.json (prep-reel.mjs)
 
 | Field | Default | Notes |
@@ -10,6 +13,8 @@
 | `pad` / `maxGap` / `keepGap` | 0.07 / 0.34 / 0.14 | head/tail pad of each line; pauses longer than `maxGap` inside a line are cut down to `keepGap` |
 | `hold` | 3.0 | seconds of held last frame (silent) for the end card |
 | `spell` / `merge` | none | `{ "Vidora": "Vidorra" }`, `[["at clip one", "@clip1"]]`; both become caption keywords |
+| `layout` | `"split"` | `"split"` (default: split-plan.json + cam-bg.mp4 + the camera's keep-outs) or `"card"` (legacy reel-plan.json) |
+| `captionsY` | 92.7% of the height | split: the recording's burned captions start at this y; the camera never looks below it |
 | `bubble` | `"auto"` | the footage's lime-ringed bubble, found by its steady ring; `[x, y, size]` to give it; `false` = none |
 | `crop` | `"auto"` | the app area: the 16:9 area left of the bubble from the top-left corner; or `[x, y, w, h]` |
 | `d` / `pos` | 250 / `[770, 280]` | the bubble's size and top-left in the reel |

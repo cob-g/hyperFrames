@@ -3,7 +3,7 @@
 // a defect that actually shipped in a draft of this style. Writes <project>/work/qa/QA-REPORT.md and frame sheets of
 // every transition window for a human look; exits 1 when any ERROR is found.
 //
-//   node .claude/skills/proof-first/scripts/qa-proof.mjs <project>                         # static: page, plan, media, lint, preflight
+//   node .claude/skills/proof-first/scripts/qa-proof.mjs <project>                         # static: page, plan, media, lint, preflight, layout (S10)
 //   node .claude/skills/proof-first/scripts/qa-proof.mjs <project> --render renders/x.mp4  # + video frames + audio
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, resolve, dirname } from 'node:path';
@@ -16,6 +16,7 @@ const args = process.argv.slice(2);
 const P = resolve(args.find(a => !a.startsWith('--')) ?? '.');
 const ri = args.indexOf('--render'), RENDER = ri >= 0 ? resolve(P, args[ri + 1]) : null;
 const SKIP_LINT = args.includes('--no-lint');
+const SKIP_LAYOUT = args.includes('--no-layout');   // S10 takes a few minutes: it seeks the whole page in headless Chrome
 const out = [], E = [], Wn = [];
 const err = (id, m) => { E.push(`[${id}] ${m}`); };
 const wrn = (id, m) => { Wn.push(`[${id}] ${m}`); };
@@ -83,7 +84,8 @@ const late = OPS.filter(o => o.t > D + 0.05);
 if (late.length) wrn('S6', `${late.length} tween(s) start after the end (${D} s), e.g. ${late[0].sel} at ${late[0].t}`); else ok('S6', 'all tweens start inside the composition');
 if (cues) {
   const tk = cues.beats.filter(b => b.tier === 'tko').sort((a, b) => a.t - b.t);
-  tk.forEach(b => { if (b.until - b.t > 9) wrn('S6', `takeover ${b.type} at ${b.t.toFixed(1)} s lasts ${(b.until - b.t).toFixed(1)} s (keep < 9 s)`); });
+  const tkMax = b => b.type === 'coldopen' ? 12 : 9;   // the approved 02 cold open runs 9.5 s (his whole claim, the picture changing on every part)
+  tk.forEach(b => { if (b.type !== 'outro' && b.until - b.t > tkMax(b)) wrn('S6', `takeover ${b.type} at ${b.t.toFixed(1)} s lasts ${(b.until - b.t).toFixed(1)} s (keep < ${tkMax(b)} s)`); });
 }
 
 // ------------------------------------------------------------------ S7 media: ids, files, player borders in clips
@@ -122,6 +124,21 @@ if (!SKIP_LINT) {
   else if (+sum[2] > 0) wrn('S9', `hyperframes lint: ${sum[2]} warnings`); else ok('S9', 'lint 0 errors, 0 warnings');
 }
 
+// ------------------------------------------------------------------ S10 layout on screen: nothing spills out of its card
+// The static checks read the plan and the page source; they never saw the 03 "Before Vidorra" chips sticking out of
+// their card (the owner did, after delivery). qa-layout.mjs measures the real page in headless Chrome every 0.5 s.
+if (!SKIP_LAYOUT) {
+  const lj = join(P, 'work', 'qa', 'layout.json');
+  const lr = run('node', [join(HERE, 'qa-layout.mjs'), P, '--out', lj]);
+  if (!existsSync(lj) || lr.status === 2) wrn('S10', `layout check did not run: ${(lr.stdout + lr.stderr).trim().split('\n').slice(-2).join(' ')}`);
+  else {
+    const L = JSON.parse(readFileSync(lj, 'utf8')).issues, fmt = i => `${i.from.toFixed(1)}-${i.to.toFixed(1)} s ${i.beat} ${i.own}${i.text ? ` "${i.text}"` : ''}${i.by ? ` ${i.by} px outside ${i.in}` : ''}${i.shown ? ` (${i.shown})` : ''}`;
+    for (const i of L.filter(i => i.kind !== 'overlap')) err('S10', `${i.kind}: ${fmt(i)}`);
+    for (const i of L.filter(i => i.kind === 'overlap')) wrn('S10', `overlap: ${fmt(i)}${i.with ? ` (with ${i.with})` : ''}`);
+    if (!L.length) ok('S10', 'layout on screen: nothing spills out of its card, nothing clipped, off frame or overlapping (every 0.5 s)');
+  }
+}
+
 // ------------------------------------------------------------------ P: the benchmark rules (proof-first)
 // Each rule comes from the benchmark study (references/benchmark.md): the best-performing talks open on the claim, prove
 // every claim on screen, run on a numbered spine, keep the picture changing, and end short.
@@ -142,8 +159,31 @@ if (!SKIP_LINT) {
   let gap = 0, at = 0; for (let k = 1; k < B.length; k++) { const g = B[k].t - B[k - 1].until; if (B[k].t > 60 && g > gap) { gap = g; at = B[k - 1].until; } }
   if (gap > 45) wrn('P6', `${gap.toFixed(0)} s without a designed beat from ${at.toFixed(0)} s: put a proof insert, pill or point there`); else ok('P6', `longest stretch without a designed beat after 1:00: ${gap.toFixed(0)} s`);
   if (B.some(b => b.type === 'title' && b.t < 10)) wrn('P7', 'a name title in the first 10 s: nobody knows the name yet; put it in a pill after the proof'); else ok('P7', 'no name card in the hook');
-  const es = B.find(b => b.type === 'endslate');
+  // the end card: an endslate, or the thanks inside an outro (its endT)
+  const es = B.find(b => b.type === 'endslate') ?? B.filter(b => b.endT != null).map(b => ({ ...b, t: b.endT }))[0];
   if (es && D - es.t > 3.6) wrn('P8', `the end card holds ${(D - es.t).toFixed(1)} s: end on the last strong line + ~2-3 s`); else if (es) ok('P8', `short end (${(D - es.t).toFixed(1)} s)`);
+  else if (B.some(b => b.type === 'outro')) ok('P8', 'no end card: it ends on his last line (outro)');
+  // P9 owner rule (02 v4): everything he types is shown big. "going to say / gonna say / could say" and type/paste words
+  // marked every typing moment in 02 and nothing else; each needs a prompt beat (look: it may be only speech)
+  const prompts = B.filter(b => b.type === 'prompt');
+  const tok = words.map(w => w.text.toLowerCase().replace(/[^\w']/g, ''));
+  const hints = [];
+  tok.forEach((t, i) => {
+    const ctx = tok.slice(Math.max(0, i - 3), i + 1).join(' ');
+    if (!/^(type|typing|typed|paste|pasted)$/.test(t) && !/\b(gonna|going to|could|can|i'll|will) say$/.test(ctx)) return;
+    if (hints.length && words[i].start - hints[hints.length - 1].t < 10) return;
+    hints.push({ t: words[i].start, text: words.slice(Math.max(0, i - 3), i + 5).map(w => w.text).join(' ') });
+  });
+  const bare = hints.filter(h => !prompts.some(b => h.t >= b.t - 4 && h.t <= b.until + 1));
+  bare.forEach(h => wrn('P9', `${h.t.toFixed(1)} s "${h.text}": if he types here, show it big with a prompt beat (owner: everything he types)`));
+  if (!bare.length) ok('P9', `every typing cue has a prompt beat (${prompts.length})`);
+  // P10 the approved close (02 v3/v4): his face in the centre on the app background, the HD face, no thanks card
+  const ob = (plan.beats ?? []).find(b => b.type === 'outro');
+  if (!ob) wrn('P10', 'no outro: close with his face in the centre and his closing words animated (owner, 02 v3/v4)');
+  else if (plan.cam && !plan.cam.hd) wrn('P10', 'no cam.hd: the face circles blow up the ~200 px facecam; run scripts/upscale-face.py (owner: "a little blurry")');
+  else if ((ob.bg ?? 'app') !== 'app') wrn('P10', `outro bg "${ob.bg}": the owner rejected the gold room ("gradient yellow background"); use bg "app"`);
+  else if (ob.end) wrn('P10', 'outro has a "Thanks for watching" end: the owner said it is not needed; end on his last line');
+  else ok('P10', 'outro: face centre on the app, HD face, ends on his last line');
 }
 
 // ------------------------------------------------------------------ R: the rendered video
@@ -160,7 +200,7 @@ if (RENDER) {
     const nearFlash = t => flashT.some(x => Math.abs(x - t) < 0.5);
     const spans = (pred) => { const r = []; let s = -1; for (let f = 0; f <= N; f++) { const p = f < N && pred(f); if (p && s < 0) s = f; if (!p && s >= 0) { r.push([s / 30, f / 30]); s = -1; } } return r; };
     // an end slate fades to black in its last second: that black is planned (v1 and v2 of the full edit flagged it)
-    const endFade = (plan.beats ?? []).some(b => b.type === 'endslate') ? 1.2 : 0;
+    const endFade = Math.max((plan.beats ?? []).some(b => b.type === 'endslate' || (b.type === 'outro' && b.end)) ? 1.2 : 0, plan.fadeOut ? plan.fadeOut + 0.2 : 0);   // the planned fade to black
     const black = spans(f => mean[f] < 6 && sd[f] < 4).filter(([a]) => a < D - endFade);
     if (black.length) err('R1', `black frames at ${black.map(([a, b]) => `${a.toFixed(2)}-${b.toFixed(2)} s`).join(', ')} (a layer went missing)`); else ok('R1', 'no black frames');
     const white = spans(f => mean[f] > 236 && sd[f] < 10).filter(([a, b]) => !nearFlash((a + b) / 2));

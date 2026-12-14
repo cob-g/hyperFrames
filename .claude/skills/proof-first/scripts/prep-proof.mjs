@@ -49,18 +49,24 @@ const pad = E.pad ?? 0.07, maxGap = E.maxGap ?? 5.0, keepGap = E.keepGap ?? 0.26
 const ranges = [];
 for (const s of E.segments ?? []) {
   const [i0] = find(s.from, s.after ?? 0), [, i1] = find(s.to, rw[i0].start - 0.01);
-  let a = rw[i0].start - pad;
+  let a = rw[i0].start - (s.pad ?? pad);
+  // opt-in `clamp` (s): never let the pad or tail take in the neighbouring word (keep this much off it; in a gap
+  // narrower than 2 x clamp, cut in its middle). Ryan batch 1 #02: a fixed tail took in the onset of the next line.
+  if (E.clamp != null && i0 > 0) { const pe = rw[i0 - 1].end, g = rw[i0].start - pe; a = Math.max(a, g > 2 * E.clamp ? pe + E.clamp : pe + g / 2); }
   for (let i = i0; i < i1; i++) {   // split where he pauses longer than maxGap (keep keepGap of the pause)
     const gap = rw[i + 1].start - rw[i].end;
     if (gap > maxGap) { ranges.push({ label: s.label, a, b: rw[i].end + keepGap / 2 }); a = rw[i + 1].start - keepGap / 2; }
   }
-  ranges.push({ label: s.label, a, b: rw[i1].end + (s.tail ?? E.tail ?? 0.18), last: true });
+  let b = rw[i1].end + (s.tail ?? E.tail ?? 0.18);
+  if (E.clamp != null && i1 + 1 < rw.length) { const ns = rw[i1 + 1].start, g = ns - rw[i1].end; b = Math.min(b, g > 2 * E.clamp ? ns - E.clamp : rw[i1].end + g / 2); }
+  ranges.push({ label: s.label, a, b, last: true });
 }
 if (!ranges.length) die('no segments in work/cut.json');
 let out = 0;
 for (const r of ranges) { r.a = snap(Math.max(0, r.a)); r.b = snap(r.b); r.o = out; out = +(out + (r.b - r.a)).toFixed(4); }
 const kept = [];
-for (const r of ranges) for (const w of rw) if (w.start >= r.a - 0.001 && w.end <= r.b + 0.03) kept.push({ text: w.text, start: +(r.o + w.start - r.a).toFixed(3), end: +(r.o + Math.min(w.end, r.b) - r.a).toFixed(3) });
+// a word that starts within a frame before the cut is kept (snapping can move a clamped cut past its onset)
+for (const r of ranges) for (const w of rw) if (w.start >= r.a - 1.01 / FPS && w.end <= r.b + 0.03 && w.end > r.a + 0.04) kept.push({ text: w.text, start: +(r.o + Math.max(w.start, r.a) - r.a).toFixed(3), end: +(r.o + Math.min(w.end, r.b) - r.a).toFixed(3) });
 const F = 0.012, cut = join(P, 'work', 'cut.mov');
 const parts = ranges.map((r, i) => `[0:v]trim=start=${r.a}:end=${r.b},setpts=PTS-STARTPTS[v${i}];[0:a]atrim=start=${r.a}:end=${r.b},asetpts=PTS-STARTPTS,afade=t=in:d=${F},afade=t=out:st=${(r.b - r.a - F).toFixed(4)}:d=${F}[a${i}]`);
 const filter = parts.join(';') + ';' + ranges.map((_, i) => `[v${i}][a${i}]`).join('') + `concat=n=${ranges.length}:v=1:a=1[vc][ac];[vc]tpad=stop_mode=clone:stop_duration=${HOLD}[v];[ac]apad=pad_dur=${HOLD}[a]`;

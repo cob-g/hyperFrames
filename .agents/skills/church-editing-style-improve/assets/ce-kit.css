@@ -1,0 +1,59 @@
+/* church editing style kit: the stage, the room's gradient, and the type's four voices. Sizes are
+   in stage pixels (1080x1920). The look was measured from the reference; see
+   ../references/reference-breakdown.md. Colours come from the plan through --ink, --cream, --gold. */
+html, body { margin: 0; padding: 0; background: var(--ink); }
+.ce-film { position: relative; overflow: hidden; width: 1080px; height: 1920px; background: var(--ink); font-family: "CE Archivo", sans-serif; }
+.ce-glimpse { position: absolute; inset: 0; }
+.ce-zoom { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+.ce-cam { position: absolute; left: 0; top: 0; }
+.ce-cam video { display: block; }
+
+/* Transparent above the waist; four fifths of the way to the ink where the caption sits; solid at the floor. */
+.ce-grad {
+  position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg,
+    rgb(var(--ink-rgb) / 0) 51%, rgb(var(--ink-rgb) / .14) 54.7%, rgb(var(--ink-rgb) / .27) 57.8%,
+    rgb(var(--ink-rgb) / .556) 64%, rgb(var(--ink-rgb) / .81) 70.3%, rgb(var(--ink-rgb) / .86) 76.6%,
+    rgb(var(--ink-rgb) / .92) 82.8%, rgb(var(--ink-rgb) / .98) 89%, rgb(var(--ink-rgb) / 1) 95%);
+}
+/* The hero's lean-back: the room dims to about four fifths in the middle, more at the edges and the floor. */
+.ce-dim {
+  position: absolute; inset: 0; pointer-events: none; opacity: 0;
+  background:
+    radial-gradient(ellipse 72% 52% at 50% 36%, rgb(0 0 0 / 0) 42%, rgb(0 0 0 / .18) 100%),
+    linear-gradient(180deg, rgb(0 0 0 / .40) 0%, rgb(0 0 0 / .20) 16%, rgb(0 0 0 / .16) 40%, rgb(0 0 0 / .24) 56%, rgb(0 0 0 / .38) 70%, rgb(0 0 0 / .52) 100%);
+}
+.ce-fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
+.ce-coda { position: absolute; left: 0; right: 0; text-align: center; white-space: nowrap; opacity: 0; color: var(--gold); font-weight: 900; font-variation-settings: "wdth" 100; letter-spacing: -.008em; }
+
+.ce-mark {
+  position: absolute; left: 73px; top: 1668px; color: var(--cream); white-space: nowrap;
+  font-family: "CE Playfair", serif; font-style: italic; font-weight: 400; font-size: 61px; line-height: 72px; letter-spacing: -.012em;
+}
+.ce-mark-img { position: absolute; height: auto; }
+.ce-tag {
+  position: absolute; right: 102px; top: 1668px; height: 72px; display: flex; align-items: flex-end; gap: 18px; opacity: 0; white-space: nowrap;
+}
+.ce-tag .n { color: var(--gold); font-size: 64px; line-height: 56px; font-weight: 800; font-variation-settings: "wdth" 110; letter-spacing: -.01em; padding-bottom: 10px; }
+.ce-tag .l { color: var(--cream); font-size: 28px; line-height: 26px; font-weight: 700; font-variation-settings: "wdth" 112; letter-spacing: .16em; padding-bottom: 12px; }
+.ce-tag.gold .l { color: var(--gold); }
+
+.ce-page { position: absolute; left: 0; right: 0; top: 1310px; text-align: center; visibility: hidden; }
+.ce-page.two { top: 1264px; }
+.ce-page.up { top: 1245px; }
+.ce-page.up.two { top: 1201px; }
+.ce-page .ln { display: block; white-space: nowrap; font-size: 79px; line-height: 92px; font-weight: 800; font-variation-settings: "wdth" 104; letter-spacing: -.006em; color: var(--cream); text-shadow: 0 2px 12px rgb(8 16 12 / .5); }
+
+.ce-rule { position: absolute; height: 3px; opacity: 0; overflow: visible; }
+.ce-rule i { display: block; height: 100%; width: 100%; background: linear-gradient(90deg, rgb(var(--gold-rgb) / 0) 0%, var(--gold) 16%, var(--gold) 42%, #fffbe9 50%, var(--gold) 58%, var(--gold) 84%, rgb(var(--gold-rgb) / 0) 100%); }
+
+.ce-hero { position: absolute; left: 0; right: 0; top: 0; height: 1920px; visibility: hidden; text-align: center; }
+.ce-hero .hl { position: absolute; left: 0; right: 0; white-space: nowrap; opacity: 0; text-shadow: 0 3px 16px rgb(8 16 12 / .55); }
+.ce-hero .kick { font-size: 28.5px; line-height: 40px; font-weight: 700; font-variation-settings: "wdth" 110; letter-spacing: .07em; color: var(--cream); }
+.ce-hero .kick.wide { letter-spacing: .17em; font-size: 31px; }
+.ce-hero .big { font-weight: 900; font-variation-settings: "wdth" 100; letter-spacing: -.008em; word-spacing: -.05em; color: var(--cream); }
+.ce-hero .mid { font-weight: 900; font-variation-settings: "wdth" 104; letter-spacing: -.008em; color: var(--cream); }
+.ce-hero .read { font-family: "CE Fraunces", serif; font-style: italic; font-weight: 500; font-variation-settings: "opsz" 24, "SOFT" 0, "WONK" 0; font-size: 62px; line-height: 76px; color: var(--cream); }
+.ce-hero .gold { color: var(--gold); }
+.ce-hero .pt { display: inline-block; opacity: 0; }
+.ce-hero .rd { opacity: 0; }

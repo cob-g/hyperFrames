@@ -147,7 +147,26 @@ for (let i = 1; i < words.length; i++) {
   }
 }
 
-const mergedDeletes = mergeRanges(deleteRanges);
+// Cut on the video's frame grid. trim can only cut video on whole frames and the concat filter pads each piece's
+// audio with silence to its video's length, so an off-grid cut delays the rest of the voice by up to a frame. Over
+// 146 cuts that put the voice 0.87 s behind the retimed transcript (Ryan batch 1 #02: line ends clipped, captions
+// early, the output 0.9 s longer than the EDL). On the grid, video and audio pieces are the same length.
+function probeFps(p) {
+  if (!p || !existsSync(resolve(p))) return null;
+  const r = spawnSync("ffprobe", ["-v", "error", "-select_streams", "v:0", "-show_entries", "stream=avg_frame_rate,r_frame_rate", "-of", "json", resolve(p)]);
+  try {
+    const s = JSON.parse(r.stdout.toString()).streams?.[0] ?? {};
+    const q = (x) => { const [n, d] = String(x ?? "").split("/").map(Number); return d ? n / d : n; };
+    const f = q(s.avg_frame_rate) || q(s.r_frame_rate);
+    return Number.isFinite(f) && f > 1 ? f : null;
+  } catch { return null; }
+}
+const FPS = probeFps(opts.video) ?? 30;
+const onGrid = (t) => Math.round(t * FPS) / FPS;
+const snapCut = (d) => ({ ...d, start: d.start <= 0 ? 0 : onGrid(d.start), end: d.end >= duration ? duration : onGrid(d.end) });
+// video trims a quarter frame early so each piece holds exactly the frames of its grid span (trim keeps pts >= start, < end)
+const vt = (t) => (t <= 0 ? 0 : t - 0.25 / FPS).toFixed(6);
+const mergedDeletes = mergeRanges(deleteRanges).map(snapCut).filter((d) => d.end > d.start);
 
 // ---- keep ranges = the complement of the deletes ----
 const keepRanges = [];
@@ -193,8 +212,8 @@ function buildFilterScript(ranges) {
   const lines = [];
   for (let i = 0; i < ranges.length; i++) {
     const r = ranges[i];
-    lines.push(`[0:v]trim=start=${r.start.toFixed(3)}:end=${r.end.toFixed(3)},setpts=PTS-STARTPTS[v${i}];`);
-    lines.push(`[0:a]atrim=start=${r.start.toFixed(3)}:end=${r.end.toFixed(3)},asetpts=PTS-STARTPTS[a${i}];`);
+    lines.push(`[0:v]trim=start=${vt(r.start)}:end=${r.end >= duration ? duration.toFixed(6) : vt(r.end)},setpts=PTS-STARTPTS[v${i}];`);
+    lines.push(`[0:a]atrim=start=${r.start.toFixed(6)}:end=${r.end.toFixed(6)},asetpts=PTS-STARTPTS[a${i}];`);
   }
   const inputs = ranges.map((_, i) => `[v${i}][a${i}]`).join("");
   lines.push(`${inputs}concat=n=${ranges.length}:v=1:a=1[v][a]`);

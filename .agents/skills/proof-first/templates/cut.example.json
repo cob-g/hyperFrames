@@ -1,117 +1,232 @@
 {
- "_": "Ryan v3: the proof line first, then his name, then the walkthrough in his order with repetition cut. Phrases are words in work/transcript-source.json.",
- "src": "work/source.mov",
- "transcript": "work/transcript-source.json",
- "hold": 3.0,
+ "_": "The approved edit (Ryan batch 1, 02 v4, owner-approved 2026-12-14): 13:07 raw -> 7:50. The cold open is his strongest claim from its first word to its punchline whole ('after' picks the later time he says it); then his order, with repetition, UI housekeeping, settings walkthroughs and the sign-off dropped (every drop in work/CUT-REVIEW.md). Phrases are words of the transcript named here. 02 itself was cut from raw.silenced.mp4 + a corrected transcript (the cut tools drifted before the 2026-12-14 fix); new footage uses raw.clean.mp4 + source.mistakes-transcript.json as below.",
+ "src": "work/raw.clean.mp4",
+ "transcript": "work/source.mistakes-transcript.json",
  "pad": 0.07,
+ "maxGap": 5.0,
+ "keepGap": 0.26,
+ "tail": 0.18,
+ "clamp": 0.03,
+ "hold": 3.0,
+ "crop": [
+  0,
+  66,
+  1680,
+  945
+ ],
  "segments": [
   {
    "label": "proof (cold open)",
-   "from": "Today, I have done",
-   "to": "15 second videos"
+   "from": "I did all of this",
+   "to": "do any work.",
+   "after": 640
   },
   {
-   "label": "name",
-   "from": "My name is Ryan",
-   "to": "My name is Ryan"
+   "label": "start",
+   "from": "All right, so let's get into it.",
+   "to": "head to Vidorra .io."
   },
   {
-   "label": "story",
-   "from": "So if you're new to the channel",
-   "to": "six to seven months ago",
-   "after": 20
+   "label": "software",
+   "from": "This is the software",
+   "to": "past six months,",
+   "_": "v2: the rest of the line (\"and it has been extremely helpful for me to, number one, understand how to create good AI content\") cut: filler before the story"
   },
   {
-   "label": "agenda",
-   "from": "And in this video, I'm gonna",
-   "to": "exactly what that is",
-   "after": 40
+   "label": "story: seller",
+   "from": "my background is particularly",
+   "to": "became an affiliate",
+   "tail": 0.06
   },
   {
-   "label": "vidorra + motion control",
-   "from": "So first, what you wanna do",
-   "to": "of a few videos",
-   "after": 60
+   "label": "story: tired -> AI -> Vidorra",
+   "from": "and then I kind of got tired",
+   "to": "10 times easier.",
+   "_": "v2: \"I did traditional UGC marketing affiliate with brand deals and retainers\" cut"
   },
   {
-   "label": "example (short)",
-   "from": "So cute",
-   "to": "The lip sync is on point",
-   "after": 140
+   "label": "where to begin",
+   "from": "First things first, where do you even begin",
+   "to": "create a character.",
+   "after": 44
   },
   {
-   "label": "background",
-   "from": "And then what I love too about this",
-   "to": "the deodorant, everything",
-   "after": 160
+   "label": "beginners",
+   "from": "I think for a lot of beginners",
+   "to": "a whole bunch of characters.",
+   "tail": 0.02
   },
   {
-   "label": "my room",
-   "from": "And this, by the way, was in my room",
-   "to": "which is pretty crazy",
-   "after": 180
+   "label": "anchor",
+   "from": "And to be very honest, it's repetitive.",
+   "to": "throughout their portfolio."
   },
   {
-   "label": "street realism",
-   "from": "Here's another one",
-   "to": "absolutely incredible",
-   "after": 190
+   "label": "library",
+   "from": "So to do that, you want to go down",
+   "to": "Alyssa and Cassie."
+  },
+  {
+   "label": "cassie",
+   "from": "So Cassie is my traditional",
+   "to": "a nice week for me."
   },
   {
    "label": "step 1",
-   "from": "So if I wanted to create a new image",
-   "to": "pick a video from your phone",
-   "after": 215
+   "from": "So let's figure out and walk",
+   "to": "make your own character."
   },
   {
-   "label": "take a video",
-   "from": "Let's take a quick video here",
-   "to": "say use video",
-   "after": 265
+   "label": "who",
+   "from": "So make your character.",
+   "to": "Who are they?",
+   "after": 130,
+   "tail": 0.06
   },
   {
-   "label": "sent",
-   "from": "Now it says sent",
-   "to": "do with it",
-   "after": 280
+   "label": "prompt box",
+   "from": "So you're going to talk to this prompt box",
+   "to": "this tool is capable of.",
+   "tail": 0.08
   },
   {
-   "label": "the prompt",
-   "from": "So film on your phone",
-   "to": "with @character",
-   "after": 300
-  },
-  {
-   "label": "characters",
-   "from": "We're going to get into this in a minute",
-   "to": "going to start generating",
-   "after": 318
+   "label": "simple prompt",
+   "from": "I'm going to keep this really simple",
+   "to": "dark hair, warm smile."
   },
   {
    "label": "generated",
-   "from": "Okay, so now that that is done",
-   "to": "her freckle right there",
-   "after": 345
+   "from": "once your character has generated",
+   "to": "image just like this",
+   "after": 180
   },
   {
-   "label": "wear it",
-   "from": "Okay, so now we're going to say, wear it",
-   "to": "the product that I chose",
-   "after": 370
+   "label": "sheet",
+   "from": "So that's what she looked like",
+   "to": "this looks amazing."
   },
   {
-   "label": "roster",
-   "from": "And by the way, all of your characters are saved",
-   "to": "I think, pretty cool",
-   "after": 400
+   "label": "image",
+   "from": "once we're done creating the image",
+   "to": "how the image came out.",
+   "after": 255
   },
   {
-   "label": "wear it + tip + end",
-   "from": "And then I just choose wear it",
-   "to": "a character that you made",
-   "after": 418
+   "label": "image result",
+   "from": "So this looks great.",
+   "to": "Super happy with this one.",
+   "after": 265
+  },
+  {
+   "label": "one credit",
+   "from": "So what does that one credit actually get you?",
+   "to": "paying attention to the detail."
+  },
+  {
+   "label": "step 2",
+   "from": "now that we have our character image",
+   "to": "daily viral section that they have for us."
+  },
+  {
+   "label": "top products",
+   "from": "So let's see, top products.",
+   "to": "which is always nice."
+  },
+  {
+   "label": "vintage",
+   "from": "Woman's Vintage Oversize.",
+   "to": "this is good."
+  },
+  {
+   "label": "creators posting",
+   "from": "Creators posting videos last seven days",
+   "to": "I'll use this one for now."
+  },
+  {
+   "label": "step 3 assistant",
+   "from": "So there's a couple of different things",
+   "to": "in her bedroom",
+   "after": 394
+  },
+  {
+   "label": "assistant done",
+   "from": "cool so the assistant is done",
+   "to": "So eight second script, the hook."
+  },
+  {
+   "label": "wrote prompt",
+   "from": "It already wrote the prompt for me.",
+   "to": "It already wrote the prompt for me."
+  },
+  {
+   "label": "generate + result",
+   "from": "we're going to hit generate",
+   "to": "Tap to shop it.",
+   "after": 490
+  },
+  {
+   "label": "verdict",
+   "from": "Okay, not bad for a 10 second",
+   "to": "perfectly fine."
+  },
+  {
+   "label": "feedback",
+   "from": "Now I'm glad this happened",
+   "to": "at no cost, which is fantastic."
+  },
+  {
+   "label": "dead space",
+   "from": "you notice how the beginning here",
+   "to": "all of that dead space for us."
+  },
+  {
+   "label": "ready",
+   "from": "So we are done here and we are ready to post.",
+   "to": "we are ready to post."
+  },
+  {
+   "label": "step 4 post",
+   "from": "So the next thing that I have absolutely",
+   "to": "post it on my phone at my own time."
+  },
+  {
+   "label": "seamless",
+   "from": "So yeah, that is it.",
+   "to": "Pretty seamless process.",
+   "tail": 0.08
+  },
+  {
+   "label": "cta",
+   "from": "Go ahead and comment for more",
+   "to": "trending products every single day.",
+   "after": 655
   }
  ],
- "spell": {},
- "merge": []
+ "spell": {
+  "Vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vadora": "Vidorra",
+  "vidora": "Vidorra",
+  "Caladata": "Kalodata",
+  "caladata": "Kalodata",
+  "Hicksfield": "Higgsfield",
+  "Haas": "also",
+  "cloud": "Claude"
+ },
+ "merge": [
+  [
+   "Vidorra .io",
+   "Vidorra.io"
+  ],
+  [
+   "chat GPT",
+   "ChatGPT"
+  ]
+ ],
+ "bubble": [
+  1695,
+  855,
+  202
+ ]
 }

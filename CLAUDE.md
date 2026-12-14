@@ -33,11 +33,11 @@ For one stage, load the matching local skill:
 | Full-screen v2 of the SaaS tutorial style (recording fills the screen, no header, side margins cropped; rings hug the real buttons; calm camera, rare gentle zooms); also avatar / presenter lessons (talking bubble, no music) | `technology-tut-editing-style-v2` |
 | The client-approved v5 Proptix lesson (silent cover still, navy opener cards, tutorial pages, navy caption pill, Australian VO, no music) on new content | `proptix-editing-v5` |
 | Screen-recording walkthroughs with a facecam bubble, word-by-word captions, dark/gold counters, progress bars and callouts, one sound per element (the Ryan style; one run reproduces the approved Classic edit: media prep + a QA check layer) | `ryan-skills` |
-| Vertical Shorts / Reels / TikTok in the Classic Ryan style (hook headline + the presenter's bubble on top, the app in a card, big captions, phone-laid-out graphics; cut + prep + QA) | `ryan-reels` |
+| Vertical Shorts / Reels / TikTok in the Ryan style, the owner-approved split stage (app on top through a virtual camera, big word captions, his face as a large circle below; full-frame face hook + payoff; "COMMENT <word>" end card; cut + clip tool + prep + QA) | `ryan-reels` |
 | Creative Elevation of the Ryan style: one persistent world ("The Gold Line"), camera-as-edit storytelling, career to scale, push through a station into the app; no music | `ryan-creative-elevation` |
 | Ryan style in 3D ("depth"): app swings away like a door, carousels, odometer, split-flap, dominoes, flip-over cards; with a QA error-check script | `ryan-depth-style` |
 | Classic + depth Ryan styles merged ("the glass and the room": notes on the app in Classic, story objects in depth, light-on-glass transitions) | `combined` |
-| Proof-first edit: combined's look on the structure of a creative benchmark (GaryVee, studied not copied): claim in second one, numbered point cards, key-word captions, short end, packaging | `proof-first` |
+| Proof-first edit from raw footage, the owner-approved Ryan 02 v4 recipe: combined's look on the structure of a creative benchmark (GaryVee, studied not copied): claim from its first word, numbered point cards, every typing moment as a big prompt bar, key-word captions, face-centre close ending on his last line, HD face, preview clips before the 10 Mbps render, packaging | `proof-first` |
 | The "Inside Proptix" ~10-min Australian marketing film (One Street. One Thread.: cyan thread, Sam + photo-real 14 Banksia Street, blonde host not Sage, evidence tags), built in parallel Orca Codex workers with temp voice, ducked bed, word captions, join QA | `inside-proptix` |
 | New motion-graphics video from a brief | `make-a-video` |
 | Website-inspired compositions | `website-to-hyperframes` |

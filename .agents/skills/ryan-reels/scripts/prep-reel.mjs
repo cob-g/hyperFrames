@@ -6,15 +6,19 @@
 //   3. the bubble's shape changes (rounded square <-> circle) on their exact frames
 //   4. captions: brand spellings, spoken prompt tokens ("at clip one" -> @clip1), split tokens, capitals, a sentence
 //      closed where a join leaves "...code, So if I..."
-//   5. reel-plan.json's media fields (a starter plan when there is none) + work/prep-check.png to look at
+//   5. the plan's media fields (a starter plan when there is none) + work/prep-check.png to look at
+//      layout "split" (the default, Short 01 v4): split-plan.json + cam-bg.mp4 (his room, blurred) + the camera's
+//      keep-outs (burned captions, his old bubble); layout "card" (the legacy layout): reel-plan.json + the app crop
 //
 //   node .claude/skills/ryan-reels/scripts/prep-reel.mjs <project>
 // <project>/work/reel.json:
 //   { "src": "assets/media/raw.mp4", "transcript": "work/transcript-aligned.json",
 //     "pad": 0.07, "maxGap": 0.34, "keepGap": 0.14, "hold": 3.0,
-//     "segments": [ { "label": "proof", "from": "Today, I have done", "to": "brand new account", "after": 0, "tail"?: 0.2 } ],
+//     "segments": [ { "label": "proof", "from": "Today, I have done", "to": "brand new account", "after": 0, "tail"?: 0.2,
+//                     "maxGap"?: 2 (keep pauses: a result video's own speech) } ], "clamp"?: 0.03 (cuts stay off the next word),
 //     "spell": { "Vidora": "Vidorra" }, "merge": [["at clip one", "@clip1"]],
-//     "bubble": "auto" | false | [x, y, size], "crop": "auto" | [x, y, w, h], "d": 250, "pos": [770, 280] }
+//     "bubble": "auto" | false | [x, y, size], "layout": "split" | "card", "captionsY": 1112 (split: burned captions
+//     start here in the recording; default 92.7% of its height), "crop": "auto" | [x, y, w, h], "d": 250, "pos": [770, 280] (card) }
 // "from" = the start of its first word, "to" = the end of its last word (first match after "after", in raw seconds).
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -25,7 +29,8 @@ const die = m => { console.error(`prep-reel: ${m}`); process.exit(1); };
 const cfgPath = join(P, 'work', 'reel.json');
 if (!existsSync(cfgPath)) die(`missing ${cfgPath} (segments, spellings, merges: see the header of this script)`);
 const E = JSON.parse(readFileSync(cfgPath, 'utf8'));
-const FPS = 30, snap = t => Math.round(t * FPS) / FPS, HOLD = E.hold ?? 3.0;
+const FPS = 30, snap = t => Math.round(t * FPS) / FPS, HOLD = E.hold ?? 3.0, LAYOUT = E.layout ?? 'split';
+const GOP = ['-g', '15', '-keyint_min', '15'];   // a keyframe every 0.5 s: the renderer seeks cleanly (no frozen frames)
 const ff = (a, buffer = false) => {
   const r = spawnSync('ffmpeg', ['-v', 'error', '-y', ...a], { encoding: buffer ? 'buffer' : 'utf8', maxBuffer: 1 << 30 });
   if (r.status !== 0) die(`ffmpeg failed: ${String(r.stderr).slice(-800)}`);
@@ -48,18 +53,24 @@ const pad = E.pad ?? 0.07, maxGap = E.maxGap ?? 0.34, keepGap = E.keepGap ?? 0.1
 const ranges = [];
 for (const s of E.segments ?? []) {
   const [i0] = find(s.from, s.after ?? 0), [, i1] = find(s.to, rw[i0].start - 0.01);
-  let a = rw[i0].start - pad;
+  let a = rw[i0].start - (s.pad ?? pad);
+  // opt-in `clamp` (s): the pad and tail never take in the neighbouring word (keep this much off it; in a gap
+  // narrower than 2 x clamp, cut in its middle). Ryan batch 1: a fixed tail took in the onset of the next line.
+  if (E.clamp != null && i0 > 0) { const pe = rw[i0 - 1].end, g = rw[i0].start - pe; a = Math.max(a, g > 2 * E.clamp ? pe + E.clamp : pe + g / 2); }
   for (let i = i0; i < i1; i++) {   // split where he pauses longer than maxGap (keep keepGap of the pause)
     const gap = rw[i + 1].start - rw[i].end;
-    if (gap > maxGap) { ranges.push({ label: s.label, a, b: rw[i].end + keepGap / 2 }); a = rw[i + 1].start - keepGap / 2; }
+    if (gap > (s.maxGap ?? maxGap)) { ranges.push({ label: s.label, a, b: rw[i].end + keepGap / 2 }); a = rw[i + 1].start - keepGap / 2; }
   }
-  ranges.push({ label: s.label, a, b: rw[i1].end + (s.tail ?? pad), last: true });
+  let b = rw[i1].end + (s.tail ?? E.tail ?? pad);
+  if (E.clamp != null && i1 + 1 < rw.length) { const ns = rw[i1 + 1].start, g = ns - rw[i1].end; b = Math.min(b, g > 2 * E.clamp ? ns - E.clamp : rw[i1].end + g / 2); }
+  ranges.push({ label: s.label, a, b, last: true });
 }
 if (!ranges.length) die('no segments in work/reel.json');
 let out = 0;
 for (const r of ranges) { r.a = snap(Math.max(0, r.a)); r.b = snap(r.b); r.o = out; out = +(out + (r.b - r.a)).toFixed(4); }
 const kept = [];
-for (const r of ranges) for (const w of rw) if (w.start >= r.a - 0.001 && w.end <= r.b + 0.03) kept.push({ text: w.text, start: +(r.o + w.start - r.a).toFixed(3), end: +(r.o + Math.min(w.end, r.b) - r.a).toFixed(3) });
+// a word that starts within a frame before the cut is kept (snapping can move a clamped cut past its onset)
+for (const r of ranges) for (const w of rw) if (w.start >= r.a - 1.01 / FPS && w.end <= r.b + 0.03 && w.end > r.a + 0.04) kept.push({ text: w.text, start: +(r.o + Math.max(w.start, r.a) - r.a).toFixed(3), end: +(r.o + Math.min(w.end, r.b) - r.a).toFixed(3) });
 const F = 0.012, cut = join(P, 'work', 'cut.mov');
 const parts = ranges.map((r, i) => `[0:v]trim=start=${r.a}:end=${r.b},setpts=PTS-STARTPTS[v${i}];[0:a]atrim=start=${r.a}:end=${r.b},asetpts=PTS-STARTPTS,afade=t=in:d=${F},afade=t=out:st=${(r.b - r.a - F).toFixed(4)}:d=${F}[a${i}]`);
 const filter = parts.join(';') + ';' + ranges.map((_, i) => `[v${i}][a${i}]`).join('') + `concat=n=${ranges.length}:v=1:a=1[vc][ac];[vc]tpad=stop_mode=clone:stop_duration=${HOLD}[v];[ac]apad=pad_dur=${HOLD}[a]`;
@@ -72,8 +83,10 @@ console.log(`cut: ${ranges.length} ranges -> ${out.toFixed(2)} s + ${HOLD} s hol
 for (const s of E.segments) { const rs = ranges.filter(r => r.label === s.label); console.log(`  ${rs[0].o.toFixed(2).padStart(6)}  ${s.label}`); }
 
 // ------------------------------------------------------------------ 2) screen + voice
-const screen = join(P, 'assets/media/screen.mp4'), voice = join(P, 'assets/audio/voice.wav');
-ff(['-i', cut, '-an', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', '-r', '30', screen]);
+// split + "crop": screen.mp4 is only the app window (a browser on a desktop); the bubble is found in the full frame
+const WIN = LAYOUT === 'split' && Array.isArray(E.crop) ? E.crop : null;
+const screen = join(P, WIN ? 'work/full.mp4' : 'assets/media/screen.mp4'), voice = join(P, 'assets/audio/voice.wav');
+ff(['-i', cut, '-an', '-c:v', 'libx264', '-crf', '14', ...GOP, '-pix_fmt', 'yuv420p', '-r', '30', screen]);
 ff(['-i', cut, '-vn', '-ar', '48000', '-ac', '1', voice]);
 const ps = probe(screen), RW = ps.streams[0].width, RH = ps.streams[0].height, sDur = +ps.format.duration, D = +(sDur - 0.1).toFixed(2);
 
@@ -95,7 +108,10 @@ if (E.bubble !== false) {
 }
 if (box) {
   const cam = join(P, 'assets/media/cam.mp4'), cw = box.s;
-  ff(['-i', screen, '-vf', `crop=${cw}:${cw}:${box.x}:${box.y}`, '-c:v', 'libx264', '-crf', '12', '-pix_fmt', 'yuv420p', cam]);
+  ff(['-i', screen, '-vf', `crop=${cw}:${cw}:${box.x}:${box.y}`, '-c:v', 'libx264', '-crf', '12', ...GOP, '-pix_fmt', 'yuv420p', cam]);
+  if (LAYOUT === 'split') {   // the lower stage: his own room behind the face circle, blurred (it reads as depth, not a flat fill)
+    ff(['-i', cam, '-vf', 'crop=iw*0.714:ih*0.614:iw*0.143:ih*0.193,scale=1080:928,gblur=sigma=26,eq=brightness=-0.06:saturation=0.9', '-c:v', 'libx264', '-crf', '18', ...GOP, '-pix_fmt', 'yuv420p', join(P, 'assets/media/cam-bg.mp4')]);
+  }
   const k = Math.round(cw * 0.13), Fr = cw * cw * 3, corners = [[0, 0], [cw - k - 4, 0], [0, cw - k - 4], [cw - k - 4, cw - k - 4]];
   const shapeOf = (buf, f) => { let c = 0; for (const [ox, oy] of corners) for (let x = ox + 4; x < ox + k; x += 2) for (let y = oy + 4; y < oy + k; y += 2) { const i = f * Fr + (y * cw + x) * 3; if (lime(buf[i], buf[i + 1], buf[i + 2])) c++; } return c > 8 ? 'S' : 'C'; };
   const raw = ff(['-i', cam, '-vf', 'fps=10', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'], true), n = Math.floor(raw.length / Fr);
@@ -140,7 +156,39 @@ for (const j of segJoins) { const w = words.find(x => x.start >= j - 0.05); if (
 writeFileSync(join(P, 'assets/transcript.json'), JSON.stringify({ words }));
 console.log(`captions: ${words.length} words; fixed ${JSON.stringify(fx)}`);
 
-// ------------------------------------------------------------------ 5) reel-plan.json media fields
+// ------------------------------------------------------------------ 5) the plan's media fields
+let keepOut = { bottom: E.captionsY ?? Math.round(RH * 0.927), rects: box?.ring ? [[box.ring[0] - 11, box.ring[1] - 12, RW, RH, 'his old bubble']] : box ? [[box.x - 12, box.y - 12, RW, RH, 'his old bubble']] : [] };
+let SW = RW, SH = RH, shot = screen;
+if (WIN) {   // the window: keep-outs move into its coordinates; the ones outside it drop
+  const [cx0, cy0, cw0, ch0] = WIN;
+  shot = join(P, 'assets/media/screen.mp4');
+  ff(['-i', screen, '-vf', `crop=${cw0}:${ch0}:${cx0}:${cy0}`, '-c:v', 'libx264', '-crf', '14', ...GOP, '-pix_fmt', 'yuv420p', shot]);
+  SW = cw0; SH = ch0;
+  const bottom = (E.captionsY ?? RH) - cy0;
+  keepOut = { ...(bottom < ch0 ? { bottom } : {}), rects: keepOut.rects.map(r => [r[0] - cx0, r[1] - cy0, Math.min(r[2], cx0 + cw0) - cx0, Math.min(r[3], cy0 + ch0) - cy0, r[4]]).filter(r => r[0] < cw0 && r[1] < ch0) };
+}
+if (LAYOUT === 'split') {
+  const sp = join(P, 'split-plan.json');
+  const plan = existsSync(sp) ? JSON.parse(readFileSync(sp, 'utf8'))
+    : { title: '', duration: D, captions: { maxChars: 16, keywords: [], fix: {} }, camera: [], beats: [] };
+  plan.duration = D; plan.transcript = 'assets/transcript.json'; plan.voice = 'assets/audio/voice.wav';
+  plan.screen = { ...(plan.screen ?? {}), src: 'assets/media/screen.mp4', size: [SW, SH], keepOut: plan.screen?.keepOut ?? keepOut, ...(WIN ? { window: WIN } : {}) };
+  if (box) plan.face = { d: 500, top: 1150, zoom: 1.1666, punch: 1.13, joins: 'auto', ...(plan.face ?? {}), src: 'assets/media/cam.mp4', bg: 'assets/media/cam-bg.mp4' };
+  const kw = new Set(plan.captions?.keywords ?? []);
+  Object.values(E.spell ?? {}).filter(v => /^[A-Z0-9]/.test(v)).forEach(v => kw.add(v));   // brands; a lowercase fix ("Haas" -> "also") is not one (E.merge ?? []).forEach(([, t]) => kw.add(t));
+  plan.captions = { ...(plan.captions ?? {}), keywords: [...kw] };
+  writeFileSync(sp, JSON.stringify(plan, null, 1) + '\n');
+  writeFileSync(join(P, 'work', 'prep-found.json'), JSON.stringify({ size: [SW, SH], full: [RW, RH], window: WIN, duration: D, box, keepOut, first, states, joins }, null, 1) + '\n');
+  console.log(`split-plan.json: duration ${D} s, screen ${SW}x${SH}${WIN ? ` (the window ${WIN.join(',')} of ${RW}x${RH})` : ''} (camera keep-outs: ${[...(keepOut.bottom != null ? [`y > ${keepOut.bottom}`] : []), ...keepOut.rects.map(r => `${r[4]} from ${r[0]},${r[1]}`)].join(', ') || 'none'}), voice, transcript${box ? ', face + cam-bg' : ''} written`);
+  const draw = [...(keepOut.bottom != null ? [`drawbox=x=0:y=${keepOut.bottom}:w=${SW}:h=${SH - keepOut.bottom}:color=0xFF3060@0.35:t=fill`] : []), ...keepOut.rects.map(r => `drawbox=x=${r[0]}:y=${r[1]}:w=${r[2] - r[0]}:h=${r[3] - r[1]}:color=0xFF3060@0.35:t=fill`)];
+  if (box && !WIN) draw.push(`drawbox=x=${box.x}:y=${box.y}:w=${box.s}:h=${box.s}:color=0x00B4FF@0.9:t=3`);
+  const vf = (draw.length ? draw.join(',') + ',' : '') + 'scale=960:-2', a = join(P, 'work', 'prep-a.png'), b = join(P, 'work', 'prep-b.png');
+  ff(['-ss', String(Math.min(3, sDur / 4)), '-i', shot, '-frames:v', '1', '-vf', vf, a]);
+  ff(['-ss', String(sDur * 0.7), '-i', shot, '-frames:v', '1', '-vf', vf, b]);
+  ff(['-i', a, '-i', b, '-filter_complex', 'vstack=2', join(P, 'work', 'prep-check.png')]);
+  console.log('look at work/prep-check.png: red = where the camera must never look (his burned captions must sit inside the bottom band, his old bubble inside the corner), blue = the face crop');
+  process.exit(0);
+}
 const planPath = join(P, 'reel-plan.json');
 const plan = existsSync(planPath) ? JSON.parse(readFileSync(planPath, 'utf8'))
   : { title: '', duration: D, accent: '#FCD444', ring: '#A4CC74', headline: { kicker: '', text: '' }, captions: { maxWords: 4, maxChars: 22, keywords: [], fixes: { '7.50': '7:50', 'p.m.': 'PM' } }, beats: [] };
@@ -155,7 +203,7 @@ if (box) {
     states: states.map(s => (s.s === 'C' ? { at: s.at, shape: 'circle', radius: d / 2 } : { at: s.at, shape: 'squircle', radius: rS })) };
 }
 const kw = new Set(plan.captions?.keywords ?? []);
-Object.values(E.spell ?? {}).forEach(v => kw.add(v)); (E.merge ?? []).forEach(([, t]) => kw.add(t));
+Object.values(E.spell ?? {}).filter(v => /^[A-Z0-9]/.test(v)).forEach(v => kw.add(v));   // brands; a lowercase fix ("Haas" -> "also") is not one (E.merge ?? []).forEach(([, t]) => kw.add(t));
 plan.captions = { ...(plan.captions ?? {}), keywords: [...kw] };
 writeFileSync(planPath, JSON.stringify(plan, null, 1) + '\n');
 writeFileSync(join(P, 'work', 'prep-found.json'), JSON.stringify({ size: [RW, RH], duration: D, box, crop, first, states, joins }, null, 1) + '\n');

@@ -97,16 +97,16 @@ function media(src, { t, dur, ms = 0, style = '', id = '' }) {
 }
 // A blurred, darkened still of a clip, made once with ffmpeg (no CSS blur at render time: heavy CSS
 // filters on many layers make captures go black).
-function blurred(src, { blur = 30, dark = 0.5 } = {}) {
+function blurred(src, { blur = 30, dark = 0.5, crop = null } = {}) {
   const s = typeof src === 'string' ? { src } : src;
   const base = s.src.replace(/[^a-z0-9]+/gi, '_').replace(/^_+/, '');
   const st = statSync(join(P, s.src));   // size + mtime in the name: a re-cut clip gets a fresh still
-  const rel = `assets/ryan/${base}_${Math.round((s.mediaStart ?? 0) * 1000)}_b${blur}_${st.size.toString(36)}${Math.round(st.mtimeMs).toString(36)}.jpg`;
+  const rel = `assets/ryan/${base}_${Math.round((s.mediaStart ?? 0) * 1000)}_b${blur}_d${Math.round(dark * 100)}${crop ? `_c${crop.join('-')}` : ''}_${st.size.toString(36)}${Math.round(st.mtimeMs).toString(36)}.jpg`;
   if (!DRY && !existsSync(join(P, rel))) {
     mkdirSync(join(P, 'assets', 'ryan'), { recursive: true });
     const isImg = probe(s.src).image;
     const r = spawnSync('ffmpeg', ['-v', 'error', '-y', ...(isImg ? [] : ['-ss', String((s.mediaStart ?? 0) + 0.4)]), '-i', join(P, s.src), '-frames:v', '1',
-      '-vf', `scale=480:-2,boxblur=${Math.round(blur / 3)}:3,eq=brightness=${(-(1 - dark) * 0.35).toFixed(2)}:saturation=1.15`, '-q:v', '4', join(P, rel)]);
+      '-vf', `${crop ? `crop=${crop[2]}:${crop[3]}:${crop[0]}:${crop[1]},` : ''}scale=480:-2,boxblur=${Math.round(blur / 3)}:3,eq=brightness=${(-(1 - dark) * 0.35).toFixed(2)}:saturation=1.15`, '-q:v', '4', join(P, rel)]);
     if (r.status !== 0) die(`could not make a blurred still of ${s.src}`);
   }
   return `<div class="bgi" style="background-image:url('${rel}')"></div>`;
@@ -153,9 +153,9 @@ const icon = (name, cls = 'ic') => {
 const textW = (s, fs, k = 0.6) => String(s).length * fs * k;   // rough width for layout checks
 
 // ------------------------------------------------------------------ beats: resolve times, tiers
-const TIER = { point: 'tko', prompt: 'ovl', vault: 'tko', endslate: 'pin', recap: 'pin', converge: 'pin', teaser: 'tko', stack: 'ovl', checklist: 'pin', ring: 'pin', focus: 'pin', hook: 'tko', coldopen: 'tko', title: 'tko', counter: 'tko', compare: 'tko', phones: 'tko', chapters: 'tko', flow: 'tko', payoff: 'tko',
+const TIER = { point: 'tko', prompt: 'ovl', vault: 'tko', endslate: 'pin', recap: 'pin', converge: 'pin', teaser: 'tko', stack: 'ovl', checklist: 'pin', ring: 'pin', focus: 'pin', hook: 'tko', coldopen: 'tko', outro: 'tko', title: 'tko', counter: 'tko', compare: 'tko', phones: 'tko', chapters: 'tko', flow: 'tko', payoff: 'tko',
   progress: 'ovl', timeline: 'ovl', story: 'ovl', tip: 'ovl', callout: 'pin', section: 'pin' };
-const DEFLEN = { point: 2.4, prompt: 8, vault: 8, endslate: 4, recap: 6, converge: 6, teaser: 6, stack: 8, checklist: 6, ring: 1.5, focus: 3, hook: 3, coldopen: 8.5, story: 15, title: 1.6, counter: 5, compare: 3.5, phones: 2.5, chapters: 5, flow: 5, payoff: 8, progress: 8, timeline: 14, tip: 6, callout: 3.2, section: 3.5 };
+const DEFLEN = { point: 2.4, prompt: 8, vault: 8, endslate: 4, recap: 6, converge: 6, teaser: 6, stack: 8, checklist: 6, ring: 1.5, focus: 3, hook: 3, coldopen: 8.5, story: 15, outro: 600, title: 1.6, counter: 5, compare: 3.5, phones: 2.5, chapters: 5, flow: 5, payoff: 8, progress: 8, timeline: 14, tip: 6, callout: 3.2, section: 3.5 };
 // owner (full edits): bubble pops on the cards that pop up; no rising sounds anywhere (zip, riser)
 const BUBC = plan.bubbleCards !== false, NORISE = plan.noRise !== false;   // owner defaults: bubble pops on rising cards, no zips/risers
 const REF_NAMES = [1, 2, 3].map(n => `ref-bubble-${n}.wav`);
@@ -184,7 +184,9 @@ function pt(b, v, def, what) {
   dryRows.push({ t: r, what: `${b.type}#${b.i} ${what}`, said: said(r) });
   return r;
 }
-const takeovers = beats.filter(b => b.tier === 'tko').map(b => [b.t, b.until]);
+// an outro over the app (bg "app", the default) keeps the app in place: it is not a window the app swings away for
+const appOutro = b => b.type === 'outro' && (b.bg ?? 'app') === 'app';
+const takeovers = beats.filter(b => b.tier === 'tko' && !appOutro(b)).map(b => [b.t, b.until]);
 // back-to-back takeovers count as one window (no caption or bubble flash between them)
 const mergeW = (ws, gap = 0.4) => { const out = []; for (const w of ws.slice().sort((a, b) => a[0] - b[0])) { const l = out[out.length - 1]; if (l && w[0] <= l[1] + gap) l[1] = Math.max(l[1], w[1]); else out.push([...w]); } return out; };
 const tkWin = mergeW(takeovers);
@@ -193,7 +195,7 @@ for (const tier of ['tko', 'ovl']) {
   const xs = beats.filter(b => b.tier === tier).sort((a, b) => a.t - b.t);
   for (let k = 1; k < xs.length; k++) if (xs[k].t < xs[k - 1].until - 0.01) warn.push(`beats ${xs[k - 1].i} and ${xs[k].i} overlap (${tier})`);
 }
-beats.forEach(b => { dryRows.push({ t: b.t, what: `${b.type}#${b.i} START`, said: said(b.t) }); if (b.tier === 'tko' && b.until - b.t > 9) warn.push(`beat ${b.i} (${b.type}) is a ${(b.until - b.t).toFixed(1)} s takeover: keep takeovers short (< 9 s); the app and the face carry the video`); });
+beats.forEach(b => { dryRows.push({ t: b.t, what: `${b.type}#${b.i} START`, said: said(b.t) }); const tkMax = b.type === 'coldopen' ? 12 : 9; if (b.tier === 'tko' && b.type !== 'outro' && b.until - b.t > tkMax) warn.push(`beat ${b.i} (${b.type}) is a ${(b.until - b.t).toFixed(1)} s takeover: keep takeovers short (< ${tkMax} s); the app and the face carry the video`); });
 
 // ------------------------------------------------------------------ retention: tracker + screen mapping
 // Screen coordinates in the plan are recording pixels; map them through screen.crop to the 1920x1080 frame.
@@ -817,12 +819,15 @@ function kLine(id, text, from, { size = 120, x = 0, y = 0, w = 1920, align = 'ce
   const lines = String(text).split('|'), parts = [];
   let gold = false, html = '';
   lines.forEach((ln, li) => {
-    let row = '';
+    const mine = [];
     ln.split(/(\*)/).forEach(s => {
       if (s === '*') { gold = !gold; return; }
-      s.split(/\s+/).filter(Boolean).forEach(wd => { const k = parts.length; parts.push({ wd, gold }); row += `<span id="${id}-w${k}" class="kw${gold ? ' kg' : ''}">${esc(wd)}</span> `; });
+      s.split(/\s+/).filter(Boolean).forEach(wd => {
+        if (/^[,.;:!?…]+$/.test(wd) && mine.length) { parts[mine[mine.length - 1]].wd += wd; return; }   // "*subscribe*, follow": the comma sticks to its word (03 v2 showed "SUBSCRIBE , FOLLOW")
+        mine.push(parts.length); parts.push({ wd, gold });
+      });
     });
-    html += `<div class="klr">${row.trim()}</div>`;
+    html += `<div class="klr">${mine.map(k => `<span id="${id}-w${k}" class="kw${parts[k].gold ? ' kg' : ''}">${esc(parts[k].wd)}</span>`).join(' ')}</div>`;
     const wMax = textW(ln.replace(/\*/g, ''), size, 0.66);
     if (wMax > w + 4) warn.push(`kinetic line "${ln.replace(/\*/g, '')}" is ~${Math.round(wMax)} px at ${size} px: wider than its ${w} px box`);
   });
@@ -840,8 +845,10 @@ function faceCircle(id, d, t0, dur, style = '', face = null) {
   if (!plan.cam?.src) die('coldopen face shot needs plan.cam');
   const info = probe(plan.cam.src);
   const [fx, fy, fsz] = face ?? plan.bubble?.face ?? [info.w / 2, info.h * 0.45, Math.min(info.w, info.h) * 0.75];
-  const k = d / fsz, vw = info.w * k, vh = info.h * k, vx = d / 2 - fx * k, vy = d / 2 - fy * k;
-  const v = media({ src: plan.cam.src, mediaStart: t0 + (plan.cam.mediaStart ?? 0) }, { t: t0, dur, style: `position:absolute;left:${vx.toFixed(1)}px;top:${vy.toFixed(1)}px;width:${vw.toFixed(1)}px;height:${vh.toFixed(1)}px` });
+  const k = d / fsz, vw = info.w * k, vh = info.h * k, vx = d / 2 - fx * k, vy = d / 2 - fy * k;   // in cam.mp4 pixels
+  const hd = plan.cam.hd && existsSync(join(P, plan.cam.hd)) ? plan.cam.hd : null;   // same picture, 4x the pixels
+  if (plan.cam.hd && !hd) warn.push(`plan.cam.hd ${plan.cam.hd} is missing: the face circle uses the ${info.w} px facecam`);
+  const v = media({ src: hd ?? plan.cam.src, mediaStart: t0 + (plan.cam.mediaStart ?? 0) }, { t: t0, dur, style: `position:absolute;left:${vx.toFixed(1)}px;top:${vy.toFixed(1)}px;width:${vw.toFixed(1)}px;height:${vh.toFixed(1)}px` });
   return `<div id="${id}" class="coface" style="width:${d}px;height:${d}px;${style}"><div class="cofc">${v}</div></div>`;
 }
 R.coldopen = b => {
@@ -925,19 +932,22 @@ ${[...Array(12)].map((_, j) => { const a = j / 12 * Math.PI * 2; return `<path d
       }
     } else if (s.kind === 'face') {
       // his face, big, as he says the punchline; a work meter that barely moves
-      const d = s.d ?? 440, fx = 180, fy = 540 - d / 2 - 20;
+      // as the first shot (k = 0) his face is there from frame 1 (03: he holds his phone up on the claim)
+      const d = s.d ?? 440, fx = 180, fy = 540 - d / 2 - 20, first = k === 0;
       inner += `<div class="glow" style="left:-100px;top:40px;width:1000px;height:1000px"></div>`;
-      inner += faceCircle(`${sid}-fc`, d, t0 - 0.1, dur + 0.1, `position:absolute;left:${fx}px;top:${fy}px`, s.face ?? null);   // s.face: [x, y, size] inside a baked ring
-      add(`#${sid}-fc`, t0 - 0.06, 0.5, { opacity: 0, scale: 0.7, rotation: -8 }, { opacity: 1, scale: 1, rotation: 0 }, 'power3.out');
-      add(`#${sid}-fc`, t0 + 0.44, Math.max(0.3, t1 - t0), { scale: 1 }, { scale: 1.04 }, 'none');
-      const tx = fx + d + 90, tw = 1840 - tx;
-      const L1 = kLine(`${sid}-t1`, s.text ?? '', t0, { size: s.size ?? 92, x: tx, y: 300, w: tw, align: 'left', sx: 1300 });
+      inner += faceCircle(`${sid}-fc`, d, first ? t0 : t0 - 0.1, first ? dur : dur + 0.1, `position:absolute;left:${fx}px;top:${fy}px`, s.face ?? null);   // s.face: [x, y, size] inside a baked ring
+      if (!first) add(`#${sid}-fc`, t0 - 0.06, 0.5, { opacity: 0, scale: 0.7, rotation: -8 }, { opacity: 1, scale: 1, rotation: 0 }, 'power3.out');
+      add(`#${sid}-fc`, first ? t0 : t0 + 0.44, Math.max(0.3, t1 - t0), { scale: 1 }, { scale: 1.04 }, 'none');
+      const tx = fx + d + 90, tw = 1840 - tx, y1 = s.y ?? 300;
+      const n1 = String(s.text ?? '').split('|').length, n2 = String(s.text2 ?? '').split('|').length;
+      const L1 = kLine(`${sid}-t1`, s.text ?? '', t0, { size: s.size ?? 92, x: tx, y: y1, w: tw, align: 'left', sx: 1300 });
       const t2From = L1.ts.length ? L1.ts[L1.ts.length - 1] + 0.05 : t0;
-      const L2 = kLine(`${sid}-t2`, s.text2 ?? '', t2From, { size: s.size2 ?? 200, x: tx - 6, y: 300 + (s.size ?? 92) * 1.15, w: tw, align: 'left', sound: null });
+      const y2 = y1 + (s.size ?? 92) * 1.15 * n1;
+      const L2 = kLine(`${sid}-t2`, s.text2 ?? '', t2From, { size: s.size2 ?? 200, x: tx - 6, y: y2, w: tw, align: 'left', sound: null });
       inner += L1.html + L2.html;
       if (L2.ts.length) cue(L2.ts[0], 'land', { x: 1300, what: 'punchline lands' });
       if (s.meter) {
-        const mt = pt(b, s.meter.at, t2From + 0.2, 'meter'), my = 300 + (s.size ?? 92) * 1.15 + (s.size2 ?? 200) * 1.1 + 30;
+        const mt = pt(b, s.meter.at, t2From + 0.2, 'meter'), my = y2 + (s.size2 ?? 200) * 1.1 * n2 + 30;
         inner += `<div id="${sid}-mt" class="comet" style="left:${tx}px;top:${my}px;width:${Math.min(760, tw)}px"><div class="lab">${esc(s.meter.label ?? 'Work')}</div><div class="bar"><i id="${sid}-mf"></i></div></div>`;
         fadeUp(`#${sid}-mt`, mt - 0.35, { y: 14, dur: 0.35 });
         add(`#${sid}-mf`, mt, 0.5, { scaleX: 0 }, { scaleX: s.meter.fill ?? 0.05 }, 'power2.out');
@@ -1014,6 +1024,149 @@ R.story = b => {
   return `<div id="${b.id}" class="ovl">${html}</div>`;
 };
 
+// ---------------- outro: his face in the middle, his closing words animated ----------------
+// Owner (Ryan batch 1 #02, v3): "make Ryan's avatar position in the middle and since he's closing, have some
+// animation there animating what he said, so the focus is on what he's saying". The app swings away and his bubble
+// leaves it: the same circle flies from the corner to the centre and grows. His words land under it as kinetic type,
+// phrase by phrase, each word on the word (they replace the caption pill). Beside him, one picture of what he is
+// saying at a time (props: comment box, coupon, date, subscribe button, topic chips). With `end`, the thanks lands
+// under his face and the edit fades out on him; without it he flies back into the bubble as the app returns.
+const OSVG = {
+  chat: '<path d="M4.5 5h15v10.5H10l-5.5 4z"/>',
+  bell: '<path d="M6 16.5V11a6 6 0 0112 0v5.5l1.6 1.6H4.4z"/><path d="M10 20.4a2 2 0 004 0"/>',
+  cal: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.6"/><path d="M3.5 10.2h17M8 3v4M16 3v4"/>',
+  link: '<path d="M10 14a4.5 4.5 0 006.4 0l3-3a4.5 4.5 0 00-6.4-6.4l-1.2 1.2"/><path d="M14 10a4.5 4.5 0 00-6.4 0l-3 3a4.5 4.5 0 006.4 6.4l1.2-1.2"/>',
+  down: '<path d="M12 4v15M6 13l6 6 6-6"/>',
+};
+const osvg = n => `<svg viewBox="0 0 24 24">${OSVG[n]}</svg>`;
+R.outro = b => {
+  const lines = b.lines ?? [], props = b.props ?? [];
+  if (!lines.length) die(`beat ${b.i} (outro) needs "lines" (his closing words, phrase by phrase)`);
+  const bb = plan.cam ? { d: 290, margin: 40, ...(plan.bubble ?? {}) } : null;   // the base bubble (BUB is set up after the beats)
+  const d = b.d ?? 440, cx = 960, cy = b.cy ?? 400, bd = bb?.d ?? 202, bm = bb?.margin ?? 23;
+  const T0 = b.t - 0.06, fly = b.fly ?? 0.8, sc = bd / d, dx = (W - bm - bd / 2) - cx, dy = (H - bm - bd / 2) - cy;
+  const endT = b.end ? pt(b, b.end.at, b.until - 2.6, 'end') : null, stopT = endT ?? b.until;
+  const LT = lines.map((l, k) => pt(b, l.at, b.t + k * 2.5, `line ${k}`));
+  const ly = cy + d / 2 + 46, size = b.size ?? 80;
+  // background: "app" (default) = the app softens in place behind him (a blurred still of this very frame, cropped
+  // like the app on screen, fades in over the live app under a dark scrim and vignette, no colour wash: owner v4,
+  // the gold glow on the navy room read as a "gradient yellow background", not professional); "room" = v3's room
+  let html = '';
+  if ((b.bg ?? 'app') === 'app') {
+    html += `<div id="${b.id}-bg" class="obg">${blurred({ src: plan.screen.src, mediaStart: T0 + (plan.screen.mediaStart ?? 0) }, { blur: 42, dark: 0.2, crop: SCROP })}<div class="oscrim"></div></div>`;
+    add(`#${b.id}-bg`, T0, 0.6, { opacity: 0 }, { opacity: 1 }, 'power2.out');
+  } else {
+    html += `<div id="${b.id}-gw" class="glow" style="left:${cx - 640}px;top:${cy - 640}px;width:1280px;height:1280px"></div>`;
+    add(`#${b.id}-gw`, T0 + 0.2, 0.8, { opacity: 0 }, { opacity: 1 }, 'power1.out');
+  }
+  // his words, phrase by phrase (silent: his voice is the sound)
+  lines.forEach((l, k) => {
+    const id = `${b.id}-l${k}`, t1 = k + 1 < lines.length ? LT[k + 1] : stopT;
+    const kl = kLine(`${id}k`, l.text, LT[k] - 0.02, { size: l.size ?? size, x: 60, y: 0, w: 1800, sound: null, lh: 1.08 });
+    html += `<div id="${id}" class="olin" style="top:${ly}px">${kl.html}</div>`;
+    add(`#${id}`, t1 - 0.16, 0.18, { opacity: 1, y: 0 }, { opacity: 0, y: -14 }, 'power2.in');
+  });
+  // one picture of what he says at a time, beside him
+  props.forEach((p, k) => {
+    const id = `${b.id}-p${k}`, at = pt(b, p.at, LT[0] + k * 3, `prop ${k} (${p.kind})`);
+    const pu = p.until != null ? pt(b, p.until, stopT, `prop ${k} until`) : stopT;
+    const side = p.side ?? (k % 2 ? 'right' : 'left'), L = side === 'left', pw = p.w ?? 560;
+    const px = L ? cx - d / 2 - 70 - pw : cx + d / 2 + 70, sx = px + pw / 2, top = p.top ?? cy - ({ comment: 58, coupon: 118, date: 82, subscribe: 78, chips: 178, link: 150 }[p.kind] ?? 110);   // centred on his face
+    let h = '', container = true;
+    if (p.kind === 'comment') {
+      h = `<div class="ocom"><div class="ocav">${osvg('chat')}</div><div class="ocin"><i id="${id}-car" class="occar"></i>${esc(p.placeholder ?? 'Add a comment…')}</div><div id="${id}-bt" class="ocbt">${esc(p.button ?? 'Comment')}</div></div>`;
+      for (let j = 1; at + j * 0.5 < pu; j++) set(`#${id}-car`, at + j * 0.5, { opacity: j % 2 ? 0 : 1 });
+      if (p.pressAt) {
+        const pa = pt(b, p.pressAt, at + 0.8, `prop ${k} press`);
+        add(`#${id}-bt`, pa, 0.14, { scale: 1 }, { scale: 0.88 }, 'power2.out');
+        add(`#${id}-bt`, pa + 0.14, 0.32, { scale: 0.88, backgroundColor: 'rgba(255,255,255,0.10)', color: '#d9dbe3' }, { scale: 1, backgroundColor: ACC, color: '#1d1500' }, 'power3.out');
+        cue(pa, 'check', { x: sx, what: 'comment button pressed' });
+      }
+    } else if (p.kind === 'coupon') {
+      h = `<div class="ocp"><div class="ocpk">${esc(p.kicker ?? 'Discount code')}</div><div class="ocpb">${esc(p.big)}</div><div class="ocps">${esc(p.sub ?? '')}</div></div>` + burst(`${id}-bs`, pw / 2, 120, at + 0.22, { n: 12, r: 300, size: 10 });
+    } else if (p.kind === 'date') {
+      h = `<div class="odt"><div class="odic">${osvg('cal')}</div><div><div class="odk">${esc(p.kicker ?? 'Until')}</div><div class="odv">${String(p.text ?? '').split('|').map(esc).join('<br>')}</div></div></div>`;
+    } else if (p.kind === 'subscribe') {
+      h = `<div class="osb"><div id="${id}-bt" class="osbt">${icon('play')}<span id="${id}-t1">${esc(p.text ?? 'Subscribe')}</span><span id="${id}-t2" style="display:none">${esc(p.done ?? 'Subscribed')}</span></div><div id="${id}-bl" class="osbl">${osvg('bell')}</div></div>`;
+      if (p.pressAt) {
+        const pa = pt(b, p.pressAt, at + 0.8, `prop ${k} press`);
+        add(`#${id}-bt`, pa, 0.14, { scale: 1 }, { scale: 0.88 }, 'power2.out');
+        add(`#${id}-bt`, pa + 0.14, 0.32, { scale: 0.88, backgroundColor: '#e5484d' }, { scale: 1, backgroundColor: 'rgba(255,255,255,0.16)' }, 'power3.out');
+        set(`#${id}-t1`, pa + 0.14, { display: 'none' }); set(`#${id}-t2`, pa + 0.14, { display: 'inline' });
+        [0, 1, 2, 3].forEach(j => add(`#${id}-bl`, pa + 0.32 + j * 0.1, 0.1, { rotation: j ? (j % 2 ? 16 : -16) : 0 }, { rotation: j % 2 ? -16 : 16 }, 'sine.inOut'));
+        add(`#${id}-bl`, pa + 0.72, 0.14, { rotation: 16 }, { rotation: 0 }, 'sine.out');
+        add(`#${id}-bl`, pa + 0.3, 0.3, { backgroundColor: 'rgba(255,255,255,0.10)' }, { backgroundColor: `rgba(${ARGB},0.22)` }, 'power1.out');
+        cue(pa, 'check', { x: sx, what: 'subscribe pressed' });
+      }
+    } else if (p.kind === 'chips') {
+      container = false;
+      const its = p.items ?? [];
+      h = `<div class="och${L ? '' : ' r'}">${p.kicker ? `<div id="${id}-k" class="kick">${esc(p.kicker)}</div>` : ''}${its.map((it, j) => `<div><span id="${id}-c${j}" class="chip ${j === its.length - 1 ? 'goldc' : 'dark'} ochip">${icon(it.icon ?? 'sparkle')}${esc(it.text)}</span></div>`).join('')}</div>`;
+      if (p.kicker) fadeUp(`#${id}-k`, at - 0.1, { y: 14, dur: 0.4 });
+      its.forEach((it, j) => {
+        const ct = pt(b, it.at, at + j * 0.8, `prop ${k} chip ${j}`);
+        focusIn(`#${id}-c${j}`, ct - 0.04, { x: L ? -50 : 50, y: 0, s: 0.9, blur: 8, dur: 0.42 });
+        if (BUBC) cue(ct + 0.06, 'bubble', { i: j % 3, x: sx, what: `outro chip ${it.text}` }); else cue(ct, 'pop', { i: 3 + j, x: sx, what: `outro chip ${it.text}` });
+      });
+    } else if (p.kind === 'link') {
+      // "click the link down below": what the link gives (his words) on a card, a gold "Link below" arrow that
+      // presses on pressAt and keeps pointing down (03 v2)
+      const its = p.items ?? [];
+      h = `<div class="olk"><div class="odic">${osvg(p.icon ?? 'link')}</div><div style="min-width:0"><div class="odk">${esc(p.kicker ?? 'Free')}</div><div class="olkt">${esc(p.title ?? '')}</div>${its.map((it, j) => `<div id="${id}-i${j}" class="olki">${icon(it.icon ?? 'check')}${esc(it.text)}</div>`).join('')}</div></div><div><span id="${id}-ar" class="olka">${osvg('down')}${esc(p.arrow ?? 'Link below')}</span></div>`;
+      its.forEach((it, j) => { const ct = pt(b, it.at, at + 0.8 + j * 0.8, `prop ${k} item ${j}`); fadeUp(`#${id}-i${j}`, ct - 0.08, { y: 12, dur: 0.35 }); cue(ct, 'pop', { i: 3 + j, x: sx, what: `outro link ${it.text}` }); });
+      const pa = p.pressAt ? pt(b, p.pressAt, at + 0.6, `prop ${k} press`) : at + 0.6;
+      add(`#${id}-ar`, pa, 0.14, { scale: 1 }, { scale: 0.88 }, 'power2.out');
+      add(`#${id}-ar`, pa + 0.14, 0.32, { scale: 0.88 }, { scale: 1 }, 'power3.out');
+      if (p.pressAt) cue(pa, 'check', { x: sx, what: 'link arrow pressed' });
+      for (let j = 0; pa + 0.6 + j * 0.7 + 0.7 < pu - 0.2; j++) {   // the arrow keeps pointing down (finite, eased)
+        add(`#${id}-ar svg`, pa + 0.6 + j * 0.7, 0.35, { y: 0 }, { y: 6 }, 'sine.inOut');
+        add(`#${id}-ar svg`, pa + 0.95 + j * 0.7, 0.35, { y: 6 }, { y: 0 }, 'sine.inOut');
+      }
+    } else die(`beat ${b.i} (outro) prop ${k}: unknown kind "${p.kind}" (comment, coupon, date, subscribe, chips, link)`);
+    html += `<div id="${id}" class="oprop" style="left:${px}px;top:${top}px;width:${pw}px">${h}</div>`;
+    if (container) {
+      if (p.kind === 'coupon') {
+        add(`#${id}`, at - 0.04, 0.45, { opacity: 0, scale: 1.3, rotation: L ? -9 : 9, filter: 'blur(10px)' }, { opacity: 1, scale: 1, rotation: L ? -3 : 3, filter: 'blur(0px)' }, 'power3.out');
+        set(`#${id}`, at + 0.42, { filter: 'none' });
+        cue(at, 'cash', { x: sx, what: `outro ${p.big}` });
+      } else {
+        focusIn(`#${id}`, at - 0.04, { x: L ? -60 : 60, y: 0, s: 0.94, blur: 10, dur: 0.5 });
+        if (BUBC) cue(at + 0.08, 'bubble', { i: k % 3, x: sx, what: `outro ${p.kind}` }); else cue(at, 'pop', { i: 4, x: sx, what: `outro ${p.kind}` });
+      }
+    }
+    add(`#${id}`, pu - 0.16, 0.2, { opacity: 1 }, { opacity: 0 }, 'power2.in');
+  });
+  // his face: from the bubble's place in the corner to the centre (the bubble itself goes at that instant)
+  html += faceCircle(`${b.id}-fc`, d, T0, b.until - T0 + 0.2, `left:${cx - d / 2}px;top:${cy - d / 2}px;z-index:4`, b.face ?? null);
+  set(`#${b.id}`, T0, { opacity: 1 });
+  if (bb) set('#bub', T0, { opacity: 0 });
+  add(`#${b.id}-fc`, T0, fly, { x: dx, y: dy, scale: sc }, { x: 0, y: 0, scale: 1 }, 'power3.inOut');
+  add(`#${b.id}-fc`, T0 + fly, Math.max(0.5, stopT - T0 - fly), { scale: 1 }, { scale: 1.04 }, 'none');
+  if (b.end) {
+    // the thanks under his face; his picture holds (the source's last frame), a little quieter, as it fades out
+    const ey = ly + 4;
+    html += `<div id="${b.id}-ek" class="kick" style="position:absolute;left:0;right:0;top:${ey}px;text-align:center;font-size:28px;z-index:6">${esc(b.end.kicker ?? '')}</div>
+<div style="position:absolute;left:0;right:0;top:${ey + 46}px;text-align:center;z-index:6"><span id="${b.id}-et" class="esTitle" style="font-size:${b.end.size ?? 88}px">${esc(b.end.title ?? 'Thanks for watching')}<i id="${b.id}-eg" class="esGlint"></i></span></div>
+<div id="${b.id}-el" class="esLine" style="left:${960 - 260}px;top:${ey + 46 + (b.end.size ?? 88) * 1.1 + 22}px;width:520px;z-index:6"></div>`;
+    add(`#${b.id}-el`, endT + 0.2, 0.6, { scaleX: 0.001 }, { scaleX: 1 }, 'power3.inOut');
+    flipDown(`#${b.id}-et`, endT + 0.3, { dur: 0.6, tp: 1000 });
+    if (b.end.kicker) flipDown(`#${b.id}-ek`, endT + 0.55, { dur: 0.45, origin: '50% 100%', from: 90 });
+    set(`#${b.id}-eg`, 0, { opacity: 0 });
+    add(`#${b.id}-eg`, endT + 1.3, 1.0, { x: -160, opacity: 0.85 }, { x: 1500, opacity: 0.85 }, 'power2.inOut');
+    set(`#${b.id}-eg`, endT + 2.35, { opacity: 0 });
+    add(`#${b.id}-fc`, endT, 0.8, { filter: 'saturate(1) brightness(1)' }, { filter: 'saturate(0.8) brightness(0.88)' }, 'power1.out');
+    cue(endT + 0.4, 'chime', { what: 'end card', gain: -3 });
+    b.endT = endT;
+  } else if (b.until < D - 0.3) {
+    add(`#${b.id}-fc`, b.until - 0.35, 0.35, { opacity: 1 }, { opacity: 0 }, 'power1.in');
+    set(`#${b.id}`, b.until, { opacity: 0 });
+    if (bb) set('#bub', b.until - 0.14, { opacity: 1 });   // back on the app as it swings home
+  }
+  b.exitKind = 'outro';
+  dryRows.push({ t: T0, what: `outro#${b.i} face flies to the centre`, said: said(T0) });
+  return `<div id="${b.id}" class="tko outro${(b.bg ?? 'app') === 'app' ? ' oapp' : ''}">${html}</div>`;
+};
+
 // ---------------- retention beats ----------------
 let ringsHtml = '';
 // ring: a highlight drawn around a real UI element (recording px) on the word that names it; lives inside the
@@ -1074,13 +1227,19 @@ R.checklist = b => {
 R.stack = b => {
   // DEPTH: the card swings down from its top edge; chips flip in on their words; struck; then the whole card
   // TURNS OVER to its back: "there's a lot more to it"
-  const cw = 1180, cx = (W - cw) / 2, cy = b.top ?? 300, chh = 330, items = b.items ?? [], tp = { transformPerspective: 1800 };
+  // the card fits its chips (03 v1 + v2: four tool names were ~1450 px in the 1180 px card and stuck out both sides,
+  // the owner caught it after delivery): compact chips when they do not fit, then the card grows, up to 1680 px
+  const items = b.items ?? [], chipW = sm => items.reduce((a, it, k) => a + (k ? 22 : 0) + (sm ? 92 : 114) + textW(it.text, sm ? 28 : 32, 0.56), 0);
+  const sm = chipW(false) > 1180 - 120, rowW = chipW(sm);
+  const cw = Math.min(W - 240, Math.max(1180, Math.round(rowW + 120))), cx = (W - cw) / 2, cy = b.top ?? 300, chh = 330, tp = { transformPerspective: 1800 };
+  if (rowW + 120 > W - 240) warn.push(`beat ${b.i} (stack): the chips need ~${Math.round(rowW)} px, more than the widest card holds: shorten them or use fewer`);
+  const skW = Math.max(660, Math.min(cw - 60, Math.round(rowW + 28)));
   let html = `<div id="${b.id}-card" class="card" style="left:${cx}px;top:${cy}px;width:${cw}px;height:${chh}px">
 <div class="kick" style="position:absolute;left:0;right:0;top:46px;text-align:center;font-size:28px">${esc(b.kicker ?? '')}</div>
 <div id="${b.id}-row" style="position:absolute;left:0;right:0;top:110px;display:flex;justify-content:center;gap:22px">`;
   items.forEach((it, k) => {
     const at = pt(b, it.at, b.t + 0.5 + k * 0.7, `item ${k}`);
-    html += `<div id="${b.id}-i${k}" class="st-chip">${icon(it.icon ?? 'phone')}${esc(it.text)}</div>`;
+    html += `<div id="${b.id}-i${k}" class="st-chip${sm ? ' sm' : ''}">${icon(it.icon ?? 'phone')}${esc(it.text)}</div>`;
     flipDown(`#${b.id}-i${k}`, at, { dur: 0.45, tp: 700 }); cue(at, 'pop', { i: 3 + k * 2, what: `stack ${it.text}` });
   });
   html += `</div>`;
@@ -1091,7 +1250,8 @@ R.stack = b => {
   }
   if (b.strike) {
     const st = pt(b, b.strike.at, b.t + 3, 'strike');
-    html += `<div id="${b.id}-sk" style="position:absolute;left:${cw / 2 - 330}px;top:148px;width:660px;height:5px;border-radius:3px;background:${ACC};transform-origin:0 50%;box-shadow:0 0 14px rgba(${ARGB},0.6)"></div>`;
+    html += `<div id="${b.id}-sk" style="position:absolute;left:${cw / 2 - skW / 2}px;top:${sm ? 142 : 148}px;width:${skW}px;height:5px;border-radius:3px;background:${ACC};transform-origin:0 50%;box-shadow:0 0 14px rgba(${ARGB},0.6)"></div>`;
+    set(`#${b.id}-sk`, 0, { opacity: 0 }); set(`#${b.id}-sk`, st, { opacity: 1 });   // its glow showed as a gold dot at scaleX 0.001 (03 v3)
     add(`#${b.id}-sk`, st, 0.4, { scaleX: 0.001 }, { scaleX: 1 }, 'power2.inOut');
     add(`#${b.id}-row`, st + 0.1, 0.4, { opacity: 1 }, { opacity: 0.38 }, 'power1.out');
     cue(st, 'draw', { what: 'strike' });
@@ -1201,18 +1361,27 @@ const swingDown = (sel, t, blur = 0) => { const o = { transformPerspective: 1800
 R.prompt = b => {
   // the app's prompt rebuilt large: the bar swings down from its top edge; each word types in on the moment he says
   // it; @tokens flip down as gold chips; notes flip down under the bar on their words
-  const words = b.words ?? [], bx = 180, bw = 1560, by = 410, bh = 140;
-  let html = `<div id="${b.id}-k" class="kick" style="position:absolute;left:${bx + 6}px;top:${by - 66}px;font-size:30px;display:flex;align-items:center;gap:14px">${icon(b.icon ?? 'sparkle')}${esc(b.kicker ?? 'Directions')}</div>
-<div id="${b.id}-bar" class="pBar" style="left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px"><div class="pRow">`;
-  let prev = b.t - 0.3;
+  // a word with "br": true starts a second line (owner, Ryan batch 1 #02: show everything he types this way, and
+  // long typed text did not fit the one-line bar)
+  const words = b.words ?? [], rows = 1 + words.filter((w, k) => k && w.br).length;
+  const bx = 180, bw = 1560, bh = b.h ?? 140 + (rows - 1) * 84, by = 410 - (rows - 1) * 42;
+  let html = `<div id="${b.id}-k" class="kick" style="position:absolute;left:${bx + 6}px;top:${by - 66}px;font-size:30px;display:flex;align-items:center;gap:14px;white-space:nowrap">${icon(b.icon ?? 'sparkle')}${esc(b.kicker ?? 'Directions')}</div>
+<div id="${b.id}-bar" class="pBar" style="left:${bx}px;top:${by}px;width:${bw}px;height:${bh}px"><div class="pRows"><div class="pRow">`;
+  let prev = b.t - 0.3, rowW = 0;
+  const fitRow = () => { if (rowW > bw - 104) warn.push(`beat ${b.i} (prompt): a line is ~${Math.round(rowW)} px in a ${bw - 104} px bar: start a new line with "br": true`); rowW = 0; };
   words.forEach((w, k) => {
+    if (k && w.br) { fitRow(); html += `</div><div class="pRow">`; }
+    rowW += (rowW ? 18 : 0) + textW(w.text, 48, 0.55) + (w.chip ? 36 : 0);
     const at = tm(w.at ?? w.text, prev, `beat ${b.i} word ${k}`) ?? prev + 0.3; prev = at;
     dryRows.push({ t: at, what: `${b.type}#${b.i} types "${w.text}"`, said: said(at) });
     html += `<span id="${b.id}-t${k}" class="${w.chip ? 'pChip' : 'pWord'}" style="opacity:0">${esc(w.text)}</span>`;
     if (w.chip) { flipDown(`#${b.id}-t${k}`, at - 0.04, { dur: 0.38, tp: 500 }); cue(at, 'pop', { i: 5 + k % 4, what: `token ${w.text}` }); }
     else add(`#${b.id}-t${k}`, at - 0.04, 0.16, { opacity: 0, y: 8 }, { opacity: 1, y: 0 }, 'power2.out');
   });
-  html += `</div></div><div class="pNotes" style="left:${bx}px;top:${by + bh + 34}px;width:${bw}px">`;
+  fitRow();
+  html += `</div></div></div><div class="pNotes" style="left:${bx}px;top:${by + bh + 34}px;width:${bw}px">`;
+  { const nw = (b.notes ?? []).reduce((a, n) => a + 22 + 70 + textW(`${n.token}${n.text}`, 22, 0.72), 0);   // notes wrap under the bar (03 v2: a 4th note ran off the frame)
+    if (nw > bw * 2) warn.push(`beat ${b.i} (prompt): the notes need ~${Math.round(nw)} px, more than two rows under the bar: shorten them`); }
   (b.notes ?? []).forEach((n, k) => {
     const at = pt(b, n.at, b.t + 2 + k, `note ${k}`);
     html += `<span id="${b.id}-n${k}" class="chip dark" style="display:inline-flex;height:56px;font-size:22px">${icon(n.icon ?? 'arrow')}<b class="pNt">${esc(n.token)}</b>${esc(n.text)}</span>`;
@@ -1602,7 +1771,7 @@ console.log(`mix: ${got.I} LUFS (target ${LUFS}), true peak ${got.TP} dBTP (ceil
 
 writeFileSync(join(P, 'work', 'cues.json'), JSON.stringify({
   duration: D, takeovers, overlays,
-  beats: beats.map(b => ({ i: b.i, type: b.type, t: b.t, until: b.until, tier: b.tier })),
+  beats: beats.map(b => ({ i: b.i, type: b.type, t: b.t, until: b.until, tier: b.tier, ...(b.endT != null ? { endT: b.endT } : {}) })),
   parts: dryRows.sort((a, b) => a.t - b.t),
   sfx: stem.placed,
 }, null, 1) + '\n');
