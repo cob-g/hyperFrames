@@ -1,0 +1,31 @@
+{
+  "title": "File:Leather-bound book with the gilt royal arms, Cathedral of the Holy Trinity, Quebec City.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Leather-bound_book_with_the_gilt_royal_arms,_Cathedral_of_the_Holy_Trinity,_Quebec_City.jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "free",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "credit": "Own work",
+  "width": 3474,
+  "height": 5915,
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Leather-bound_book_with_the_gilt_royal_arms%2C_Cathedral_of_the_Holy_Trinity%2C_Quebec_City.jpg/1920px-Leather-bound_book_with_the_gilt_royal_arms%2C_Cathedral_of_the_Holy_Trinity%2C_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "query": "leather bound book",
+  "file": "book.source.jpg",
+  "sha256": "110162f29ce04c178f1bb260dc2e127a3529941261fb97ddaeba1ffec0f95672",
+  "retrieved": "2026-12-06",
+  "attributionRequired": false,
+  "cutout": {
+    "file": "book.png",
+    "tool": "Apple Vision foreground instance mask",
+    "trim": {
+      "coverage": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1486,
+        "h": 3001
+      }
+    },
+    "sha256": "5ab90298d6f0309260d59ac91e4f3d0aacde976845740dd1a2908ca7e2ec79d7"
+  }
+}

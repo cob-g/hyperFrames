@@ -1,0 +1,353 @@
+{
+ "title": "Complete your situation profile",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "personality",
+  "situation",
+  "location",
+  "strategy",
+  "coach"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1326
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Tutorial 01",
+  "question": "What should you do <em>before</em> you research a suburb?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 64.08,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 7.85,
+    "kicker": "Tutorial 01",
+    "title": "Complete your <em>situation&nbsp;profile</em>",
+    "sub": "before you research a suburb or property",
+    "subAt": 0.6,
+    "chips": [
+     {
+      "t": 6.13,
+      "text": "Not just an account form",
+      "tone": "rose"
+     }
+    ]
+   },
+   {
+    "t": 32.15,
+    "until": 37.75,
+    "kicker": "The most important instruction",
+    "title": "Answer <em>honestly</em>",
+    "sub": "rather than selecting what sounds impressive",
+    "subAt": 35.45
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 63.95,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "personality",
+   "situation",
+   "strategy",
+   "coaching",
+   "pact"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "PropTix,": "Proptix,",
+   "organized": "organised",
+   "parts.": "parts:",
+   "Personality,": "personality,",
+   "recommendation,": "recommendation"
+  },
+  "splitAt": [
+   1.91,
+   17.33,
+   21.47,
+   26.21,
+   30.09,
+   41.49,
+   44.05,
+   49.21,
+   54.11
+  ]
+ },
+ "recap": {
+  "at": 60.5,
+  "hold": 5.7,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "Complete your <b>situation profile</b> first",
+   "Answer <b>honestly</b>: real time, capital, experience",
+   "You can <b>revisit</b> it when things change"
+  ],
+  "next": "Next: the first part of the quiz"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "location",
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 9.75,
+   "ring": "locTitle",
+   "until": 11.45,
+   "_": "which areas the platform shows you"
+  },
+  {
+   "t": 11.55,
+   "plate": "strategy",
+   "_": "and how it recommends"
+  },
+  {
+   "t": 12.09,
+   "ring": "stratHead",
+   "until": 14.3,
+   "_": "recommends you approach opportunities"
+  },
+  {
+   "t": 15.97,
+   "rings": [
+    "stepP",
+    "stepS",
+    "stepL",
+    "stepSt",
+    "stepC"
+   ],
+   "stagger": 0.12,
+   "until": 17.1,
+   "_": "five parts"
+  },
+  {
+   "t": 17.25,
+   "plate": "personality"
+  },
+  {
+   "t": 17.33,
+   "ring": "stepP",
+   "until": 18.45,
+   "_": "personality"
+  },
+  {
+   "t": 18.5,
+   "plate": "situation"
+  },
+  {
+   "t": 18.59,
+   "ring": "stepS",
+   "until": 19.65,
+   "_": "your situation"
+  },
+  {
+   "t": 19.68,
+   "plate": "location"
+  },
+  {
+   "t": 19.77,
+   "ring": "stepL",
+   "until": 21.35,
+   "_": "home base and radius (label: Location)"
+  },
+  {
+   "t": 21.38,
+   "plate": "strategy"
+  },
+  {
+   "t": 21.47,
+   "ring": "stepSt",
+   "until": 23.1,
+   "_": "strategy recommendation (label: Strategy)"
+  },
+  {
+   "t": 23.14,
+   "plate": "coach"
+  },
+  {
+   "t": 23.23,
+   "ring": "stepC",
+   "until": 24.6,
+   "_": "the coaching pact"
+  },
+  {
+   "t": 24.85,
+   "plate": "personality",
+   "_": "Allow yourself enough time"
+  },
+  {
+   "t": 26.37,
+   "ring": "quizTitle",
+   "until": 28.15,
+   "_": "work through the questions thoughtfully"
+  },
+  {
+   "t": 28.3,
+   "plate": "situation",
+   "_": "You do not need to know every answer"
+  },
+  {
+   "t": 29.43,
+   "rings": [
+    "pillTime",
+    "pillCap",
+    "pillExp",
+    "pillConf",
+    "pillGoal"
+   ],
+   "stagger": 0.12,
+   "until": 31.5,
+   "_": "every answer"
+  },
+  {
+   "t": 39.39,
+   "ring": "rowCap",
+   "tone": "amber",
+   "until": 41.25,
+   "_": "if you overstate the money available to you"
+  },
+  {
+   "t": 41.35,
+   "cam": [
+    0,
+    246,
+    1920,
+    1326
+   ],
+   "s": 1,
+   "stay": true,
+   "_": "scroll to the recommendations: Proptix may show markets"
+  },
+  {
+   "t": 42.45,
+   "ring": "recHead",
+   "until": 43.3,
+   "_": "markets"
+  },
+  {
+   "t": 43.23,
+   "ring": "stratFit",
+   "until": 45.6,
+   "_": "opportunities outside your realistic buying range"
+  },
+  {
+   "t": 45.65,
+   "cam": "BASE",
+   "_": "back up for the next idea"
+  },
+  {
+   "t": 46.9,
+   "plate": "location",
+   "_": "researching the wrong area"
+  },
+  {
+   "t": 48.47,
+   "ring": "homeValue",
+   "tone": "amber",
+   "until": 50.7,
+   "_": "the wrong area"
+  },
+  {
+   "t": 51.1,
+   "plate": "coach",
+   "_": "The good news"
+  },
+  {
+   "t": 52.35,
+   "ring": "stepS",
+   "until": 55.4,
+   "_": "your circumstances can change"
+  },
+  {
+   "t": 54.95,
+   "click": "stepS",
+   "_": "the profile can be revisited (recorded click: Coaching Pact -> Situation)"
+  },
+  {
+   "t": 55.07,
+   "plate": "situation"
+  },
+  {
+   "t": 57.55,
+   "ring": "rowTime",
+   "until": 60.3,
+   "_": "actual time"
+  },
+  {
+   "t": 58.25,
+   "ring": "rowCap",
+   "until": 60.3,
+   "_": "capital"
+  },
+  {
+   "t": 59.01,
+   "ring": "rowExp",
+   "until": 60.3,
+   "_": "and experience"
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "title": "Understanding the eleven metrics",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "b"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1280
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "What do the <em>scoreboard figures</em><br>tell you about a suburb?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 124.0,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 13.55,
+    "kicker": "Target \u00b7 The scoreboard",
+    "title": "Reading the <em>market&nbsp;figures</em>",
+    "sub": "the measurements that describe a suburb",
+    "subAt": 0.6,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 9.48,
+      "text": "Median sale price"
+     },
+     {
+      "t": 10.92,
+      "text": "Spread of property prices"
+     },
+     {
+      "t": 12.6,
+      "text": "Capital growth"
+     }
+    ]
+   },
+   {
+    "t": 106.7,
+    "until": 119.75,
+    "kicker": "Taken together",
+    "title": "Important <em>exit&nbsp;indicators</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 110.46,
+      "text": "How liquid the market may be"
+     },
+     {
+      "t": 112.24,
+      "text": "What demand looks like"
+     },
+     {
+      "t": 113.72,
+      "text": "When a sale doesn't go as planned"
+     },
+     {
+      "t": 117.48,
+      "text": "Use them to find what needs deeper research",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 123.8,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Target"
+  ],
+  "fixes": {
+   "target": "Target",
+   "PropTix": "Proptix",
+   "indicators\u2013": "indicators:",
+   "available,": "available,\u201d"
+  },
+  "contextFixes": {
+   "as not": "\u201cnot"
+  },
+  "splitAt": [
+   2.34,
+   15.6,
+   19.5,
+   28.04,
+   72.51,
+   75.99,
+   96.44,
+   110.46
+  ]
+ },
+ "recap": {
+  "at": 119.84,
+  "hold": 6.9,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 40,
+  "lines": [
+   "Market figures: <b>median</b>, <b>spread</b>, <b>growth</b>",
+   "Exit signals: <b>DOM</b>, <b>absorption</b>, <b>vacancy</b>, <b>resale&nbsp;losses</b>",
+   "Research further: the score is <b>not a buying instruction</b>"
+  ],
+  "next": "Next: Why your breakdown says \u201cRenovation Scoring\u201d"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 13.3,
+   "plate": "b",
+   "_": "recorded scroll to the Buderim card (behind the card)"
+  },
+  {
+   "t": 14.02,
+   "ring": "median",
+   "until": 17.95,
+   "_": "The median gives you a starting point"
+  },
+  {
+   "t": 18.24,
+   "ring": "iqr",
+   "until": 21.95,
+   "_": "The spread of property prices (IQR)"
+  },
+  {
+   "t": 22.48,
+   "ring": "iqr",
+   "until": 25.55,
+   "_": "relevant when looking for opportunities to add value"
+  },
+  {
+   "t": 25.76,
+   "ring": "growth",
+   "until": 29.6,
+   "_": "Growth indicates how prices have moved"
+  },
+  {
+   "t": 29.9,
+   "ring": "growth",
+   "tone": "amber",
+   "until": 33.6,
+   "_": "but growth alone doesn't tell you"
+  },
+  {
+   "t": 34.52,
+   "ring": "bdLabel",
+   "until": 35.6,
+   "_": "Look at the scoring breakdown"
+  },
+  {
+   "t": 36.3,
+   "ring": "rowsAll",
+   "until": 37.85,
+   "_": "the available factors"
+  },
+  {
+   "t": 37.94,
+   "ring": "finalVal",
+   "until": 39.0,
+   "_": "contribute to the total"
+  },
+  {
+   "t": 39.1,
+   "cam": "rowsAll",
+   "stay": true,
+   "_": "gentle zoom: the factor rows are small text"
+  },
+  {
+   "t": 41.62,
+   "ringsAt": [
+    41.62,
+    42.72,
+    43.84,
+    44.78,
+    45.91
+   ],
+   "targets": [
+    "land",
+    "pop",
+    "price",
+    "market",
+    "hazards"
+   ],
+   "until": 46.8,
+   "_": "land size, population, price, market conditions, hazards"
+  },
+  {
+   "t": 46.9,
+   "cam": "BASE"
+  },
+  {
+   "t": 47.29,
+   "ring": "bdCells",
+   "until": 48.7,
+   "_": "Look at the numbers together"
+  },
+  {
+   "t": 48.81,
+   "ring": "growth",
+   "until": 49.65,
+   "_": "Strong growth"
+  },
+  {
+   "t": 49.73,
+   "ring": "iqr",
+   "until": 52.3,
+   "_": "with a narrow price spread"
+  },
+  {
+   "t": 52.37,
+   "ring": "growth",
+   "until": 53.15,
+   "_": "strong growth"
+  },
+  {
+   "t": 53.23,
+   "ring": "iqr",
+   "until": 54.7,
+   "_": "with a wide price spread"
+  },
+  {
+   "t": 55.4,
+   "rings": [
+    "iqr",
+    "gross",
+    "growth"
+   ],
+   "stagger": 0.3,
+   "tone": "amber",
+   "until": 57.5,
+   "_": "Some figures may appear as not available"
+  },
+  {
+   "t": 57.61,
+   "ring": "absorb",
+   "until": 59.0,
+   "_": "check the available evidence (20.8%)"
+  },
+  {
+   "t": 59.07,
+   "ring": "openReport",
+   "until": 60.9,
+   "_": "do further research where needed"
+  },
+  {
+   "t": 61.45,
+   "ring": "metrics",
+   "until": 64.45,
+   "_": "market heat and potential exit conditions"
+  },
+  {
+   "t": 65.67,
+   "ringsAt": [
+    65.67,
+    67.05,
+    68.05,
+    69.03
+   ],
+   "targets": [
+    "dom",
+    "absorb",
+    "vacancy",
+    "resale"
+   ],
+   "until": 70.45,
+   "_": "days on market, absorption, vacancy, resales at a loss"
+  },
+  {
+   "t": 70.57,
+   "ring": "dom",
+   "until": 74.8,
+   "_": "Days on market"
+  },
+  {
+   "t": 74.95,
+   "ring": "absorb",
+   "until": 78.7,
+   "_": "Absorption"
+  },
+  {
+   "t": 78.85,
+   "ring": "vacancy",
+   "until": 82.0,
+   "_": "Vacancy"
+  },
+  {
+   "t": 82.45,
+   "rings": [
+    "dom",
+    "absorb",
+    "vacancy",
+    "resale"
+   ],
+   "stagger": 0.35,
+   "until": 85.3,
+   "_": "None of these numbers should be considered in isolation"
+  },
+  {
+   "t": 86.91,
+   "ring": "absorb",
+   "until": 87.45,
+   "_": "demand (how much stock the market takes up)"
+  },
+  {
+   "t": 87.51,
+   "ring": "onMarket",
+   "until": 89.3,
+   "_": "and supply (listings on market)"
+  },
+  {
+   "t": 89.5,
+   "ring": "resale",
+   "until": 93.1,
+   "_": "the share of properties resold at a loss"
+  },
+  {
+   "t": 93.19,
+   "ring": "resale",
+   "tone": "amber",
+   "until": 94.95,
+   "_": "where that data is available (n/a here)"
+  },
+  {
+   "t": 95.0,
+   "cam": "resale",
+   "stay": true,
+   "_": "gentle zoom on the Resale Losses cell"
+  },
+  {
+   "t": 95.3,
+   "ring": "resale",
+   "until": 99.9,
+   "_": "the proportion of sellers who received less than they paid"
+  },
+  {
+   "t": 100.0,
+   "cam": "BASE"
+  },
+  {
+   "t": 100.62,
+   "ring": "finalVal",
+   "tone": "amber",
+   "until": 102.1,
+   "_": "It doesn't forecast your outcome"
+  },
+  {
+   "t": 104.22,
+   "ring": "growth",
+   "until": 106.6,
+   "_": "not every seller in a growing market makes money"
+  }
+ ]
+}

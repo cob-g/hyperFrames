@@ -1,0 +1,21 @@
+{
+ "step": 0.25,
+ "issues": [
+  {
+   "kind": "covered",
+   "text": "Your membership level and the support available",
+   "ch": "ch08",
+   "by": "px-row-card px-card",
+   "from": 223.25,
+   "to": 234.75
+  },
+  {
+   "kind": "covered",
+   "text": "Where you are in the Enterprise Circle experience",
+   "ch": "ch08",
+   "by": "px-row-card px-card",
+   "from": 227.75,
+   "to": 234.75
+  }
+ ]
+}

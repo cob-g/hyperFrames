@@ -1,0 +1,40 @@
+{
+ "series": "OPERATOR DEAL PATH",
+ "pill": "LESSON 01",
+ "title": [
+  "Find",
+  "the Right Deal"
+ ],
+ "desc": "Build a buy box, research a few suburbs, screen every lead fast and hand one evidence-backed opportunity to Assess.",
+ "panel": "FIND",
+ "rings": [
+  "layers",
+  "pin",
+  "search",
+  "chart",
+  "check"
+ ],
+ "features": [
+  {
+   "icon": "layers",
+   "title": "Buy box",
+   "line": "Must-haves and rejects"
+  },
+  {
+   "icon": "pin",
+   "title": "Suburbs",
+   "line": "Three or four, deeply"
+  },
+  {
+   "icon": "search",
+   "title": "First screen",
+   "line": "Fit, market, execution"
+  },
+  {
+   "icon": "file",
+   "title": "Pipeline",
+   "line": "Every lead recorded"
+  }
+ ],
+ "titleSize": 100
+}

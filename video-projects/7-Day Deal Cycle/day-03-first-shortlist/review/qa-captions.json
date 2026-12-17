@@ -1,0 +1,3924 @@
+{
+ "summary": {
+  "captions": 301,
+  "matched": 298,
+  "lead_median": 0.07,
+  "lead_p10_p90": [
+   0.05,
+   0.07
+  ],
+  "flags": {
+   "late": 0,
+   "early": 0,
+   "cut": 0,
+   "brief": 1,
+   "flicker": 0,
+   "unmatched": 3
+  }
+ },
+ "captions": [
+  {
+   "i": 1,
+   "text": "On Day 1 you defined your Property Buy Box,",
+   "in": 5.19,
+   "out": 7.93,
+   "flags": [],
+   "spoken": [
+    5.25,
+    7.49
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 2,
+   "text": "and on Day 2 you selected a target market",
+   "in": 7.93,
+   "out": 10.31,
+   "flags": [],
+   "spoken": [
+    8.01,
+    10.29
+   ],
+   "lead": 0.08,
+   "tail": 0.02
+  },
+  {
+   "i": 3,
+   "text": "based on evidence and realistic execution.",
+   "in": 10.31,
+   "out": 13.27,
+   "flags": [],
+   "spoken": [
+    10.37,
+    12.75
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 4,
+   "text": "Today we turn that groundwork into actual",
+   "in": 13.27,
+   "out": 15.75,
+   "flags": [],
+   "spoken": [
+    13.33,
+    15.75
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 5,
+   "text": "property opportunities.",
+   "in": 15.75,
+   "out": 17.45,
+   "flags": [],
+   "spoken": [
+    15.81,
+    16.87
+   ],
+   "lead": 0.06,
+   "tail": 0.58
+  },
+  {
+   "i": 6,
+   "text": "The goal is not to make an offer,",
+   "in": 17.45,
+   "out": 19.39,
+   "flags": [],
+   "spoken": [
+    17.51,
+    19.11
+   ],
+   "lead": 0.06,
+   "tail": 0.28
+  },
+  {
+   "i": 7,
+   "text": "commit to a purchase,",
+   "in": 19.39,
+   "out": 20.81,
+   "flags": [],
+   "spoken": [
+    19.45,
+    20.51
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 8,
+   "text": "or prove you have found the perfect",
+   "in": 20.81,
+   "out": 22.37,
+   "flags": [],
+   "spoken": [
+    20.87,
+    22.39
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 9,
+   "text": "property.",
+   "in": 22.37,
+   "out": 23.25,
+   "flags": [],
+   "spoken": [
+    22.43,
+    22.75
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 10,
+   "text": "Your goal is to create a small,",
+   "in": 23.25,
+   "out": 25.47,
+   "flags": [],
+   "spoken": [
+    23.31,
+    25.03
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 11,
+   "text": "useful shortlist of properties worth",
+   "in": 25.47,
+   "out": 27.23,
+   "flags": [],
+   "spoken": [
+    25.53,
+    27.27
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 12,
+   "text": "investigating.",
+   "in": 27.23,
+   "out": 28.45,
+   "flags": [],
+   "spoken": [
+    27.29,
+    28.01
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 13,
+   "text": "We will use Proptix to search within your",
+   "in": 28.45,
+   "out": 30.49,
+   "flags": [],
+   "spoken": [
+    28.53,
+    30.51
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 14,
+   "text": "target market, screen the results against",
+   "in": 30.49,
+   "out": 32.83,
+   "flags": [],
+   "spoken": [
+    30.55,
+    32.87
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 15,
+   "text": "your Buy Box, and save suitable",
+   "in": 32.83,
+   "out": 34.79,
+   "flags": [],
+   "spoken": [
+    32.89,
+    34.81
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 16,
+   "text": "opportunities into the property pipeline.",
+   "in": 34.79,
+   "out": 37.23,
+   "flags": [],
+   "spoken": [
+    34.85,
+    36.75
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 17,
+   "text": "At the end we will nominate one property",
+   "in": 37.23,
+   "out": 39.47,
+   "flags": [],
+   "spoken": [
+    37.29,
+    39.39
+   ],
+   "lead": 0.06,
+   "tail": 0.08
+  },
+  {
+   "i": 18,
+   "text": "for a closer examination on Day 4.",
+   "in": 39.47,
+   "out": 42.05,
+   "flags": [],
+   "spoken": [
+    39.53,
+    41.63
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 19,
+   "text": "That is meaningful progress:",
+   "in": 42.65,
+   "out": 44.77,
+   "flags": [],
+   "spoken": [
+    41.63,
+    44.3
+   ],
+   "lead": -1.02,
+   "tail": 0.47
+  },
+  {
+   "i": 20,
+   "text": "a focused market, actual candidates,",
+   "in": 44.77,
+   "out": 47.41,
+   "flags": [],
+   "spoken": [
+    44.84,
+    47.12
+   ],
+   "lead": 0.07,
+   "tail": 0.29
+  },
+  {
+   "i": 21,
+   "text": "and a clear next action.",
+   "in": 47.41,
+   "out": 49.19,
+   "flags": [],
+   "spoken": [
+    47.48,
+    48.78
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 22,
+   "text": "I want you to finish today with up to",
+   "in": 50.11,
+   "out": 51.71,
+   "flags": [],
+   "spoken": [
+    50.18,
+    51.62
+   ],
+   "lead": 0.07,
+   "tail": 0.09
+  },
+  {
+   "i": 23,
+   "text": "three real properties saved in your",
+   "in": 51.71,
+   "out": 53.61,
+   "flags": [],
+   "spoken": [
+    51.76,
+    53.64
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 24,
+   "text": "Proptix pipeline, and a short reason for",
+   "in": 53.61,
+   "out": 55.81,
+   "flags": [],
+   "spoken": [
+    53.68,
+    55.84
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 25,
+   "text": "keeping each one.",
+   "in": 55.81,
+   "out": 57.19,
+   "flags": [],
+   "spoken": [
+    55.88,
+    56.64
+   ],
+   "lead": 0.07,
+   "tail": 0.55
+  },
+  {
+   "i": 26,
+   "text": "Those words 'up to' matter.",
+   "in": 57.19,
+   "out": 59.47,
+   "flags": [],
+   "spoken": [
+    57.26,
+    58.94
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 27,
+   "text": "If you can only find one or two",
+   "in": 59.47,
+   "out": 61.21,
+   "flags": [],
+   "spoken": [
+    59.54,
+    61.24
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 28,
+   "text": "opportunities that genuinely fit your",
+   "in": 61.21,
+   "out": 63.15,
+   "flags": [],
+   "spoken": [
+    61.28,
+    63.16
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 29,
+   "text": "criteria, that's fine.",
+   "in": 63.15,
+   "out": 65.27,
+   "flags": [],
+   "spoken": [
+    63.46,
+    64.7
+   ],
+   "lead": 0.31,
+   "tail": 0.57
+  },
+  {
+   "i": 30,
+   "text": "Do not weaken your Buy Box or save",
+   "in": 65.27,
+   "out": 67.39,
+   "flags": [],
+   "spoken": [
+    65.34,
+    67.42
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 31,
+   "text": "properties you know are unsuitable just to",
+   "in": 67.39,
+   "out": 69.85,
+   "flags": [],
+   "spoken": [
+    67.44,
+    69.86
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 32,
+   "text": "fill a number.",
+   "in": 69.85,
+   "out": 70.97,
+   "flags": [],
+   "spoken": [
+    69.92,
+    70.44
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 33,
+   "text": "A good pipeline is not measured only by",
+   "in": 70.97,
+   "out": 73.01,
+   "flags": [],
+   "spoken": [
+    71.04,
+    73.0
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 34,
+   "text": "how many listings you add;",
+   "in": 73.01,
+   "out": 74.65,
+   "flags": [],
+   "spoken": [
+    73.06,
+    74.3
+   ],
+   "lead": 0.05,
+   "tail": 0.35
+  },
+  {
+   "i": 35,
+   "text": "it is measured by how well you can",
+   "in": 74.65,
+   "out": 76.13,
+   "flags": [],
+   "spoken": [
+    74.72,
+    76.18
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 36,
+   "text": "investigate, follow up,",
+   "in": 76.13,
+   "out": 78.09,
+   "flags": [],
+   "spoken": [
+    76.2,
+    77.8
+   ],
+   "lead": 0.07,
+   "tail": 0.29
+  },
+  {
+   "i": 37,
+   "text": "and rule opportunities in or out.",
+   "in": 78.09,
+   "out": 80.67,
+   "flags": [],
+   "spoken": [
+    78.14,
+    80.24
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 38,
+   "text": "We will complete five simple steps",
+   "in": 80.67,
+   "out": 82.45,
+   "flags": [],
+   "spoken": [
+    80.74,
+    82.46
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 39,
+   "text": "together: confirm the criteria,",
+   "in": 82.45,
+   "out": 84.65,
+   "flags": [],
+   "spoken": [
+    82.5,
+    84.24
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 40,
+   "text": "search, screen, save,",
+   "in": 84.65,
+   "out": 86.77,
+   "flags": [],
+   "spoken": [
+    84.7,
+    86.64
+   ],
+   "lead": 0.05,
+   "tail": 0.13
+  },
+  {
+   "i": 41,
+   "text": "and prioritise.",
+   "in": 86.77,
+   "out": 88.13,
+   "flags": [
+    "unmatched"
+   ]
+  },
+  {
+   "i": 42,
+   "text": "Then you can use your shortlist as the",
+   "in": 88.13,
+   "out": 89.73,
+   "flags": [],
+   "spoken": [
+    88.2,
+    89.74
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 43,
+   "text": "starting point for tomorrow's analysis.",
+   "in": 89.73,
+   "out": 91.95,
+   "flags": [],
+   "spoken": [
+    89.8,
+    91.54
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 44,
+   "text": "Notice how the steps fit together.",
+   "in": 92.87,
+   "out": 94.93,
+   "flags": [],
+   "spoken": [
+    92.94,
+    94.34
+   ],
+   "lead": 0.07,
+   "tail": 0.59
+  },
+  {
+   "i": 45,
+   "text": "Your Buy Box from Day 1 answers what type",
+   "in": 94.93,
+   "out": 97.65,
+   "flags": [],
+   "spoken": [
+    94.98,
+    97.7
+   ],
+   "lead": 0.05,
+   "tail": -0.05
+  },
+  {
+   "i": 46,
+   "text": "of opportunity is appropriate.",
+   "in": 97.65,
+   "out": 99.81,
+   "flags": [],
+   "spoken": [
+    97.72,
+    99.22
+   ],
+   "lead": 0.07,
+   "tail": 0.59
+  },
+  {
+   "i": 47,
+   "text": "Your target market from Day 2",
+   "in": 99.81,
+   "out": 101.85,
+   "flags": [],
+   "spoken": [
+    99.88,
+    101.46
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 48,
+   "text": "answers where you will search.",
+   "in": 101.85,
+   "out": 103.61,
+   "flags": [],
+   "spoken": [
+    101.9,
+    103.1
+   ],
+   "lead": 0.05,
+   "tail": 0.51
+  },
+  {
+   "i": 49,
+   "text": "Your shortlist today is the first",
+   "in": 103.61,
+   "out": 105.33,
+   "flags": [],
+   "spoken": [
+    103.68,
+    105.34
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 50,
+   "text": "collection of actual properties that",
+   "in": 105.33,
+   "out": 107.13,
+   "flags": [],
+   "spoken": [
+    105.38,
+    107.16
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 51,
+   "text": "deserve attention.",
+   "in": 107.13,
+   "out": 108.47,
+   "flags": [],
+   "spoken": [
+    107.2,
+    108.04
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 52,
+   "text": "This is why we did not start the program",
+   "in": 108.79,
+   "out": 110.71,
+   "flags": [],
+   "spoken": [
+    108.86,
+    110.72
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 53,
+   "text": "by collecting every attractive property",
+   "in": 110.71,
+   "out": 112.71,
+   "flags": [],
+   "spoken": [
+    110.78,
+    112.7
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 54,
+   "text": "listing on the internet.",
+   "in": 112.71,
+   "out": 114.25,
+   "flags": [],
+   "spoken": [
+    112.78,
+    113.74
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 55,
+   "text": "A property can be interesting and still be",
+   "in": 114.25,
+   "out": 116.21,
+   "flags": [],
+   "spoken": [
+    114.32,
+    116.22
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 56,
+   "text": "the wrong strategy,",
+   "in": 116.21,
+   "out": 117.21,
+   "flags": [],
+   "spoken": [
+    116.26,
+    117.06
+   ],
+   "lead": 0.05,
+   "tail": 0.15
+  },
+  {
+   "i": 57,
+   "text": "wrong price or wrong market for you.",
+   "in": 117.21,
+   "out": 119.45,
+   "flags": [],
+   "spoken": [
+    117.28,
+    119.04
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 58,
+   "text": "We want fewer distractions and better",
+   "in": 119.45,
+   "out": 121.25,
+   "flags": [],
+   "spoken": [
+    119.52,
+    121.3
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 59,
+   "text": "decisions.",
+   "in": 121.25,
+   "out": 122.27,
+   "flags": [],
+   "spoken": [
+    121.32,
+    121.88
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 60,
+   "text": "Keep your agreed criteria open as you search.",
+   "in": 122.27,
+   "out": 125.25,
+   "flags": [],
+   "spoken": [
+    122.32,
+    124.68
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 61,
+   "text": "Next, when we get to Day 4,",
+   "in": 125.25,
+   "out": 127.47,
+   "flags": [],
+   "spoken": [
+    125.3,
+    127.04
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 62,
+   "text": "we will take one shortlisted property and",
+   "in": 127.47,
+   "out": 129.73,
+   "flags": [],
+   "spoken": [
+    127.52,
+    129.74
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 63,
+   "text": "test its potential using comparable sales,",
+   "in": 129.73,
+   "out": 132.37,
+   "flags": [],
+   "spoken": [
+    129.8,
+    132.12
+   ],
+   "lead": 0.07,
+   "tail": 0.25
+  },
+  {
+   "i": 64,
+   "text": "indicative costs and key risks.",
+   "in": 132.37,
+   "out": 134.71,
+   "flags": [],
+   "spoken": [
+    132.44,
+    134.28
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 65,
+   "text": "Here are today's five steps.",
+   "in": 135.63,
+   "out": 137.61,
+   "flags": [],
+   "spoken": [
+    135.7,
+    137.2
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 66,
+   "text": "First, return to your Buy Box and chosen",
+   "in": 138.17,
+   "out": 140.87,
+   "flags": [],
+   "spoken": [
+    138.24,
+    140.88
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 67,
+   "text": "market so you have a consistent filter.",
+   "in": 140.87,
+   "out": 143.63,
+   "flags": [],
+   "spoken": [
+    140.92,
+    143.14
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 68,
+   "text": "Second, use Proptix to search for",
+   "in": 143.63,
+   "out": 145.99,
+   "flags": [],
+   "spoken": [
+    143.7,
+    146.02
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 69,
+   "text": "available properties in that market.",
+   "in": 145.99,
+   "out": 148.13,
+   "flags": [],
+   "spoken": [
+    146.06,
+    147.76
+   ],
+   "lead": 0.07,
+   "tail": 0.37
+  },
+  {
+   "i": 70,
+   "text": "Third, screen the candidates rather than",
+   "in": 148.13,
+   "out": 150.35,
+   "flags": [],
+   "spoken": [
+    148.2,
+    150.32
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 71,
+   "text": "saving everything that appears.",
+   "in": 150.35,
+   "out": 152.29,
+   "flags": [],
+   "spoken": [
+    150.4,
+    151.88
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 72,
+   "text": "Fourth, add suitable opportunities to your",
+   "in": 152.55,
+   "out": 154.89,
+   "flags": [],
+   "spoken": [
+    152.62,
+    154.92
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 73,
+   "text": "existing Proptix property pipeline and",
+   "in": 154.89,
+   "out": 157.19,
+   "flags": [],
+   "spoken": [
+    154.96,
+    157.22
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 74,
+   "text": "record useful first notes.",
+   "in": 157.19,
+   "out": 159.27,
+   "flags": [],
+   "spoken": [
+    157.26,
+    158.8
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 75,
+   "text": "Fifth,",
+   "in": 159.27,
+   "out": 160.09,
+   "flags": [],
+   "spoken": [
+    159.34,
+    159.6
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 76,
+   "text": "identify one property as the priority for",
+   "in": 160.09,
+   "out": 162.39,
+   "flags": [],
+   "spoken": [
+    160.14,
+    162.4
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 77,
+   "text": "Day 4.",
+   "in": 162.39,
+   "out": 163.39,
+   "flags": [],
+   "spoken": [
+    162.46,
+    162.96
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 78,
+   "text": "These steps are deliberately light-touch.",
+   "in": 163.39,
+   "out": 165.69,
+   "flags": [],
+   "spoken": [
+    163.46,
+    165.32
+   ],
+   "lead": 0.07,
+   "tail": 0.37
+  },
+  {
+   "i": 79,
+   "text": "The initial shortlist does not require a",
+   "in": 165.69,
+   "out": 167.79,
+   "flags": [],
+   "spoken": [
+    165.74,
+    167.72
+   ],
+   "lead": 0.05,
+   "tail": 0.07
+  },
+  {
+   "i": 80,
+   "text": "full feasibility, a building inspection or",
+   "in": 167.79,
+   "out": 170.65,
+   "flags": [],
+   "spoken": [
+    167.84,
+    170.68
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 81,
+   "text": "a confirmed resale value today.",
+   "in": 170.65,
+   "out": 172.89,
+   "flags": [],
+   "spoken": [
+    170.72,
+    172.38
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 82,
+   "text": "It does require enough factual information",
+   "in": 172.89,
+   "out": 175.37,
+   "flags": [],
+   "spoken": [
+    172.94,
+    175.28
+   ],
+   "lead": 0.05,
+   "tail": 0.09
+  },
+  {
+   "i": 83,
+   "text": "and disciplined judgment to explain why a",
+   "in": 175.37,
+   "out": 177.49,
+   "flags": [],
+   "spoken": [
+    175.42,
+    177.5
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 84,
+   "text": "property is worth investigating.",
+   "in": 177.49,
+   "out": 179.41,
+   "flags": [],
+   "spoken": [
+    177.54,
+    179.0
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 85,
+   "text": "Before you open property search,",
+   "in": 180.33,
+   "out": 182.19,
+   "flags": [],
+   "spoken": [
+    180.4,
+    181.94
+   ],
+   "lead": 0.07,
+   "tail": 0.25
+  },
+  {
+   "i": 86,
+   "text": "have four things in front of you:",
+   "in": 182.19,
+   "out": 184.17,
+   "flags": [],
+   "spoken": [
+    182.26,
+    183.64
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 87,
+   "text": "the primary target market you chose",
+   "in": 184.17,
+   "out": 185.83,
+   "flags": [],
+   "spoken": [
+    184.24,
+    185.86
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 88,
+   "text": "yesterday;",
+   "in": 185.83,
+   "out": 186.95,
+   "flags": [],
+   "spoken": [
+    185.88,
+    186.32
+   ],
+   "lead": 0.05,
+   "tail": 0.63
+  },
+  {
+   "i": 89,
+   "text": "your strategy;",
+   "in": 186.95,
+   "out": 188.13,
+   "flags": [],
+   "spoken": [
+    187.02,
+    187.6
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 90,
+   "text": "your indicative budget;",
+   "in": 188.13,
+   "out": 189.61,
+   "flags": [],
+   "spoken": [
+    188.2,
+    189.2
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 91,
+   "text": "and the property characteristics that",
+   "in": 189.61,
+   "out": 191.17,
+   "flags": [],
+   "spoken": [
+    189.68,
+    191.22
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 92,
+   "text": "would make an opportunity relevant.",
+   "in": 191.17,
+   "out": 193.07,
+   "flags": [],
+   "spoken": [
+    191.24,
+    192.72
+   ],
+   "lead": 0.07,
+   "tail": 0.35
+  },
+  {
+   "i": 93,
+   "text": "For instance, if you're pursuing a",
+   "in": 193.07,
+   "out": 194.81,
+   "flags": [],
+   "spoken": [
+    193.14,
+    194.8
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 94,
+   "text": "renovation strategy,",
+   "in": 194.81,
+   "out": 196.29,
+   "flags": [],
+   "spoken": [
+    194.88,
+    195.88
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 95,
+   "text": "you might be looking for a certain type of",
+   "in": 196.29,
+   "out": 197.89,
+   "flags": [],
+   "spoken": [
+    196.36,
+    197.9
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 96,
+   "text": "dwelling with the potential for",
+   "in": 197.89,
+   "out": 199.21,
+   "flags": [],
+   "spoken": [
+    197.94,
+    199.24
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 97,
+   "text": "improvement,",
+   "in": 199.21,
+   "out": 200.35,
+   "flags": [],
+   "spoken": [
+    199.28,
+    199.88
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 98,
+   "text": "but you still need to check whether your",
+   "in": 200.35,
+   "out": 202.05,
+   "flags": [],
+   "spoken": [
+    200.4,
+    202.06
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 99,
+   "text": "budget can accommodate acquisition,",
+   "in": 202.05,
+   "out": 204.17,
+   "flags": [],
+   "spoken": [
+    202.1,
+    203.72
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 100,
+   "text": "works and other costs.",
+   "in": 204.17,
+   "out": 206.19,
+   "flags": [],
+   "spoken": [
+    204.24,
+    205.58
+   ],
+   "lead": 0.07,
+   "tail": 0.61
+  },
+  {
+   "i": 101,
+   "text": "A large block alone does not prove",
+   "in": 206.19,
+   "out": 208.17,
+   "flags": [],
+   "spoken": [
+    206.26,
+    208.18
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 102,
+   "text": "subdivision potential,",
+   "in": 208.17,
+   "out": 209.73,
+   "flags": [],
+   "spoken": [
+    208.24,
+    209.32
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 103,
+   "text": "and an older house alone does not prove a",
+   "in": 209.73,
+   "out": 212.03,
+   "flags": [],
+   "spoken": [
+    209.8,
+    212.04
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 104,
+   "text": "profitable renovation.",
+   "in": 212.03,
+   "out": 213.69,
+   "flags": [],
+   "spoken": [
+    212.1,
+    213.18
+   ],
+   "lead": 0.07,
+   "tail": 0.51
+  },
+  {
+   "i": 105,
+   "text": "If the listing is in the wrong market,",
+   "in": 213.69,
+   "out": 215.83,
+   "flags": [],
+   "spoken": [
+    213.76,
+    215.54
+   ],
+   "lead": 0.07,
+   "tail": 0.29
+  },
+  {
+   "i": 106,
+   "text": "wrong price range,",
+   "in": 215.83,
+   "out": 217.25,
+   "flags": [],
+   "spoken": [
+    215.88,
+    217.0
+   ],
+   "lead": 0.05,
+   "tail": 0.25
+  },
+  {
+   "i": 107,
+   "text": "wrong type or clearly outside your ability",
+   "in": 217.25,
+   "out": 219.83,
+   "flags": [],
+   "spoken": [
+    217.3,
+    219.82
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 108,
+   "text": "to execute, it should not be automatically",
+   "in": 219.83,
+   "out": 222.31,
+   "flags": [],
+   "spoken": [
+    219.9,
+    222.3
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 109,
+   "text": "shortlisted.",
+   "in": 222.31,
+   "out": 223.37,
+   "flags": [],
+   "spoken": [
+    222.36,
+    222.96
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 110,
+   "text": "Now open your chosen market in Proptix and",
+   "in": 224.29,
+   "out": 226.57,
+   "flags": [],
+   "spoken": [
+    224.36,
+    226.58
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 111,
+   "text": "start searching.",
+   "in": 226.57,
+   "out": 227.79,
+   "flags": [],
+   "spoken": [
+    226.62,
+    227.38
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 112,
+   "text": "As you scan the available properties,",
+   "in": 228.27,
+   "out": 230.41,
+   "flags": [],
+   "spoken": [
+    228.32,
+    230.04
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 113,
+   "text": "think about candidates A,",
+   "in": 230.41,
+   "out": 232.05,
+   "flags": [],
+   "spoken": [
+    230.48,
+    231.6
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 114,
+   "text": "B and C as placeholders for actual",
+   "in": 232.05,
+   "out": 234.71,
+   "flags": [
+    "unmatched"
+   ]
+  },
+  {
+   "i": 115,
+   "text": "opportunities, not fictional performance claims.",
+   "in": 234.71,
+   "out": 237.87,
+   "flags": [],
+   "spoken": [
+    234.76,
+    237.4
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 116,
+   "text": "Candidate A may look close to your Buy Box",
+   "in": 237.87,
+   "out": 240.25,
+   "flags": [],
+   "spoken": [
+    237.94,
+    240.14
+   ],
+   "lead": 0.07,
+   "tail": 0.11
+  },
+  {
+   "i": 117,
+   "text": "and warrant an initial note.",
+   "in": 240.25,
+   "out": 242.17,
+   "flags": [],
+   "spoken": [
+    240.32,
+    241.64
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 118,
+   "text": "Candidate B might be worth keeping only if",
+   "in": 242.17,
+   "out": 244.83,
+   "flags": [],
+   "spoken": [
+    242.24,
+    244.84
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 119,
+   "text": "a missing detail is verified.",
+   "in": 244.83,
+   "out": 246.99,
+   "flags": [],
+   "spoken": [
+    244.9,
+    246.54
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 120,
+   "text": "Candidate C may be a weaker fit and should",
+   "in": 246.99,
+   "out": 249.87,
+   "flags": [],
+   "spoken": [
+    247.06,
+    249.9
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 121,
+   "text": "be excluded if it fails a non-negotiable",
+   "in": 249.87,
+   "out": 252.17,
+   "flags": [],
+   "spoken": [
+    249.92,
+    252.22
+   ],
+   "lead": 0.05,
+   "tail": -0.05
+  },
+  {
+   "i": 122,
+   "text": "criterion.",
+   "in": 252.17,
+   "out": 253.37,
+   "flags": [],
+   "spoken": [
+    252.24,
+    252.84
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 123,
+   "text": "Aim for three viable-looking opportunities",
+   "in": 253.37,
+   "out": 255.59,
+   "flags": [],
+   "spoken": [
+    253.44,
+    255.62
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 124,
+   "text": "where the market genuinely supports it.",
+   "in": 255.59,
+   "out": 257.83,
+   "flags": [],
+   "spoken": [
+    255.66,
+    257.44
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 125,
+   "text": "If there are fewer than three,",
+   "in": 257.83,
+   "out": 259.51,
+   "flags": [],
+   "spoken": [
+    257.9,
+    259.06
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 126,
+   "text": "document the shortfall instead of changing",
+   "in": 259.51,
+   "out": 261.55,
+   "flags": [],
+   "spoken": [
+    259.58,
+    261.6
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 127,
+   "text": "your standards to make the list longer.",
+   "in": 261.55,
+   "out": 263.71,
+   "flags": [],
+   "spoken": [
+    261.62,
+    263.28
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 128,
+   "text": "Sourcing is a repeatable process,",
+   "in": 264.09,
+   "out": 266.39,
+   "flags": [],
+   "spoken": [
+    264.16,
+    265.92
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 129,
+   "text": "not a competition to accumulate listings.",
+   "in": 266.39,
+   "out": 268.91,
+   "flags": [],
+   "spoken": [
+    266.46,
+    268.51
+   ],
+   "lead": 0.07,
+   "tail": 0.4
+  },
+  {
+   "i": 130,
+   "text": "Use the same five quick checks on every listing.",
+   "in": 269.83,
+   "out": 272.65,
+   "flags": [],
+   "spoken": [
+    269.89,
+    272.25
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 131,
+   "text": "First, location: is it inside the market",
+   "in": 273.23,
+   "out": 275.77,
+   "flags": [],
+   "spoken": [
+    273.31,
+    275.81
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 132,
+   "text": "you selected?",
+   "in": 275.77,
+   "out": 276.99,
+   "flags": [],
+   "spoken": [
+    275.83,
+    276.43
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 133,
+   "text": "Second, budget: does the asking price or",
+   "in": 276.99,
+   "out": 279.79,
+   "flags": [],
+   "spoken": [
+    277.07,
+    279.79
+   ],
+   "lead": 0.08,
+   "tail": 0.0
+  },
+  {
+   "i": 134,
+   "text": "guide appear compatible with your",
+   "in": 279.79,
+   "out": 281.37,
+   "flags": [],
+   "spoken": [
+    279.85,
+    281.39
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 135,
+   "text": "indicative acquisition range?",
+   "in": 281.37,
+   "out": 283.25,
+   "flags": [],
+   "spoken": [
+    281.43,
+    282.83
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 136,
+   "text": "Third, property type:",
+   "in": 283.25,
+   "out": 285.17,
+   "flags": [],
+   "spoken": [
+    283.33,
+    284.73
+   ],
+   "lead": 0.08,
+   "tail": 0.44
+  },
+  {
+   "i": 137,
+   "text": "is it the type of dwelling or site your",
+   "in": 285.17,
+   "out": 286.95,
+   "flags": [],
+   "spoken": [
+    285.23,
+    286.99
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 138,
+   "text": "strategy requires?",
+   "in": 286.95,
+   "out": 288.49,
+   "flags": [],
+   "spoken": [
+    287.01,
+    288.07
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 139,
+   "text": "Fourth, opportunity:",
+   "in": 288.95,
+   "out": 290.93,
+   "flags": [],
+   "spoken": [
+    289.01,
+    290.39
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 140,
+   "text": "is there a credible reason it may be worth",
+   "in": 290.93,
+   "out": 292.91,
+   "flags": [],
+   "spoken": [
+    290.99,
+    292.89
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 141,
+   "text": "further investigation,",
+   "in": 292.91,
+   "out": 294.41,
+   "flags": [],
+   "spoken": [
+    292.97,
+    294.05
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 142,
+   "text": "rather than an assumption that profit is",
+   "in": 294.41,
+   "out": 296.13,
+   "flags": [],
+   "spoken": [
+    294.47,
+    296.13
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 143,
+   "text": "automatic?",
+   "in": 296.13,
+   "out": 297.03,
+   "flags": [],
+   "spoken": [
+    296.19,
+    296.65
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 144,
+   "text": "Fifth,",
+   "in": 297.03,
+   "out": 297.81,
+   "flags": [
+    "brief"
+   ],
+   "spoken": [
+    297.11,
+    297.39
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 145,
+   "text": "unknowns:",
+   "in": 297.81,
+   "out": 298.87,
+   "flags": [],
+   "spoken": [
+    297.87,
+    298.47
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 146,
+   "text": "what single material question would you",
+   "in": 298.87,
+   "out": 300.67,
+   "flags": [],
+   "spoken": [
+    298.93,
+    300.73
+   ],
+   "lead": 0.06,
+   "tail": -0.06
+  },
+  {
+   "i": 147,
+   "text": "want to investigate next?",
+   "in": 300.67,
+   "out": 302.43,
+   "flags": [],
+   "spoken": [
+    300.73,
+    302.01
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 148,
+   "text": "At this stage we are not determining",
+   "in": 302.95,
+   "out": 304.77,
+   "flags": [],
+   "spoken": [
+    303.01,
+    304.8
+   ],
+   "lead": 0.06,
+   "tail": -0.03
+  },
+  {
+   "i": 149,
+   "text": "whether a property is developable,",
+   "in": 304.77,
+   "out": 306.69,
+   "flags": [],
+   "spoken": [
+    304.84,
+    306.4
+   ],
+   "lead": 0.07,
+   "tail": 0.29
+  },
+  {
+   "i": 150,
+   "text": "financeable or profitable.",
+   "in": 306.69,
+   "out": 308.61,
+   "flags": [],
+   "spoken": [
+    306.76,
+    308.26
+   ],
+   "lead": 0.07,
+   "tail": 0.35
+  },
+  {
+   "i": 151,
+   "text": "We're simply deciding whether it deserves",
+   "in": 308.61,
+   "out": 310.45,
+   "flags": [],
+   "spoken": [
+    308.68,
+    310.48
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 152,
+   "text": "a place in the working pipeline.",
+   "in": 310.45,
+   "out": 312.59,
+   "flags": [],
+   "spoken": [
+    310.52,
+    312.02
+   ],
+   "lead": 0.07,
+   "tail": 0.57
+  },
+  {
+   "i": 153,
+   "text": "It is perfectly valid to reject a listing",
+   "in": 312.59,
+   "out": 314.95,
+   "flags": [],
+   "spoken": [
+    312.66,
+    314.88
+   ],
+   "lead": 0.07,
+   "tail": 0.07
+  },
+  {
+   "i": 154,
+   "text": "after applying the criteria.",
+   "in": 314.95,
+   "out": 316.73,
+   "flags": [],
+   "spoken": [
+    315.0,
+    316.32
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 155,
+   "text": "Let's go into Proptix.",
+   "in": 317.65,
+   "out": 319.13,
+   "flags": [],
+   "spoken": [
+    317.7,
+    318.7
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 156,
+   "text": "Use the property search functionality",
+   "in": 319.53,
+   "out": 321.31,
+   "flags": [],
+   "spoken": [
+    319.6,
+    321.22
+   ],
+   "lead": 0.07,
+   "tail": 0.09
+  },
+  {
+   "i": 157,
+   "text": "available in your version of the platform.",
+   "in": 321.31,
+   "out": 323.87,
+   "flags": [],
+   "spoken": [
+    321.36,
+    323.32
+   ],
+   "lead": 0.05,
+   "tail": 0.55
+  },
+  {
+   "i": 158,
+   "text": "Search the target suburb or defined area,",
+   "in": 323.87,
+   "out": 326.65,
+   "flags": [],
+   "spoken": [
+    323.92,
+    326.2
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 159,
+   "text": "then apply available filters that",
+   "in": 326.65,
+   "out": 328.35,
+   "flags": [],
+   "spoken": [
+    326.7,
+    328.38
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 160,
+   "text": "correspond to your Buy Box.",
+   "in": 328.35,
+   "out": 330.13,
+   "flags": [],
+   "spoken": [
+    328.42,
+    329.72
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 161,
+   "text": "Open one property and check its key facts.",
+   "in": 330.35,
+   "out": 333.19,
+   "flags": [],
+   "spoken": [
+    330.4,
+    332.74
+   ],
+   "lead": 0.05,
+   "tail": 0.45
+  },
+  {
+   "i": 162,
+   "text": "If it is relevant,",
+   "in": 333.19,
+   "out": 334.43,
+   "flags": [],
+   "spoken": [
+    333.24,
+    334.06
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 163,
+   "text": "use the existing save or pipeline function",
+   "in": 334.43,
+   "out": 336.81,
+   "flags": [],
+   "spoken": [
+    334.5,
+    336.82
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 164,
+   "text": "to record it.",
+   "in": 336.81,
+   "out": 337.89,
+   "flags": [],
+   "spoken": [
+    336.88,
+    337.48
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 165,
+   "text": "Add a brief note explaining why it may fit",
+   "in": 338.53,
+   "out": 341.09,
+   "flags": [],
+   "spoken": [
+    338.6,
+    340.82
+   ],
+   "lead": 0.07,
+   "tail": 0.27
+  },
+  {
+   "i": 166,
+   "text": "and what you still need to verify.",
+   "in": 341.09,
+   "out": 343.03,
+   "flags": [],
+   "spoken": [
+    341.14,
+    342.66
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 167,
+   "text": "Repeat for other suitable properties.",
+   "in": 343.03,
+   "out": 345.29,
+   "flags": [],
+   "spoken": [
+    343.1,
+    344.72
+   ],
+   "lead": 0.07,
+   "tail": 0.57
+  },
+  {
+   "i": 168,
+   "text": "If your version of Proptix doesn't have",
+   "in": 345.29,
+   "out": 346.99,
+   "flags": [],
+   "spoken": [
+    345.36,
+    347.04
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 169,
+   "text": "the exact screens shown in the slide,",
+   "in": 346.99,
+   "out": 349.33,
+   "flags": [],
+   "spoken": [
+    347.04,
+    348.98
+   ],
+   "lead": 0.05,
+   "tail": 0.35
+  },
+  {
+   "i": 170,
+   "text": "use the available property search and",
+   "in": 349.33,
+   "out": 351.05,
+   "flags": [],
+   "spoken": [
+    349.38,
+    351.08
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 171,
+   "text": "property pipeline features.",
+   "in": 351.05,
+   "out": 352.89,
+   "flags": [],
+   "spoken": [
+    351.12,
+    352.4
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 172,
+   "text": "We are keeping the workflow in Proptix so",
+   "in": 352.89,
+   "out": 355.15,
+   "flags": [],
+   "spoken": [
+    352.96,
+    355.16
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 173,
+   "text": "that your coach and your future self can",
+   "in": 355.15,
+   "out": 357.67,
+   "flags": [],
+   "spoken": [
+    355.2,
+    357.62
+   ],
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "i": 174,
+   "text": "see what you have actually examined.",
+   "in": 357.67,
+   "out": 359.85,
+   "flags": [],
+   "spoken": [
+    357.74,
+    359.42
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 175,
+   "text": "We are not creating a second spreadsheet",
+   "in": 360.31,
+   "out": 362.31,
+   "flags": [],
+   "spoken": [
+    359.42,
+    362.32
+   ],
+   "lead": -0.89,
+   "tail": -0.01
+  },
+  {
+   "i": 176,
+   "text": "in CircleO.",
+   "in": 362.31,
+   "out": 363.33,
+   "flags": [],
+   "spoken": [
+    362.38,
+    362.92
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 177,
+   "text": "A scorecard helps you compare",
+   "in": 364.25,
+   "out": 365.75,
+   "flags": [],
+   "spoken": [
+    364.32,
+    365.74
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 178,
+   "text": "opportunities consistently,",
+   "in": 365.75,
+   "out": 367.65,
+   "flags": [],
+   "spoken": [
+    365.8,
+    367.16
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 179,
+   "text": "but it is not an automated buy",
+   "in": 367.65,
+   "out": 369.41,
+   "flags": [],
+   "spoken": [
+    367.72,
+    369.4
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 180,
+   "text": "recommendation.",
+   "in": 369.41,
+   "out": 370.75,
+   "flags": [],
+   "spoken": [
+    369.46,
+    370.18
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 181,
+   "text": "In this table, replace Property A,",
+   "in": 370.75,
+   "out": 373.29,
+   "flags": [],
+   "spoken": [
+    370.8,
+    372.78
+   ],
+   "lead": 0.05,
+   "tail": 0.51
+  },
+  {
+   "i": 182,
+   "text": "B and C with actual identifiers or",
+   "in": 373.29,
+   "out": 376.25,
+   "flags": [
+    "unmatched"
+   ]
+  },
+  {
+   "i": 183,
+   "text": "addresses.",
+   "in": 376.25,
+   "out": 377.29,
+   "flags": [],
+   "spoken": [
+    376.3,
+    376.82
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 184,
+   "text": "For each property,",
+   "in": 377.29,
+   "out": 378.43,
+   "flags": [],
+   "spoken": [
+    377.36,
+    378.06
+   ],
+   "lead": 0.07,
+   "tail": 0.37
+  },
+  {
+   "i": 185,
+   "text": "check whether the market,",
+   "in": 378.43,
+   "out": 379.77,
+   "flags": [],
+   "spoken": [
+    378.5,
+    379.56
+   ],
+   "lead": 0.07,
+   "tail": 0.21
+  },
+  {
+   "i": 186,
+   "text": "price, property type and intended strategy",
+   "in": 379.77,
+   "out": 382.81,
+   "flags": [],
+   "spoken": [
+    379.82,
+    382.7
+   ],
+   "lead": 0.05,
+   "tail": 0.11
+  },
+  {
+   "i": 187,
+   "text": "align with your Buy Box.",
+   "in": 382.81,
+   "out": 384.37,
+   "flags": [],
+   "spoken": [
+    382.88,
+    383.96
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 188,
+   "text": "Add a row for the key unknown or risk.",
+   "in": 385.01,
+   "out": 387.59,
+   "flags": [],
+   "spoken": [
+    385.06,
+    387.16
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 189,
+   "text": "You can label each item 'fit',",
+   "in": 387.59,
+   "out": 389.43,
+   "flags": [],
+   "spoken": [
+    387.64,
+    389.12
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 190,
+   "text": "'check' or 'no'.",
+   "in": 389.43,
+   "out": 390.95,
+   "flags": [],
+   "spoken": [
+    389.48,
+    390.36
+   ],
+   "lead": 0.05,
+   "tail": 0.59
+  },
+  {
+   "i": 191,
+   "text": "A 'check' means it needs more",
+   "in": 390.95,
+   "out": 392.33,
+   "flags": [],
+   "spoken": [
+    391.02,
+    392.38
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 192,
+   "text": "investigation;",
+   "in": 392.33,
+   "out": 393.57,
+   "flags": [],
+   "spoken": [
+    392.4,
+    393.12
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 193,
+   "text": "a 'no' on a true non-negotiable may be",
+   "in": 393.57,
+   "out": 395.75,
+   "flags": [],
+   "spoken": [
+    393.64,
+    395.74
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 194,
+   "text": "enough to rule it out.",
+   "in": 395.75,
+   "out": 397.13,
+   "flags": [],
+   "spoken": [
+    395.8,
+    396.7
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 195,
+   "text": "Don't add the labels into a total score",
+   "in": 397.83,
+   "out": 399.83,
+   "flags": [],
+   "spoken": [
+    397.9,
+    399.74
+   ],
+   "lead": 0.07,
+   "tail": 0.09
+  },
+  {
+   "i": 196,
+   "text": "and assume the highest number wins.",
+   "in": 399.83,
+   "out": 401.91,
+   "flags": [],
+   "spoken": [
+    399.88,
+    401.44
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 197,
+   "text": "We need judgment, factual evidence and a",
+   "in": 401.91,
+   "out": 404.81,
+   "flags": [],
+   "spoken": [
+    401.98,
+    404.8
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 198,
+   "text": "clear next action,",
+   "in": 404.81,
+   "out": 406.43,
+   "flags": [],
+   "spoken": [
+    404.88,
+    406.0
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 199,
+   "text": "not false precision.",
+   "in": 406.43,
+   "out": 408.09,
+   "flags": [],
+   "spoken": [
+    406.5,
+    407.5
+   ],
+   "lead": 0.07,
+   "tail": 0.59
+  },
+  {
+   "i": 200,
+   "text": "Keep the real supporting data and notes",
+   "in": 408.09,
+   "out": 410.31,
+   "flags": [],
+   "spoken": [
+    408.16,
+    410.3
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 201,
+   "text": "with each property in Proptix.",
+   "in": 410.31,
+   "out": 412.25,
+   "flags": [],
+   "spoken": [
+    410.36,
+    411.82
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 202,
+   "text": "A shortlisted property is a candidate,",
+   "in": 413.17,
+   "out": 415.43,
+   "flags": [],
+   "spoken": [
+    413.24,
+    415.16
+   ],
+   "lead": 0.07,
+   "tail": 0.27
+  },
+  {
+   "i": 203,
+   "text": "not a recommendation to buy.",
+   "in": 415.43,
+   "out": 417.27,
+   "flags": [],
+   "spoken": [
+    415.5,
+    416.86
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 204,
+   "text": "Your shortlist can help you remember",
+   "in": 417.77,
+   "out": 419.31,
+   "flags": [],
+   "spoken": [
+    417.84,
+    419.28
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 205,
+   "text": "relevant opportunities,",
+   "in": 419.31,
+   "out": 420.89,
+   "flags": [],
+   "spoken": [
+    419.36,
+    420.5
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 206,
+   "text": "organise follow-up and identify what",
+   "in": 420.89,
+   "out": 423.03,
+   "flags": [],
+   "spoken": [
+    421.42,
+    423.04
+   ],
+   "lead": 0.53,
+   "tail": -0.01
+  },
+  {
+   "i": 207,
+   "text": "information you need next.",
+   "in": 423.03,
+   "out": 424.89,
+   "flags": [],
+   "spoken": [
+    423.1,
+    424.46
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 208,
+   "text": "It can also stop you wasting time on",
+   "in": 424.89,
+   "out": 427.03,
+   "flags": [],
+   "spoken": [
+    424.96,
+    427.0
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 209,
+   "text": "poor-fit properties.",
+   "in": 427.03,
+   "out": 428.73,
+   "flags": [],
+   "spoken": [
+    427.1,
+    428.24
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 210,
+   "text": "But being on your shortlist does not mean",
+   "in": 428.73,
+   "out": 430.59,
+   "flags": [],
+   "spoken": [
+    428.8,
+    430.62
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 211,
+   "text": "that planning approvals will be available,",
+   "in": 430.59,
+   "out": 432.83,
+   "flags": [],
+   "spoken": [
+    430.66,
+    432.54
+   ],
+   "lead": 0.07,
+   "tail": 0.29
+  },
+  {
+   "i": 212,
+   "text": "that the property condition is acceptable,",
+   "in": 432.83,
+   "out": 434.93,
+   "flags": [],
+   "spoken": [
+    432.88,
+    434.68
+   ],
+   "lead": 0.05,
+   "tail": 0.25
+  },
+  {
+   "i": 213,
+   "text": "that finance is ready,",
+   "in": 434.93,
+   "out": 436.49,
+   "flags": [],
+   "spoken": [
+    434.98,
+    436.08
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 214,
+   "text": "or that a profit margin has been",
+   "in": 436.49,
+   "out": 437.81,
+   "flags": [],
+   "spoken": [
+    436.56,
+    437.84
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 215,
+   "text": "demonstrated.",
+   "in": 437.81,
+   "out": 439.03,
+   "flags": [],
+   "spoken": [
+    437.88,
+    438.56
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 216,
+   "text": "Those judgments require more investigation",
+   "in": 439.03,
+   "out": 441.31,
+   "flags": [],
+   "spoken": [
+    439.08,
+    441.18
+   ],
+   "lead": 0.05,
+   "tail": 0.13
+  },
+  {
+   "i": 217,
+   "text": "and, where appropriate,",
+   "in": 441.31,
+   "out": 443.05,
+   "flags": [],
+   "spoken": [
+    441.38,
+    442.82
+   ],
+   "lead": 0.07,
+   "tail": 0.23
+  },
+  {
+   "i": 218,
+   "text": "qualified professional advice.",
+   "in": 443.05,
+   "out": 445.11,
+   "flags": [],
+   "spoken": [
+    443.12,
+    444.68
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 219,
+   "text": "At this stage, be comfortable saying",
+   "in": 445.35,
+   "out": 447.39,
+   "flags": [],
+   "spoken": [
+    445.42,
+    447.36
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 220,
+   "text": "'interesting, but not proven'.",
+   "in": 447.39,
+   "out": 449.53,
+   "flags": [],
+   "spoken": [
+    447.46,
+    449.0
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 221,
+   "text": "In the next lessons we will gather more",
+   "in": 449.53,
+   "out": 451.55,
+   "flags": [],
+   "spoken": [
+    449.6,
+    451.5
+   ],
+   "lead": 0.07,
+   "tail": 0.05
+  },
+  {
+   "i": 222,
+   "text": "evidence before considering negotiations",
+   "in": 451.55,
+   "out": 453.87,
+   "flags": [],
+   "spoken": [
+    451.6,
+    453.82
+   ],
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "i": 223,
+   "text": "or funding.",
+   "in": 453.87,
+   "out": 454.91,
+   "flags": [],
+   "spoken": [
+    453.94,
+    454.5
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 224,
+   "text": "Your notes do not need to be long;",
+   "in": 455.83,
+   "out": 457.81,
+   "flags": [],
+   "spoken": [
+    455.88,
+    457.5
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 225,
+   "text": "they do need to be useful.",
+   "in": 457.81,
+   "out": 459.49,
+   "flags": [],
+   "spoken": [
+    457.86,
+    459.08
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 226,
+   "text": "For each property capture a basic",
+   "in": 459.99,
+   "out": 461.81,
+   "flags": [],
+   "spoken": [
+    460.06,
+    461.78
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 227,
+   "text": "identifier, a price or guide with its",
+   "in": 461.81,
+   "out": 464.27,
+   "flags": [],
+   "spoken": [
+    461.88,
+    464.24
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 228,
+   "text": "source and date, a sentence explaining the",
+   "in": 464.27,
+   "out": 466.73,
+   "flags": [],
+   "spoken": [
+    464.32,
+    466.76
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 229,
+   "text": "strategy fit, and a material unknown.",
+   "in": 466.73,
+   "out": 469.67,
+   "flags": [],
+   "spoken": [
+    466.8,
+    469.12
+   ],
+   "lead": 0.07,
+   "tail": 0.55
+  },
+  {
+   "i": 230,
+   "text": "Unknowns may include whether the property",
+   "in": 469.67,
+   "out": 471.45,
+   "flags": [],
+   "spoken": [
+    469.72,
+    471.44
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 231,
+   "text": "condition supports your proposed works,",
+   "in": 471.45,
+   "out": 473.77,
+   "flags": [],
+   "spoken": [
+    471.5,
+    473.4
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 232,
+   "text": "whether the asking price is realistic,",
+   "in": 473.77,
+   "out": 475.97,
+   "flags": [],
+   "spoken": [
+    473.82,
+    475.66
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 233,
+   "text": "the status of any tenancy,",
+   "in": 475.97,
+   "out": 477.73,
+   "flags": [],
+   "spoken": [
+    476.04,
+    477.28
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 234,
+   "text": "or whether a particular development idea",
+   "in": 477.73,
+   "out": 479.61,
+   "flags": [],
+   "spoken": [
+    477.78,
+    479.56
+   ],
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "i": 235,
+   "text": "is permissible.",
+   "in": 479.61,
+   "out": 480.71,
+   "flags": [],
+   "spoken": [
+    479.66,
+    480.32
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 236,
+   "text": "Do not present agent descriptions or",
+   "in": 480.71,
+   "out": 482.81,
+   "flags": [],
+   "spoken": [
+    480.78,
+    482.76
+   ],
+   "lead": 0.07,
+   "tail": 0.05
+  },
+  {
+   "i": 237,
+   "text": "online advertisements as independent",
+   "in": 482.81,
+   "out": 484.83,
+   "flags": [],
+   "spoken": [
+    482.86,
+    484.86
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 238,
+   "text": "verification.",
+   "in": 484.83,
+   "out": 486.17,
+   "flags": [],
+   "spoken": [
+    484.9,
+    485.64
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 239,
+   "text": "If a listing is missing a critical detail,",
+   "in": 486.17,
+   "out": 488.51,
+   "flags": [],
+   "spoken": [
+    486.24,
+    488.14
+   ],
+   "lead": 0.07,
+   "tail": 0.37
+  },
+  {
+   "i": 240,
+   "text": "write down the question you need to ask",
+   "in": 488.51,
+   "out": 490.31,
+   "flags": [],
+   "spoken": [
+    488.56,
+    490.3
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 241,
+   "text": "rather than quietly filling in the blank.",
+   "in": 490.31,
+   "out": 492.63,
+   "flags": [],
+   "spoken": [
+    490.38,
+    492.16
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 242,
+   "text": "That question becomes the start of your",
+   "in": 492.63,
+   "out": 494.91,
+   "flags": [],
+   "spoken": [
+    492.7,
+    494.88
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 243,
+   "text": "due diligence.",
+   "in": 494.91,
+   "out": 496.31,
+   "flags": [],
+   "spoken": [
+    494.96,
+    495.88
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 244,
+   "text": "Once you have a small shortlist,",
+   "in": 497.23,
+   "out": 498.95,
+   "flags": [],
+   "spoken": [
+    497.28,
+    498.62
+   ],
+   "lead": 0.05,
+   "tail": 0.33
+  },
+  {
+   "i": 245,
+   "text": "choose just one property for tomorrow's",
+   "in": 498.95,
+   "out": 501.01,
+   "flags": [],
+   "spoken": [
+    499.0,
+    500.96
+   ],
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "i": 246,
+   "text": "deeper preliminary analysis.",
+   "in": 501.01,
+   "out": 503.19,
+   "flags": [],
+   "spoken": [
+    501.06,
+    502.7
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 247,
+   "text": "The priority property is not necessarily",
+   "in": 503.19,
+   "out": 505.41,
+   "flags": [],
+   "spoken": [
+    503.26,
+    505.42
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 248,
+   "text": "the cheapest or the one with the most",
+   "in": 505.41,
+   "out": 507.39,
+   "flags": [],
+   "spoken": [
+    505.48,
+    507.42
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 249,
+   "text": "exciting pictures.",
+   "in": 507.39,
+   "out": 508.91,
+   "flags": [],
+   "spoken": [
+    507.46,
+    508.42
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 250,
+   "text": "Choose the candidate that best aligns with",
+   "in": 508.91,
+   "out": 511.03,
+   "flags": [],
+   "spoken": [
+    509.0,
+    511.08
+   ],
+   "lead": 0.09,
+   "tail": -0.05
+  },
+  {
+   "i": 251,
+   "text": "your Buy Box",
+   "in": 511.03,
+   "out": 512.11,
+   "flags": [],
+   "spoken": [
+    511.1,
+    511.72
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 252,
+   "text": "and that you can research properly using",
+   "in": 512.11,
+   "out": 513.93,
+   "flags": [],
+   "spoken": [
+    512.16,
+    513.96
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 253,
+   "text": "available sales and property information.",
+   "in": 513.93,
+   "out": 516.37,
+   "flags": [],
+   "spoken": [
+    513.98,
+    515.94
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 254,
+   "text": "Write down why it is first,",
+   "in": 516.95,
+   "out": 518.81,
+   "flags": [],
+   "spoken": [
+    517.0,
+    518.5
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 255,
+   "text": "and the question you most need answered.",
+   "in": 518.81,
+   "out": 521.31,
+   "flags": [],
+   "spoken": [
+    518.86,
+    520.82
+   ],
+   "lead": 0.05,
+   "tail": 0.49
+  },
+  {
+   "i": 256,
+   "text": "You can leave another candidate on watch",
+   "in": 521.31,
+   "out": 523.29,
+   "flags": [],
+   "spoken": [
+    521.38,
+    523.3
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 257,
+   "text": "while focusing on the priority property.",
+   "in": 523.29,
+   "out": 525.71,
+   "flags": [],
+   "spoken": [
+    523.36,
+    525.18
+   ],
+   "lead": 0.07,
+   "tail": 0.53
+  },
+  {
+   "i": 258,
+   "text": "Tomorrow we will open that specific",
+   "in": 525.71,
+   "out": 527.61,
+   "flags": [],
+   "spoken": [
+    525.76,
+    527.6
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 259,
+   "text": "Proptix record,",
+   "in": 527.61,
+   "out": 528.95,
+   "flags": [],
+   "spoken": [
+    527.66,
+    528.56
+   ],
+   "lead": 0.05,
+   "tail": 0.39
+  },
+  {
+   "i": 260,
+   "text": "examine comparable sales,",
+   "in": 528.95,
+   "out": 530.81,
+   "flags": [],
+   "spoken": [
+    529.0,
+    530.5
+   ],
+   "lead": 0.05,
+   "tail": 0.31
+  },
+  {
+   "i": 261,
+   "text": "consider indicative value,",
+   "in": 530.81,
+   "out": 532.71,
+   "flags": [],
+   "spoken": [
+    530.88,
+    532.28
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 262,
+   "text": "identify costs and risks,",
+   "in": 532.71,
+   "out": 534.65,
+   "flags": [],
+   "spoken": [
+    532.78,
+    534.32
+   ],
+   "lead": 0.07,
+   "tail": 0.33
+  },
+  {
+   "i": 263,
+   "text": "and reach a preliminary proceed,",
+   "in": 534.65,
+   "out": 536.65,
+   "flags": [],
+   "spoken": [
+    534.7,
+    536.32
+   ],
+   "lead": 0.05,
+   "tail": 0.33
+  },
+  {
+   "i": 264,
+   "text": "hold or reject decision.",
+   "in": 536.65,
+   "out": 538.43,
+   "flags": [],
+   "spoken": [
+    536.72,
+    538.0
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 265,
+   "text": "Now complete the work in Proptix",
+   "in": 539.35,
+   "out": 541.57,
+   "flags": [],
+   "spoken": [
+    539.42,
+    541.16
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 266,
+   "text": "rather than in this CircleO lesson.",
+   "in": 541.57,
+   "out": 543.79,
+   "flags": [],
+   "spoken": [
+    541.64,
+    543.34
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 267,
+   "text": "Open your property search,",
+   "in": 543.79,
+   "out": 545.31,
+   "flags": [],
+   "spoken": [
+    543.86,
+    545.0
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 268,
+   "text": "confirm the suburb or area,",
+   "in": 545.31,
+   "out": 547.45,
+   "flags": [],
+   "spoken": [
+    545.38,
+    546.98
+   ],
+   "lead": 0.07,
+   "tail": 0.47
+  },
+  {
+   "i": 269,
+   "text": "and save each genuinely suitable property",
+   "in": 547.45,
+   "out": 549.97,
+   "flags": [],
+   "spoken": [
+    547.5,
+    549.82
+   ],
+   "lead": 0.05,
+   "tail": 0.15
+  },
+  {
+   "i": 270,
+   "text": "into your existing pipeline.",
+   "in": 549.97,
+   "out": 551.87,
+   "flags": [],
+   "spoken": [
+    550.02,
+    551.44
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 271,
+   "text": "Record a short reason for its inclusion,",
+   "in": 551.87,
+   "out": 554.21,
+   "flags": [],
+   "spoken": [
+    551.94,
+    553.9
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 272,
+   "text": "its biggest unknown,",
+   "in": 554.21,
+   "out": 555.57,
+   "flags": [],
+   "spoken": [
+    554.28,
+    555.26
+   ],
+   "lead": 0.07,
+   "tail": 0.31
+  },
+  {
+   "i": 273,
+   "text": "and any useful source or report link.",
+   "in": 555.57,
+   "out": 558.13,
+   "flags": [],
+   "spoken": [
+    555.62,
+    557.72
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 274,
+   "text": "Select a priority candidate for Day 4.",
+   "in": 558.75,
+   "out": 561.43,
+   "flags": [],
+   "spoken": [
+    558.82,
+    560.94
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 275,
+   "text": "If you couldn't find three,",
+   "in": 561.43,
+   "out": 563.03,
+   "flags": [],
+   "spoken": [
+    561.5,
+    562.58
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 276,
+   "text": "document the number you did find and why",
+   "in": 563.03,
+   "out": 565.15,
+   "flags": [],
+   "spoken": [
+    563.08,
+    565.16
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 277,
+   "text": "the others failed your criteria.",
+   "in": 565.15,
+   "out": 567.21,
+   "flags": [],
+   "spoken": [
+    565.2,
+    566.6
+   ],
+   "lead": 0.05,
+   "tail": 0.61
+  },
+  {
+   "i": 278,
+   "text": "That is still a valid day of disciplined search.",
+   "in": 567.21,
+   "out": 570.25,
+   "flags": [],
+   "spoken": [
+    567.26,
+    569.74
+   ],
+   "lead": 0.05,
+   "tail": 0.51
+  },
+  {
+   "i": 279,
+   "text": "CircleO teaches the process;",
+   "in": 570.25,
+   "out": 572.13,
+   "flags": [],
+   "spoken": [
+    570.76,
+    571.74
+   ],
+   "lead": 0.51,
+   "tail": 0.39
+  },
+  {
+   "i": 280,
+   "text": "Proptix holds the working property record.",
+   "in": 572.13,
+   "out": 574.55,
+   "flags": [],
+   "spoken": [
+    572.2,
+    574.14
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 281,
+   "text": "Let's close Day 3 with a simple check.",
+   "in": 575.47,
+   "out": 578.03,
+   "flags": [],
+   "spoken": [
+    575.54,
+    577.54
+   ],
+   "lead": 0.07,
+   "tail": 0.49
+  },
+  {
+   "i": 282,
+   "text": "Did you search your selected target market?",
+   "in": 578.03,
+   "out": 580.53,
+   "flags": [],
+   "spoken": [
+    578.1,
+    580.08
+   ],
+   "lead": 0.07,
+   "tail": 0.45
+  },
+  {
+   "i": 283,
+   "text": "Did you apply your Buy Box rather than",
+   "in": 580.53,
+   "out": 582.35,
+   "flags": [],
+   "spoken": [
+    580.6,
+    582.36
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 284,
+   "text": "chasing every listing?",
+   "in": 582.35,
+   "out": 583.95,
+   "flags": [],
+   "spoken": [
+    582.42,
+    583.52
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 285,
+   "text": "Did you save up to three genuinely",
+   "in": 583.95,
+   "out": 586.11,
+   "flags": [],
+   "spoken": [
+    584.02,
+    586.08
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 286,
+   "text": "relevant opportunities in Proptix,",
+   "in": 586.11,
+   "out": 588.23,
+   "flags": [],
+   "spoken": [
+    586.18,
+    587.82
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 287,
+   "text": "including a short explanation of why each",
+   "in": 588.23,
+   "out": 590.47,
+   "flags": [],
+   "spoken": [
+    588.28,
+    590.42
+   ],
+   "lead": 0.05,
+   "tail": 0.05
+  },
+  {
+   "i": 288,
+   "text": "one deserves further investigation?",
+   "in": 590.47,
+   "out": 592.75,
+   "flags": [],
+   "spoken": [
+    590.52,
+    592.18
+   ],
+   "lead": 0.05,
+   "tail": 0.57
+  },
+  {
+   "i": 289,
+   "text": "And have you identified one priority",
+   "in": 592.75,
+   "out": 594.59,
+   "flags": [],
+   "spoken": [
+    592.8,
+    594.6
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 290,
+   "text": "property for tomorrow?",
+   "in": 594.59,
+   "out": 596.07,
+   "flags": [],
+   "spoken": [
+    594.66,
+    595.52
+   ],
+   "lead": 0.07,
+   "tail": 0.55
+  },
+  {
+   "i": 291,
+   "text": "If the answer is yes,",
+   "in": 596.07,
+   "out": 597.65,
+   "flags": [],
+   "spoken": [
+    596.12,
+    597.28
+   ],
+   "lead": 0.05,
+   "tail": 0.37
+  },
+  {
+   "i": 292,
+   "text": "you have created the beginning of an",
+   "in": 597.65,
+   "out": 599.39,
+   "flags": [],
+   "spoken": [
+    597.72,
+    599.32
+   ],
+   "lead": 0.07,
+   "tail": 0.07
+  },
+  {
+   "i": 293,
+   "text": "actionable pipeline.",
+   "in": 599.39,
+   "out": 600.99,
+   "flags": [],
+   "spoken": [
+    599.46,
+    600.58
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 294,
+   "text": "Remember, a smaller high-quality shortlist",
+   "in": 601.51,
+   "out": 604.57,
+   "flags": [],
+   "spoken": [
+    601.58,
+    603.88
+   ],
+   "lead": 0.07,
+   "tail": 0.69
+  },
+  {
+   "i": 295,
+   "text": "is more useful than a big list of",
+   "in": 604.57,
+   "out": 606.57,
+   "flags": [],
+   "spoken": [
+    604.62,
+    606.54
+   ],
+   "lead": 0.05,
+   "tail": 0.03
+  },
+  {
+   "i": 296,
+   "text": "unexamined listings.",
+   "in": 606.57,
+   "out": 608.11,
+   "flags": [],
+   "spoken": [
+    606.64,
+    607.74
+   ],
+   "lead": 0.07,
+   "tail": 0.37
+  },
+  {
+   "i": 297,
+   "text": "Mark today's lesson complete only after",
+   "in": 608.11,
+   "out": 610.43,
+   "flags": [],
+   "spoken": [
+    608.18,
+    610.44
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 298,
+   "text": "saving the work.",
+   "in": 610.43,
+   "out": 611.63,
+   "flags": [],
+   "spoken": [
+    610.5,
+    611.24
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 299,
+   "text": "In Day 4 we'll analyse one of those",
+   "in": 612.21,
+   "out": 614.25,
+   "flags": [],
+   "spoken": [
+    612.28,
+    614.28
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 300,
+   "text": "properties in more detail and work towards",
+   "in": 614.25,
+   "out": 616.59,
+   "flags": [],
+   "spoken": [
+    614.3,
+    616.6
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 301,
+   "text": "a preliminary evidence-based decision.",
+   "in": 616.59,
+   "out": 619.01,
+   "flags": [],
+   "spoken": [
+    616.64,
+    618.6
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  }
+ ]
+}

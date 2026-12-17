@@ -1,0 +1,1207 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 05: Speak With an Agent. Built with proptix-editing-v5. Cover from cover/cover.json. Paragraphs 12-14 from Sage's retake (source/Remaining-VO-Day-05.mov).",
+ "title": "7-Day Deal Cycle, Day 05: Speak With an Agent",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 05",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box",
+   "CircleO"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "During the first four days",
+   "headlineAt": "During the first four days",
+   "kicker": "Day 5 · Speak with an agent",
+   "headline": "Beyond the *listing*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Buy Box",
+       "icon": "layers",
+       "at": "you confirmed your Buy Box"
+      },
+      {
+       "text": "Market",
+       "icon": "pin",
+       "at": "selected a market"
+      },
+      {
+       "text": "Shortlist",
+       "icon": "home",
+       "at": "built a shortlist"
+      },
+      {
+       "text": "Assessment",
+       "icon": "chart",
+       "at": "completed a preliminary assessment"
+      },
+      {
+       "text": "No offer today",
+       "icon": "x",
+       "hue": "rose",
+       "at": "not expected to make an offer"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Prepare",
+       "desc": "Specific questions",
+       "icon": "edit",
+       "at": "prepare specific questions"
+      },
+      {
+       "title": "Speak",
+       "desc": "Professionally, with the agent",
+       "icon": "chat",
+       "at": "speak professionally"
+      },
+      {
+       "title": "Document",
+       "desc": "What you learn",
+       "icon": "file",
+       "at": "document what you learn"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "By the end of this lesson",
+       "at": "By the end of this lesson",
+       "segments": [
+        {
+         "text": "An organised account of the conversation",
+         "hue": "blue",
+         "width": 0.5,
+         "at": "an organised account"
+        },
+        {
+         "text": "One next action in Proptix",
+         "hue": "green",
+         "width": 0.4,
+         "at": "one useful next action"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "Let's be clear about what success",
+   "kicker": "Today's outcome",
+   "headline": "One property, one *conversation*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "One property",
+       "icon": "home",
+       "at": "We're working on one property"
+      },
+      {
+       "title": "One meaningful agent contact",
+       "icon": "chat",
+       "at": "one meaningful agent contact"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      420
+     ],
+     "items": [
+      {
+       "title": "Your key Day 4 questions",
+       "icon": "help",
+       "at": "First return to the preliminary"
+      },
+      {
+       "title": "Contact the selling agent",
+       "icon": "chat",
+       "at": "Then contact the selling agent"
+      },
+      {
+       "title": "Save what was said",
+       "icon": "file",
+       "at": "Afterwards save the date"
+      },
+      {
+       "title": "A dated follow-up",
+       "icon": "calendar",
+       "at": "Finally set a follow-up"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Can't reach the agent?",
+       "at": "If you cannot reach the agent",
+       "segments": [
+        {
+         "text": "Record the attempt",
+         "hue": "amber",
+         "width": 0.45,
+         "at": "record that you attempted"
+        },
+        {
+         "text": "Try again",
+         "hue": "blue",
+         "width": 0.45,
+         "at": "schedule another attempt"
+        }
+       ]
+      },
+      {
+       "label": "The same as a completed conversation",
+       "at": "That is progress",
+       "strikeAt": "a completed conversation"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "clear": true,
+     "area": "full",
+     "items": [
+      {
+       "text": "Prepare",
+       "icon": "edit",
+       "at": "prepare ask"
+      },
+      {
+       "text": "Ask",
+       "icon": "chat",
+       "at": "ask record"
+      },
+      {
+       "text": "Record",
+       "icon": "file",
+       "at": "record and act"
+      },
+      {
+       "text": "Act",
+       "icon": "check",
+       "at": "and act"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Here is how today connects",
+   "kicker": "How it connects",
+   "headline": "Test the *uncertainties*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "home",
+       "label": "Day 3: shortlist",
+       "at": "On Day 3 you created"
+      },
+      {
+       "icon": "chart",
+       "label": "Day 4: assessment",
+       "at": "On Day 4 you reviewed"
+      },
+      {
+       "icon": "chat",
+       "label": "Day 5: the agent",
+       "at": "Today some of those questions"
+      }
+     ],
+     "complete": {
+      "at": "help with those details"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "a conversation does not transform",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Remember",
+     "title": "A verbal claim isn't a verified fact"
+    },
+    {
+     "type": "callout",
+     "at": "You can also decide",
+     "icon": "check",
+     "text": "Ruling the property out is *a useful decision*."
+    }
+   ]
+  },
+  {
+   "at": "There are five steps",
+   "kicker": "Today's five steps",
+   "headline": "Prepare, contact, *record*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Prepare",
+       "icon": "edit",
+       "hue": "blue",
+       "at": "Number one prepare"
+      },
+      {
+       "title": "Contact",
+       "icon": "chat",
+       "hue": "green",
+       "at": "Number two contact"
+      },
+      {
+       "title": "Ask and listen",
+       "icon": "help",
+       "hue": "violet",
+       "at": "Number three ask"
+      },
+      {
+       "title": "Record",
+       "icon": "file",
+       "hue": "amber",
+       "at": "Number four record"
+      },
+      {
+       "title": "Follow up",
+       "icon": "calendar",
+       "hue": "rose",
+       "at": "Number five follow up"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "There is no reward for rushing",
+     "kicker": "No rush",
+     "title": "A record you can trust",
+     "lines": [
+      "For when a property gets more complex."
+     ],
+     "outlineAt": "becomes more complex",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Let's start with preparation",
+   "kicker": "Prepare",
+   "headline": "Two or three *questions*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Let's start with preparation",
+     "title": "From your Day 4 record",
+     "icon": "help",
+     "items": [
+      {
+       "text": "Is the price guide unclear?",
+       "at": "Was the price guide unclear"
+      },
+      {
+       "text": "How long advertised? Feedback?",
+       "at": "Were you unsure how long"
+      },
+      {
+       "text": "Previous works, no documents?",
+       "at": "Did the listing mention"
+      },
+      {
+       "text": "Access, tenants or timing?",
+       "at": "Were you uncertain about access"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "Have the property address",
+     "icon": "file",
+     "hue": "blue",
+     "kicker": "In front of you",
+     "title": "Your notes",
+     "lines": [
+      "Address and Buy Box",
+      "Comparable sales summary"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      370,
+      530,
+      160
+     ],
+     "at": "be particularly careful",
+     "icon": "alert",
+     "hue": "amber",
+     "kicker": "Careful",
+     "title": "Idea vs. approval"
+    }
+   ]
+  },
+  {
+   "at": "You can group the conversation",
+   "kicker": "Three areas",
+   "headline": "Group the *conversation*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "kicker": "Area 1",
+       "title": "Price and campaign",
+       "desc": "Guide, feedback, sale process",
+       "icon": "money",
+       "hue": "blue",
+       "at": "The first is price and campaign"
+      },
+      {
+       "kicker": "Area 2",
+       "title": "The property",
+       "desc": "History, works, access, tenancy, documents",
+       "icon": "home",
+       "hue": "green",
+       "at": "The second is the property"
+      },
+      {
+       "kicker": "Area 3",
+       "title": "Timing and demand",
+       "desc": "Seller preferences, dates, interest",
+       "icon": "clock",
+       "hue": "violet",
+       "at": "The third is timing"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      260,
+      1100,
+      130
+     ],
+     "at": "Not every agent will know",
+     "icon": "shield",
+     "hue": "blue",
+     "kicker": "Respect the limits",
+     "title": "Professional and confidentiality limits"
+    },
+    {
+     "type": "callout",
+     "at": "If an answer is incomplete",
+     "icon": "edit",
+     "text": "Incomplete answer? *Record it as incomplete.*",
+     "aside": {
+      "text": "A guaranteed profit",
+      "at": "You are not asking the agent",
+      "strikeAt": "certify planning potential"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Here are five useful prompts",
+   "kicker": "Five prompts",
+   "headline": "Ask, then *listen*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      430
+     ],
+     "items": [
+      {
+       "title": "Price guide or expectations?",
+       "icon": "money",
+       "hue": "blue",
+       "at": "First What is the current"
+      },
+      {
+       "title": "Campaign progress and feedback?",
+       "icon": "chart",
+       "hue": "green",
+       "at": "Second How has the campaign"
+      },
+      {
+       "title": "Condition, improvements, reports?",
+       "icon": "home",
+       "hue": "violet",
+       "at": "Third What do you know"
+      },
+      {
+       "title": "Inspection and timing?",
+       "icon": "calendar",
+       "hue": "amber",
+       "at": "Fourth When could I inspect"
+      },
+      {
+       "title": "Relevant sales and buyer activity?",
+       "icon": "trend",
+       "hue": "rose",
+       "at": "Fifth What recent comparable"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "A good follow-up might be",
+     "kicker": "Then follow up",
+     "title": "“Is there a document?”",
+     "lines": [
+      "“Could you clarify the timing?”"
+     ],
+     "outlineAt": "note that specifically",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "Keep the conversation natural",
+     "icon": "chat",
+     "text": "*Keep it natural*, not ten rapid-fire questions."
+    }
+   ]
+  },
+  {
+   "at": "Let's go into Proptix",
+   "kicker": "In the platform",
+   "headline": "Record it in *Proptix*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Let's go into Proptix",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "Property",
+       "icon": "home"
+      },
+      {
+       "text": "Notes",
+       "icon": "edit"
+      },
+      {
+       "text": "Next Actions",
+       "icon": "calendar"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Priority property",
+         "value": "Example property 1",
+         "icon": "flag",
+         "hue": "rose"
+        },
+        {
+         "kicker": "Agent contact",
+         "value": "To record",
+         "icon": "chat",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example property 1",
+         "Assessed on Day 4"
+        ]
+       ]
+      },
+      {
+       "title": "Example property 1",
+       "icon": "home",
+       "rows": [
+        [
+         "Day 4 assessment",
+         "Hold: questions for the agent"
+        ],
+        [
+         "Selling agent",
+         "Example agency"
+        ]
+       ]
+      },
+      {
+       "title": "Notes: agent conversation",
+       "icon": "edit",
+       "rows": [
+        [
+         "Agent, date, method",
+         "Example agent, called"
+        ],
+        [
+         "Answers",
+         "Plain-language summary"
+        ],
+        [
+         "Documents offered",
+         "Example building report"
+        ],
+        [
+         "Still to verify",
+         "Access arrangements"
+        ]
+       ]
+      },
+      {
+       "title": "Next Actions",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Inspect the property",
+         "Due Thursday"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 2,
+       "at": "Open the property that you assessed"
+      },
+      {
+       "row": 0,
+       "at": "you assessed on Day 4",
+       "tag": {
+        "text": "Day 4",
+        "hue": "blue",
+        "icon": "chart"
+       }
+      },
+      {
+       "nav": 3,
+       "at": "Using the notes"
+      },
+      {
+       "row": 0,
+       "at": "record the name of the agent",
+       "tag": {
+        "text": "Recorded",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 1,
+       "at": "Summarise the answers",
+       "tag": {
+        "text": "Summary",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 2,
+       "at": "list any reports or documents",
+       "tag": {
+        "text": "Offered",
+        "hue": "amber",
+        "icon": "file"
+       }
+      },
+      {
+       "row": 3,
+       "at": "identify statements that still need",
+       "tag": {
+        "text": "Verify",
+        "hue": "rose",
+        "icon": "flag"
+       }
+      },
+      {
+       "nav": 4,
+       "at": "Finally choose the next action"
+      },
+      {
+       "row": 0,
+       "at": "inspect the property on Thursday",
+       "tag": {
+        "text": "Dated",
+        "hue": "green",
+        "icon": "calendar"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The important point is to keep",
+     "icon": "home",
+     "text": "Keep the conversation *attached to the property*."
+    }
+   ]
+  },
+  {
+   "at": "A short structured record",
+   "kicker": "A structured record",
+   "headline": "Short, *structured* notes",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Price",
+       "desc": "The guide as stated, and the date",
+       "icon": "money",
+       "hue": "blue",
+       "at": "For the price question"
+      },
+      {
+       "title": "Campaign",
+       "desc": "Feedback shared, not every buyer",
+       "icon": "chart",
+       "hue": "green",
+       "at": "For campaign history"
+      },
+      {
+       "title": "Condition",
+       "desc": "Issues, reports, renovations mentioned",
+       "icon": "home",
+       "hue": "violet",
+       "at": "For property condition"
+      },
+      {
+       "title": "Documents and access",
+       "desc": "What was offered, follow-up date",
+       "icon": "file",
+       "hue": "amber",
+       "at": "For documents and access"
+      },
+      {
+       "title": "Timing and demand",
+       "desc": "A stated deadline, not your assumption",
+       "icon": "clock",
+       "hue": "rose",
+       "at": "For timing and demand"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "When possible ask",
+     "kicker": "When possible",
+     "title": "Get it in writing",
+     "lines": [
+      "These are prompts, not facts about a property."
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Agent conversations are helpful",
+   "kicker": "Know the limits",
+   "headline": "Helpful, but *limited*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      300
+     ],
+     "at": "An agent can generally",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "An agent can",
+     "title": "Explain the process",
+     "lines": [
+      "Arrange inspections",
+      "Share authorised documents",
+      "Describe the feedback"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      300
+     ],
+     "at": "That does not establish",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "That doesn't establish",
+     "title": "Approvals, condition, title or value"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      330,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Town planner",
+       "icon": "file",
+       "at": "a town planner"
+      },
+      {
+       "text": "Building consultant",
+       "icon": "home",
+       "at": "building consultant"
+      },
+      {
+       "text": "Solicitor",
+       "icon": "shield",
+       "at": "solicitor broker"
+      },
+      {
+       "text": "Valuer",
+       "icon": "money",
+       "at": "valuer or another"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Also don't tell the agent",
+     "icon": "x",
+     "text": "Credibility comes from *accuracy*, not exaggerated buying power."
+    }
+   ]
+  },
+  {
+   "at": "After the conversation sort",
+   "kicker": "After the call",
+   "headline": "Said vs. *verified*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Price expectation",
+       "desc": "Compare with sold-property evidence",
+       "icon": "money",
+       "hue": "blue",
+       "tag": {
+        "text": "Check sales",
+        "hue": "blue"
+       },
+       "at": "If you were given a price"
+      },
+      {
+       "title": "Renovations or condition",
+       "desc": "Inspect, ask for documents",
+       "icon": "home",
+       "hue": "amber",
+       "tag": {
+        "text": "Inspect",
+        "hue": "amber"
+       },
+       "at": "If the agent described"
+      },
+      {
+       "title": "Planning potential",
+       "desc": "Verify with the right professional",
+       "icon": "file",
+       "hue": "violet",
+       "tag": {
+        "text": "Verify",
+        "hue": "violet"
+       },
+       "at": "If the agent suggested"
+      },
+      {
+       "title": "Seller terms or deadlines",
+       "desc": "Documents and legal advice first",
+       "icon": "shield",
+       "hue": "rose",
+       "tag": {
+        "text": "Legal advice",
+        "hue": "rose"
+       },
+       "at": "If there are specific seller"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "When you write notes in Proptix",
+     "kicker": "Label each answer",
+     "title": "Confirmed, unconfirmed or outstanding",
+     "lines": [
+      "With its source."
+     ],
+     "outlineAt": "progressing at once",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Now decide what happens next",
+   "kicker": "Next action",
+   "headline": "Be *specific*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Inspect",
+       "icon": "home",
+       "at": "arrange an inspection"
+      },
+      {
+       "text": "Request documents",
+       "icon": "file",
+       "at": "request documents"
+      },
+      {
+       "text": "Ask a professional",
+       "icon": "users",
+       "at": "ask a planner"
+      },
+      {
+       "text": "Update and proceed",
+       "icon": "trend",
+       "at": "update the assumptions"
+      },
+      {
+       "text": "Pause or reject",
+       "icon": "x",
+       "hue": "rose",
+       "at": "pause or reject"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Be specific",
+     "icon": "calendar",
+     "text": "Write the *action*, who's responsible and *when it's due*."
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      120,
+      820,
+      300
+     ],
+     "at": "Follow up sometime",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Not a task",
+     "title": "“Follow up sometime”",
+     "strike": {
+      "at": "is not a task"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      120,
+      820,
+      300
+     ],
+     "at": "Request available reports",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "A useful task",
+     "title": "“Request reports by Wednesday”"
+    }
+   ]
+  },
+  {
+   "at": "Before leaving Day 5",
+   "kicker": "Before you leave",
+   "headline": "The record tells the *story*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Before leaving Day 5",
+     "title": "Property record",
+     "icon": "file",
+     "items": [
+      {
+       "text": "Property, contact and date",
+       "at": "It should identify the property"
+      },
+      {
+       "text": "Questions and answers",
+       "at": "the main questions you asked"
+      },
+      {
+       "text": "Documents offered",
+       "at": "any documents offered"
+      },
+      {
+       "text": "Open uncertainties",
+       "at": "the material uncertainties"
+      },
+      {
+       "text": "Follow-up and due date",
+       "at": "Include your follow-up"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "If you could not reach",
+     "icon": "chat",
+     "hue": "blue",
+     "kicker": "No answer?",
+     "title": "Record the attempts",
+     "lines": [
+      "Never a conversation that didn't happen."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      370,
+      530,
+      160
+     ],
+     "at": "Only make or preserve",
+     "icon": "alert",
+     "hue": "amber",
+     "kicker": "Recording a call?",
+     "title": "Lawful, with consent"
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "The education sits in CircleO",
+     "area": [
+      340,
+      150,
+      1000,
+      220
+     ],
+     "kicker": "Remember",
+     "title": "CircleO teaches. *Proptix* holds the record."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Let's complete Day 5",
+   "title": [
+    "Day 5,",
+    "complete."
+   ],
+   "titleAt": "Let's complete Day 5",
+   "checklist": [
+    {
+     "text": "Questions prepared from Day 4.",
+     "tickAt": "You prepared questions"
+    },
+    {
+     "text": "Agent contacted, or attempts logged.",
+     "tickAt": "You contacted the selling agent"
+    },
+    {
+     "text": "Answers kept apart from evidence.",
+     "tickAt": "You captured the answers"
+    },
+    {
+     "text": "Saved in Proptix, next action dated.",
+     "tickAt": "You saved the record"
+    }
+   ],
+   "upNext": {
+    "at": "Tomorrow in Day 6",
+    "lesson": "Day 06",
+    "title": "Run a property feasibility",
+    "line": "Acquisition, works, finance, holding, selling and exit value.",
+    "cta": "Continue to Day 6"
+   },
+   "closing": {
+    "at": "You still will not be required",
+    "lines": [
+     "No offer required just because you finished the cycle.",
+     "Move forward, or rule it out: *both are strong outcomes.*"
+    ],
+    "lines2At": "A strong outcome might be"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · Day 05 complete",
+   "next": "Next: Day 06, Run a property feasibility",
+   "hold": 6
+  }
+ ]
+}

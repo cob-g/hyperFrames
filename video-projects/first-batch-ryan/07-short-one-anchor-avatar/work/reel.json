@@ -1,0 +1,51 @@
+{
+ "src": "assets/media/raw.clean.mp4",
+ "transcript": "work/transcript-source.json",
+ "hold": 3.0,
+ "crop": [
+  0,
+  66,
+  1680,
+  945
+ ],
+ "bubble": [
+  1695,
+  855,
+  202
+ ],
+ "spell": {
+  "Vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vadora": "Vidorra",
+  "vidora": "Vidorra",
+  "Caladata": "Kalodata",
+  "Hicksfield": "Higgsfield",
+  "Haas": "also",
+  "cloud": "Claude"
+ },
+ "segments": [
+  {
+   "label": "beginners",
+   "from": "I think for a lot of beginners",
+   "to": "a whole bunch of characters.",
+   "tail": 0.02
+  },
+  {
+   "label": "repetitive",
+   "from": "And to be very honest",
+   "to": "the best pages out there,"
+  },
+  {
+   "label": "anchor",
+   "from": "the best AI content on the market",
+   "to": "throughout their portfolio."
+  },
+  {
+   "label": "cassie",
+   "from": "So Cassie is my traditional",
+   "to": "a nice week for me.",
+   "tail": 0.04
+  }
+ ]
+}

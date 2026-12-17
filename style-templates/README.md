@@ -10,3 +10,6 @@ These are standalone scene starting points, while style-library contains cards.
 Templates currently reference a public GSAP CDN. For a self-contained project,
 copy `node_modules/gsap/dist/gsap.min.js` into its assets folder and change the
 script source to `assets/gsap.min.js`, as the starter setup does.
+- `warm-testimony-reel/`: vertical testimony and teaching style with an immediate
+  spoken hook, deep-olive editorial typography, muted-gold semantic emphasis,
+  restrained camera motion, and a synchronized smooth fade to black.

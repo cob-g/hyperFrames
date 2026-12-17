@@ -1,0 +1,636 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr10/transcript.json",
+ "words": [
+  {
+   "text": "This",
+   "start": 0.48,
+   "end": 0.64,
+   "nucleus": 0.54
+  },
+  {
+   "text": "part",
+   "start": 0.7,
+   "end": 0.96,
+   "nucleus": 0.8
+  },
+  {
+   "text": "is",
+   "start": 1.04,
+   "end": 1.12,
+   "nucleus": 1.04
+  },
+  {
+   "text": "critical.",
+   "start": 1.2,
+   "end": 1.62,
+   "nucleus": 1.32
+  },
+  {
+   "text": "Market-level",
+   "start": 2.74,
+   "end": 3.3,
+   "nucleus": 2.8
+  },
+  {
+   "text": "information",
+   "start": 3.36,
+   "end": 3.9,
+   "nucleus": 3.36
+  },
+  {
+   "text": "is",
+   "start": 3.98,
+   "end": 4.08,
+   "nucleus": 3.98
+  },
+  {
+   "text": "useful,",
+   "start": 4.2,
+   "end": 4.58,
+   "nucleus": 4.2
+  },
+  {
+   "text": "but",
+   "start": 4.98,
+   "end": 5.08,
+   "nucleus": 5.0
+  },
+  {
+   "text": "it",
+   "start": 5.1,
+   "end": 5.16,
+   "nucleus": 5.1
+  },
+  {
+   "text": "does",
+   "start": 5.2,
+   "end": 5.34,
+   "nucleus": 5.22
+  },
+  {
+   "text": "not",
+   "start": 5.44,
+   "end": 5.62,
+   "nucleus": 5.5
+  },
+  {
+   "text": "replace",
+   "start": 5.66,
+   "end": 6.08,
+   "nucleus": 5.7
+  },
+  {
+   "text": "property-specific",
+   "start": 6.14,
+   "end": 7.08,
+   "nucleus": 6.26
+  },
+  {
+   "text": "due",
+   "start": 7.14,
+   "end": 7.3,
+   "nucleus": 7.22
+  },
+  {
+   "text": "diligence.",
+   "start": 7.34,
+   "end": 7.94,
+   "nucleus": 7.4
+  },
+  {
+   "text": "A",
+   "start": 8.66,
+   "end": 8.68,
+   "nucleus": 8.66
+  },
+  {
+   "text": "report",
+   "start": 8.74,
+   "end": 9.1,
+   "nucleus": 8.78
+  },
+  {
+   "text": "might",
+   "start": 9.14,
+   "end": 9.34,
+   "nucleus": 9.22
+  },
+  {
+   "text": "show",
+   "start": 9.38,
+   "end": 9.54,
+   "nucleus": 9.46
+  },
+  {
+   "text": "older",
+   "start": 9.68,
+   "end": 9.9,
+   "nucleus": 9.68
+  },
+  {
+   "text": "houses,",
+   "start": 9.96,
+   "end": 10.5,
+   "nucleus": 10.04
+  },
+  {
+   "text": "large",
+   "start": 10.86,
+   "end": 11.16,
+   "nucleus": 10.94
+  },
+  {
+   "text": "blocks,",
+   "start": 11.18,
+   "end": 11.6,
+   "nucleus": 11.3
+  },
+  {
+   "text": "or",
+   "start": 11.96,
+   "end": 12.02,
+   "nucleus": 11.96
+  },
+  {
+   "text": "recent",
+   "start": 12.1,
+   "end": 12.44,
+   "nucleus": 12.18
+  },
+  {
+   "text": "strong",
+   "start": 12.5,
+   "end": 12.78,
+   "nucleus": 12.64
+  },
+  {
+   "text": "sales",
+   "start": 12.84,
+   "end": 13.2,
+   "nucleus": 12.94
+  },
+  {
+   "text": "in",
+   "start": 13.24,
+   "end": 13.3,
+   "nucleus": 13.24
+  },
+  {
+   "text": "a",
+   "start": 13.34,
+   "end": 13.36,
+   "nucleus": 13.34
+  },
+  {
+   "text": "suburb.",
+   "start": 13.42,
+   "end": 13.82,
+   "nucleus": 13.48
+  },
+  {
+   "text": "That",
+   "start": 14.3,
+   "end": 14.44,
+   "nucleus": 14.36
+  },
+  {
+   "text": "does",
+   "start": 14.48,
+   "end": 14.64,
+   "nucleus": 14.52
+  },
+  {
+   "text": "not",
+   "start": 14.72,
+   "end": 14.9,
+   "nucleus": 14.8
+  },
+  {
+   "text": "mean",
+   "start": 14.96,
+   "end": 15.14,
+   "nucleus": 15.0
+  },
+  {
+   "text": "a",
+   "start": 15.18,
+   "end": 15.2,
+   "nucleus": 15.18
+  },
+  {
+   "text": "particular",
+   "start": 15.24,
+   "end": 15.7,
+   "nucleus": 15.26
+  },
+  {
+   "text": "block",
+   "start": 15.72,
+   "end": 15.96,
+   "nucleus": 15.84
+  },
+  {
+   "text": "can",
+   "start": 16.0,
+   "end": 16.12,
+   "nucleus": 16.04
+  },
+  {
+   "text": "be",
+   "start": 16.14,
+   "end": 16.2,
+   "nucleus": 16.18
+  },
+  {
+   "text": "subdivided",
+   "start": 16.3,
+   "end": 17.0,
+   "nucleus": 16.34
+  },
+  {
+   "text": "or",
+   "start": 17.4,
+   "end": 17.48,
+   "nucleus": 17.4
+  },
+  {
+   "text": "that",
+   "start": 17.48,
+   "end": 17.6,
+   "nucleus": 17.54
+  },
+  {
+   "text": "a",
+   "start": 17.62,
+   "end": 17.64,
+   "nucleus": 17.62
+  },
+  {
+   "text": "renovation",
+   "start": 17.72,
+   "end": 18.26,
+   "nucleus": 17.78
+  },
+  {
+   "text": "will",
+   "start": 18.3,
+   "end": 18.44,
+   "nucleus": 18.34
+  },
+  {
+   "text": "generate",
+   "start": 18.48,
+   "end": 18.88,
+   "nucleus": 18.56
+  },
+  {
+   "text": "the",
+   "start": 18.88,
+   "end": 18.96,
+   "nucleus": 18.94
+  },
+  {
+   "text": "resale",
+   "start": 19.0,
+   "end": 19.4,
+   "nucleus": 19.08
+  },
+  {
+   "text": "price",
+   "start": 19.42,
+   "end": 19.7,
+   "nucleus": 19.58
+  },
+  {
+   "text": "you",
+   "start": 19.72,
+   "end": 19.8,
+   "nucleus": 19.72
+  },
+  {
+   "text": "hope",
+   "start": 19.84,
+   "end": 20.04,
+   "nucleus": 19.88
+  },
+  {
+   "text": "for.",
+   "start": 20.08,
+   "end": 20.28,
+   "nucleus": 20.14
+  },
+  {
+   "text": "Planning",
+   "start": 20.86,
+   "end": 21.22,
+   "nucleus": 20.96
+  },
+  {
+   "text": "controls,",
+   "start": 21.24,
+   "end": 21.94,
+   "nucleus": 21.28
+  },
+  {
+   "text": "overlays,",
+   "start": 22.16,
+   "end": 22.82,
+   "nucleus": 22.16
+  },
+  {
+   "text": "environmental",
+   "start": 23.12,
+   "end": 23.74,
+   "nucleus": 23.12
+  },
+  {
+   "text": "constraints,",
+   "start": 23.78,
+   "end": 24.4,
+   "nucleus": 23.82
+  },
+  {
+   "text": "infrastructure",
+   "start": 24.78,
+   "end": 25.4,
+   "nucleus": 24.78
+  },
+  {
+   "text": "requirements,",
+   "start": 25.44,
+   "end": 26.14,
+   "nucleus": 25.46
+  },
+  {
+   "text": "builder",
+   "start": 26.52,
+   "end": 26.78,
+   "nucleus": 26.54
+  },
+  {
+   "text": "feasibility,",
+   "start": 26.84,
+   "end": 27.44,
+   "nucleus": 26.9
+  },
+  {
+   "text": "and",
+   "start": 27.6,
+   "end": 27.68,
+   "nucleus": 27.6
+  },
+  {
+   "text": "the",
+   "start": 27.7,
+   "end": 27.78,
+   "nucleus": 27.76
+  },
+  {
+   "text": "actual",
+   "start": 27.88,
+   "end": 28.2,
+   "nucleus": 27.88
+  },
+  {
+   "text": "property",
+   "start": 28.26,
+   "end": 28.58,
+   "nucleus": 28.34
+  },
+  {
+   "text": "condition",
+   "start": 28.62,
+   "end": 29.1,
+   "nucleus": 28.68
+  },
+  {
+   "text": "all",
+   "start": 29.54,
+   "end": 29.66,
+   "nucleus": 29.54
+  },
+  {
+   "text": "need",
+   "start": 29.72,
+   "end": 29.9,
+   "nucleus": 29.8
+  },
+  {
+   "text": "checking",
+   "start": 29.96,
+   "end": 30.28,
+   "nucleus": 30.04
+  },
+  {
+   "text": "later.",
+   "start": 30.3,
+   "end": 30.58,
+   "nucleus": 30.36
+  },
+  {
+   "text": "The",
+   "start": 31.08,
+   "end": 31.16,
+   "nucleus": 31.14
+  },
+  {
+   "text": "same",
+   "start": 31.22,
+   "end": 31.44,
+   "nucleus": 31.28
+  },
+  {
+   "text": "goes",
+   "start": 31.46,
+   "end": 31.64,
+   "nucleus": 31.5
+  },
+  {
+   "text": "for",
+   "start": 31.68,
+   "end": 31.78,
+   "nucleus": 31.72
+  },
+  {
+   "text": "forecasts.",
+   "start": 31.82,
+   "end": 32.48,
+   "nucleus": 31.88
+  },
+  {
+   "text": "Do",
+   "start": 32.82,
+   "end": 32.9,
+   "nucleus": 32.88
+  },
+  {
+   "text": "not",
+   "start": 32.98,
+   "end": 33.14,
+   "nucleus": 33.04
+  },
+  {
+   "text": "interpret",
+   "start": 33.18,
+   "end": 33.64,
+   "nucleus": 33.18
+  },
+  {
+   "text": "one",
+   "start": 33.82,
+   "end": 33.98,
+   "nucleus": 33.82
+  },
+  {
+   "text": "chart",
+   "start": 34.04,
+   "end": 34.34,
+   "nucleus": 34.16
+  },
+  {
+   "text": "as",
+   "start": 34.42,
+   "end": 34.5,
+   "nucleus": 34.42
+  },
+  {
+   "text": "a",
+   "start": 34.54,
+   "end": 34.56,
+   "nucleus": 34.54
+  },
+  {
+   "text": "guarantee",
+   "start": 34.64,
+   "end": 35.16,
+   "nucleus": 34.68
+  },
+  {
+   "text": "of",
+   "start": 35.26,
+   "end": 35.34,
+   "nucleus": 35.26
+  },
+  {
+   "text": "future",
+   "start": 35.4,
+   "end": 35.7,
+   "nucleus": 35.48
+  },
+  {
+   "text": "price",
+   "start": 35.72,
+   "end": 36.02,
+   "nucleus": 35.88
+  },
+  {
+   "text": "growth",
+   "start": 36.04,
+   "end": 36.3,
+   "nucleus": 36.12
+  },
+  {
+   "text": "or",
+   "start": 36.38,
+   "end": 36.44,
+   "nucleus": 36.38
+  },
+  {
+   "text": "profit.",
+   "start": 36.48,
+   "end": 36.84,
+   "nucleus": 36.56
+  },
+  {
+   "text": "We",
+   "start": 37.3,
+   "end": 37.36,
+   "nucleus": 37.34
+  },
+  {
+   "text": "are",
+   "start": 37.42,
+   "end": 37.54,
+   "nucleus": 37.42
+  },
+  {
+   "text": "building",
+   "start": 37.54,
+   "end": 37.86,
+   "nucleus": 37.58
+  },
+  {
+   "text": "a",
+   "start": 37.88,
+   "end": 37.9,
+   "nucleus": 37.88
+  },
+  {
+   "text": "short",
+   "start": 37.98,
+   "end": 38.2,
+   "nucleus": 38.06
+  },
+  {
+   "text": "list",
+   "start": 38.24,
+   "end": 38.4,
+   "nucleus": 38.28
+  },
+  {
+   "text": "of",
+   "start": 38.44,
+   "end": 38.5,
+   "nucleus": 38.44
+  },
+  {
+   "text": "markets",
+   "start": 38.54,
+   "end": 38.94,
+   "nucleus": 38.62
+  },
+  {
+   "text": "to",
+   "start": 38.98,
+   "end": 39.04,
+   "nucleus": 39.02
+  },
+  {
+   "text": "investigate,",
+   "start": 39.1,
+   "end": 39.74,
+   "nucleus": 39.1
+  },
+  {
+   "text": "not",
+   "start": 40.14,
+   "end": 40.28,
+   "nucleus": 40.18
+  },
+  {
+   "text": "approving",
+   "start": 40.3,
+   "end": 40.68,
+   "nucleus": 40.3
+  },
+  {
+   "text": "a",
+   "start": 40.7,
+   "end": 40.72,
+   "nucleus": 40.7
+  },
+  {
+   "text": "project",
+   "start": 40.76,
+   "end": 41.12,
+   "nucleus": 40.84
+  },
+  {
+   "text": "today.",
+   "start": 41.16,
+   "end": 41.42,
+   "nucleus": 41.2
+  }
+ ]
+}

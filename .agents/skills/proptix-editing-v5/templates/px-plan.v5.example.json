@@ -1,0 +1,751 @@
+{
+ "_comment": "proptix-editing-v5 worked example: Operator Launch, Lesson 02 (the client-approved v5). v5 settings are builder defaults; this plan only holds content. Anchors are transcript words (this voice's \"We'll\" is often transcribed \"You'll\"; captions still use the script).",
+ "title": "Operator Launch, Lesson 02: Confirm your strategy",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR LAUNCH",
+  "label": "Operator Launch \u00b7 Lesson 02",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Orbit",
+   "Proptix",
+   "Launch",
+   "Deal Clinic",
+   "Strategy Review",
+   "My Strategy"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "We'll look at",
+   "headlineAt": "We'll look at",
+   "kicker": "Confirm your strategy",
+   "headline": "Your strategy, in *three parts*",
+   "beats": [
+    {
+     "type": "rings",
+     "area": [
+      0,
+      30,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Goal",
+       "desc": "What you want to achieve",
+       "icon": "target",
+       "at": "your goal"
+      },
+      {
+       "title": "Budget",
+       "desc": "What you can spend",
+       "icon": "money",
+       "at": "your budget"
+      },
+      {
+       "title": "Target market",
+       "desc": "Where you'll look",
+       "icon": "pin",
+       "at": "your target market"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "In this lesson, we'll cover",
+   "kicker": "In this lesson",
+   "headline": "What we'll cover",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "Your numbers",
+       "icon": "chart",
+       "at": "your numbers"
+      },
+      {
+       "title": "Your market",
+       "icon": "pin",
+       "at": "your market"
+      },
+      {
+       "title": "Your first action",
+       "icon": "flag",
+       "at": "your first action"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Starting from zero",
+       "at": "you don't start",
+       "strikeAt": "from zero"
+      },
+      {
+       "label": "Building on your profile",
+       "at": "we'll build on",
+       "segments": [
+        {
+         "text": "Your profile",
+         "hue": "blue",
+         "width": 0.55,
+         "at": "the profile"
+        },
+        {
+         "text": "Your strategy",
+         "hue": "green",
+         "width": 0.3,
+         "at": "already have"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Here's where you are",
+   "kicker": "The launch sequence",
+   "headline": "Your path through *Launch*",
+   "subtitle": "Five short lessons, one decision at a time.",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Welcome to Operator",
+       "icon": "user",
+       "hue": "blue",
+       "at": "Lesson One was"
+      },
+      {
+       "title": "Confirm your strategy",
+       "icon": "target",
+       "hue": "green",
+       "at": "This is Lesson Two"
+      },
+      {
+       "title": "Build your 90-day plan",
+       "icon": "calendar",
+       "hue": "amber",
+       "at": "Next comes your"
+      },
+      {
+       "title": "How Orbit works",
+       "icon": "orbit",
+       "hue": "violet",
+       "at": "then Orbit"
+      },
+      {
+       "title": "Activate your first actions",
+       "icon": "send",
+       "hue": "rose",
+       "at": "finally your first"
+      }
+     ],
+     "active": {
+      "index": 1,
+      "label": "You are here",
+      "at": "This is Lesson Two"
+     }
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "These lessons aren't",
+     "kicker": "These lessons are not",
+     "title": "A waiting room",
+     "strike": {
+      "at": "waiting room"
+     },
+     "lines": [
+      "Keep working on your deal while you learn."
+     ],
+     "outlineAt": "Keep working",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Let's start with why",
+   "kicker": "Why it matters",
+   "headline": "Strategy is a *filter*",
+   "beats": [
+    {
+     "type": "strike",
+     "area": "left-top",
+     "at": "It's not about collecting",
+     "label": "More property ideas",
+     "strikeAt": "property ideas",
+     "leaveAt": "A clear strategy"
+    },
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "hue": "blue",
+       "label": "Goal",
+       "desc": "What you're building",
+       "at": "a goal",
+       "detail": {
+        "kicker": "Example goal",
+        "title": "Renovate and resell",
+        "lines": [
+         "One project in 12 months"
+        ]
+       }
+      },
+      {
+       "icon": "money",
+       "hue": "amber",
+       "label": "Budget",
+       "desc": "What you can afford",
+       "at": "a budget",
+       "detail": {
+        "kicker": "Example budget",
+        "title": "Up to $650k",
+        "tags": [
+         {
+          "text": "Pre-approved",
+          "hue": "green",
+          "icon": "check"
+         }
+        ]
+       }
+      },
+      {
+       "icon": "pin",
+       "hue": "green",
+       "label": "Market",
+       "desc": "Where you look",
+       "at": "a market",
+       "detail": {
+        "kicker": "Example market",
+        "title": "Regional QLD",
+        "tags": [
+         {
+          "text": "3 suburbs",
+          "hue": "blue"
+         }
+        ]
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "Your goal tells"
+      },
+      {
+       "index": 1,
+       "at": "Your budget tells"
+      },
+      {
+       "index": 2,
+       "at": "your market tells"
+      }
+     ],
+     "complete": {
+      "at": "where to look"
+     },
+     "detailTop": 278
+    },
+    {
+     "type": "callout",
+     "at": "where to look",
+     "icon": "target",
+     "text": "Your *goal*, *budget* and *market* filter every deal."
+    }
+   ]
+  },
+  {
+   "at": "When you get stuck",
+   "kicker": "Making support useful",
+   "headline": "Ask the right *question*",
+   "beats": [
+    {
+     "type": "cards",
+     "cols": 3,
+     "cardHeight": 250,
+     "area": [
+      0,
+      0,
+      1680,
+      250
+     ],
+     "at": "ask the right question",
+     "items": [
+      {
+       "kicker": "Deal Clinic",
+       "desc": "Sourcing, numbers, feasibility",
+       "quote": "Does this deal stack up?",
+       "icon": "home",
+       "hue": "blue"
+      },
+      {
+       "kicker": "Strategy Review",
+       "desc": "Direction and priorities",
+       "quote": "Should I change markets?",
+       "icon": "target",
+       "hue": "green"
+      },
+      {
+       "kicker": "Specialist support",
+       "desc": "Legal, finance, building",
+       "quote": "Can I build on this site?",
+       "icon": "users",
+       "hue": "violet"
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "A deal question"
+      },
+      {
+       "index": 1,
+       "at": "A change in direction"
+      },
+      {
+       "index": 2,
+       "at": "a legal or finance"
+      },
+      {
+       "index": 0,
+       "at": 65.86
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      296,
+      980,
+      170
+     ],
+     "at": 65.44,
+     "icon": "help",
+     "hue": "amber",
+     "kicker": "Quick check: which route?",
+     "title": "\u201cIs this suburb within my budget?\u201d",
+     "foot": {
+      "text": "Deal Clinic",
+      "hue": "green",
+      "icon": "check",
+      "at": 66.48
+     }
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "Not sure where",
+     "title": "Not sure? *Flag it.* Don't guess.",
+     "chips": [
+      {
+       "text": "Borrowing capacity"
+      },
+      {
+       "text": "Funding"
+      },
+      {
+       "text": "Deal strategy"
+      }
+     ],
+     "line": {
+      "text": "Still being assessed? That's completely fine.",
+      "at": "Don't guess"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Now open your workspace",
+   "kicker": "Your working environment",
+   "headline": "Update your *strategy profile*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "open your workspace",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Strategy",
+       "icon": "target"
+      },
+      {
+       "text": "My 90-Day Plan",
+       "icon": "calendar"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Strategy",
+         "value": "Renovate & resell",
+         "icon": "target",
+         "hue": "blue"
+        },
+        {
+         "kicker": "90-day outcome",
+         "value": "Secure one viable project",
+         "icon": "flag",
+         "hue": "green"
+        },
+        {
+         "kicker": "Active opportunities",
+         "value": "3 in your pipeline",
+         "icon": "home",
+         "hue": "violet"
+        },
+        {
+         "kicker": "Next actions",
+         "value": "2 due this week",
+         "icon": "clock",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Goal",
+         "1 project in 12 months"
+        ],
+        [
+         "Budget",
+         "Up to $650k"
+        ],
+        [
+         "Target market",
+         "Regional QLD"
+        ],
+        [
+         "Timeline",
+         "Start within 90 days"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Go to My Strategy"
+      },
+      {
+       "row": 0,
+       "at": "Check your goal",
+       "tag": {
+        "text": "Confirmed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "confirm your budget",
+       "tag": {
+        "text": "Confirmed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 2,
+       "at": "If your market",
+       "tag": {
+        "text": "Flagged to discuss",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "zoom": 2,
+       "scale": 1.3,
+       "at": "flag it to discuss"
+      },
+      {
+       "unzoom": true,
+       "at": "That's your first practical"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "first practical action",
+     "icon": "flag",
+     "text": "Your first action: *update your strategy profile*."
+    }
+   ]
+  },
+  {
+   "at": "Strategy only works",
+   "kicker": "How to build momentum",
+   "headline": "A steady *weekly* rhythm",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "docsearch",
+       "label": "Review",
+       "at": "Review what changed"
+      },
+      {
+       "icon": "bolt",
+       "label": "Act",
+       "at": "Act on one priority"
+      },
+      {
+       "icon": "chat",
+       "label": "Ask",
+       "at": "Ask for help"
+      },
+      {
+       "icon": "chart",
+       "label": "Report",
+       "at": "report what you did"
+      }
+     ],
+     "complete": {
+      "at": "you did"
+     }
+    },
+    {
+     "type": "bars",
+     "area": [
+      200,
+      300,
+      1280,
+      230
+     ],
+     "charts": [
+      {
+       "title": "A burst, then silence",
+       "hue": "rose",
+       "values": [
+        0.9,
+        0.08,
+        0.04,
+        0.78,
+        0.05,
+        0.03
+       ],
+       "at": "A burst of activity"
+      },
+      {
+       "title": "A steady weekly rhythm",
+       "hue": "blue",
+       "values": [
+        0.55,
+        0.55,
+        0.55,
+        0.55,
+        0.55,
+        0.55
+       ],
+       "at": "A steady weekly",
+       "trend": {
+        "at": "keeps building",
+        "tag": {
+         "text": "Measurable progress"
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "All of this happens",
+   "kicker": "Where execution happens",
+   "headline": "Orbit is your weekly *hub*",
+   "beats": [
+    {
+     "type": "hub",
+     "area": "left",
+     "label": "ORBIT",
+     "at": "happens in Orbit",
+     "sats": [
+      {
+       "text": "Learning",
+       "angle": 0,
+       "at": "Learning"
+      },
+      {
+       "text": "Live sessions",
+       "angle": 90,
+       "at": "live sessions"
+      },
+      {
+       "text": "Coaching",
+       "angle": 180,
+       "at": "coaching"
+      },
+      {
+       "text": "Accountability",
+       "angle": 270,
+       "at": "accountability"
+      }
+     ],
+     "collapseAt": "all come together"
+    },
+    {
+     "type": "checklist",
+     "area": [
+      1150,
+      0,
+      530,
+      510
+     ],
+     "at": "Before each session",
+     "title": "Bring to each session",
+     "icon": "folder",
+     "items": [
+      {
+       "text": "Your question",
+       "at": "Your question"
+      },
+      {
+       "text": "Your numbers",
+       "at": "your numbers"
+      },
+      {
+       "text": "Your next step",
+       "at": "your next step",
+       "from": "left"
+      }
+     ],
+     "highlight": {
+      "index": 2,
+      "at": "next step"
+     }
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "You are ready to",
+   "title": [
+    "You are ready to",
+    "take the next step."
+   ],
+   "titleAt": "You are ready to",
+   "checklist": [
+    {
+     "text": "I know my goal, budget and market.",
+     "tickAt": "know your goal"
+    },
+    {
+     "text": "I've checked my numbers.",
+     "tickAt": "checked your numbers"
+    },
+    {
+     "text": "I've flagged what's unclear.",
+     "tickAt": "flagged what's unclear"
+    }
+   ],
+   "closing": {
+    "at": "You're not measured",
+    "lines": [
+     "You're not measured by how much you watch.",
+     "You're building a repeatable way to make *sound property decisions.*"
+    ],
+    "lines2At": "a repeatable way"
+   },
+   "upNext": {
+    "at": "In Lesson Three",
+    "lesson": "Lesson 03",
+    "title": "Build your 90-day plan",
+    "line": "Turn your confirmed strategy into clear weekly actions."
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Launch \u00b7 Lesson 02 complete",
+   "next": "Next: Lesson 03, Build your 90-day plan",
+   "hold": 6
+  }
+ ]
+}

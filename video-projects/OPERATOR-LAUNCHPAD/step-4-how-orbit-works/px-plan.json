@@ -1,0 +1,950 @@
+{
+ "_comment": "Operator Launchpad, Lesson 04: How Orbit Works. Built with proptix-editing-v5. Scenes split at short digital gaps (px5-scenes). Cover from cover/cover.json.",
+ "title": "Operator Launchpad, Lesson 04: How Orbit Works",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR LAUNCHPAD",
+  "label": "Operator Launchpad · Lesson 04",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Orbit",
+   "Proptix",
+   "STRIDE",
+   "Deal Clinic",
+   "Operator"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In the previous lessons",
+   "headlineAt": "In the previous lessons",
+   "kicker": "How Orbit works",
+   "headline": "Your plan, *week by week*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Your strategy",
+       "icon": "target",
+       "at": "you clarified your strategy"
+      },
+      {
+       "text": "Your readiness",
+       "icon": "check",
+       "at": "checked your readiness"
+      },
+      {
+       "text": "Your 90-day plan",
+       "icon": "calendar",
+       "at": "built a 90-day execution plan"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Take action",
+       "desc": "Move your outcome forward",
+       "icon": "bolt",
+       "at": "where you take action"
+      },
+      {
+       "title": "Use support",
+       "desc": "The right help, at the right time",
+       "icon": "users",
+       "at": "use the right support"
+      },
+      {
+       "title": "Review evidence",
+       "desc": "Know what really changed",
+       "icon": "docsearch",
+       "at": "review evidence"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "You may be researching",
+   "kicker": "In this lesson",
+   "headline": "Whatever your *stage*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Researching a market",
+       "icon": "search",
+       "at": "You may be researching"
+      },
+      {
+       "title": "Analysing a purchase",
+       "icon": "docsearch",
+       "at": "a potential purchase"
+      },
+      {
+       "title": "Preparing funding",
+       "icon": "money",
+       "at": "preparing funding"
+      },
+      {
+       "title": "Delivering a project",
+       "icon": "home",
+       "at": "delivering an existing project"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "The next useful action",
+       "icon": "flag",
+       "at": "Stay clear on the next useful action"
+      },
+      {
+       "title": "Blockers, raised early",
+       "icon": "alert",
+       "at": "bring forward blockers early"
+      },
+      {
+       "title": "A reliable record",
+       "icon": "file",
+       "at": "keep a reliable record"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Think of Orbit as three things",
+   "kicker": "Three things together",
+   "headline": "Action, evidence, *support*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "bolt",
+       "hue": "blue",
+       "label": "Action",
+       "desc": "Work that moves your objective",
+       "at": "First action",
+       "detail": {
+        "kicker": "For example",
+        "title": "Shortlist, feasibility, agents"
+       }
+      },
+      {
+       "icon": "docsearch",
+       "hue": "green",
+       "label": "Evidence",
+       "desc": "Point to what changed",
+       "at": "Second evidence",
+       "detail": {
+        "kicker": "For example",
+        "title": "A deal record, a quote"
+       }
+      },
+      {
+       "icon": "users",
+       "hue": "violet",
+       "label": "Support",
+       "desc": "The right session",
+       "at": "Third support",
+       "detail": {
+        "kicker": "Arrive with",
+        "title": "A clear question"
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "Each week you do the work"
+      },
+      {
+       "index": 1,
+       "at": "Rather than saying"
+      },
+      {
+       "index": 2,
+       "at": "When you need input"
+      }
+     ],
+     "complete": {
+      "at": "arrive with a clear question"
+     },
+     "detailTop": 278
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "None of these elements",
+     "title": "On its own, each *falls short*",
+     "closeAt": "Orbit helps you bring",
+     "line": {
+      "text": "Support without preparation: another conversation.",
+      "at": "Support without preparation"
+     },
+     "no": {
+      "text": "Documentation without action: no progress.",
+      "at": "Documentation without action"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Orbit helps you bring",
+     "icon": "orbit",
+     "text": "Bring all three together around your *90-day outcome*."
+    }
+   ]
+  },
+  {
+   "at": "There are five essentials",
+   "kicker": "Five essentials",
+   "headline": "How you *operate* in Orbit",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "One know the priority",
+     "title": "Each week",
+     "icon": "refresh",
+     "items": [
+      {
+       "text": "Know this week's priority",
+       "at": "One know the priority"
+      },
+      {
+       "text": "Do the work, keep evidence",
+       "at": "Two do meaningful work"
+      },
+      {
+       "text": "Use the support available",
+       "at": "Three use the support"
+      },
+      {
+       "text": "Raise blockers early",
+       "at": "Four raise a blocker"
+      },
+      {
+       "text": "Leave with action, owner, timeframe",
+       "at": "And five leave every review"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "You do not need to have completed",
+     "kicker": "No need to",
+     "title": "Finish orientation first",
+     "strike": {
+      "at": "before participating"
+     },
+     "lines": [
+      "Live deal? Keep progressing it."
+     ],
+     "outlineAt": "continue progressing it",
+     "outlineHue": "green",
+     "foot": {
+      "text": "Earlier on? Build a qualified pipeline.",
+      "hue": "blue",
+      "icon": "search",
+      "at": "focus on building a qualified pipeline"
+     }
+    }
+   ]
+  },
+  {
+   "at": "A common point of confusion",
+   "kicker": "Orbit and STRIDE",
+   "headline": "Rhythm vs. *map*",
+   "beats": [
+    {
+     "type": "cards",
+     "cols": 2,
+     "cardHeight": 150,
+     "cursor": false,
+     "area": [
+      0,
+      0,
+      1680,
+      150
+     ],
+     "items": [
+      {
+       "kicker": "Orbit",
+       "desc": "The rhythm: actions, support, check-ins, accountability",
+       "icon": "orbit",
+       "hue": "blue",
+       "at": "Orbit is the operating rhythm"
+      },
+      {
+       "kicker": "STRIDE",
+       "desc": "The map of the property process",
+       "icon": "layers",
+       "hue": "violet",
+       "at": "Stride is the map"
+      }
+     ]
+    },
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      170,
+      1680,
+      220
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Situation",
+       "at": "Situation and strategy"
+      },
+      {
+       "icon": "pin",
+       "label": "Target",
+       "at": "target real estate"
+      },
+      {
+       "icon": "home",
+       "label": "Pipeline",
+       "at": "real estate pipeline"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Investigate",
+       "at": "investigate deal"
+      },
+      {
+       "icon": "money",
+       "label": "Deal",
+       "at": "deal and execute"
+      },
+      {
+       "icon": "flag",
+       "label": "Execute",
+       "at": "and execute"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Orbit is how you operate",
+     "icon": "orbit",
+     "text": "Orbit is how you operate *while you move through STRIDE*."
+    }
+   ]
+  },
+  {
+   "at": "Your weekly routine should be simple",
+   "kicker": "Your weekly routine",
+   "headline": "Keep it *simple*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Review",
+       "at": "Start by looking at"
+      },
+      {
+       "icon": "bolt",
+       "label": "Work",
+       "at": "Then put time into the work"
+      },
+      {
+       "icon": "users",
+       "label": "Support",
+       "at": "If you reach a decision"
+      },
+      {
+       "icon": "file",
+       "label": "Record",
+       "at": "As work happens"
+      },
+      {
+       "icon": "refresh",
+       "label": "Reset",
+       "at": "At the end of the week reset"
+      }
+     ],
+     "complete": {
+      "at": "when you will review it"
+     }
+    },
+    {
+     "type": "bars",
+     "area": [
+      200,
+      300,
+      1280,
+      230
+     ],
+     "charts": [
+      {
+       "title": "Some weeks move quickly",
+       "hue": "blue",
+       "values": [
+        0.75,
+        0.85,
+        0.6,
+        0.8,
+        0.7,
+        0.9
+       ],
+       "at": "Some weeks will move quickly",
+       "trend": {
+        "at": "A useful operating rhythm",
+        "tag": {
+         "text": "Next controllable step"
+        }
+       }
+      },
+      {
+       "title": "Some weeks you wait",
+       "hue": "amber",
+       "values": [
+        0.2,
+        0.15,
+        0.25,
+        0.1,
+        0.2,
+        0.15
+       ],
+       "at": "Other weeks will be spent waiting"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "You can organise your week",
+   "kicker": "Three weekly checkpoints",
+   "headline": "Start, during, *end*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "flag",
+       "hue": "blue",
+       "label": "Start",
+       "desc": "Choose one priority",
+       "at": "At the start review",
+       "detail": {
+        "kicker": "Ask yourself",
+        "title": "What makes the clearest difference?"
+       }
+      },
+      {
+       "icon": "bolt",
+       "hue": "green",
+       "label": "During",
+       "desc": "Do the work, use support",
+       "at": "During the week",
+       "detail": {
+        "kicker": "Sessions are",
+        "title": "Support, not a substitute"
+       }
+      },
+      {
+       "icon": "check",
+       "hue": "violet",
+       "label": "End",
+       "desc": "Capture what changed",
+       "at": "At the end of the week take",
+       "detail": {
+        "kicker": "Capture",
+        "title": "What changed, what's open"
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "Ask yourself"
+      },
+      {
+       "index": 1,
+       "at": "Those sessions are support"
+      },
+      {
+       "index": 2,
+       "at": "capture what changed"
+      }
+     ],
+     "complete": {
+      "at": "choose your next action"
+     },
+     "detailTop": 278
+    },
+    {
+     "type": "callout",
+     "at": "There is no requirement",
+     "icon": "calendar",
+     "text": "No fixed timetable: fit your *stage, deadlines and time*."
+    }
+   ]
+  },
+  {
+   "at": "Your weekly proof of work",
+   "kicker": "Proof of work",
+   "headline": "Three useful *questions*",
+   "beats": [
+    {
+     "type": "list",
+     "style": "layers",
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "What progressed?",
+       "desc": "A shortlist, a feasibility, a quote, a planning answer",
+       "icon": "trend",
+       "hue": "green",
+       "tag": {
+        "text": "Link the record",
+        "hue": "green"
+       },
+       "at": "First what actually progressed"
+      },
+      {
+       "title": "What's the blocker?",
+       "desc": "\"Waiting on builder pricing\", not \"nothing is happening\"",
+       "icon": "alert",
+       "hue": "amber",
+       "tag": {
+        "text": "Say it plainly",
+        "hue": "amber"
+       },
+       "at": "Second what is the blocker"
+      },
+      {
+       "title": "What's next?",
+       "desc": "The task, who's responsible, a due or review date",
+       "icon": "flag",
+       "hue": "blue",
+       "tag": {
+        "text": "Owner and date",
+        "hue": "blue"
+       },
+       "at": "Third what is the next action"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "You are not being asked",
+     "icon": "check",
+     "text": "An accurate picture, *not activity for a report*."
+    }
+   ]
+  },
+  {
+   "at": "There are several kinds of support",
+   "kicker": "Choose the right support",
+   "headline": "Four support *routes*",
+   "beats": [
+    {
+     "type": "cards",
+     "cols": 4,
+     "cardHeight": 230,
+     "cursor": false,
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "at": "There are several kinds of support",
+     "items": [
+      {
+       "kicker": "Technology session",
+       "desc": "Proptix features and reports",
+       "icon": "laptop",
+       "hue": "blue"
+      },
+      {
+       "kicker": "Deal Clinic",
+       "desc": "A property and a decision",
+       "icon": "home",
+       "hue": "green"
+      },
+      {
+       "kicker": "Strategy and coaching",
+       "desc": "Your strategy or 90-day direction",
+       "icon": "target",
+       "hue": "violet"
+      },
+      {
+       "kicker": "Specialist route",
+       "desc": "Funding, planning, building, legal",
+       "icon": "users",
+       "hue": "amber"
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "If you are uncertain how"
+      },
+      {
+       "index": 1,
+       "at": "If you have a specific property"
+      },
+      {
+       "index": 2,
+       "at": "If your wider strategy"
+      },
+      {
+       "index": 3,
+       "at": "If your issue is technical"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "These sessions can help you",
+     "icon": "alert",
+     "text": "Sessions frame questions; they don't replace *formal advice*."
+    }
+   ]
+  },
+  {
+   "at": "A good support session begins",
+   "kicker": "Prepare for support",
+   "headline": "Before the *session*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "pin",
+       "label": "Context",
+       "at": "first explain the context"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Evidence",
+       "at": "Then bring the evidence"
+      },
+      {
+       "icon": "help",
+       "label": "Be specific",
+       "at": "Next be specific"
+      },
+      {
+       "icon": "edit",
+       "label": "Capture",
+       "at": "Finally capture the decision"
+      }
+     ],
+     "complete": {
+      "at": "who owns it"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      262,
+      1100,
+      140
+     ],
+     "at": "For example which assumptions",
+     "icon": "help",
+     "hue": "green",
+     "kicker": "Ask this, not \"What do you think?\"",
+     "title": "Which assumptions should I verify?"
+    },
+    {
+     "type": "callout",
+     "at": "Be thoughtful about confidentiality",
+     "icon": "shield",
+     "text": "Keep sensitive details out of *open community discussions*."
+    }
+   ]
+  },
+  {
+   "at": "Orbit does not stop at the property search",
+   "kicker": "Every stage",
+   "headline": "Orbit doesn't stop at *search*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Finding and assessing",
+       "desc": "The 7-day deal cycle",
+       "icon": "search",
+       "hue": "blue",
+       "at": "If you are finding and assessing"
+      },
+      {
+       "title": "Securing and financing",
+       "desc": "Negotiation, due diligence, costs, advisers",
+       "icon": "money",
+       "hue": "amber",
+       "at": "If you are trying to secure"
+      },
+      {
+       "title": "Delivering a project",
+       "desc": "Budgets, milestones, risk, exit",
+       "icon": "home",
+       "hue": "green",
+       "at": "If a project is"
+      },
+      {
+       "title": "Review and reset",
+       "desc": "After a milestone or outcome",
+       "icon": "refresh",
+       "hue": "violet",
+       "at": "And after a milestone"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "The important thing is to keep",
+     "kicker": "Keep each deal's",
+     "title": "Evidence on its record",
+     "lines": [
+      "Let your 90-day plan set priorities."
+     ],
+     "outlineAt": "decide what deserves attention",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Now let's put this into practice",
+   "kicker": "Your practical action",
+   "headline": "Your first *weekly action*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "calendar",
+       "label": "Check plan",
+       "at": "Open your 90-day execution plan"
+      },
+      {
+       "icon": "flag",
+       "label": "One action",
+       "at": "Identify one meaningful action"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Evidence",
+       "at": "Next record what evidence"
+      },
+      {
+       "icon": "user",
+       "label": "Owner, date",
+       "at": "Finally assign the action"
+      }
+     ],
+     "complete": {
+      "at": "next review date"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      300,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Property notes",
+       "icon": "home",
+       "at": "relevant property notes"
+      },
+      {
+       "text": "Pipeline activity",
+       "icon": "trend",
+       "at": "pipeline activity"
+      },
+      {
+       "text": "Action records",
+       "icon": "check",
+       "at": "action records"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The goal is not a perfect form",
+     "icon": "check",
+     "text": "Clear ownership, verifiable progress, a *sensible next move*."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "That brings us to the end",
+   "title": [
+    "Orbit,",
+    "week by week."
+   ],
+   "titleAt": "That brings us to the end",
+   "checklist": [
+    {
+     "text": "How Orbit connects to STRIDE.",
+     "tickAt": "how it connects to stride"
+    },
+    {
+     "text": "How the weekly cycle works.",
+     "tickAt": "how the weekly cycle works"
+    },
+    {
+     "text": "Why proof of work matters.",
+     "tickAt": "why meaningful proof"
+    },
+    {
+     "text": "How to choose and prepare for support.",
+     "tickAt": "how to choose the right support"
+    }
+   ],
+   "upNext": {
+    "at": "we'll activate that commitment",
+    "lesson": "Lesson 05",
+    "title": "Activate your first actions",
+    "line": "Turn your commitment into a practical start."
+   },
+   "closing": {
+    "at": "The aim is simple",
+    "lines": [
+     "A clear strategy, visible work, timely support.",
+     "Steady progress toward the *outcome that matters to you.*"
+    ],
+    "lines2At": "steady progress toward"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Launchpad · Lesson 04 complete",
+   "next": "Next: Lesson 05, Activate your first actions",
+   "hold": 6
+  }
+ ]
+}

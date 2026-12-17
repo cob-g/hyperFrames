@@ -1,0 +1,274 @@
+{
+ "_": "The demo reel (video-projects/ryan-reel-demo): 51 s cut from Classic. prep-reel.mjs writes duration/screen/voice/transcript/cam/bubble; the anchors are that transcript's words: replace them with your own.",
+ "title": "Ryan - $500 in one day (reel)",
+ "duration": 50.9,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "headline": {
+  "kicker": "AI UGC · brand new account",
+  "text": "*$500* in one day|100% AI content"
+ },
+ "captions": {
+  "maxWords": 4,
+  "maxChars": 22,
+  "keywords": [
+   "Vidorra",
+   "@clip1",
+   "@character"
+  ],
+  "fixes": {
+   "7.50": "7:50",
+   "p.m.": "PM"
+  }
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "t": 0,
+   "until": "done-0.12",
+   "clips": [
+    "assets/media/clip1.mp4",
+    "assets/media/clip3.mp4",
+    "assets/media/clip4.mp4"
+   ]
+  },
+  {
+   "type": "counter",
+   "t": "done-0.12",
+   "until": "account.>+0.12",
+   "kicker": "Today · brand new account",
+   "prefix": "$",
+   "to": 500,
+   "countAt": "almost-0.08",
+   "countDur": 1.2,
+   "label": {
+    "text": "in commission",
+    "at": "commission"
+   },
+   "pill": {
+    "text": "Brand new account",
+    "at": "brand new account"
+   },
+   "exit": "flash"
+  },
+  {
+   "type": "progress",
+   "t": "I'm a silver-0.1",
+   "until": "All through-0.1",
+   "title": "Silver → Gold",
+   "sub": "Silver creator · this account",
+   "from": {
+    "letter": "S",
+    "label": "SILVER"
+   },
+   "to": {
+    "letter": "G",
+    "label": "GOLD"
+   },
+   "fill": [
+    [
+     "I just started",
+     0.5,
+     1.2
+    ],
+    [
+     "$30 away",
+     0.93,
+     0.9
+    ]
+   ],
+   "chips": [
+    {
+     "text": "2 weeks in",
+     "at": "two weeks ago"
+    }
+   ],
+   "flag": {
+    "text": "$30 to go",
+    "at": "$30 away"
+   }
+  },
+  {
+   "type": "compare",
+   "t": "any-0.1",
+   "until": "It is all+0.5",
+   "items": [
+    {
+     "label": "Slideshows",
+     "media": "assets/media/still2.png",
+     "at": "any+0.2",
+     "x": "organic-0.12"
+    },
+    {
+     "label": "Organic posting",
+     "rec": true,
+     "media": "assets/media/clip4.mp4",
+     "at": "organic",
+     "x": "posting+0.4"
+    }
+   ]
+  },
+  {
+   "type": "phones",
+   "t": "It is all+0.5",
+   "until": "Here's another-0.05",
+   "center": "assets/media/clip1.mp4",
+   "sides": [
+    "assets/media/clip3.mp4",
+    "assets/media/clip2.mp4",
+    "assets/media/still1.png",
+    "assets/media/clip4.mp4"
+   ],
+   "badge": {
+    "text": "100% AI content",
+    "icon": "sparkle",
+    "at": "AI content"
+   },
+   "slider": {
+    "at": "8 to 15",
+    "from": 8,
+    "to": 15,
+    "max": 20
+   },
+   "exit": "gold"
+  },
+  {
+   "type": "checks",
+   "t": "Here's another-0.05",
+   "until": "So film-0.25",
+   "media": "assets/media/clip3.mp4",
+   "kicker": "Made with AI",
+   "title": "The realism",
+   "items": [
+    {
+     "text": "Shadows",
+     "at": "shadow"
+    },
+    {
+     "text": "Store sign",
+     "at": "store sign"
+    },
+    {
+     "text": "People inside",
+     "at": "person in here"
+    },
+    {
+     "text": "Car driving by",
+     "at": "car with"
+    }
+   ],
+   "stamp": {
+    "text": "Absolutely incredible",
+    "at": "absolutely incredible"
+   }
+  },
+  {
+   "type": "callout",
+   "t": "automatically gets sent-0.1",
+   "until": "And in the directions-0.2",
+   "icon": "send",
+   "title": "Auto-sent",
+   "sub": "Phone → Vidorra"
+  },
+  {
+   "type": "prompt",
+   "t": "And in the directions-0.1",
+   "until": "@character.>+0.3",
+   "kicker": "Directions",
+   "icon": "sparkle",
+   "words": [
+    {
+     "text": "replace",
+     "at": "replace"
+    },
+    {
+     "text": "the",
+     "at": "the"
+    },
+    {
+     "text": "person",
+     "at": "person"
+    },
+    {
+     "text": "in",
+     "at": "in"
+    },
+    {
+     "text": "@clip1",
+     "at": "@clip1",
+     "chip": true
+    },
+    {
+     "text": "with",
+     "at": "with"
+    },
+    {
+     "text": "@character",
+     "at": "@character",
+     "chip": true
+    }
+   ],
+   "notes": [
+    {
+     "token": "@clip1",
+     "text": " = the clip you filmed",
+     "at": "which is the clip"
+    },
+    {
+     "token": "@character",
+     "text": " = your character",
+     "at": "@character+0.3"
+    }
+   ]
+  },
+  {
+   "type": "endslate",
+   "t": "@character.>+0.35",
+   "kicker": "My AI UGC workflow",
+   "title": "Follow for more",
+   "sub": "Full workflow on my channel"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   0,
+   852,
+   479
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 250,
+  "pos": [
+   770,
+   280
+  ],
+  "shape": "squircle",
+  "face": [
+   74,
+   74,
+   148
+  ],
+  "ring": false,
+  "glow": "edge",
+  "radius": 74,
+  "states": [
+   {
+    "at": 18.87,
+    "shape": "circle",
+    "radius": 125
+   },
+   {
+    "at": 35.33,
+    "shape": "squircle",
+    "radius": 74
+   }
+  ]
+ }
+}

@@ -1,0 +1,426 @@
+{
+ "_": "ryan-depth-style example: Ryan's first 1:33 (the approved depth version). Every time is a spoken phrase from assets/transcript.json (see references/plan-format.md). No music (owner preference).",
+ "title": "Ryan - depth style",
+ "duration": 93.47,
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   0,
+   852,
+   479
+  ]
+ },
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "bubble": {
+  "d": 278,
+  "margin": 24,
+  "shape": "squircle",
+  "radius": 82,
+  "face": [
+   74,
+   74,
+   148
+  ],
+  "ring": false,
+  "glow": "edge"
+ },
+ "captions": {
+  "maxWords": 6,
+  "maxChars": 34,
+  "fixes": {
+   "7.50": "7:50",
+   "p.m.": "PM",
+   "Vidora": "Vidorra"
+  },
+  "keywords": [
+   "Vidorra",
+   "commission",
+   "gold"
+  ]
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "t": 0,
+   "until": "Ryan-0.04",
+   "clips": [
+    "assets/media/clip1.mp4",
+    "assets/media/clip3.mp4",
+    "assets/media/clip2.mp4",
+    "assets/media/clip4.mp4"
+   ]
+  },
+  {
+   "type": "title",
+   "t": "Ryan-0.04",
+   "until": "24th+0.12",
+   "kicker": "AI UGC creator",
+   "name": "RYAN",
+   "cards": [
+    "assets/media/clip1.mp4",
+    "assets/media/still1.png",
+    "assets/media/clip2.mp4",
+    "assets/media/clip4.mp4"
+   ],
+   "exit": "flash"
+  },
+  {
+   "type": "counter",
+   "t": "Today",
+   "until": "I'm a silver",
+   "kicker": "Today · Nov 24",
+   "prefix": "$",
+   "to": 500,
+   "countAt": "done-0.08",
+   "countDur": 1.3,
+   "label": {
+    "text": "in commission",
+    "at": "commission"
+   },
+   "pill": {
+    "text": "Brand new account",
+    "at": "brand new account"
+   },
+   "exit": "flash"
+  },
+  {
+   "type": "progress",
+   "t": "I'm a silver",
+   "until": "All through+0.85",
+   "title": "Silver → Gold",
+   "sub": "Silver creator · this account",
+   "from": {
+    "letter": "S",
+    "label": "SILVER"
+   },
+   "to": {
+    "letter": "G",
+    "label": "GOLD"
+   },
+   "fill": [
+    [
+     "I just started",
+     0.5,
+     1.2
+    ],
+    [
+     "$30 away",
+     0.93,
+     0.9
+    ]
+   ],
+   "chips": [
+    {
+     "text": "2 weeks in",
+     "at": "two weeks ago"
+    }
+   ],
+   "flag": {
+    "text": "$30 to go",
+    "at": "$30 away"
+   },
+   "unlock": "gold"
+  },
+  {
+   "type": "compare",
+   "t": "any",
+   "until": "It is all+0.7",
+   "items": [
+    {
+     "label": "Slideshows",
+     "media": "assets/media/still2.png",
+     "at": "any+0.2",
+     "x": "organic-0.12"
+    },
+    {
+     "label": "Organic posting",
+     "rec": true,
+     "media": "assets/media/clip4.mp4",
+     "at": "organic",
+     "x": "posting+0.5"
+    }
+   ]
+  },
+  {
+   "type": "phones",
+   "t": "It is all+0.7",
+   "until": "So if you're",
+   "center": "assets/media/clip1.mp4",
+   "sides": [
+    "assets/media/clip3.mp4",
+    "assets/media/clip2.mp4",
+    "assets/media/still1.png",
+    "assets/media/clip4.mp4"
+   ],
+   "badge": {
+    "text": "100% AI content",
+    "icon": "sparkle",
+    "at": "AI content"
+   },
+   "slider": {
+    "at": "8 to 15",
+    "from": 8,
+    "to": 15,
+    "max": 20
+   }
+  },
+  {
+   "type": "timeline",
+   "t": "a little bit about",
+   "until": "And in this video",
+   "kicker": "About Ryan",
+   "title": "From code to content",
+   "nodes": [
+    {
+     "icon": "robot",
+     "label": "Amazon Robotics",
+     "sub": "Senior software engineer",
+     "at": "senior",
+     "chip": {
+      "text": "9 yrs",
+      "at": "nine years"
+     },
+     "note": {
+      "text": "Prime Day",
+      "icon": "star",
+      "at": "Prime Day"
+     },
+     "labelAt": "Amazon Robotics"
+    },
+    {
+     "icon": "shield",
+     "label": "Cybersecurity",
+     "sub": "Security engineering",
+     "at": "cybersecurity",
+     "chip": {
+      "text": "3 yrs",
+      "at": "three years"
+     }
+    },
+    {
+     "icon": "cart",
+     "label": "E-commerce",
+     "sub": "Online brands",
+     "at": "joined the e",
+     "chip": {
+      "text": "~4 yrs",
+      "at": "four years"
+     }
+    },
+    {
+     "icon": "sparkle",
+     "label": "AI content",
+     "sub": "Where he is now",
+     "at": "the AI content space",
+     "gold": true,
+     "chip": {
+      "text": "6-7 mo",
+      "at": "six to seven months"
+     }
+    }
+   ]
+  },
+  {
+   "type": "chapters",
+   "t": "I'm gonna break",
+   "until": "It is a lot more-0.05",
+   "kicker": "Ryan's",
+   "title": "My *AI UGC* workflow",
+   "wall": [
+    "assets/media/clip1.mp4",
+    "assets/media/still1.png",
+    "assets/media/clip2.mp4",
+    "assets/media/clip3.mp4",
+    "assets/media/still2.png",
+    "assets/media/clip4.mp4"
+   ],
+   "cards": [
+    {
+     "icon": "play",
+     "label": "What I do",
+     "at": "what I do"
+    },
+    {
+     "icon": "search",
+     "label": "What I look for",
+     "at": "what I look for"
+    },
+    {
+     "icon": "list",
+     "label": "How to do it",
+     "at": "how to go about it"
+    }
+   ]
+  },
+  {
+   "_": "what most creators stop at -> struck -> there's a lot more",
+   "type": "stack",
+   "t": "a AI mirror-0.35",
+   "until": "So first-0.1",
+   "kicker": "Most creators stop at",
+   "items": [
+    {
+     "text": "AI mirror selfies",
+     "icon": "phone",
+     "at": "AI mirror"
+    },
+    {
+     "text": "Shoe videos",
+     "icon": "film",
+     "at": "shoe video"
+    }
+   ],
+   "note": {
+    "text": "✓  Those are great",
+    "at": "Those are great"
+   },
+   "strike": {
+    "at": "But I think"
+   },
+   "result": {
+    "text": "There's a lot more to it",
+    "sub": "The full creator workflow",
+    "at": "more to it"
+   }
+  },
+  {
+   "type": "callout",
+   "t": "application called Vidora",
+   "until": "They have-0.3",
+   "icon": "globe",
+   "title": "Vidorra",
+   "sub": "vidorra.io",
+   "pos": [
+    1000,
+    196
+   ],
+   "arrowTo": [
+    430,
+    84
+   ]
+  },
+  {
+   "type": "converge",
+   "t": "They have everything",
+   "until": "I'll run you-0.1",
+   "target": [
+    1300,
+    250
+   ],
+   "items": [
+    {
+     "text": "Daily virals",
+     "icon": "chart",
+     "rect": [
+      6,
+      175,
+      98,
+      192
+     ],
+     "at": "daily virals"
+    },
+    {
+     "text": "TikTok posting",
+     "icon": "send",
+     "rect": [
+      6,
+      289,
+      98,
+      307
+     ],
+     "at": "TikTok posting"
+    },
+    {
+     "text": "Content calendar",
+     "icon": "clock",
+     "rect": [
+      6,
+      310,
+      98,
+      327
+     ],
+     "at": "content calendar"
+    }
+   ],
+   "merge": {
+    "text": "All in one",
+    "at": "all in one"
+   }
+  },
+  {
+   "type": "ring",
+   "t": "daily virals",
+   "until": "all in one+0.1",
+   "rect": [
+    6,
+    175,
+    98,
+    192
+   ],
+   "pad": 4,
+   "radius": 10,
+   "pitch": 5
+  },
+  {
+   "type": "ring",
+   "t": "TikTok posting",
+   "until": "all in one+0.1",
+   "rect": [
+    6,
+    289,
+    98,
+    307
+   ],
+   "pad": 4,
+   "radius": 10,
+   "pitch": 7
+  },
+  {
+   "type": "ring",
+   "t": "content calendar",
+   "until": "all in one+0.1",
+   "rect": [
+    6,
+    310,
+    98,
+    327
+   ],
+   "pad": 4,
+   "radius": 10,
+   "pitch": 9
+  },
+  {
+   "_": "callback to the chapter cards; 01 lights on 'workflow'",
+   "type": "recap",
+   "t": "I'll run you",
+   "until": 93.47,
+   "top": 130,
+   "items": [
+    {
+     "label": "What I do",
+     "icon": "play"
+    },
+    {
+     "label": "What I look for",
+     "icon": "search"
+    },
+    {
+     "label": "How to do it",
+     "icon": "list"
+    }
+   ],
+   "active": {
+    "at": "my workflow",
+    "index": 0
+   }
+  }
+ ],
+ "music": false
+}

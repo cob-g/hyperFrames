@@ -1,0 +1,55 @@
+/* technology-tut-editing-style kit. build-tut.mjs inlines this file into index.html (the HyperFrames
+   compiler embeds only font families it sees as literal `font-family:` rules in an inline <style>) and
+   replaces the __TOKENS__ with the frame geometry. Palette = Proptix light page tokens. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; background: #F4F8FE; overflow: hidden; }
+#main { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #F4F8FE; font-family: "Inter", sans-serif; color: #0B1F3B; -webkit-font-smoothing: antialiased; }
+#bg { position: absolute; inset: 0; background: radial-gradient(1200px 600px at 50% 0%, #FFFFFF 0%, rgba(255,255,255,0) 70%), #F4F8FE; }
+#chrome { position: absolute; inset: 0; }
+
+/* chrome row: brand crumb (left) + step rail (right), aligned to the app frame */
+.crumb { position: absolute; left: __MX__px; top: 44px; display: flex; align-items: center; gap: 14px; font-family: "Inter", sans-serif; font-weight: 700; font-size: 24px; letter-spacing: .02em; }
+.crumb .bar { width: 6px; height: 30px; border-radius: 3px; background: #1D6DE8; }
+.crumb .brand { color: #0B2644; } .crumb .series { color: #1556C4; font-weight: 600; }
+#rail { position: absolute; right: __MX__px; top: 34px; display: flex; gap: 12px; }
+.chip { width: 50px; height: 50px; border-radius: 12px; border: 2px solid #C0CFE9; background: #FFFFFF; color: #7B8EAE; display: flex; align-items: center; justify-content: center; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 25px; }
+
+/* step label row: navy letter badge + kicker + Poppins title; notes on the right */
+.head { position: absolute; left: __MX__px; top: 108px; height: 84px; display: flex; align-items: center; gap: 20px; }
+.badge { width: 76px; height: 76px; border-radius: 18px; background: #04213D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 42px; opacity: 0; }
+.htext { display: flex; flex-direction: column; gap: 2px; }
+.kick { font-family: "Inter", sans-serif; font-weight: 700; font-size: 20px; letter-spacing: .16em; text-transform: uppercase; color: #1556C4; opacity: 0; }
+.title { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 50px; line-height: 1.08; letter-spacing: -.02em; color: #0B1F3B; opacity: 0; white-space: nowrap; }
+.note { position: absolute; right: __MX__px; top: 124px; height: 56px; padding: 0 24px 0 16px; border-radius: 28px; display: flex; align-items: center; gap: 12px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 25px; opacity: 0; border: 2px solid; background: #FFFFFF; white-space: nowrap; }
+.note .ni { width: 30px; height: 30px; display: inline-flex; } .note .ni svg { width: 30px; height: 30px; }
+.n-blue { color: #1556C4; border-color: #BCD3F7; } .n-amber { color: #8F5508; border-color: #F3C77E; background: #FEF6E8; }
+.n-rose { color: #B42645; border-color: #F2B3C2; background: #FDEFF2; } .n-green { color: #13875A; border-color: #A9DEC6; }
+
+/* the app frame: a white card; the recording lives in #world (plate space) behind a virtual camera */
+#frame { position: absolute; left: __FX__px; top: __FY__px; width: __FW__px; height: __FH__px; border-radius: 18px; background: #FFFFFF; box-shadow: 0 1px 2px rgba(11,31,59,.06), 0 18px 48px rgba(11,31,59,.12); outline: 1px solid #DCE5F1; overflow: hidden; }
+#vp { position: absolute; inset: 0; overflow: hidden; border-radius: 18px; }
+#world { position: absolute; left: 0; top: 0; width: __PW__px; height: __PH__px; transform-origin: 0 0; }
+.plate { position: absolute; left: 0; top: 0; width: __PW__px; height: __PH__px; }
+.ring { position: absolute; opacity: 0; pointer-events: none; }
+.click { position: absolute; border-radius: 50%; border-style: solid; border-color: #1D6DE8; opacity: 0; }
+
+/* recap card (replaces the recording inside the frame) */
+#recap { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 100px; gap: 26px; opacity: 0; background: #FFFFFF; }
+#recap .rl { display: flex; align-items: center; gap: 22px; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 40px; line-height: 1.2; color: #0B1F3B; opacity: 0; }
+#recap .rl b { color: #1D6DE8; font-weight: 700; }
+#recap .ck { flex: 0 0 auto; width: 52px; height: 52px; border-radius: 50%; background: #1BA571; display: inline-flex; align-items: center; justify-content: center; }
+#recap .ck svg { width: 30px; height: 30px; }
+#next { margin-top: 18px; align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; padding: 18px 30px; border-radius: 16px; background: #04213D; color: #FFFFFF; font-family: "Inter", sans-serif; font-weight: 700; font-size: 32px; opacity: 0; }
+#next .arr { color: #7ED8FF; }
+
+/* cold open: the viewer's question */
+#cold { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; opacity: 0; }
+#cold .ck2 { font-family: "Inter", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: .16em; text-transform: uppercase; color: #1556C4; }
+#cold .q { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 84px; line-height: 1.1; letter-spacing: -.02em; text-align: center; color: #0B1F3B; max-width: 1400px; }
+#cold .q em { font-style: normal; color: #1D6DE8; }
+
+/* captions: dark pill under the frame, 2 lines max, brand terms in sky */
+#caps { position: absolute; inset: 0; pointer-events: none; }
+.cap { position: absolute; left: 0; right: 0; bottom: 26px; display: flex; justify-content: center; opacity: 0; }
+.capin { max-width: __CAPW__px; padding: 12px 30px 14px; border-radius: 16px; background: #1A334D; color: #FFFFFF; font-family: "Inter", sans-serif; font-weight: 600; font-size: 38px; line-height: 1.28; text-align: center; text-wrap: balance; }
+.capin .k { color: #7ED8FF; }

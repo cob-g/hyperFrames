@@ -1,0 +1,15 @@
+/* ---- improved v8: keep the v8 layering (takeovers cover the bubble) + the new effects ---- */
+#bub { z-index: 8; }
+.spark { position: absolute; border-radius: 50%; background: #fff3b0; box-shadow: 0 0 10px 2px rgba(__ARGB__, 0.9); opacity: 0; z-index: 5; }
+.c-head { position: absolute; left: 0; top: 0; z-index: 1; }
+.c-head i { position: absolute; left: -11px; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: #fff6cf; box-shadow: 0 0 22px 8px rgba(__ARGB__, 0.75); }
+.track .shim { position: absolute; left: 0; top: 0; bottom: 0; width: 70px; opacity: 0; transform-origin: 0 50%;
+  background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.75) 60%, rgba(255,255,255,0)); }
+.desat { position: absolute; inset: 0; background: #7a7a7a; mix-blend-mode: saturation; opacity: 0; z-index: 2; }
+.gloss2 { position: absolute; top: -10%; bottom: -10%; left: 0; width: 45%; z-index: 4; pointer-events: none; transform: skewX(-18deg);
+  background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.32) 50%, rgba(255,255,255,0)); }
+.tpulse { position: absolute; width: 150px; height: 150px; border-radius: 36px; border: 3px solid __ACCENT__; opacity: 0; z-index: 1; }
+.rc-pill { position: absolute; display: flex; align-items: center; justify-content: center; gap: 10px; height: 52px; border-radius: 26px; opacity: 0;
+  background: rgba(18, 19, 26, 0.92); color: #e9ebf0; border: 2px solid rgba(255,255,255,0.12); font-weight: 800; font-size: 22px; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; box-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+.rc-pill b { font-weight: 900; color: inherit; opacity: 0.7; }
+.rc-pill svg { width: 22px; height: 22px; stroke: currentColor; }

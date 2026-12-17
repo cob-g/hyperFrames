@@ -1,0 +1,792 @@
+[
+  {
+    "text": "Number",
+    "start": 0.45,
+    "end": 0.52
+  },
+  {
+    "text": "one",
+    "start": 0.52,
+    "end": 0.78
+  },
+  {
+    "text": "is",
+    "start": 0.78,
+    "end": 0.95
+  },
+  {
+    "text": "your",
+    "start": 0.95,
+    "end": 1.22
+  },
+  {
+    "text": "primary",
+    "start": 1.35,
+    "end": 1.91
+  },
+  {
+    "text": "strategy.",
+    "start": 1.91,
+    "end": 2.72
+  },
+  {
+    "text": "What",
+    "start": 2.87,
+    "end": 2.98
+  },
+  {
+    "text": "type",
+    "start": 3.17,
+    "end": 3.24
+  },
+  {
+    "text": "of",
+    "start": 3.24,
+    "end": 3.37
+  },
+  {
+    "text": "project",
+    "start": 3.37,
+    "end": 3.81
+  },
+  {
+    "text": "are",
+    "start": 3.81,
+    "end": 3.95
+  },
+  {
+    "text": "you",
+    "start": 4.1,
+    "end": 4.24
+  },
+  {
+    "text": "choosing",
+    "start": 4.24,
+    "end": 4.77
+  },
+  {
+    "text": "to",
+    "start": 4.77,
+    "end": 4.9
+  },
+  {
+    "text": "focus",
+    "start": 4.9,
+    "end": 5.2
+  },
+  {
+    "text": "on?",
+    "start": 5.36,
+    "end": 5.61
+  },
+  {
+    "text": "Number",
+    "start": 5.61,
+    "end": 6.07
+  },
+  {
+    "text": "two",
+    "start": 6.07,
+    "end": 6.23
+  },
+  {
+    "text": "is",
+    "start": 6.24,
+    "end": 6.35
+  },
+  {
+    "text": "the",
+    "start": 6.35,
+    "end": 6.56
+  },
+  {
+    "text": "property",
+    "start": 6.56,
+    "end": 7.11
+  },
+  {
+    "text": "type.",
+    "start": 7.11,
+    "end": 7.63
+  },
+  {
+    "text": "What",
+    "start": 7.79,
+    "end": 7.85
+  },
+  {
+    "text": "kind",
+    "start": 7.85,
+    "end": 8.09
+  },
+  {
+    "text": "of",
+    "start": 8.09,
+    "end": 8.16
+  },
+  {
+    "text": "dwelling",
+    "start": 8.16,
+    "end": 8.6
+  },
+  {
+    "text": "or",
+    "start": 8.6,
+    "end": 8.74
+  },
+  {
+    "text": "site",
+    "start": 8.76,
+    "end": 9.12
+  },
+  {
+    "text": "will",
+    "start": 9.27,
+    "end": 9.37
+  },
+  {
+    "text": "actually",
+    "start": 9.57,
+    "end": 9.87
+  },
+  {
+    "text": "suit",
+    "start": 9.87,
+    "end": 10.12
+  },
+  {
+    "text": "that",
+    "start": 10.12,
+    "end": 10.34
+  },
+  {
+    "text": "strategy?",
+    "start": 10.5,
+    "end": 11.08
+  },
+  {
+    "text": "Number",
+    "start": 11.08,
+    "end": 11.53
+  },
+  {
+    "text": "three",
+    "start": 11.53,
+    "end": 11.83
+  },
+  {
+    "text": "is",
+    "start": 11.83,
+    "end": 11.96
+  },
+  {
+    "text": "your",
+    "start": 11.96,
+    "end": 12.22
+  },
+  {
+    "text": "indicative",
+    "start": 12.22,
+    "end": 12.81
+  },
+  {
+    "text": "acquisition",
+    "start": 12.9,
+    "end": 13.42
+  },
+  {
+    "text": "price",
+    "start": 13.81,
+    "end": 13.97
+  },
+  {
+    "text": "range.",
+    "start": 14.02,
+    "end": 14.62
+  },
+  {
+    "text": "It",
+    "start": 14.62,
+    "end": 14.845
+  },
+  {
+    "text": "needs",
+    "start": 14.845,
+    "end": 15.07
+  },
+  {
+    "text": "to",
+    "start": 15.07,
+    "end": 15.09
+  },
+  {
+    "text": "make",
+    "start": 15.09,
+    "end": 15.3
+  },
+  {
+    "text": "sense",
+    "start": 15.3,
+    "end": 15.6
+  },
+  {
+    "text": "in",
+    "start": 15.6,
+    "end": 15.72
+  },
+  {
+    "text": "the",
+    "start": 15.72,
+    "end": 15.85
+  },
+  {
+    "text": "context",
+    "start": 16,
+    "end": 16.32
+  },
+  {
+    "text": "of",
+    "start": 16.32,
+    "end": 16.545
+  },
+  {
+    "text": "your",
+    "start": 16.545,
+    "end": 16.77
+  },
+  {
+    "text": "available",
+    "start": 16.77,
+    "end": 17.26
+  },
+  {
+    "text": "capital",
+    "start": 17.26,
+    "end": 17.54
+  },
+  {
+    "text": "and",
+    "start": 17.7,
+    "end": 17.89
+  },
+  {
+    "text": "potential",
+    "start": 17.89,
+    "end": 18.38
+  },
+  {
+    "text": "funding.",
+    "start": 18.42,
+    "end": 19.12
+  },
+  {
+    "text": "Number",
+    "start": 19.12,
+    "end": 19.57
+  },
+  {
+    "text": "four",
+    "start": 19.57,
+    "end": 19.8
+  },
+  {
+    "text": "is",
+    "start": 19.8,
+    "end": 19.93
+  },
+  {
+    "text": "the",
+    "start": 19.93,
+    "end": 20.12
+  },
+  {
+    "text": "opportunity",
+    "start": 20.12,
+    "end": 20.84
+  },
+  {
+    "text": "itself.",
+    "start": 20.9,
+    "end": 21.46
+  },
+  {
+    "text": "What",
+    "start": 21.67,
+    "end": 21.73
+  },
+  {
+    "text": "characteristics",
+    "start": 21.97,
+    "end": 22.51
+  },
+  {
+    "text": "could",
+    "start": 22.51,
+    "end": 22.74
+  },
+  {
+    "text": "allow",
+    "start": 22.9,
+    "end": 23.03
+  },
+  {
+    "text": "you",
+    "start": 23.03,
+    "end": 23.2
+  },
+  {
+    "text": "to",
+    "start": 23.2,
+    "end": 23.25
+  },
+  {
+    "text": "create",
+    "start": 23.38,
+    "end": 23.86
+  },
+  {
+    "text": "value?",
+    "start": 24.25,
+    "end": 24.65
+  },
+  {
+    "text": "And",
+    "start": 24.87,
+    "end": 24.94
+  },
+  {
+    "text": "number",
+    "start": 25.17,
+    "end": 25.39
+  },
+  {
+    "text": "five",
+    "start": 25.39,
+    "end": 25.69
+  },
+  {
+    "text": "is",
+    "start": 25.69,
+    "end": 25.82
+  },
+  {
+    "text": "your",
+    "start": 25.83,
+    "end": 26.14
+  },
+  {
+    "text": "non-negotiables,",
+    "start": 26.14,
+    "end": 27.44
+  },
+  {
+    "text": "the",
+    "start": 27.59,
+    "end": 27.67
+  },
+  {
+    "text": "conditions",
+    "start": 27.89,
+    "end": 28.44
+  },
+  {
+    "text": "that",
+    "start": 28.44,
+    "end": 28.66
+  },
+  {
+    "text": "tell",
+    "start": 28.82,
+    "end": 29.07
+  },
+  {
+    "text": "you",
+    "start": 29.07,
+    "end": 29.17
+  },
+  {
+    "text": "to",
+    "start": 29.3,
+    "end": 29.45
+  },
+  {
+    "text": "pause",
+    "start": 29.45,
+    "end": 29.78
+  },
+  {
+    "text": "or",
+    "start": 29.87,
+    "end": 29.99
+  },
+  {
+    "text": "walk",
+    "start": 30.17,
+    "end": 30.27
+  },
+  {
+    "text": "away.",
+    "start": 30.38,
+    "end": 30.92
+  },
+  {
+    "text": "Together,",
+    "start": 31.37,
+    "end": 31.64
+  },
+  {
+    "text": "these",
+    "start": 31.64,
+    "end": 32
+  },
+  {
+    "text": "five",
+    "start": 32,
+    "end": 32.14
+  },
+  {
+    "text": "elements",
+    "start": 32.3,
+    "end": 32.87
+  },
+  {
+    "text": "become",
+    "start": 32.87,
+    "end": 33.26
+  },
+  {
+    "text": "your",
+    "start": 33.26,
+    "end": 33.65
+  },
+  {
+    "text": "first",
+    "start": 33.65,
+    "end": 33.94
+  },
+  {
+    "text": "filter.",
+    "start": 33.99,
+    "end": 34.66
+  },
+  {
+    "text": "We",
+    "start": 34.66,
+    "end": 34.81
+  },
+  {
+    "text": "are",
+    "start": 34.81,
+    "end": 34.96
+  },
+  {
+    "text": "not",
+    "start": 35.11,
+    "end": 35.14
+  },
+  {
+    "text": "trying",
+    "start": 35.14,
+    "end": 35.49
+  },
+  {
+    "text": "to",
+    "start": 35.49,
+    "end": 35.61
+  },
+  {
+    "text": "prove",
+    "start": 35.61,
+    "end": 35.88
+  },
+  {
+    "text": "a",
+    "start": 35.88,
+    "end": 36.04
+  },
+  {
+    "text": "deal",
+    "start": 36.04,
+    "end": 36.28
+  },
+  {
+    "text": "is",
+    "start": 36.28,
+    "end": 36.73
+  },
+  {
+    "text": "profitable",
+    "start": 36.73,
+    "end": 37.08
+  },
+  {
+    "text": "at",
+    "start": 37.08,
+    "end": 37.21
+  },
+  {
+    "text": "this",
+    "start": 37.21,
+    "end": 37.48
+  },
+  {
+    "text": "stage.",
+    "start": 37.48,
+    "end": 38.01
+  },
+  {
+    "text": "We're",
+    "start": 38.17,
+    "end": 38.36
+  },
+  {
+    "text": "defining",
+    "start": 38.49,
+    "end": 38.89
+  },
+  {
+    "text": "what",
+    "start": 38.89,
+    "end": 39.14
+  },
+  {
+    "text": "deserves",
+    "start": 39.14,
+    "end": 39.68
+  },
+  {
+    "text": "a",
+    "start": 39.68,
+    "end": 39.74
+  },
+  {
+    "text": "closer",
+    "start": 39.74,
+    "end": 40.1
+  },
+  {
+    "text": "look.",
+    "start": 40.14,
+    "end": 40.64
+  },
+  {
+    "text": "This",
+    "start": 40.79,
+    "end": 40.88
+  },
+  {
+    "text": "is",
+    "start": 40.88,
+    "end": 41.09
+  },
+  {
+    "text": "where",
+    "start": 41.09,
+    "end": 41.31
+  },
+  {
+    "text": "I'd",
+    "start": 41.31,
+    "end": 41.49
+  },
+  {
+    "text": "like",
+    "start": 41.49,
+    "end": 41.73
+  },
+  {
+    "text": "you",
+    "start": 41.73,
+    "end": 41.87
+  },
+  {
+    "text": "to",
+    "start": 42.02,
+    "end": 42.03
+  },
+  {
+    "text": "make",
+    "start": 42.03,
+    "end": 42.27
+  },
+  {
+    "text": "a",
+    "start": 42.27,
+    "end": 42.33
+  },
+  {
+    "text": "deliberate",
+    "start": 42.33,
+    "end": 42.94
+  },
+  {
+    "text": "choice.",
+    "start": 42.95,
+    "end": 43.46
+  },
+  {
+    "text": "Which",
+    "start": 43.71,
+    "end": 43.87
+  },
+  {
+    "text": "one",
+    "start": 44.01,
+    "end": 44.05
+  },
+  {
+    "text": "strategy",
+    "start": 44.05,
+    "end": 44.56
+  },
+  {
+    "text": "are",
+    "start": 44.56,
+    "end": 44.66
+  },
+  {
+    "text": "you",
+    "start": 44.66,
+    "end": 44.76
+  },
+  {
+    "text": "going",
+    "start": 44.76,
+    "end": 44.96
+  },
+  {
+    "text": "to",
+    "start": 44.96,
+    "end": 45.08
+  },
+  {
+    "text": "focus",
+    "start": 45.08,
+    "end": 45.5
+  },
+  {
+    "text": "on",
+    "start": 45.5,
+    "end": 45.68
+  },
+  {
+    "text": "for",
+    "start": 45.83,
+    "end": 45.88
+  },
+  {
+    "text": "this",
+    "start": 46.13,
+    "end": 46.15
+  },
+  {
+    "text": "deal",
+    "start": 46.15,
+    "end": 46.42
+  },
+  {
+    "text": "cycle?",
+    "start": 46.42,
+    "end": 46.91
+  },
+  {
+    "text": "You",
+    "start": 47.13,
+    "end": 47.19
+  },
+  {
+    "text": "may",
+    "start": 47.19,
+    "end": 47.43
+  },
+  {
+    "text": "be",
+    "start": 47.43,
+    "end": 47.54
+  },
+  {
+    "text": "interested",
+    "start": 47.54,
+    "end": 48.19
+  },
+  {
+    "text": "in",
+    "start": 48.36,
+    "end": 48.38
+  },
+  {
+    "text": "several,",
+    "start": 48.38,
+    "end": 48.88
+  },
+  {
+    "text": "but",
+    "start": 48.88,
+    "end": 49.33
+  },
+  {
+    "text": "spreading",
+    "start": 49.33,
+    "end": 49.45
+  },
+  {
+    "text": "your",
+    "start": 49.45,
+    "end": 49.64
+  },
+  {
+    "text": "attention",
+    "start": 49.64,
+    "end": 50.08
+  },
+  {
+    "text": "across",
+    "start": 50.08,
+    "end": 50.57
+  },
+  {
+    "text": "all",
+    "start": 50.57,
+    "end": 50.81
+  },
+  {
+    "text": "of",
+    "start": 50.81,
+    "end": 50.95
+  },
+  {
+    "text": "them",
+    "start": 50.98,
+    "end": 51.22
+  },
+  {
+    "text": "makes",
+    "start": 51.47,
+    "end": 51.62
+  },
+  {
+    "text": "it",
+    "start": 51.62,
+    "end": 51.77
+  },
+  {
+    "text": "harder",
+    "start": 51.77,
+    "end": 52.1
+  },
+  {
+    "text": "to",
+    "start": 52.1,
+    "end": 52.22
+  },
+  {
+    "text": "build",
+    "start": 52.22,
+    "end": 52.52
+  },
+  {
+    "text": "momentum.",
+    "start": 52.52,
+    "end": 53.22
+  }
+]

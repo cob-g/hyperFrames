@@ -1,0 +1,677 @@
+[
+  {
+    "text": "Here",
+    "start": 0.15,
+    "end": 0.33
+  },
+  {
+    "text": "are",
+    "start": 0.49,
+    "end": 0.58
+  },
+  {
+    "text": "five",
+    "start": 0.58,
+    "end": 0.77
+  },
+  {
+    "text": "useful",
+    "start": 0.95,
+    "end": 1.4
+  },
+  {
+    "text": "prompts.",
+    "start": 1.4,
+    "end": 2.26
+  },
+  {
+    "text": "First,",
+    "start": 3.05,
+    "end": 3.56
+  },
+  {
+    "text": "what",
+    "start": 3.56,
+    "end": 3.8
+  },
+  {
+    "text": "is",
+    "start": 3.84,
+    "end": 3.95
+  },
+  {
+    "text": "the",
+    "start": 3.95,
+    "end": 4
+  },
+  {
+    "text": "current",
+    "start": 4.14,
+    "end": 4.5
+  },
+  {
+    "text": "price",
+    "start": 4.61,
+    "end": 4.83
+  },
+  {
+    "text": "guide",
+    "start": 4.83,
+    "end": 5.32
+  },
+  {
+    "text": "or",
+    "start": 5.32,
+    "end": 5.47
+  },
+  {
+    "text": "the",
+    "start": 5.48,
+    "end": 5.55
+  },
+  {
+    "text": "price",
+    "start": 5.55,
+    "end": 5.92
+  },
+  {
+    "text": "expectations",
+    "start": 6.17,
+    "end": 6.72
+  },
+  {
+    "text": "you",
+    "start": 6.72,
+    "end": 6.91
+  },
+  {
+    "text": "can",
+    "start": 7.05,
+    "end": 7.2
+  },
+  {
+    "text": "share?",
+    "start": 7.27,
+    "end": 7.88
+  },
+  {
+    "text": "Second,",
+    "start": 8.37,
+    "end": 8.52
+  },
+  {
+    "text": "how",
+    "start": 8.52,
+    "end": 8.7
+  },
+  {
+    "text": "has",
+    "start": 8.87,
+    "end": 8.96
+  },
+  {
+    "text": "the",
+    "start": 8.96,
+    "end": 9.16
+  },
+  {
+    "text": "campaign",
+    "start": 9.16,
+    "end": 9.77
+  },
+  {
+    "text": "progressed",
+    "start": 9.77,
+    "end": 10.13
+  },
+  {
+    "text": "and",
+    "start": 10.68,
+    "end": 10.75
+  },
+  {
+    "text": "what",
+    "start": 10.75,
+    "end": 10.91
+  },
+  {
+    "text": "buyer",
+    "start": 10.91,
+    "end": 11.32
+  },
+  {
+    "text": "feedback",
+    "start": 11.53,
+    "end": 11.78
+  },
+  {
+    "text": "are",
+    "start": 11.85,
+    "end": 12.06
+  },
+  {
+    "text": "you",
+    "start": 12.06,
+    "end": 12.27
+  },
+  {
+    "text": "able",
+    "start": 12.41,
+    "end": 12.56
+  },
+  {
+    "text": "to",
+    "start": 12.7,
+    "end": 12.73
+  },
+  {
+    "text": "discuss?",
+    "start": 12.73,
+    "end": 13.52
+  },
+  {
+    "text": "Third,",
+    "start": 13.67,
+    "end": 13.99
+  },
+  {
+    "text": "what",
+    "start": 14.01,
+    "end": 14.26
+  },
+  {
+    "text": "do",
+    "start": 14.26,
+    "end": 14.31
+  },
+  {
+    "text": "you",
+    "start": 14.47,
+    "end": 14.59
+  },
+  {
+    "text": "know",
+    "start": 14.59,
+    "end": 14.86
+  },
+  {
+    "text": "about",
+    "start": 14.86,
+    "end": 15.19
+  },
+  {
+    "text": "the",
+    "start": 15.3,
+    "end": 15.4
+  },
+  {
+    "text": "property",
+    "start": 15.4,
+    "end": 15.73
+  },
+  {
+    "text": "condition,",
+    "start": 16.28,
+    "end": 16.7
+  },
+  {
+    "text": "improvements",
+    "start": 17.13,
+    "end": 17.51
+  },
+  {
+    "text": "or",
+    "start": 17.63,
+    "end": 17.65
+  },
+  {
+    "text": "reports",
+    "start": 17.65,
+    "end": 18.13
+  },
+  {
+    "text": "available?",
+    "start": 18.13,
+    "end": 19.04
+  },
+  {
+    "text": "Fourth,",
+    "start": 19.45,
+    "end": 19.58
+  },
+  {
+    "text": "when",
+    "start": 19.58,
+    "end": 19.82
+  },
+  {
+    "text": "could",
+    "start": 19.99,
+    "end": 20.19
+  },
+  {
+    "text": "I",
+    "start": 20.19,
+    "end": 20.26
+  },
+  {
+    "text": "inspect",
+    "start": 20.26,
+    "end": 20.71
+  },
+  {
+    "text": "and",
+    "start": 20.82,
+    "end": 20.93
+  },
+  {
+    "text": "are",
+    "start": 20.95,
+    "end": 20.98
+  },
+  {
+    "text": "there",
+    "start": 21.09,
+    "end": 21.34
+  },
+  {
+    "text": "any",
+    "start": 21.34,
+    "end": 21.68
+  },
+  {
+    "text": "relevant",
+    "start": 21.8,
+    "end": 22.22
+  },
+  {
+    "text": "timing",
+    "start": 22.22,
+    "end": 22.66
+  },
+  {
+    "text": "or",
+    "start": 22.66,
+    "end": 22.78
+  },
+  {
+    "text": "settlement",
+    "start": 22.78,
+    "end": 23.37
+  },
+  {
+    "text": "preferences?",
+    "start": 23.52,
+    "end": 24.56
+  },
+  {
+    "text": "Fifth,",
+    "start": 24.71,
+    "end": 25.05
+  },
+  {
+    "text": "what",
+    "start": 25.05,
+    "end": 25.33
+  },
+  {
+    "text": "recent",
+    "start": 25.33,
+    "end": 25.75
+  },
+  {
+    "text": "comparable",
+    "start": 25.75,
+    "end": 26.44
+  },
+  {
+    "text": "sales",
+    "start": 26.44,
+    "end": 26.76
+  },
+  {
+    "text": "or",
+    "start": 26.8,
+    "end": 26.86
+  },
+  {
+    "text": "buyer",
+    "start": 26.86,
+    "end": 27.32
+  },
+  {
+    "text": "activity",
+    "start": 27.32,
+    "end": 27.74
+  },
+  {
+    "text": "do",
+    "start": 27.85,
+    "end": 27.99
+  },
+  {
+    "text": "you",
+    "start": 28.17,
+    "end": 28.2
+  },
+  {
+    "text": "think",
+    "start": 28.2,
+    "end": 28.54
+  },
+  {
+    "text": "are",
+    "start": 28.68,
+    "end": 28.76
+  },
+  {
+    "text": "most",
+    "start": 28.76,
+    "end": 28.91
+  },
+  {
+    "text": "relevant",
+    "start": 29.04,
+    "end": 29.59
+  },
+  {
+    "text": "to",
+    "start": 29.59,
+    "end": 29.68
+  },
+  {
+    "text": "this",
+    "start": 30.01,
+    "end": 30.02
+  },
+  {
+    "text": "property?",
+    "start": 30.02,
+    "end": 30.81
+  },
+  {
+    "text": "Listen",
+    "start": 31.03,
+    "end": 31.25
+  },
+  {
+    "text": "carefully",
+    "start": 31.37,
+    "end": 31.67
+  },
+  {
+    "text": "after",
+    "start": 31.83,
+    "end": 32.12
+  },
+  {
+    "text": "each",
+    "start": 32.12,
+    "end": 32.32
+  },
+  {
+    "text": "answer.",
+    "start": 32.37,
+    "end": 32.82
+  },
+  {
+    "text": "A",
+    "start": 32.82,
+    "end": 33.11
+  },
+  {
+    "text": "good",
+    "start": 33.11,
+    "end": 33.33
+  },
+  {
+    "text": "follow-up",
+    "start": 33.45,
+    "end": 34
+  },
+  {
+    "text": "might",
+    "start": 34,
+    "end": 34.38
+  },
+  {
+    "text": "be,",
+    "start": 34.38,
+    "end": 34.63
+  },
+  {
+    "text": "is",
+    "start": 34.74,
+    "end": 34.78
+  },
+  {
+    "text": "there",
+    "start": 34.78,
+    "end": 34.9
+  },
+  {
+    "text": "a",
+    "start": 35.01,
+    "end": 35.12
+  },
+  {
+    "text": "document",
+    "start": 35.12,
+    "end": 35.41
+  },
+  {
+    "text": "that",
+    "start": 35.72,
+    "end": 35.82
+  },
+  {
+    "text": "supports",
+    "start": 35.82,
+    "end": 36.14
+  },
+  {
+    "text": "that",
+    "start": 36.14,
+    "end": 36.58
+  },
+  {
+    "text": "or",
+    "start": 36.58,
+    "end": 37.28
+  },
+  {
+    "text": "could",
+    "start": 37.28,
+    "end": 37.6
+  },
+  {
+    "text": "you",
+    "start": 37.74,
+    "end": 37.92
+  },
+  {
+    "text": "clarify",
+    "start": 37.93,
+    "end": 38.51
+  },
+  {
+    "text": "the",
+    "start": 38.51,
+    "end": 38.75
+  },
+  {
+    "text": "timing?",
+    "start": 38.75,
+    "end": 39.5
+  },
+  {
+    "text": "Keep",
+    "start": 39.67,
+    "end": 39.77
+  },
+  {
+    "text": "the",
+    "start": 39.77,
+    "end": 40.01
+  },
+  {
+    "text": "conversation",
+    "start": 40.01,
+    "end": 40.7
+  },
+  {
+    "text": "natural",
+    "start": 40.7,
+    "end": 41.14
+  },
+  {
+    "text": "rather",
+    "start": 41.14,
+    "end": 41.46
+  },
+  {
+    "text": "than",
+    "start": 41.52,
+    "end": 41.73
+  },
+  {
+    "text": "reading",
+    "start": 41.73,
+    "end": 42.28
+  },
+  {
+    "text": "10",
+    "start": 42.28,
+    "end": 42.51
+  },
+  {
+    "text": "rapid-fire",
+    "start": 42.51,
+    "end": 43.19
+  },
+  {
+    "text": "questions.",
+    "start": 43.19,
+    "end": 43.86
+  },
+  {
+    "text": "If",
+    "start": 43.86,
+    "end": 44.15
+  },
+  {
+    "text": "the",
+    "start": 44.15,
+    "end": 44.28
+  },
+  {
+    "text": "answer",
+    "start": 44.49,
+    "end": 44.63
+  },
+  {
+    "text": "changes",
+    "start": 44.63,
+    "end": 45.04
+  },
+  {
+    "text": "your",
+    "start": 45.04,
+    "end": 45.24
+  },
+  {
+    "text": "preliminary",
+    "start": 45.24,
+    "end": 45.88
+  },
+  {
+    "text": "assessment,",
+    "start": 45.91,
+    "end": 46.64
+  },
+  {
+    "text": "note",
+    "start": 46.76,
+    "end": 46.9
+  },
+  {
+    "text": "that",
+    "start": 46.9,
+    "end": 46.99
+  },
+  {
+    "text": "specifically.",
+    "start": 47.61,
+    "end": 48.16
+  },
+  {
+    "text": "Where",
+    "start": 48.31,
+    "end": 48.5
+  },
+  {
+    "text": "a",
+    "start": 48.5,
+    "end": 48.65
+  },
+  {
+    "text": "question",
+    "start": 48.65,
+    "end": 48.94
+  },
+  {
+    "text": "is",
+    "start": 49.11,
+    "end": 49.24
+  },
+  {
+    "text": "outside",
+    "start": 49.24,
+    "end": 49.6
+  },
+  {
+    "text": "the",
+    "start": 49.75,
+    "end": 49.83
+  },
+  {
+    "text": "agent's",
+    "start": 49.91,
+    "end": 50.38
+  },
+  {
+    "text": "expertise,",
+    "start": 50.92,
+    "end": 51.15
+  },
+  {
+    "text": "take",
+    "start": 51.15,
+    "end": 51.37
+  },
+  {
+    "text": "it",
+    "start": 51.46,
+    "end": 51.51
+  },
+  {
+    "text": "to",
+    "start": 51.51,
+    "end": 51.61
+  },
+  {
+    "text": "the",
+    "start": 51.61,
+    "end": 51.78
+  },
+  {
+    "text": "appropriate",
+    "start": 51.78,
+    "end": 52.36
+  },
+  {
+    "text": "professional.",
+    "start": 52.36,
+    "end": 53.04
+  }
+]

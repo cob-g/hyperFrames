@@ -1,0 +1,59 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "Pero,",
+   "start": 0.54,
+   "end": 0.86,
+   "nucleus": 0.62
+  },
+  {
+   "text": "sino",
+   "start": 1.5,
+   "end": 1.76,
+   "nucleus": 1.58
+  },
+  {
+   "text": "yung",
+   "start": 1.78,
+   "end": 1.92,
+   "nucleus": 1.78
+  },
+  {
+   "text": "unang",
+   "start": 2.1,
+   "end": 2.48,
+   "nucleus": 2.1
+  },
+  {
+   "text": "nag-share",
+   "start": 2.56,
+   "end": 3.3,
+   "nucleus": 2.62
+  },
+  {
+   "text": "ng",
+   "start": 4.0,
+   "end": 4.16,
+   "nucleus": 4.0
+  },
+  {
+   "text": "gospel",
+   "start": 4.22,
+   "end": 4.62,
+   "nucleus": 4.3
+  },
+  {
+   "text": "sa",
+   "start": 4.68,
+   "end": 4.76,
+   "nucleus": 4.74
+  },
+  {
+   "text": "kanya?",
+   "start": 4.8,
+   "end": 5.1,
+   "nucleus": 4.86
+  }
+ ]
+}

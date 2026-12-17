@@ -1,0 +1,82 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [
+  1920,
+  1080,
+  0,
+  0
+ ],
+ "plates": {
+  "top": [
+   0.5,
+   20.5,
+   1
+  ],
+  "low": [
+   44.5,
+   62.8,
+   1
+  ],
+  "open": [
+   24.5,
+   41.5,
+   1
+  ],
+  "situation": [
+   64.5,
+   79.5,
+   1
+  ],
+  "top2": [
+   81.5,
+   98.0,
+   1
+  ]
+ },
+ "patches": [
+  {
+   "plate": "top",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "situation",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  },
+  {
+   "plate": "top2",
+   "fill": [
+    1540,
+    14,
+    1712,
+    80
+   ],
+   "colorAt": [
+    1525,
+    46
+   ],
+   "why": "account name and avatar"
+  }
+ ],
+ "upscale": 2,
+ "out": "assets/plates"
+}

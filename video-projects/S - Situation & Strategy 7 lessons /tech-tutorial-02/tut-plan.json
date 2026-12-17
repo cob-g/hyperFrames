@@ -1,0 +1,371 @@
+{
+ "title": "The personality questionnaire",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "q1",
+  "q5",
+  "q12",
+  "q19",
+  "q30",
+  "q30sel",
+  "result",
+  "situation",
+  "strategy"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1551
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Tutorial 02",
+  "question": "What is the personality questionnaire <em>really</em> for?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   814,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 75.56,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 4.3,
+    "kicker": "Tutorial 02 \u00b7 Part 1",
+    "title": "The personality <em>questionnaire</em>",
+    "sub": "the first part of your situation profile",
+    "subAt": 0.5
+   },
+   {
+    "t": 32.9,
+    "until": 38.85,
+    "kicker": "Choose what feels most like you",
+    "title": "Don't <em>predict</em> the best&nbsp;answer",
+    "sub": "That would defeat the purpose.",
+    "subAt": 37.61
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    397,
+    440,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 75.4,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "archetype",
+   "archetype.",
+   "archetype,"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "PropTix,": "Proptix,"
+  },
+  "contextFixes": {
+   "select See": "See",
+   "See my": "My",
+   "My full": "Full",
+   "Full property": "Property",
+   "Property operator": "Operator",
+   "Operator report": "Report",
+   "select Next,": "Next:"
+  },
+  "splitAt": [
+   5.86,
+   17.62,
+   44.33,
+   47.61,
+   61.01,
+   63.03,
+   71.13
+  ]
+ },
+ "recap": {
+  "at": 73.25,
+  "hold": 5.25,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 44,
+  "lines": [
+   "<b>30 questions</b>: choose what feels most like you",
+   "Select <b>Complete Assessment</b> to see your result",
+   "Your <b>archetype</b> may shape your strategy"
+  ],
+  "next": "Next: Part 2 \u00b7 Situation"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "q1",
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 5.04,
+   "ring": "qPill",
+   "until": 6.9,
+   "_": "You'll see 30 questions"
+  },
+  {
+   "t": 7.16,
+   "ring": "profHead",
+   "until": 8.7,
+   "_": "your property operator style"
+  },
+  {
+   "t": 10.2,
+   "ring": "profSub",
+   "until": 11.55,
+   "_": "a compass archetype (where you naturally point, the direction)"
+  },
+  {
+   "t": 14.12,
+   "rings": [
+    "optA",
+    "optB",
+    "optC",
+    "optD"
+   ],
+   "stagger": 0.14,
+   "until": 15.95,
+   "_": "no correct personality to aim for"
+  },
+  {
+   "t": 16.16,
+   "plate": "q5",
+   "_": "The purpose is to understand"
+  },
+  {
+   "t": 18.44,
+   "ring": "q5Text",
+   "until": 19.3,
+   "_": "how you prefer to make decisions"
+  },
+  {
+   "t": 19.3,
+   "plate": "q19"
+  },
+  {
+   "t": 19.48,
+   "ring": "q19Text",
+   "until": 20.9,
+   "_": "and handle uncertainty"
+  },
+  {
+   "t": 20.97,
+   "plate": "result",
+   "_": "so the platform can communicate"
+  },
+  {
+   "t": 21.81,
+   "ring": "resPara",
+   "until": 23.8,
+   "_": "communicate in a way that suits you"
+  },
+  {
+   "t": 23.9,
+   "plate": "strategy"
+  },
+  {
+   "t": 24.63,
+   "ring": "stratHead",
+   "until": 26.25,
+   "_": "and inform your strategy recommendation"
+  },
+  {
+   "t": 26.35,
+   "plate": "q12",
+   "_": "As you move through the questionnaire"
+  },
+  {
+   "t": 26.71,
+   "ring": "progress",
+   "until": 28.15,
+   "_": "move through"
+  },
+  {
+   "t": 28.25,
+   "ring": "q12Text",
+   "until": 29.4,
+   "_": "read each prompt"
+  },
+  {
+   "t": 29.45,
+   "plate": "q30"
+  },
+  {
+   "t": 29.75,
+   "click": "optA30",
+   "_": "and choose the option (recorded click on Q30)"
+  },
+  {
+   "t": 29.87,
+   "plate": "q30sel"
+  },
+  {
+   "t": 30.57,
+   "ring": "optA30",
+   "until": 32.6,
+   "_": "that feels most like you in practice"
+  },
+  {
+   "t": 41.47,
+   "ring": "btnComplete",
+   "until": 42.3,
+   "_": "select Complete Assessment"
+  },
+  {
+   "t": 41.9,
+   "click": "btnComplete"
+  },
+  {
+   "t": 42.02,
+   "plate": "result"
+  },
+  {
+   "t": 45.43,
+   "ring": "resTitle",
+   "until": 47.6,
+   "_": "a few additional ... questions (tiebreakers are not in the recording)"
+  },
+  {
+   "t": 48.39,
+   "ring": "resE",
+   "until": 50.4,
+   "_": "determine your primary archetype"
+  },
+  {
+   "t": 52.17,
+   "ring": "resPara",
+   "until": 53.9,
+   "_": "your personality result"
+  },
+  {
+   "t": 54.21,
+   "ring": "resE",
+   "until": 55.3,
+   "_": "including your archetype"
+  },
+  {
+   "t": 55.13,
+   "ring": "traitsHead",
+   "until": 58.3,
+   "_": "key traits"
+  },
+  {
+   "t": 55.45,
+   "cam": [
+    0,
+    461,
+    1920,
+    1541
+   ],
+   "s": 1,
+   "stay": true,
+   "_": "scroll down: strengths, blind spots, the buttons"
+  },
+  {
+   "t": 56.23,
+   "ring": "strengthsHead",
+   "until": 58.45,
+   "_": "property investment strengths"
+  },
+  {
+   "t": 58.55,
+   "ring": "weakHead",
+   "until": 60.4,
+   "_": "and potential blind spots (label: Weaknesses)"
+  },
+  {
+   "t": 61.01,
+   "ring": "btnReport",
+   "until": 64.6,
+   "_": "See My Full Property Operator Report"
+  },
+  {
+   "t": 63.17,
+   "click": "btnReport",
+   "_": "to download your report (the browser's download pop-up is not shown)"
+  },
+  {
+   "t": 66.07,
+   "ring": "btnNext",
+   "until": 66.5,
+   "_": "select Next: Situation"
+  },
+  {
+   "t": 66.53,
+   "click": "btnNext"
+  },
+  {
+   "t": 66.65,
+   "plate": "situation",
+   "cam": "BASE",
+   "dur": 0.01,
+   "_": "the Situation page opens (its button, under the resting cursor, sits below the frame)"
+  },
+  {
+   "t": 69.05,
+   "plate": "strategy",
+   "_": "Your archetype may also be reflected"
+  },
+  {
+   "t": 71.73,
+   "ring": "stratHead",
+   "until": 73.1,
+   "_": "in your written strategy recommendation"
+  }
+ ]
+}

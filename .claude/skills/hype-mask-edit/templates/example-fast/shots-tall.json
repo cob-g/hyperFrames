@@ -1,0 +1,10 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "out": "assets/shots",
+  "shots": [
+    {"id": "smoke-v", "src": "assets/footage/raw/pexels-14305787.mp4", "in": 16.6, "dur": 0.7, "grade": "moody"},
+    {"id": "throttle-v", "src": "assets/footage/raw/pexels-9606878.mp4", "in": 3.4, "dur": 0.8, "grade": "moody"}
+  ]
+}

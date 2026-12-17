@@ -1,0 +1,998 @@
+{
+ "_comment": "Operator Launchpad, Lesson 03: Build Your 90-Day Execution Plan. Built with proptix-editing-v5. Scene 12 spliced from source/scene12-retake-you-have-now-built.mov. Cover from cover/cover.json.",
+ "title": "Operator Launchpad, Lesson 03: Build Your 90-Day Execution Plan",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR LAUNCHPAD",
+  "label": "Operator Launchpad · Lesson 03",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "STRIDE",
+   "Orbit",
+   "Operator"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In the last lesson",
+   "headlineAt": "In the last lesson",
+   "kicker": "Your 90-day plan",
+   "headline": "From position to *plan*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Your strategy",
+       "icon": "target",
+       "at": "you reviewed your strategy"
+      },
+      {
+       "text": "Your resources",
+       "icon": "money",
+       "at": "the resources available"
+      },
+      {
+       "text": "Open questions",
+       "icon": "help",
+       "at": "the questions that still need"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Real progress",
+       "desc": "What it looks like in 90 days",
+       "icon": "target",
+       "at": "what meaningful progress"
+      },
+      {
+       "title": "Your measure",
+       "desc": "How you'll know",
+       "icon": "chart",
+       "at": "how you will measure it"
+      },
+      {
+       "title": "First move",
+       "desc": "What you'll do first",
+       "icon": "flag",
+       "at": "what you are going to do first"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "You might be searching",
+   "kicker": "In this lesson",
+   "headline": "A plan for your *stage*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Searching for a property",
+       "icon": "search",
+       "at": "You might be searching"
+      },
+      {
+       "title": "Assessing a live opportunity",
+       "icon": "docsearch",
+       "at": "assessing a live opportunity"
+      },
+      {
+       "title": "Arranging finance",
+       "icon": "money",
+       "at": "arranging finance"
+      },
+      {
+       "title": "Delivering a project",
+       "icon": "home",
+       "at": "already delivering a project"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "One primary outcome",
+       "icon": "target",
+       "at": "you'll have one primary outcome"
+      },
+      {
+       "title": "Three progress checkpoints",
+       "icon": "calendar",
+       "at": "three progress checkpoints"
+      },
+      {
+       "title": "A clear next commitment",
+       "icon": "flag",
+       "at": "a clear next commitment"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Before writing your plan",
+   "kicker": "Busy isn't progress",
+   "headline": "Outcomes, not *activity*",
+   "beats": [
+    {
+     "type": "strike",
+     "area": "left-top",
+     "at": "Being busy is not",
+     "label": "Being busy",
+     "strikeAt": "is not the same",
+     "leaveAt": "A strong 90-day plan"
+    },
+    {
+     "type": "chips",
+     "layout": "stack",
+     "area": [
+      1150,
+      0,
+      530,
+      300
+     ],
+     "items": [
+      {
+       "text": "10 inspections, unclear criteria",
+       "icon": "home",
+       "at": "You can inspect"
+      },
+      {
+       "text": "Hours on one feasibility",
+       "icon": "clock",
+       "at": "You can spend hours"
+      }
+     ]
+    },
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Outcome",
+       "at": "starts with an outcome"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Evidence",
+       "at": "It then identifies the evidence"
+      },
+      {
+       "icon": "refresh",
+       "label": "Rhythm",
+       "at": "it establishes a rhythm"
+      }
+     ],
+     "complete": {
+      "at": "realistically sustain"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "For example if your outcome",
+     "icon": "home",
+     "kicker": "Example outcome",
+     "title": "A qualified pipeline"
+    },
+    {
+     "type": "callout",
+     "at": "It is the quality and readiness",
+     "icon": "check",
+     "text": "Quality and readiness, not *activity for activity's sake*."
+    }
+   ]
+  },
+  {
+   "at": "There are five things",
+   "kicker": "Lesson outcomes",
+   "headline": "Five things to *leave with*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "First one primary",
+     "title": "Your 90-day plan",
+     "icon": "flag",
+     "items": [
+      {
+       "text": "One primary 90-day outcome",
+       "at": "First one primary"
+      },
+      {
+       "text": "Your baseline",
+       "at": "Second a clear picture"
+      },
+      {
+       "text": "Checks at 30, 60 and 90 days",
+       "at": "Third progress checks"
+      },
+      {
+       "text": "What your outcome depends on",
+       "at": "Fourth an honest list"
+      },
+      {
+       "text": "A next action, owner and due date",
+       "at": "And fifth an immediate"
+      }
+     ],
+     "highlight": {
+      "index": 1,
+      "at": "Your baseline shows"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "These elements are connected",
+     "kicker": "How they connect",
+     "title": "Start, aim, track, act",
+     "lines": [
+      "Baseline, outcome, milestones, next action."
+     ],
+     "foot": {
+      "text": "Pending? Resolve it first.",
+      "hue": "amber",
+      "icon": "flag",
+      "at": "may sensibly be to resolve"
+     },
+     "outlineAt": "Keep the outcome grounded",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Let's separate outcomes",
+   "kicker": "Outcomes vs. activities",
+   "headline": "Know the *difference*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      400
+     ],
+     "at": "An outcome could be",
+     "icon": "target",
+     "hue": "green",
+     "kicker": "Outcomes",
+     "title": "Results you can evidence",
+     "lines": [
+      "A qualified deal pipeline",
+      "A verified investment decision",
+      "A finance-readiness milestone",
+      "A construction milestone"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      400
+     ],
+     "at": "Activities are the steps",
+     "icon": "bolt",
+     "hue": "blue",
+     "kicker": "Activities",
+     "title": "Steps that support them",
+     "lines": [
+      "Inspecting properties",
+      "Researching comparables",
+      "Talking to agents",
+      "Feasibility and specialist input"
+     ],
+     "outlineAt": "Both matter",
+     "outlineHue": "blue"
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "in the sourcing stage",
+     "title": "Activity or *outcome*?",
+     "chips": [
+      {
+       "text": "Activity: call three agents every week"
+      }
+     ],
+     "line": {
+      "text": "Outcome: a shortlist with two documented feasibility assessments.",
+      "at": "is closer to an outcome"
+     },
+     "no": {
+      "text": "Avoid \"buy a property in 90 days\".",
+      "at": "Avoid setting a goal"
+     }
+    }
+   ]
+  },
+  {
+   "at": "To draft your plan",
+   "kicker": "Draft your plan",
+   "headline": "Five *elements*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Your current position",
+       "icon": "pin",
+       "hue": "blue",
+       "at": "Start with your current position"
+      },
+      {
+       "title": "One primary outcome",
+       "icon": "target",
+       "hue": "green",
+       "at": "Next choose one primary"
+      },
+      {
+       "title": "The evidence",
+       "icon": "docsearch",
+       "hue": "violet",
+       "at": "Then define the evidence"
+      },
+      {
+       "title": "Three milestones",
+       "icon": "calendar",
+       "hue": "amber",
+       "at": "After that map out"
+      },
+      {
+       "title": "First action, owner, due date",
+       "icon": "flag",
+       "hue": "rose",
+       "at": "Finally choose the first action"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "Keep this focused",
+     "kicker": "Keep it focused",
+     "title": "One strong outcome",
+     "lines": [
+      "Not a page of competing goals."
+     ],
+     "outlineAt": "one strong outcome",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "90 days can feel like",
+   "kicker": "Three checkpoints",
+   "headline": "Days *30, 60 and 90*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "calendar",
+       "label": "Day 30",
+       "at": "By day 30"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Day 60",
+       "at": "By day 60"
+      },
+      {
+       "icon": "flag",
+       "label": "Day 90",
+       "at": "By day 90"
+      }
+     ],
+     "complete": {
+      "at": "aim to record"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "For a planning-dependent project",
+     "icon": "file",
+     "kicker": "Planning-dependent? Aim for",
+     "title": "A complete application, not the approval"
+    },
+    {
+     "type": "callout",
+     "at": "Use the checkpoints",
+     "icon": "refresh",
+     "text": "Checkpoints are for *adjusting course*, not rushing."
+    }
+   ]
+  },
+  {
+   "at": "Now check the quality",
+   "kicker": "Check your outcome",
+   "headline": "Specific, realistic, *evidenced*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "hue": "blue",
+       "label": "Specific",
+       "desc": "Clear to someone else",
+       "at": "First is it specific"
+      },
+      {
+       "icon": "check",
+       "hue": "green",
+       "label": "Realistic",
+       "desc": "Fits your position",
+       "at": "Second is it realistic"
+      },
+      {
+       "icon": "docsearch",
+       "hue": "violet",
+       "label": "Evidenced",
+       "desc": "Proof of the result",
+       "at": "Third is it evidenced"
+      }
+     ],
+     "complete": {
+      "at": "will prove the result"
+     }
+    },
+    {
+     "type": "card",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      820,
+      330
+     ],
+     "at": "Compare find a great investment",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Vague",
+     "title": "Find a great investment",
+     "strike": {
+      "at": "The second is clearer"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      330
+     ],
+     "at": "Complete two supported",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "Clear",
+     "title": "Two supported feasibility reviews",
+     "lines": [
+      "On properties that match my criteria, then decide."
+     ],
+     "outlineAt": "The second is clearer",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "The measure of success",
+     "icon": "alert",
+     "text": "Never take *unnecessary risk* just to meet a deadline."
+    }
+   ]
+  },
+  {
+   "at": "Open your current Proptix information",
+   "kicker": "Build it in Proptix",
+   "headline": "Record your *90-day plan*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Open your current Proptix information",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Situation",
+       "icon": "target"
+      },
+      {
+       "text": "My 90-Day Plan",
+       "icon": "calendar"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Strategy",
+         "value": "Renovate & resell",
+         "icon": "target",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Active opportunities",
+         "value": "2 in your pipeline",
+         "icon": "home",
+         "hue": "violet"
+        }
+       ]
+      },
+      {
+       "title": "Situation & Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Strategy",
+         "Renovate and resell"
+        ],
+        [
+         "Market",
+         "Regional QLD"
+        ],
+        [
+         "Capital",
+         "Being assessed"
+        ]
+       ]
+      },
+      {
+       "title": "My 90-Day Plan",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Baseline",
+         "2 leads, finance being assessed"
+        ],
+        [
+         "Outcome",
+         "Two supported feasibility reviews"
+        ],
+        [
+         "Checkpoints",
+         "Day 30, 60 and 90"
+        ],
+        [
+         "Dependencies",
+         "Broker review, builder quote"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Review your situation and strategy"
+      },
+      {
+       "nav": 2,
+       "at": "Write down the baseline"
+      },
+      {
+       "row": 0,
+       "at": "what is still an assumption",
+       "tag": {
+        "text": "Baseline",
+        "hue": "blue",
+        "icon": "pin"
+       }
+      },
+      {
+       "row": 1,
+       "at": "state one primary",
+       "tag": {
+        "text": "Outcome",
+        "hue": "green",
+        "icon": "target"
+       }
+      },
+      {
+       "row": 2,
+       "at": "Add the three milestone",
+       "tag": {
+        "text": "Milestones",
+        "hue": "violet",
+        "icon": "calendar"
+       }
+      },
+      {
+       "row": 3,
+       "at": "identify any dependencies",
+       "tag": {
+        "text": "Depends on",
+        "hue": "amber",
+        "icon": "alert"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you do not see a dedicated",
+     "icon": "edit",
+     "text": "No 90-day area yet? Use the tools you have. *Don't duplicate.*"
+    }
+   ]
+  },
+  {
+   "at": "Your 90-day plan should clearly distinguish",
+   "kicker": "Who owns what",
+   "headline": "Actions vs. *waiting*",
+   "beats": [
+    {
+     "type": "cards",
+     "cols": 4,
+     "cardHeight": 250,
+     "cursor": false,
+     "area": [
+      0,
+      0,
+      1680,
+      250
+     ],
+     "at": "Your 90-day plan should clearly distinguish",
+     "items": [
+      {
+       "kicker": "Client action",
+       "desc": "Work you can complete yourself",
+       "icon": "user",
+       "hue": "blue"
+      },
+      {
+       "kicker": "Team action",
+       "desc": "Support someone committed to",
+       "icon": "users",
+       "hue": "green"
+      },
+      {
+       "kicker": "External input",
+       "desc": "Lender, planning, legal, quotes",
+       "icon": "alert",
+       "hue": "amber"
+      },
+      {
+       "kicker": "Review point",
+       "desc": "So nothing simply disappears",
+       "icon": "calendar",
+       "hue": "violet"
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "A client action is"
+      },
+      {
+       "index": 1,
+       "at": "A team action is"
+      },
+      {
+       "index": 2,
+       "at": "External inputs are"
+      },
+      {
+       "index": 3,
+       "at": "Finally set a review point"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "This distinction prevents",
+     "icon": "check",
+     "text": "Waiting on a third party isn't *inactivity*."
+    }
+   ]
+  },
+  {
+   "at": "Let's look at how your 90",
+   "kicker": "Outcomes by stage",
+   "headline": "Your stage, your *outcome*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Sourcing",
+       "desc": "A qualified shortlist and feasibility assessments",
+       "icon": "search",
+       "hue": "blue",
+       "at": "If you're still sourcing"
+      },
+      {
+       "title": "A live deal",
+       "desc": "Resolve due diligence, document the decision",
+       "icon": "home",
+       "hue": "green",
+       "at": "If you have a live deal"
+      },
+      {
+       "title": "Finance",
+       "desc": "A complete funding pack and lender response",
+       "icon": "money",
+       "hue": "amber",
+       "at": "If finance is the key"
+      },
+      {
+       "title": "Delivering",
+       "desc": "A documented construction milestone",
+       "icon": "flag",
+       "hue": "violet",
+       "at": "And if you're delivering"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "These are illustrations",
+     "kicker": "These are",
+     "title": "Illustrations",
+     "lines": [
+      "Always leave room to hold or reject."
+     ],
+     "outlineAt": "informed hold or reject",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Now it's time to complete",
+   "kicker": "Your practical action",
+   "headline": "Write your *90-day plan*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Outcome",
+       "at": "Write one 90-day outcome"
+      },
+      {
+       "icon": "pin",
+       "label": "Baseline",
+       "at": "Next record your baseline"
+      },
+      {
+       "icon": "calendar",
+       "label": "Checkpoints",
+       "at": "Break the journey"
+      },
+      {
+       "icon": "alert",
+       "label": "Blockers",
+       "at": "Then identify the important"
+      },
+      {
+       "icon": "flag",
+       "label": "Action",
+       "at": "Finally write one specific"
+      }
+     ],
+     "complete": {
+      "at": "when you will review progress"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      300,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Who owns it",
+       "icon": "user",
+       "at": "Include who owns it"
+      },
+      {
+       "text": "When it's due",
+       "icon": "calendar",
+       "at": "when it is due"
+      },
+      {
+       "text": "When you'll review",
+       "icon": "refresh",
+       "at": "when you will review"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "You do not need a perfect forecast",
+     "icon": "check",
+     "text": "A sensible direction, clear evidence, a *commitment this week*."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "You have now built",
+   "title": [
+    "You've built",
+    "your 90-day plan."
+   ],
+   "titleAt": "You have now built",
+   "checklist": [
+    {
+     "text": "One outcome, and how to measure it.",
+     "tickAt": "how you'll measure it"
+    },
+    {
+     "text": "Where I'm starting.",
+     "tickAt": "where you're starting"
+    },
+    {
+     "text": "Milestones that show progress.",
+     "tickAt": "and the milestones"
+    },
+    {
+     "text": "What I control, and what I depend on.",
+     "tickAt": "which dependencies need"
+    }
+   ],
+   "upNext": {
+    "at": "In the next lesson",
+    "lesson": "Lesson 04",
+    "title": "How Orbit supports your work",
+    "line": "Your weekly rhythm, accountability, learning and support."
+   },
+   "closing": {
+    "at": "Plans are living documents",
+    "lines": [
+     "Plans are living documents.",
+     "Save your plan and begin your *first committed action.*"
+    ],
+    "lines2At": "Save your plan"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Launchpad · Lesson 03 complete",
+   "next": "Next: Lesson 04, How Orbit supports your work",
+   "hold": 6
+  }
+ ]
+}

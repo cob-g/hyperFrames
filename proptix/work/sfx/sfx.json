@@ -1,0 +1,182 @@
+{
+ "whoosh-a": {
+  "file": "work/sfx/whoosh-a.wav",
+  "duration": 0.62,
+  "hit": 0.372,
+  "note": "band-passed noise sweep, air movement"
+ },
+ "whoosh-b": {
+  "file": "work/sfx/whoosh-b.wav",
+  "duration": 0.5,
+  "hit": 0.3,
+  "note": "band-passed noise sweep, air movement"
+ },
+ "pop": {
+  "file": "work/sfx/pop.wav",
+  "duration": 0.14,
+  "hit": 0.004,
+  "note": "pitch-dropping sine blip"
+ },
+ "tick": {
+  "file": "work/sfx/tick.wav",
+  "duration": 0.42,
+  "hit": 0.002,
+  "note": "two-tone woody tick with a short bell tail"
+ },
+ "stamp": {
+  "file": "work/sfx/stamp.wav",
+  "duration": 0.5,
+  "hit": 0.004,
+  "note": "low thud, felt body and paper slap"
+ },
+ "click": {
+  "file": "work/sfx/click.wav",
+  "duration": 0.12,
+  "hit": 0.001,
+  "note": "two-transient mouse click"
+ },
+ "swipe": {
+  "file": "work/sfx/swipe.wav",
+  "duration": 0.26,
+  "hit": 0.07,
+  "note": "fast bright noise sweep"
+ },
+ "riser": {
+  "file": "work/sfx/riser.wav",
+  "duration": 1.1,
+  "hit": 1.1,
+  "note": "noise and chord sweep up, peaks at its end"
+ },
+ "soft-hit": {
+  "file": "work/sfx/soft-hit.wav",
+  "duration": 1.6,
+  "hit": 0.004,
+  "note": "soft low boom with a bell shimmer"
+ },
+ "chime": {
+  "file": "work/sfx/chime.wav",
+  "duration": 1.5,
+  "hit": 0.004,
+  "note": "two soft FM bells, E5 then B5"
+ },
+ "key-0": {
+  "file": "work/sfx/key-0.wav",
+  "duration": 0.07,
+  "hit": 0.002,
+  "note": "soft keyboard key"
+ },
+ "key-1": {
+  "file": "work/sfx/key-1.wav",
+  "duration": 0.07,
+  "hit": 0.002,
+  "note": "soft keyboard key"
+ },
+ "key-2": {
+  "file": "work/sfx/key-2.wav",
+  "duration": 0.07,
+  "hit": 0.002,
+  "note": "soft keyboard key"
+ },
+ "key-3": {
+  "file": "work/sfx/key-3.wav",
+  "duration": 0.07,
+  "hit": 0.002,
+  "note": "soft keyboard key"
+ },
+ "key-4": {
+  "file": "work/sfx/key-4.wav",
+  "duration": 0.07,
+  "hit": 0.002,
+  "note": "soft keyboard key"
+ },
+ "key-5": {
+  "file": "work/sfx/key-5.wav",
+  "duration": 0.07,
+  "hit": 0.002,
+  "note": "soft keyboard key"
+ },
+ "counter-ticks": {
+  "file": "work/sfx/counter-ticks.wav",
+  "duration": 2.0,
+  "hit": 0.0,
+  "note": "43 mechanical ticks over 2 s"
+ },
+ "flatline": {
+  "file": "work/sfx/flatline.wav",
+  "duration": 1.6,
+  "hit": 0.02,
+  "note": "1 kHz monitor flatline"
+ },
+ "cricket": {
+  "file": "work/sfx/cricket.wav",
+  "duration": 0.9,
+  "hit": 0.05,
+  "note": "three synthetic cricket chirps"
+ },
+ "ambient-pad": {
+  "file": "work/sfx/ambient-pad.wav",
+  "duration": 8.6,
+  "hit": 0.0,
+  "note": "quiet A-major add9 pad with air, slow swell, fades over its last 2.2 s"
+ },
+ "whoosh-air": {
+  "file": "work/sfx/whoosh-air.wav",
+  "duration": 0.95,
+  "hit": 0.551,
+  "note": "soft breathy noise swell for the lifts"
+ },
+ "sparkle": {
+  "file": "work/sfx/sparkle.wav",
+  "duration": 0.7,
+  "hit": 0.02,
+  "note": "six soft high pings with shimmer"
+ },
+ "swish-up": {
+  "file": "work/sfx/swish-up.wav",
+  "duration": 0.42,
+  "hit": 0.26,
+  "note": "bright rising swish, pans left to right"
+ },
+ "pop-e5": {
+  "file": "work/sfx/pop-e5.wav",
+  "duration": 0.16,
+  "hit": 0.004,
+  "note": "pitched UI pop pop-e5"
+ },
+ "pop-a5": {
+  "file": "work/sfx/pop-a5.wav",
+  "duration": 0.16,
+  "hit": 0.004,
+  "note": "pitched UI pop pop-a5"
+ },
+ "pop-cs5-left": {
+  "file": "work/sfx/pop-cs5-left.wav",
+  "duration": 0.16,
+  "hit": 0.004,
+  "note": "pitched UI pop pop-cs5-left"
+ },
+ "pop-e5-right": {
+  "file": "work/sfx/pop-e5-right.wav",
+  "duration": 0.16,
+  "hit": 0.004,
+  "note": "pitched UI pop pop-e5-right"
+ },
+ "glass-tap": {
+  "file": "work/sfx/glass-tap.wav",
+  "duration": 0.22,
+  "hit": 0.002,
+  "note": "short bright FM tap"
+ },
+ "sub-drop": {
+  "file": "work/sfx/sub-drop.wav",
+  "duration": 0.7,
+  "hit": 0.004,
+  "note": "low whoomp, 140 to 42 Hz"
+ },
+ "digital-shimmer": {
+  "file": "work/sfx/digital-shimmer.wav",
+  "duration": 0.9,
+  "hit": 0.004,
+  "note": "ascending A-major blips, ping-pong, short echo"
+ }
+}

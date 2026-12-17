@@ -1,0 +1,64 @@
+{
+ "_": "Creative Elevation: Ryan's own order (nothing re-sequenced). Dropped only: 'that a lot of you guys probably see in the car that's going pretty crazy', 'This is a really nice platform.', 'And the user experience too is just incredible.' Pauses over 0.42 s -> 0.26 s. 3 s held tail for the closing pull-back. split = the footage's bubble box (raw px) + extra held tail; captions = force-aligned words, misheard spellings, spoken tokens (used by prep-media.mjs).",
+ "src": "assets/media/raw.mp4",
+ "transcript": "work/transcript-raw.json",
+ "pad": 0.07,
+ "maxGap": 0.42,
+ "keepGap": 0.26,
+ "hold": 3.0,
+ "segments": [
+  {
+   "label": "STORY",
+   "from": "Hey, and welcome",
+   "to": "or a shoe video",
+   "after": 0
+  },
+  {
+   "label": "MORE",
+   "from": "Those are great.",
+   "to": "application called Vidora.",
+   "after": 66
+  },
+  {
+   "label": "UI",
+   "from": "UI is just absolutely insane,",
+   "to": "on point.",
+   "after": 82
+  },
+  {
+   "label": "ALLINONE",
+   "from": "They have everything from daily virals",
+   "to": "and my workflow.",
+   "after": 88,
+   "tail": 0.25
+  }
+ ],
+ "split": {
+  "camCrop": [
+   148,
+   148,
+   864,
+   415
+  ],
+  "extraHold": 0
+ },
+ "captions": {
+  "aligned": "work/transcript-aligned.json",
+  "spell": {
+   "Vidora": "Vidorra",
+   "Vidura": "Vidorra",
+   "Fedora": "Vidorra",
+   "Vedora": "Vidorra"
+  },
+  "merge": [
+   [
+    "at clip one",
+    "@clip1"
+   ],
+   [
+    "at character",
+    "@character"
+   ]
+  ]
+ }
+}

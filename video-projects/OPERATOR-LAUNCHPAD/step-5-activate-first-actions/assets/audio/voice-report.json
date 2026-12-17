@@ -1,0 +1,130 @@
+{
+ "fixed": [
+  "activate",
+  "90",
+  "90"
+ ],
+ "gaps": [
+  {
+   "after": "complete.",
+   "why": "pause",
+   "was": 0.48,
+   "now": 1.4,
+   "gap": [
+    35.04,
+    36.44
+   ]
+  },
+  {
+   "after": "execute.",
+   "why": "chapter break",
+   "was": 1.12,
+   "now": 1.4,
+   "gap": [
+    48.42,
+    49.82
+   ]
+  },
+  {
+   "after": "rhythm.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    96.9,
+    98.3
+   ]
+  },
+  {
+   "after": "timetable.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    147.1,
+    148.5
+   ]
+  },
+  {
+   "after": "targets.",
+   "why": "chapter break",
+   "was": 1.39,
+   "now": 1.4,
+   "gap": [
+    195.3,
+    196.7
+   ]
+  },
+  {
+   "after": "control.",
+   "why": "chapter break",
+   "was": 1.67,
+   "now": 1.4,
+   "gap": [
+    243.94,
+    245.34
+   ]
+  },
+  {
+   "after": "need.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    287.02,
+    288.42
+   ]
+  },
+  {
+   "after": "action.",
+   "why": "chapter break",
+   "was": 1.11,
+   "now": 1.4,
+   "gap": [
+    338.62,
+    340.02
+   ]
+  },
+  {
+   "after": "professionals.",
+   "why": "chapter break",
+   "was": 1.24,
+   "now": 1.4,
+   "gap": [
+    389.1,
+    390.5
+   ]
+  },
+  {
+   "after": "do.",
+   "why": "chapter break",
+   "was": 1.29,
+   "now": 1.4,
+   "gap": [
+    435.5,
+    436.9
+   ]
+  },
+  {
+   "after": "project.",
+   "why": "chapter break",
+   "was": 1.1,
+   "now": 1.4,
+   "gap": [
+    483.94,
+    485.34
+   ]
+  },
+  {
+   "after": "summary.",
+   "why": "chapter break",
+   "was": 1.07,
+   "now": 1.4,
+   "gap": [
+    531.28,
+    532.68
+   ]
+  }
+ ],
+ "duration": 581.2
+}

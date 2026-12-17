@@ -1,0 +1,34 @@
+{
+  "renders/edusphere-ai-master-4k.mp4": {
+    "sha256": "fe883bf01607fb5bd1fc4e882116baa5e13d7e3c7adb5daac519bbb3b17c85bd",
+    "bytes": 49374412
+  },
+  "renders/edusphere-ai-preview-1080p.mp4": {
+    "sha256": "5ae186d3596054d80bf394ffb1d0e9343b7c52eed214a4e9b65d787c69fc6067",
+    "bytes": 6492734
+  },
+  "assets/narration-48k.wav": {
+    "sha256": "6816c4aea828554990ec15eafa385a2288e291f4d84e2efbb5200b41208a35b7",
+    "bytes": 9640182
+  },
+  "assets/final-mix.wav": {
+    "sha256": "374a7d0eaddaa49eed0156c785c405eddb20804a03db8844b96f597f2beb1635",
+    "bytes": 19286502
+  },
+  "assets/subtitles.srt": {
+    "sha256": "076deaa07a88ced36806b9d736d34e2bc26863b6369abe5e8b0993b6400d64b3",
+    "bytes": 1499
+  },
+  "index.html": {
+    "sha256": "ec6acdec62f30827d465a8f87104205dcd7e331c4fa1b23f960caa7b2c0d18e6",
+    "bytes": 25183
+  },
+  "components.css": {
+    "sha256": "a3f14d5e55c5926f60754dc063a1cef63eaa22fdf8e3ff0b474b99b1be378013",
+    "bytes": 5761
+  },
+  "assets/mark-white.png": {
+    "sha256": "ebbf9f4034206bc91a0afb788ab7c33948581431ad4f6fbe5b523dd7a1c430c5",
+    "bytes": 302182
+  }
+}

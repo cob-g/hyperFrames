@@ -1,0 +1,7 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [1920, 1080, 0, 0],
+ "plates": { "top": [0.2, 2.0, 10], "selraw": [35.3, 43.0, 2] },
+ "patches": [],
+ "upscale": 2, "out": "assets/plates"
+}

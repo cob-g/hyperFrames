@@ -1,0 +1,3 @@
+{"source":"assets/source/screen-raw.mp4","crop":[1920,1080,0,0],
+ "plates":{"top0":[0.5,11.5,10],"open0":[92.8,96.0,10]},
+ "patches":[],"upscale":2,"out":"assets/plates"}

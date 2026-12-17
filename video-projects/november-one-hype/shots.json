@@ -1,0 +1,32 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "shots": [
+    {
+      "id": "base-story",
+      "src": "assets/footage/base-story.mp4",
+      "in": 0,
+      "dur": 90,
+      "grade": "none"
+    }
+  ],
+  "cutouts": [
+    {
+      "id": "caller",
+      "frame": 16.5,
+      "method": "Apple Vision single foreground instance"
+    },
+    {
+      "id": "officer",
+      "frame": 43,
+      "roi": [
+        680,
+        185,
+        420,
+        895
+      ],
+      "method": "Apple Vision, manual alpha cleanup of unrelated foreground limbs"
+    }
+  ]
+}

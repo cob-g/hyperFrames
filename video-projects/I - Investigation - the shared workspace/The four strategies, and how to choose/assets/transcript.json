@@ -1,0 +1,870 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "work/transcript/transcript.json",
+ "words": [
+  {
+   "text": "One",
+   "start": 0.26,
+   "end": 0.4,
+   "nucleus": 0.26
+  },
+  {
+   "text": "property",
+   "start": 0.44,
+   "end": 0.78,
+   "nucleus": 0.52
+  },
+  {
+   "text": "can",
+   "start": 0.86,
+   "end": 0.98,
+   "nucleus": 0.9
+  },
+  {
+   "text": "offer",
+   "start": 1.04,
+   "end": 1.24,
+   "nucleus": 1.04
+  },
+  {
+   "text": "different",
+   "start": 1.28,
+   "end": 1.56,
+   "nucleus": 1.32
+  },
+  {
+   "text": "ways",
+   "start": 1.6,
+   "end": 1.86,
+   "nucleus": 1.64
+  },
+  {
+   "text": "to",
+   "start": 1.9,
+   "end": 1.96,
+   "nucleus": 1.94
+  },
+  {
+   "text": "create",
+   "start": 2.02,
+   "end": 2.34,
+   "nucleus": 2.12
+  },
+  {
+   "text": "value.",
+   "start": 2.34,
+   "end": 2.74,
+   "nucleus": 2.42
+  },
+  {
+   "text": "PropTix",
+   "start": 3.34,
+   "end": 3.78,
+   "nucleus": 3.44
+  },
+  {
+   "text": "shows",
+   "start": 3.9,
+   "end": 4.18,
+   "nucleus": 3.98
+  },
+  {
+   "text": "four",
+   "start": 4.3,
+   "end": 4.5,
+   "nucleus": 4.36
+  },
+  {
+   "text": "strategy",
+   "start": 4.56,
+   "end": 4.94,
+   "nucleus": 4.7
+  },
+  {
+   "text": "tabs,",
+   "start": 5.02,
+   "end": 5.42,
+   "nucleus": 5.12
+  },
+  {
+   "text": "renovation,",
+   "start": 5.8,
+   "end": 6.42,
+   "nucleus": 5.84
+  },
+  {
+   "text": "new",
+   "start": 6.84,
+   "end": 6.98,
+   "nucleus": 6.92
+  },
+  {
+   "text": "build",
+   "start": 7.04,
+   "end": 7.32,
+   "nucleus": 7.1
+  },
+  {
+   "text": "or",
+   "start": 7.42,
+   "end": 7.48,
+   "nucleus": 7.42
+  },
+  {
+   "text": "construction,",
+   "start": 7.5,
+   "end": 8.12,
+   "nucleus": 7.56
+  },
+  {
+   "text": "subdivision,",
+   "start": 8.54,
+   "end": 9.12,
+   "nucleus": 8.58
+  },
+  {
+   "text": "and",
+   "start": 9.28,
+   "end": 9.38,
+   "nucleus": 9.28
+  },
+  {
+   "text": "hybrid.",
+   "start": 9.44,
+   "end": 9.84,
+   "nucleus": 9.58
+  },
+  {
+   "text": "The",
+   "start": 10.76,
+   "end": 10.84,
+   "nucleus": 10.82
+  },
+  {
+   "text": "renovation",
+   "start": 10.88,
+   "end": 11.44,
+   "nucleus": 10.92
+  },
+  {
+   "text": "tab",
+   "start": 11.5,
+   "end": 11.8,
+   "nucleus": 11.62
+  },
+  {
+   "text": "distinguishes",
+   "start": 11.86,
+   "end": 12.46,
+   "nucleus": 11.9
+  },
+  {
+   "text": "cosmetic",
+   "start": 12.52,
+   "end": 12.98,
+   "nucleus": 12.6
+  },
+  {
+   "text": "work",
+   "start": 13.06,
+   "end": 13.32,
+   "nucleus": 13.12
+  },
+  {
+   "text": "from",
+   "start": 13.42,
+   "end": 13.56,
+   "nucleus": 13.48
+  },
+  {
+   "text": "structural",
+   "start": 13.64,
+   "end": 14.08,
+   "nucleus": 13.76
+  },
+  {
+   "text": "changes.",
+   "start": 14.14,
+   "end": 14.64,
+   "nucleus": 14.24
+  },
+  {
+   "text": "A",
+   "start": 15.16,
+   "end": 15.18,
+   "nucleus": 15.16
+  },
+  {
+   "text": "cosmetic",
+   "start": 15.22,
+   "end": 15.66,
+   "nucleus": 15.3
+  },
+  {
+   "text": "renovation",
+   "start": 15.72,
+   "end": 16.26,
+   "nucleus": 15.74
+  },
+  {
+   "text": "is",
+   "start": 16.36,
+   "end": 16.44,
+   "nucleus": 16.36
+  },
+  {
+   "text": "generally",
+   "start": 16.52,
+   "end": 16.94,
+   "nucleus": 16.6
+  },
+  {
+   "text": "a",
+   "start": 17.02,
+   "end": 17.04,
+   "nucleus": 17.02
+  },
+  {
+   "text": "lighter",
+   "start": 17.12,
+   "end": 17.4,
+   "nucleus": 17.24
+  },
+  {
+   "text": "scope,",
+   "start": 17.44,
+   "end": 17.8,
+   "nucleus": 17.58
+  },
+  {
+   "text": "while",
+   "start": 18.14,
+   "end": 18.34,
+   "nucleus": 18.24
+  },
+  {
+   "text": "structural",
+   "start": 18.36,
+   "end": 18.84,
+   "nucleus": 18.5
+  },
+  {
+   "text": "work",
+   "start": 18.9,
+   "end": 19.14,
+   "nucleus": 18.96
+  },
+  {
+   "text": "can",
+   "start": 19.2,
+   "end": 19.34,
+   "nucleus": 19.26
+  },
+  {
+   "text": "mean",
+   "start": 19.38,
+   "end": 19.52,
+   "nucleus": 19.42
+  },
+  {
+   "text": "extensions",
+   "start": 19.58,
+   "end": 20.28,
+   "nucleus": 19.58
+  },
+  {
+   "text": "or",
+   "start": 20.38,
+   "end": 20.46,
+   "nucleus": 20.38
+  },
+  {
+   "text": "major",
+   "start": 20.52,
+   "end": 20.82,
+   "nucleus": 20.58
+  },
+  {
+   "text": "layout",
+   "start": 20.86,
+   "end": 21.14,
+   "nucleus": 20.9
+  },
+  {
+   "text": "changes.",
+   "start": 21.16,
+   "end": 21.64,
+   "nucleus": 21.26
+  },
+  {
+   "text": "New",
+   "start": 22.16,
+   "end": 22.3,
+   "nucleus": 22.24
+  },
+  {
+   "text": "build",
+   "start": 22.34,
+   "end": 22.58,
+   "nucleus": 22.4
+  },
+  {
+   "text": "focuses",
+   "start": 22.66,
+   "end": 23.12,
+   "nucleus": 22.72
+  },
+  {
+   "text": "on",
+   "start": 23.18,
+   "end": 23.26,
+   "nucleus": 23.18
+  },
+  {
+   "text": "building",
+   "start": 23.34,
+   "end": 23.66,
+   "nucleus": 23.36
+  },
+  {
+   "text": "a",
+   "start": 23.72,
+   "end": 23.74,
+   "nucleus": 23.72
+  },
+  {
+   "text": "new",
+   "start": 23.84,
+   "end": 24.0,
+   "nucleus": 23.92
+  },
+  {
+   "text": "dwelling,",
+   "start": 24.08,
+   "end": 24.46,
+   "nucleus": 24.2
+  },
+  {
+   "text": "and",
+   "start": 24.84,
+   "end": 24.94,
+   "nucleus": 24.84
+  },
+  {
+   "text": "subdivision",
+   "start": 25.0,
+   "end": 25.56,
+   "nucleus": 25.06
+  },
+  {
+   "text": "considers",
+   "start": 25.62,
+   "end": 26.04,
+   "nucleus": 25.68
+  },
+  {
+   "text": "how",
+   "start": 26.12,
+   "end": 26.28,
+   "nucleus": 26.18
+  },
+  {
+   "text": "the",
+   "start": 26.3,
+   "end": 26.4,
+   "nucleus": 26.38
+  },
+  {
+   "text": "land",
+   "start": 26.44,
+   "end": 26.7,
+   "nucleus": 26.52
+  },
+  {
+   "text": "might",
+   "start": 26.78,
+   "end": 26.98,
+   "nucleus": 26.86
+  },
+  {
+   "text": "be",
+   "start": 27.0,
+   "end": 27.04,
+   "nucleus": 27.02
+  },
+  {
+   "text": "split.",
+   "start": 27.14,
+   "end": 27.48,
+   "nucleus": 27.32
+  },
+  {
+   "text": "Hybrid",
+   "start": 28.06,
+   "end": 28.4,
+   "nucleus": 28.18
+  },
+  {
+   "text": "lets",
+   "start": 28.44,
+   "end": 28.62,
+   "nucleus": 28.48
+  },
+  {
+   "text": "you",
+   "start": 28.64,
+   "end": 28.72,
+   "nucleus": 28.64
+  },
+  {
+   "text": "combine",
+   "start": 28.76,
+   "end": 29.2,
+   "nucleus": 28.8
+  },
+  {
+   "text": "selected",
+   "start": 29.26,
+   "end": 29.66,
+   "nucleus": 29.3
+  },
+  {
+   "text": "approaches,",
+   "start": 29.68,
+   "end": 30.22,
+   "nucleus": 29.68
+  },
+  {
+   "text": "such",
+   "start": 30.56,
+   "end": 30.74,
+   "nucleus": 30.62
+  },
+  {
+   "text": "as",
+   "start": 30.78,
+   "end": 30.86,
+   "nucleus": 30.78
+  },
+  {
+   "text": "renovating",
+   "start": 30.94,
+   "end": 31.44,
+   "nucleus": 31.0
+  },
+  {
+   "text": "an",
+   "start": 31.46,
+   "end": 31.52,
+   "nucleus": 31.46
+  },
+  {
+   "text": "existing",
+   "start": 31.54,
+   "end": 32.0,
+   "nucleus": 31.54
+  },
+  {
+   "text": "dwelling",
+   "start": 32.04,
+   "end": 32.44,
+   "nucleus": 32.16
+  },
+  {
+   "text": "and",
+   "start": 32.82,
+   "end": 32.92,
+   "nucleus": 32.82
+  },
+  {
+   "text": "subdividing",
+   "start": 33.0,
+   "end": 33.58,
+   "nucleus": 33.06
+  },
+  {
+   "text": "the",
+   "start": 33.6,
+   "end": 33.68,
+   "nucleus": 33.66
+  },
+  {
+   "text": "land.",
+   "start": 33.72,
+   "end": 34.12,
+   "nucleus": 33.8
+  },
+  {
+   "text": "Notice",
+   "start": 34.96,
+   "end": 35.26,
+   "nucleus": 35.02
+  },
+  {
+   "text": "that",
+   "start": 35.28,
+   "end": 35.38,
+   "nucleus": 35.32
+  },
+  {
+   "text": "the",
+   "start": 35.4,
+   "end": 35.48,
+   "nucleus": 35.46
+  },
+  {
+   "text": "hybrid",
+   "start": 35.56,
+   "end": 35.9,
+   "nucleus": 35.7
+  },
+  {
+   "text": "options",
+   "start": 35.96,
+   "end": 36.36,
+   "nucleus": 35.96
+  },
+  {
+   "text": "are",
+   "start": 36.44,
+   "end": 36.58,
+   "nucleus": 36.44
+  },
+  {
+   "text": "choices,",
+   "start": 36.64,
+   "end": 37.24,
+   "nucleus": 36.78
+  },
+  {
+   "text": "not",
+   "start": 37.7,
+   "end": 37.86,
+   "nucleus": 37.76
+  },
+  {
+   "text": "an",
+   "start": 37.88,
+   "end": 37.96,
+   "nucleus": 37.88
+  },
+  {
+   "text": "instruction",
+   "start": 37.98,
+   "end": 38.52,
+   "nucleus": 37.98
+  },
+  {
+   "text": "to",
+   "start": 38.56,
+   "end": 38.62,
+   "nucleus": 38.6
+  },
+  {
+   "text": "do",
+   "start": 38.66,
+   "end": 38.74,
+   "nucleus": 38.72
+  },
+  {
+   "text": "everything.",
+   "start": 38.86,
+   "end": 39.32,
+   "nucleus": 38.86
+  },
+  {
+   "text": "The",
+   "start": 39.74,
+   "end": 39.82,
+   "nucleus": 39.8
+  },
+  {
+   "text": "screen",
+   "start": 39.86,
+   "end": 40.16,
+   "nucleus": 40.02
+  },
+  {
+   "text": "also",
+   "start": 40.28,
+   "end": 40.5,
+   "nucleus": 40.28
+  },
+  {
+   "text": "reminds",
+   "start": 40.58,
+   "end": 40.96,
+   "nucleus": 40.62
+  },
+  {
+   "text": "you",
+   "start": 40.98,
+   "end": 41.08,
+   "nucleus": 40.98
+  },
+  {
+   "text": "that",
+   "start": 41.12,
+   "end": 41.24,
+   "nucleus": 41.16
+  },
+  {
+   "text": "building",
+   "start": 41.32,
+   "end": 41.64,
+   "nucleus": 41.36
+  },
+  {
+   "text": "on",
+   "start": 41.66,
+   "end": 41.72,
+   "nucleus": 41.66
+  },
+  {
+   "text": "a",
+   "start": 41.74,
+   "end": 41.76,
+   "nucleus": 41.74
+  },
+  {
+   "text": "new",
+   "start": 41.84,
+   "end": 41.96,
+   "nucleus": 41.9
+  },
+  {
+   "text": "lot",
+   "start": 42.04,
+   "end": 42.3,
+   "nucleus": 42.12
+  },
+  {
+   "text": "and",
+   "start": 42.68,
+   "end": 42.78,
+   "nucleus": 42.68
+  },
+  {
+   "text": "selling",
+   "start": 42.84,
+   "end": 43.12,
+   "nucleus": 42.9
+  },
+  {
+   "text": "the",
+   "start": 43.14,
+   "end": 43.22,
+   "nucleus": 43.2
+  },
+  {
+   "text": "vacant",
+   "start": 43.26,
+   "end": 43.58,
+   "nucleus": 43.32
+  },
+  {
+   "text": "lot",
+   "start": 43.62,
+   "end": 43.82,
+   "nucleus": 43.68
+  },
+  {
+   "text": "are",
+   "start": 44.14,
+   "end": 44.24,
+   "nucleus": 44.14
+  },
+  {
+   "text": "alternative",
+   "start": 44.26,
+   "end": 44.8,
+   "nucleus": 44.26
+  },
+  {
+   "text": "exit",
+   "start": 44.88,
+   "end": 45.14,
+   "nucleus": 44.88
+  },
+  {
+   "text": "paths.",
+   "start": 45.18,
+   "end": 45.58,
+   "nucleus": 45.28
+  },
+  {
+   "text": "Compare",
+   "start": 46.6,
+   "end": 46.94,
+   "nucleus": 46.66
+  },
+  {
+   "text": "strategies",
+   "start": 46.98,
+   "end": 47.5,
+   "nucleus": 47.12
+  },
+  {
+   "text": "using",
+   "start": 47.58,
+   "end": 47.8,
+   "nucleus": 47.58
+  },
+  {
+   "text": "costs,",
+   "start": 47.84,
+   "end": 48.36,
+   "nucleus": 47.98
+  },
+  {
+   "text": "approval",
+   "start": 48.66,
+   "end": 49.04,
+   "nucleus": 48.66
+  },
+  {
+   "text": "requirements,",
+   "start": 49.1,
+   "end": 49.74,
+   "nucleus": 49.14
+  },
+  {
+   "text": "time,",
+   "start": 50.04,
+   "end": 50.5,
+   "nucleus": 50.36
+  },
+  {
+   "text": "funding",
+   "start": 50.84,
+   "end": 51.24,
+   "nucleus": 50.9
+  },
+  {
+   "text": "and",
+   "start": 51.32,
+   "end": 51.42,
+   "nucleus": 51.32
+  },
+  {
+   "text": "risk,",
+   "start": 51.48,
+   "end": 51.82,
+   "nucleus": 51.56
+  },
+  {
+   "text": "not",
+   "start": 52.22,
+   "end": 52.36,
+   "nucleus": 52.28
+  },
+  {
+   "text": "just",
+   "start": 52.4,
+   "end": 52.58,
+   "nucleus": 52.46
+  },
+  {
+   "text": "a",
+   "start": 52.64,
+   "end": 52.66,
+   "nucleus": 52.64
+  },
+  {
+   "text": "headline",
+   "start": 52.7,
+   "end": 53.06,
+   "nucleus": 52.74
+  },
+  {
+   "text": "profit.",
+   "start": 53.08,
+   "end": 53.46,
+   "nucleus": 53.16
+  },
+  {
+   "text": "The",
+   "start": 53.94,
+   "end": 54.02,
+   "nucleus": 53.98
+  },
+  {
+   "text": "software",
+   "start": 54.08,
+   "end": 54.56,
+   "nucleus": 54.16
+  },
+  {
+   "text": "helps",
+   "start": 54.6,
+   "end": 54.86,
+   "nucleus": 54.66
+  },
+  {
+   "text": "you",
+   "start": 54.88,
+   "end": 54.98,
+   "nucleus": 54.88
+  },
+  {
+   "text": "organize",
+   "start": 55.08,
+   "end": 55.5,
+   "nucleus": 55.08
+  },
+  {
+   "text": "the",
+   "start": 55.52,
+   "end": 55.58,
+   "nucleus": 55.56
+  },
+  {
+   "text": "options.",
+   "start": 55.66,
+   "end": 56.12,
+   "nucleus": 55.66
+  },
+  {
+   "text": "site-specific",
+   "start": 56.68,
+   "end": 57.34,
+   "nucleus": 56.8
+  },
+  {
+   "text": "feasibility",
+   "start": 57.4,
+   "end": 57.98,
+   "nucleus": 57.48
+  },
+  {
+   "text": "and",
+   "start": 58.14,
+   "end": 58.24,
+   "nucleus": 58.14
+  },
+  {
+   "text": "professional",
+   "start": 58.26,
+   "end": 58.76,
+   "nucleus": 58.32
+  },
+  {
+   "text": "checks",
+   "start": 58.82,
+   "end": 59.18,
+   "nucleus": 58.92
+  },
+  {
+   "text": "still",
+   "start": 59.44,
+   "end": 59.68,
+   "nucleus": 59.56
+  },
+  {
+   "text": "matter.",
+   "start": 59.72,
+   "end": 59.98,
+   "nucleus": 59.78
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "LESSON 05",
+ "title": [
+  "Activate Your",
+  "First Actions"
+ ],
+ "desc": "Turn your 90-day plan into a real commitment: one action, an owner, a due date and a review point.",
+ "rings": [
+  "flag",
+  "user",
+  "calendar",
+  "check"
+ ],
+ "features": [
+  {
+   "icon": "flag",
+   "title": "One priority",
+   "line": "What matters most now"
+  },
+  {
+   "icon": "user",
+   "title": "Clear owner",
+   "line": "One person responsible"
+  },
+  {
+   "icon": "calendar",
+   "title": "Due date",
+   "line": "Realistic timing"
+  },
+  {
+   "icon": "check",
+   "title": "Evidence",
+   "line": "What done looks like"
+  }
+ ],
+ "illustration": "corners",
+ "scene": [
+  [
+   "rows",
+   0,
+   0,
+   1,
+   0.62,
+   3
+  ],
+  [
+   "lines",
+   0,
+   0.72,
+   0.5,
+   0.28,
+   2
+  ]
+ ],
+ "composition": {
+  "shape": "tall",
+  "title": "MY ACTIONS",
+  "rings": "arc",
+  "connector": "circuit",
+  "ringStyle": "outline",
+  "branches": [
+   0.3,
+   0.45,
+   0.6
+  ],
+  "hero": {
+   "shape": "circle",
+   "icon": "bolt",
+   "at": "br"
+  }
+ }
+}

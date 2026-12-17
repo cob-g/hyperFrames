@@ -1,0 +1,283 @@
+{
+ "title": "Running your first scan",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "page"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 3648
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Real Estate",
+  "question": "Ready to find <em>properties</em><br>in your suburbs?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 53.24,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 8.0,
+    "kicker": "Real Estate \u00b7 Building a pipeline",
+    "title": "Running your <em>first&nbsp;scan</em>",
+    "sub": "welcome to Real Estate",
+    "subAt": 0.6,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 2.78,
+      "text": "Your favourited suburbs"
+     },
+     {
+      "t": 6.64,
+      "text": "Individual properties",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "t": 22.0,
+    "until": 35.7,
+    "kicker": "While the research runs",
+    "title": "Progress messages mean <em>it's&nbsp;working</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 22.42,
+      "text": "Progress messages"
+     },
+     {
+      "t": 25.4,
+      "text": "It hasn't stopped",
+      "tone": "green"
+     },
+     {
+      "t": 28.8,
+      "text": "A minute or longer"
+     },
+     {
+      "t": 32.0,
+      "text": "Waiting removed from this tutorial"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 53.1,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Real",
+   "Estate."
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "favorited": "favourited"
+  }
+ },
+ "recap": {
+  "at": 49.64,
+  "hold": 6.3,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Choose a <b>favourited suburb</b> and a <b>market</b>",
+   "Progress messages mean the scan is <b>still running</b>",
+   "Treat results as a <b>starting point</b>"
+  ],
+  "next": "Next: What's on a result card"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "page",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 10.02,
+   "rings": [
+    "suburbDD",
+    "shortNote"
+   ],
+   "stagger": 0.7,
+   "until": 12.1,
+   "_": "choose one of your selected suburbs"
+  },
+  {
+   "t": 13.26,
+   "rings": [
+    "onMarket",
+    "offMarket"
+   ],
+   "stagger": 0.34,
+   "until": 14.55,
+   "_": "check the market options available"
+  },
+  {
+   "t": 14.64,
+   "ring": "runAgain",
+   "until": 16.0,
+   "_": "and start the search"
+  },
+  {
+   "t": 16.2,
+   "cam": [
+    0,
+    760,
+    1920,
+    1840
+   ],
+   "s": 1,
+   "cy": 1217,
+   "dur": 1.0,
+   "stay": true,
+   "_": "recorded scroll: map and listings"
+  },
+  {
+   "t": 17.24,
+   "ring": "rankedLine",
+   "until": 19.85,
+   "_": "returns a ranked set of results"
+  },
+  {
+   "t": 20.06,
+   "ring": "map",
+   "until": 21.9,
+   "_": "with locations shown on a map"
+  },
+  {
+   "t": 23.0,
+   "cam": [
+    0,
+    1540,
+    1920,
+    2620
+   ],
+   "s": 1,
+   "cy": 1997,
+   "dur": 0.01,
+   "stay": true,
+   "_": "behind the card: the first result"
+  },
+  {
+   "t": 35.9,
+   "ring": "card1Head",
+   "until": 37.3,
+   "_": "what happens after a scan (the results)"
+  },
+  {
+   "t": 39.84,
+   "ring": "card1Head",
+   "tone": "amber",
+   "until": 42.4,
+   "_": "check whether listings are still available"
+  },
+  {
+   "t": 42.45,
+   "cam": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "s": 1,
+   "cy": 457,
+   "dur": 1.0,
+   "stay": true,
+   "_": "back up to Run again"
+  },
+  {
+   "t": 43.44,
+   "ring": "runAgain",
+   "until": 45.4,
+   "_": "run another scan when you're ready"
+  },
+  {
+   "t": 45.5,
+   "cam": [
+    0,
+    1540,
+    1920,
+    2620
+   ],
+   "s": 1,
+   "cy": 1997,
+   "dur": 1.0,
+   "stay": true,
+   "_": "down to the result cards"
+  },
+  {
+   "t": 47.58,
+   "ring": "card1Head",
+   "until": 49.6,
+   "_": "reviewing a few relevant result cards"
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "title": "What's on a result card",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "p1",
+  "p2"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1866
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Real Estate",
+  "question": "How do you read a<br><em>result card</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 62.48,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 4.25,
+    "kicker": "Real Estate \u00b7 Building a pipeline",
+    "title": "What's on a <em>result&nbsp;card</em>",
+    "sub": "from a real estate scan",
+    "subAt": 1.9
+   },
+   {
+    "t": 39.85,
+    "until": 42.75,
+    "kicker": "Match strength",
+    "title": "Fit with <em>your&nbsp;strategy</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 40.9,
+      "text": "Not a profitability score",
+      "tone": "rose"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 62.3,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Favourite",
+   "This",
+   "Deal",
+   "Analyse",
+   "Property",
+   "Investigation"
+  ],
+  "fixes": {
+   "favorite": "Favourite",
+   "analyze": "Analyse",
+   "investigation": "Investigation",
+   "recognize": "recognise"
+  },
+  "contextFixes": {
+   "Favourite this": "This",
+   "This deal": "Deal",
+   "Analyse this": "This",
+   "This property": "Property"
+  },
+  "splitAt": [
+   49.73
+  ]
+ },
+ "recap": {
+  "at": 56.76,
+  "hold": 8.4,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Photos, <b>facts</b> and a short <b>assessment</b>",
+   "<b>Match strength</b> isn't a profitability score",
+   "<b>Favourite</b> to watch, <b>Analyse</b> to investigate"
+  ],
+  "next": "Next: What match strength is \u2014 and isn't"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "p1",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": [
+    0,
+    300,
+    1920,
+    1380
+   ],
+   "s": 1,
+   "cy": 757,
+   "dur": 0,
+   "stay": true,
+   "_": "start on the first result card"
+  },
+  {
+   "t": 5.6,
+   "ring": "summary",
+   "until": 9.95,
+   "_": "key property information into one place"
+  },
+  {
+   "t": 10.76,
+   "ring": "photo_p1",
+   "until": 11.75,
+   "_": "the property image"
+  },
+  {
+   "t": 11.92,
+   "ring": "street",
+   "until": 12.8,
+   "_": "or street view"
+  },
+  {
+   "t": 13.3,
+   "ring": "arrows",
+   "until": 14.05,
+   "_": "any additional photographs (carousel)"
+  },
+  {
+   "t": 13.9,
+   "click": "arrows",
+   "_": "recorded: next photo"
+  },
+  {
+   "t": 14.02,
+   "plate": "p2"
+  },
+  {
+   "t": 14.2,
+   "ring": "photo_p2",
+   "until": 15.6,
+   "_": "photo 2 of 35"
+  },
+  {
+   "t": 18.02,
+   "ring": "beds",
+   "until": 21.0,
+   "_": "bedrooms, bathrooms, car spaces"
+  },
+  {
+   "t": 21.14,
+   "ring": "land",
+   "until": 22.25,
+   "_": "land area"
+  },
+  {
+   "t": 22.39,
+   "ring": "price",
+   "until": 23.95,
+   "_": "and guide price where provided"
+  },
+  {
+   "t": 24.57,
+   "ring": "assess",
+   "until": 28.4,
+   "_": "the short property-specific assessment ... check the details"
+  },
+  {
+   "t": 28.95,
+   "ring": "cond",
+   "tone": "amber",
+   "until": 33.5,
+   "_": "missing information ... verify (Condition: Unknown)"
+  },
+  {
+   "t": 34.38,
+   "ring": "match",
+   "until": 39.7,
+   "_": "the match strength percentage ... how closely it aligns with your strategy"
+  },
+  {
+   "t": 40.5,
+   "cam": [
+    0,
+    500,
+    1920,
+    1580
+   ],
+   "s": 1,
+   "cy": 957,
+   "dur": 0.01,
+   "stay": true,
+   "_": "behind the card: down to the actions"
+  },
+  {
+   "t": 44.35,
+   "rings": [
+    "fav",
+    "analyse"
+   ],
+   "stagger": 0.32,
+   "until": 45.95,
+   "_": "the two important actions"
+  },
+  {
+   "t": 46.17,
+   "ring": "fav",
+   "until": 49.6,
+   "_": "Favourite This Deal (already 'Favourited' in the recording)"
+  },
+  {
+   "t": 49.99,
+   "ring": "analyse",
+   "until": 56.7,
+   "_": "Analyse This Property ... open it in Investigation"
+  }
+ ]
+}

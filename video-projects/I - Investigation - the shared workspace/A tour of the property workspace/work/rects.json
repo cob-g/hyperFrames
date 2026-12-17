@@ -1,0 +1,196 @@
+{
+ "pipeRow": {
+  "plate": "top",
+  "r": [
+   159,
+   103,
+   1757,
+   149
+  ],
+  "ringPad": 8
+ },
+ "newChip": {
+  "plate": "top",
+  "r": [
+   160,
+   103.6,
+   422.3,
+   149.1
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   154,
+   98,
+   426,
+   154
+  ],
+  "hug": true
+ },
+ "decChip": {
+  "plate": "top",
+  "r": [
+   1494.3,
+   103.9,
+   1756.8,
+   148.2
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   1490,
+   98,
+   1762,
+   154
+  ],
+  "hug": true
+ },
+ "addField": {
+  "plate": "top",
+  "r": [
+   178,
+   395,
+   666,
+   442
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 4,
+  "approx": [
+   172,
+   389,
+   671,
+   447
+  ],
+  "hug": true
+ },
+ "selectField": {
+  "plate": "top",
+  "r": [
+   159,
+   522,
+   1757,
+   568
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 4,
+  "approx": [
+   154,
+   516,
+   1763,
+   573
+  ],
+  "hug": true
+ },
+ "selectFieldS": {
+  "plate": "sel",
+  "r": [
+   159,
+   522,
+   1757,
+   568
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 4,
+  "approx": [
+   154,
+   516,
+   1763,
+   573
+  ],
+  "hug": true
+ },
+ "valueHead": {
+  "plate": "top",
+  "r": [
+   160,
+   602,
+   662,
+   621
+  ],
+  "ringPad": 14
+ },
+ "tabRen": {
+  "plate": "top",
+  "r": [
+   179,
+   704,
+   264,
+   717
+  ],
+  "ringPad": 10
+ },
+ "tabNB": {
+  "plate": "top",
+  "r": [
+   303,
+   704,
+   500,
+   718
+  ],
+  "ringPad": 10
+ },
+ "tabSub": {
+  "plate": "top",
+  "r": [
+   538,
+   704,
+   628,
+   717
+  ],
+  "ringPad": 10
+ },
+ "tabHyb": {
+  "plate": "top",
+  "r": [
+   666,
+   704,
+   716,
+   720
+  ],
+  "ringPad": 10
+ },
+ "renoOpts": {
+  "plate": "top",
+  "r": [
+   180,
+   779,
+   879,
+   924
+  ],
+  "ringPad": 14
+ },
+ "invHead": {
+  "plate": "top",
+  "r": [
+   161,
+   207,
+   303,
+   230
+  ],
+  "ringPad": 14
+ },
+ "tabRow": {
+  "plate": "top",
+  "r": [
+   160,
+   700,
+   724,
+   735
+  ],
+  "ringPad": 10
+ },
+ "selOpt": {
+  "plate": "sel",
+  "r": [
+   164,
+   582,
+   852,
+   623
+  ],
+  "band": true,
+  "radius": 6
+ }
+}

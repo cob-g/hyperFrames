@@ -1,0 +1,9 @@
+{
+  "width": 1080,
+  "height": 1080,
+  "fps": 30,
+  "out": "assets/shots",
+  "shots": [
+    {"id": "wheelie-sq", "src": "assets/footage/raw/pexels-9607286.mp4", "in": 1.0, "dur": 1.4, "anchor": {"by": "height", "x": 0.5, "y": 0.5, "size": 0.9}, "grade": "dusk", "looks": ["thermal"], "cutout": {"instances": "largest", "fills": ["negative"]}}
+  ]
+}

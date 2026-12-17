@@ -1,0 +1,15 @@
+{
+ "series": "7-DAY DEAL CYCLE",
+ "pill": "DAY 05",
+ "title": ["Speak With", "an Agent"],
+ "desc": "Prepare focused questions, have a professional conversation with the selling agent, and record what you learn in Proptix.",
+ "panel": "AGENT CALL",
+ "rings": ["edit", "chat", "help", "file", "calendar"],
+ "features": [
+  { "icon": "edit", "title": "Prepare", "line": "Two or three questions" },
+  { "icon": "chat", "title": "Speak", "line": "With the selling agent" },
+  { "icon": "file", "title": "Record", "line": "Facts vs. claims" },
+  { "icon": "calendar", "title": "Follow up", "line": "A dated next action" }
+ ],
+ "titleSize": 106
+}

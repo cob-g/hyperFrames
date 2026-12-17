@@ -1,0 +1,614 @@
+{
+ "words": [
+  {
+   "text": "I",
+   "start": 0.083,
+   "end": 0.103
+  },
+  {
+   "text": "did",
+   "start": 0.163,
+   "end": 0.323
+  },
+  {
+   "text": "all",
+   "start": 0.523,
+   "end": 0.683
+  },
+  {
+   "text": "of",
+   "start": 0.743,
+   "end": 0.823
+  },
+  {
+   "text": "this",
+   "start": 0.883,
+   "end": 1.183
+  },
+  {
+   "text": "in",
+   "start": 1.423,
+   "end": 1.703
+  },
+  {
+   "text": "probably",
+   "start": 1.837,
+   "end": 2.657
+  },
+  {
+   "text": "about",
+   "start": 2.997,
+   "end": 3.217
+  },
+  {
+   "text": "two",
+   "start": 3.317,
+   "end": 3.537
+  },
+  {
+   "text": "minutes",
+   "start": 3.597,
+   "end": 3.957
+  },
+  {
+   "text": "at",
+   "start": 4.037,
+   "end": 4.137
+  },
+  {
+   "text": "most",
+   "start": 4.277,
+   "end": 4.697
+  },
+  {
+   "text": "using",
+   "start": 4.897,
+   "end": 5.337
+  },
+  {
+   "text": "mostly",
+   "start": 5.477,
+   "end": 5.797
+  },
+  {
+   "text": "an",
+   "start": 5.857,
+   "end": 5.937
+  },
+  {
+   "text": "assistant",
+   "start": 5.957,
+   "end": 6.397
+  },
+  {
+   "text": "AI",
+   "start": 6.457,
+   "end": 6.757
+  },
+  {
+   "text": "and",
+   "start": 6.797,
+   "end": 6.897
+  },
+  {
+   "text": "I",
+   "start": 6.977,
+   "end": 6.997
+  },
+  {
+   "text": "barely",
+   "start": 7.237,
+   "end": 7.477
+  },
+  {
+   "text": "had",
+   "start": 7.497,
+   "end": 7.577
+  },
+  {
+   "text": "to",
+   "start": 7.597,
+   "end": 7.637
+  },
+  {
+   "text": "do",
+   "start": 7.677,
+   "end": 7.737
+  },
+  {
+   "text": "any",
+   "start": 7.797,
+   "end": 7.877
+  },
+  {
+   "text": "work.",
+   "start": 7.937,
+   "end": 8.137
+  },
+  {
+   "text": "I'm",
+   "start": 8.283,
+   "end": 8.363
+  },
+  {
+   "text": "gonna",
+   "start": 8.363,
+   "end": 8.523
+  },
+  {
+   "text": "say",
+   "start": 8.663,
+   "end": 9.003
+  },
+  {
+   "text": "make",
+   "start": 9.143,
+   "end": 9.463
+  },
+  {
+   "text": "me",
+   "start": 9.643,
+   "end": 9.743
+  },
+  {
+   "text": "a",
+   "start": 9.843,
+   "end": 9.863
+  },
+  {
+   "text": "eight",
+   "start": 10.143,
+   "end": 11.243
+  },
+  {
+   "text": "second",
+   "start": 11.463,
+   "end": 12.043
+  },
+  {
+   "text": "video",
+   "start": 12.343,
+   "end": 12.683
+  },
+  {
+   "text": "of",
+   "start": 12.843,
+   "end": 12.943
+  },
+  {
+   "text": "my",
+   "start": 13.043,
+   "end": 13.183
+  },
+  {
+   "text": "character",
+   "start": 13.283,
+   "end": 13.923
+  },
+  {
+   "text": "cassie",
+   "start": 14.223,
+   "end": 14.863
+  },
+  {
+   "text": "wearing",
+   "start": 15.003,
+   "end": 15.543
+  },
+  {
+   "text": "this",
+   "start": 15.683,
+   "end": 15.923
+  },
+  {
+   "text": "sweatshirt",
+   "start": 16.003,
+   "end": 17.003
+  },
+  {
+   "text": "in",
+   "start": 17.13,
+   "end": 17.31
+  },
+  {
+   "text": "her",
+   "start": 17.45,
+   "end": 17.69
+  },
+  {
+   "text": "bedroom.",
+   "start": 17.97,
+   "end": 18.27
+  },
+  {
+   "text": "Cool",
+   "start": 18.403,
+   "end": 18.503
+  },
+  {
+   "text": "so",
+   "start": 18.643,
+   "end": 18.723
+  },
+  {
+   "text": "the",
+   "start": 18.823,
+   "end": 18.923
+  },
+  {
+   "text": "assistant",
+   "start": 19.063,
+   "end": 19.503
+  },
+  {
+   "text": "is",
+   "start": 19.543,
+   "end": 19.623
+  },
+  {
+   "text": "done",
+   "start": 19.683,
+   "end": 19.923
+  },
+  {
+   "text": "it",
+   "start": 19.943,
+   "end": 20.003
+  },
+  {
+   "text": "looked",
+   "start": 20.023,
+   "end": 20.183
+  },
+  {
+   "text": "at",
+   "start": 20.183,
+   "end": 20.263
+  },
+  {
+   "text": "my",
+   "start": 20.283,
+   "end": 20.363
+  },
+  {
+   "text": "characters",
+   "start": 20.403,
+   "end": 20.943
+  },
+  {
+   "text": "it",
+   "start": 20.983,
+   "end": 21.063
+  },
+  {
+   "text": "read",
+   "start": 21.143,
+   "end": 21.303
+  },
+  {
+   "text": "the",
+   "start": 21.323,
+   "end": 21.403
+  },
+  {
+   "text": "products",
+   "start": 21.423,
+   "end": 21.983
+  },
+  {
+   "text": "i",
+   "start": 22.143,
+   "end": 22.163
+  },
+  {
+   "text": "didn't",
+   "start": 22.183,
+   "end": 22.423
+  },
+  {
+   "text": "have",
+   "start": 22.463,
+   "end": 22.663
+  },
+  {
+   "text": "it",
+   "start": 22.683,
+   "end": 22.763
+  },
+  {
+   "text": "in",
+   "start": 22.843,
+   "end": 22.923
+  },
+  {
+   "text": "my",
+   "start": 22.963,
+   "end": 23.103
+  },
+  {
+   "text": "product",
+   "start": 23.183,
+   "end": 23.703
+  },
+  {
+   "text": "showcase.",
+   "start": 23.843,
+   "end": 24.283
+  },
+  {
+   "text": "So",
+   "start": 24.303,
+   "end": 24.363
+  },
+  {
+   "text": "it",
+   "start": 24.403,
+   "end": 24.443
+  },
+  {
+   "text": "actually",
+   "start": 24.483,
+   "end": 24.783
+  },
+  {
+   "text": "added",
+   "start": 24.923,
+   "end": 25.183
+  },
+  {
+   "text": "the",
+   "start": 25.203,
+   "end": 25.263
+  },
+  {
+   "text": "product",
+   "start": 25.323,
+   "end": 25.683
+  },
+  {
+   "text": "for",
+   "start": 25.823,
+   "end": 26.043
+  },
+  {
+   "text": "me.",
+   "start": 26.123,
+   "end": 26.203
+  },
+  {
+   "text": "And",
+   "start": 26.403,
+   "end": 26.483
+  },
+  {
+   "text": "then",
+   "start": 26.483,
+   "end": 26.583
+  },
+  {
+   "text": "it",
+   "start": 26.623,
+   "end": 26.703
+  },
+  {
+   "text": "also",
+   "start": 26.803,
+   "end": 27.063
+  },
+  {
+   "text": "wrote",
+   "start": 27.263,
+   "end": 27.563
+  },
+  {
+   "text": "a",
+   "start": 27.583,
+   "end": 27.603
+  },
+  {
+   "text": "script",
+   "start": 27.723,
+   "end": 28.023
+  },
+  {
+   "text": "for",
+   "start": 28.083,
+   "end": 28.243
+  },
+  {
+   "text": "me.",
+   "start": 28.283,
+   "end": 28.343
+  },
+  {
+   "text": "It",
+   "start": 28.457,
+   "end": 28.537
+  },
+  {
+   "text": "already",
+   "start": 28.637,
+   "end": 28.857
+  },
+  {
+   "text": "wrote",
+   "start": 28.917,
+   "end": 29.117
+  },
+  {
+   "text": "the",
+   "start": 29.137,
+   "end": 29.197
+  },
+  {
+   "text": "prompt",
+   "start": 29.257,
+   "end": 29.637
+  },
+  {
+   "text": "for",
+   "start": 29.737,
+   "end": 29.937
+  },
+  {
+   "text": "me.",
+   "start": 29.997,
+   "end": 30.077
+  },
+  {
+   "text": "This",
+   "start": 30.21,
+   "end": 30.35
+  },
+  {
+   "text": "is",
+   "start": 30.39,
+   "end": 30.45
+  },
+  {
+   "text": "how",
+   "start": 30.49,
+   "end": 30.59
+  },
+  {
+   "text": "it",
+   "start": 30.61,
+   "end": 30.65
+  },
+  {
+   "text": "turned",
+   "start": 30.67,
+   "end": 30.87
+  },
+  {
+   "text": "out",
+   "start": 30.89,
+   "end": 31.03
+  },
+  {
+   "text": "washed",
+   "start": 31.29,
+   "end": 31.61
+  },
+  {
+   "text": "hoodie",
+   "start": 31.65,
+   "end": 31.87
+  },
+  {
+   "text": "obsessed",
+   "start": 31.99,
+   "end": 32.57
+  },
+  {
+   "text": "so",
+   "start": 32.697,
+   "end": 32.777
+  },
+  {
+   "text": "relaxed",
+   "start": 32.937,
+   "end": 33.397
+  },
+  {
+   "text": "and",
+   "start": 33.417,
+   "end": 33.497
+  },
+  {
+   "text": "oversized",
+   "start": 33.557,
+   "end": 34.237
+  },
+  {
+   "text": "love",
+   "start": 34.457,
+   "end": 34.657
+  },
+  {
+   "text": "the",
+   "start": 34.697,
+   "end": 34.777
+  },
+  {
+   "text": "vintage",
+   "start": 34.817,
+   "end": 35.177
+  },
+  {
+   "text": "wash",
+   "start": 35.237,
+   "end": 35.497
+  },
+  {
+   "text": "look",
+   "start": 35.577,
+   "end": 35.797
+  },
+  {
+   "text": "and",
+   "start": 35.917,
+   "end": 35.997
+  },
+  {
+   "text": "the",
+   "start": 35.997,
+   "end": 36.057
+  },
+  {
+   "text": "kangaroo",
+   "start": 36.097,
+   "end": 36.497
+  },
+  {
+   "text": "pocket",
+   "start": 36.537,
+   "end": 36.877
+  },
+  {
+   "text": "is",
+   "start": 36.917,
+   "end": 36.997
+  },
+  {
+   "text": "perfect",
+   "start": 37.077,
+   "end": 37.437
+  },
+  {
+   "text": "for",
+   "start": 37.457,
+   "end": 37.537
+  },
+  {
+   "text": "staying",
+   "start": 37.637,
+   "end": 37.897
+  },
+  {
+   "text": "in.",
+   "start": 37.917,
+   "end": 38.037
+  },
+  {
+   "text": "Tap",
+   "start": 38.377,
+   "end": 38.557
+  },
+  {
+   "text": "to",
+   "start": 38.617,
+   "end": 38.657
+  },
+  {
+   "text": "shop",
+   "start": 38.717,
+   "end": 38.937
+  },
+  {
+   "text": "it.",
+   "start": 38.997,
+   "end": 39.137
+  }
+ ]
+}

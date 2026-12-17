@@ -1,0 +1,297 @@
+{
+ "title": "Using the Target Map",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "zoom",
+  "cards"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1280
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "What can the <em>map</em> show you<br>that the list can't?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 54.88,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 8.6,
+    "kicker": "Target \u00b7 Choosing a suburb",
+    "title": "Using the <em>Target&nbsp;map</em>",
+    "sub": "more than a table of scored suburbs",
+    "subAt": 0.6,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 3.24,
+      "text": "Scored suburbs"
+     },
+     {
+      "t": 5.42,
+      "text": "Map view"
+     }
+    ]
+   },
+   {
+    "t": 47.1,
+    "until": 50.85,
+    "kicker": "The key idea",
+    "title": "Use the <em>two&nbsp;views</em> together",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 49.04,
+      "text": "The map doesn't replace the scoreboard"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 54.7,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Target"
+  ],
+  "fixes": {
+   "target": "Target",
+   "suburbs,": "suburbs.",
+   "it": "It",
+   "colors": "colours",
+   "different,": "different:",
+   "neighboring": "neighbouring"
+  },
+  "splitAt": [
+   4.6,
+   12.8,
+   21.64,
+   24.12,
+   35.4
+  ]
+ },
+ "recap": {
+  "at": 50.95,
+  "hold": 6.6,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "The <b>map</b> for geography, the <b>list</b> for numbers",
+   "Look for <b>clusters</b> near your <b>home base</b>",
+   "Neither replaces <b>local knowledge</b>"
+  ],
+  "next": "Next: Favouriting, and adding a suburb manually"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 9.94,
+   "ring": "mapBox",
+   "until": 10.45,
+   "_": "Scroll between the map"
+  },
+  {
+   "t": 10.5,
+   "plate": "cards",
+   "_": "recorded scroll to the list"
+  },
+  {
+   "t": 10.64,
+   "rings": [
+    "budHead",
+    "kielsHead"
+   ],
+   "stagger": 0.25,
+   "until": 11.4,
+   "_": "and the list"
+  },
+  {
+   "t": 11.45,
+   "plate": "top"
+  },
+  {
+   "t": 12.14,
+   "ring": "legend",
+   "until": 13.6,
+   "_": "the tier colours"
+  },
+  {
+   "t": 13.68,
+   "ring": "clustersTop",
+   "until": 15.5,
+   "_": "identify clusters of suburbs"
+  },
+  {
+   "t": 15.7,
+   "ring": "homePin",
+   "until": 18.9,
+   "_": "the home base pin that anchors your chosen radius"
+  },
+  {
+   "t": 19.0,
+   "plate": "cards",
+   "_": "The list"
+  },
+  {
+   "t": 20.28,
+   "rings": [
+    "budScore",
+    "kielsScore"
+   ],
+   "stagger": 0.3,
+   "until": 21.5,
+   "_": "comparing numbers"
+  },
+  {
+   "t": 21.55,
+   "plate": "top"
+  },
+  {
+   "t": 21.78,
+   "ring": "mapBox",
+   "until": 24.0,
+   "_": "The map helps you understand something different"
+  },
+  {
+   "t": 24.38,
+   "ring": "clustersTop",
+   "until": 26.0,
+   "_": "which suburbs sit near each other"
+  },
+  {
+   "t": 26.3,
+   "ring": "homePin",
+   "until": 28.75,
+   "_": "in relation to your home base"
+  },
+  {
+   "t": 28.85,
+   "plate": "zoom",
+   "_": "recorded zoom-in on the map"
+  },
+  {
+   "t": 29.26,
+   "ring": "road",
+   "until": 30.05,
+   "_": "roads (M1)"
+  },
+  {
+   "t": 30.1,
+   "ring": "park",
+   "until": 31.15,
+   "_": "natural boundaries (Eumundi Conservation Park)"
+  },
+  {
+   "t": 31.26,
+   "ring": "yandina",
+   "until": 33.1,
+   "_": "neighbouring areas (Yandina)"
+  },
+  {
+   "t": 34.72,
+   "ring": "clustersZoom",
+   "until": 36.55,
+   "_": "As you look around the map"
+  },
+  {
+   "t": 36.64,
+   "ring": "adjGroup",
+   "until": 40.0,
+   "_": "several adjacent suburbs could form one manageable research area"
+  },
+  {
+   "t": 40.9,
+   "plate": "cards"
+  },
+  {
+   "t": 42.6,
+   "ring": "budScore",
+   "until": 43.7,
+   "_": "an apparently attractive suburb"
+  },
+  {
+   "t": 43.78,
+   "rings": [
+    "budDrive",
+    "kielsDrive"
+   ],
+   "stagger": 0.3,
+   "tone": "amber",
+   "until": 46.6,
+   "_": "farther away or harder to reach (drive times)"
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "title": "Ryan - AI did the work (Short)",
+ "duration": 42.13,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "headline": {
+  "kicker": "AI UGC · Vidorra",
+  "text": "AI did|*the work*"
+ },
+ "captions": {
+  "maxWords": 4,
+  "maxChars": 22,
+  "keywords": [
+   "Vidorra",
+   "Kalodata",
+   "Higgsfield",
+   "ChatGPT",
+   "Cassie",
+   "AI"
+  ],
+  "fixes": {
+   "i'll": "I'll",
+   "i'm": "I'm",
+   "i": "I",
+   "duo": "duet"
+  }
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "t": 0,
+   "until": "probably about-0.1",
+   "clips": [
+    "assets/media/still-red.png",
+    "assets/media/still-burgundy.png",
+    "assets/media/still-coat.png"
+   ],
+   "exit": "drop"
+  },
+  {
+   "type": "phones",
+   "t": "probably about-0.1",
+   "until": "and I barely-0.1",
+   "center": "assets/media/result.mp4",
+   "sides": [
+    "assets/media/sheet-front.png",
+    "assets/media/cassie-photo.png"
+   ],
+   "badge": {
+    "text": "About 2 minutes",
+    "icon": "bolt",
+    "at": "two minutes"
+   },
+   "exit": "gold"
+  },
+  {
+   "type": "prompt",
+   "t": "make me-0.3",
+   "until": "cool so the assistant-0.1",
+   "kicker": "To the assistant",
+   "icon": "sparkle",
+   "words": [
+    {
+     "text": "make",
+     "at": "make"
+    },
+    {
+     "text": "me",
+     "at": "me"
+    },
+    {
+     "text": "an",
+     "at": "a"
+    },
+    {
+     "text": "8-second",
+     "at": "eight"
+    },
+    {
+     "text": "video",
+     "at": "video"
+    },
+    {
+     "text": "of",
+     "at": "of"
+    },
+    {
+     "text": "my",
+     "at": "my"
+    },
+    {
+     "text": "character",
+     "at": "character"
+    },
+    {
+     "text": "Cassie",
+     "at": "cassie",
+     "chip": true
+    },
+    {
+     "text": "wearing",
+     "at": "wearing"
+    },
+    {
+     "text": "this",
+     "at": "this"
+    },
+    {
+     "text": "sweatshirt",
+     "at": "sweatshirt",
+     "chip": true
+    },
+    {
+     "text": "in",
+     "at": "in"
+    },
+    {
+     "text": "her",
+     "at": "her"
+    },
+    {
+     "text": "bedroom",
+     "at": "bedroom"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "looked at my characters-0.1",
+   "until": "added the product-0.15",
+   "icon": "user",
+   "title": "Read my characters",
+   "sub": "and the products"
+  },
+  {
+   "type": "callout",
+   "t": "added the product-0.1",
+   "until": "wrote a script-0.15",
+   "icon": "cart",
+   "title": "Added the product",
+   "sub": "for me"
+  },
+  {
+   "type": "callout",
+   "t": "wrote a script-0.1",
+   "until": "It already wrote-0.1",
+   "icon": "list",
+   "title": "Wrote the script",
+   "sub": "8-second script + hook"
+  },
+  {
+   "type": "section",
+   "t": "It already wrote-0.1",
+   "until": "this is how it turned out-0.1",
+   "icon": "sparkle",
+   "title": "Wrote the prompt",
+   "sub": "Already done"
+  },
+  {
+   "type": "checks",
+   "t": "this is how it turned out-0.1",
+   "until": "Tap to shop it.>",
+   "media": "assets/media/result.mp4",
+   "kicker": "Made with AI",
+   "title": "The result",
+   "items": [
+    {
+     "text": "Washed hoodie",
+     "at": "washed hoodie"
+    },
+    {
+     "text": "Relaxed + oversized",
+     "at": "relaxed and oversized"
+    },
+    {
+     "text": "Vintage wash",
+     "at": "vintage wash"
+    },
+    {
+     "text": "Kangaroo pocket",
+     "at": "kangaroo pocket"
+    }
+   ],
+   "stamp": {
+    "text": "Tap to shop",
+    "at": "Tap to shop"
+   }
+  },
+  {
+   "type": "endslate",
+   "t": "Tap to shop it.>+0.3",
+   "kicker": "AI UGC with Vidorra",
+   "title": "Follow for more",
+   "sub": "Full video on the channel"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   66,
+   1680,
+   945
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 250,
+  "pos": [
+   770,
+   280
+  ],
+  "shape": "circle",
+  "face": [
+   101,
+   101,
+   202
+  ],
+  "ring": false,
+  "glow": "edge",
+  "radius": 125,
+  "states": []
+ },
+ "music": false
+}

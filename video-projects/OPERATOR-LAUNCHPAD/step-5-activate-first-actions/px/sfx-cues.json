@@ -1,0 +1,1125 @@
+{
+ "engine": "px-sfx.mjs (original synthesis, A major pentatonic)",
+ "level": 0,
+ "muted": [
+  "glide"
+ ],
+ "cues": [
+  {
+   "t": 5.79,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch01 headline \"Bring it all together\""
+  },
+  {
+   "t": 6.97,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Operator experience\""
+  },
+  {
+   "t": 9.41,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Strategy and readiness\""
+  },
+  {
+   "t": 11.61,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"90-day plan\""
+  },
+  {
+   "t": 14.21,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Orbit\""
+  },
+  {
+   "t": 26.51,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 in #ov0"
+  },
+  {
+   "t": 31.15,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 in #ov1"
+  },
+  {
+   "t": 33.03,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 in #ov2"
+  },
+  {
+   "t": 36.98,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch02 headline \"Point to it in Proptix\""
+  },
+  {
+   "t": 40.31,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"A specific next action\""
+  },
+  {
+   "t": 42.37,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"An owner\""
+  },
+  {
+   "t": 43.31,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"A due date\""
+  },
+  {
+   "t": 44.41,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"A review point\""
+  },
+  {
+   "t": 49.82,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0,
+   "event": "dissolve to page"
+  },
+  {
+   "t": 50.71,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch03 headline \"Priority, commitment, evidence\""
+  },
+  {
+   "t": 52.25,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.35,
+   "event": "ch03-b1 node \"Priority\""
+  },
+  {
+   "t": 54.22,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch03-b1 focus 0"
+  },
+  {
+   "t": 69.03,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b1 node \"Commitment\""
+  },
+  {
+   "t": 70.96,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch03-b1 focus 1"
+  },
+  {
+   "t": 76.35,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.35,
+   "event": "ch03-b1 node \"Evidence\""
+  },
+  {
+   "t": 78.78,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch03-b1 focus 2"
+  },
+  {
+   "t": 90.19,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch03-b1 complete"
+  },
+  {
+   "t": 91.78,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch03-b2 callout"
+  },
+  {
+   "t": 98.84,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch04 headline \"Before you lock it in\""
+  },
+  {
+   "t": 102.18,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch04-b1 check \"Supports your 90-day objective\""
+  },
+  {
+   "t": 106.42,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch04-b1 check \"Plain, specific language\""
+  },
+  {
+   "t": 111.02,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch04-b1 check \"One owner, a realistic date\""
+  },
+  {
+   "t": 115.24,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch04-b1 check \"Blockers identified\""
+  },
+  {
+   "t": 120.6,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch04-b1 check \"Evidence and a review date\""
+  },
+  {
+   "t": 130.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b2 card \"\"Look into finance\"\""
+  },
+  {
+   "t": 132.33,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0.36,
+   "event": "ch04-b2 strike"
+  },
+  {
+   "t": 139.43,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.36,
+   "event": "ch04-b2 outline"
+  },
+  {
+   "t": 149.04,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch05 headline \"Direction, not a task\""
+  },
+  {
+   "t": 154.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b1 card \"A pipeline of renovations\""
+  },
+  {
+   "t": 165.59,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": -0.27,
+   "event": "ch05-b1 outline"
+  },
+  {
+   "t": 170.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b2 card \"Reach the next milestone\""
+  },
+  {
+   "t": 179.55,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.27,
+   "event": "ch05-b2 outline"
+  },
+  {
+   "t": 184.6,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch05-b3 callout"
+  },
+  {
+   "t": 197.24,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch06 headline \"A simple formula\""
+  },
+  {
+   "t": 198.91,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.42,
+   "event": "ch06-b1 node \"Priority\""
+  },
+  {
+   "t": 200.77,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.21,
+   "event": "ch06-b1 node \"Action verb\""
+  },
+  {
+   "t": 206.93,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch06-b1 node \"Done\""
+  },
+  {
+   "t": 208.97,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.21,
+   "event": "ch06-b1 node \"Owner, date\""
+  },
+  {
+   "t": 213.27,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.42,
+   "event": "ch06-b1 node \"Risks\""
+  },
+  {
+   "t": 215.97,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.42,
+   "event": "ch06-b1 check 0"
+  },
+  {
+   "t": 216.15,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.21,
+   "event": "ch06-b1 check 1"
+  },
+  {
+   "t": 216.33,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch06-b1 check 2"
+  },
+  {
+   "t": 216.51,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.21,
+   "event": "ch06-b1 check 3"
+  },
+  {
+   "t": 216.69,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.42,
+   "event": "ch06-b1 check 4"
+  },
+  {
+   "t": 217.04,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch06-b1 complete (green)"
+  },
+  {
+   "t": 218.01,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0,
+   "event": "ch06-b2 modal"
+  },
+  {
+   "t": 221.08,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": 0,
+   "event": "ch06-b2 no"
+  },
+  {
+   "t": 230.45,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch06-b2 modal closes"
+  },
+  {
+   "t": 236.56,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch06-b3 callout"
+  },
+  {
+   "t": 245.88,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch07 headline \"Now, before, at review\""
+  },
+  {
+   "t": 250.21,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.35,
+   "event": "ch07-b1 node \"Now\""
+  },
+  {
+   "t": 255.67,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch07-b1 node \"Before the due date\""
+  },
+  {
+   "t": 262.89,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.35,
+   "event": "ch07-b1 node \"At review\""
+  },
+  {
+   "t": 267.83,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch07-b1 complete"
+  },
+  {
+   "t": 278.62,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch07-b2 callout"
+  },
+  {
+   "t": 288.96,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch08 headline \"Record owners separately\""
+  },
+  {
+   "t": 293.31,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch08-b1 chip \"Information to obtain\""
+  },
+  {
+   "t": 295.85,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch08-b1 chip \"Coaching feedback\""
+  },
+  {
+   "t": 299.45,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch08-b1 chip \"External specialists\""
+  },
+  {
+   "t": 309.57,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch08-b2 clears the stage"
+  },
+  {
+   "t": 310.05,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch08-b2 row \"Client action\""
+  },
+  {
+   "t": 314.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch08-b2 row \"Support action\""
+  },
+  {
+   "t": 318.85,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch08-b2 row \"External dependency\""
+  },
+  {
+   "t": 331.08,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch08-b3 callout"
+  },
+  {
+   "t": 340.56,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch09 headline \"Start where you are\""
+  },
+  {
+   "t": 343.69,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch09-b1 row \"Sourcing\""
+  },
+  {
+   "t": 349.87,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch09-b1 row \"Investigating\""
+  },
+  {
+   "t": 356.01,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch09-b1 row \"Acquisition and funding\""
+  },
+  {
+   "t": 363.81,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch09-b1 row \"Delivering\""
+  },
+  {
+   "t": 371.56,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b2 card \"That's normal\""
+  },
+  {
+   "t": 375.79,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.39,
+   "event": "ch09-b2 outline"
+  },
+  {
+   "t": 382.47,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.39,
+   "event": "ch09-b2 foot"
+  },
+  {
+   "t": 391.04,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch10 headline \"Capture your next action\""
+  },
+  {
+   "t": 392.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b1 app"
+  },
+  {
+   "t": 394.36,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch10-b1 nav click"
+  },
+  {
+   "t": 399.02,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch10-b1 nav click"
+  },
+  {
+   "t": 402,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch10-b1 nav click"
+  },
+  {
+   "t": 406.29,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch10-b1 row 0"
+  },
+  {
+   "t": 406.47,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch10-b1 row tag"
+  },
+  {
+   "t": 407.61,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch10-b1 row 1"
+  },
+  {
+   "t": 407.79,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch10-b1 row tag"
+  },
+  {
+   "t": 409.37,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch10-b1 row 2"
+  },
+  {
+   "t": 410.59,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch10-b1 row 3"
+  },
+  {
+   "t": 410.77,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch10-b1 row tag"
+  },
+  {
+   "t": 427.02,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0,
+   "event": "ch10-b1 push in"
+  },
+  {
+   "t": 430.08,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch10-b1 push out"
+  },
+  {
+   "t": 430.14,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch10-b2 callout"
+  },
+  {
+   "t": 437.44,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch11 headline \"Update the record\""
+  },
+  {
+   "t": 439.95,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch11-b1 chip \"New comparables\""
+  },
+  {
+   "t": 441.91,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch11-b1 chip \"A planning restriction\""
+  },
+  {
+   "t": 443.71,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch11-b1 chip \"A quote increase\""
+  },
+  {
+   "t": 444.95,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch11-b1 chip \"A slow response\""
+  },
+  {
+   "t": 451.71,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch11-b2 clears the stage"
+  },
+  {
+   "t": 452.19,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b2 row \"Blocked\""
+  },
+  {
+   "t": 455.75,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b2 row \"New information\""
+  },
+  {
+   "t": 460.25,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b2 row \"Complete\""
+  },
+  {
+   "t": 465.99,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b2 row \"Priorities shift\""
+  },
+  {
+   "t": 473.78,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch11-b3 callout"
+  },
+  {
+   "t": 485.88,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch12 headline \"Make your first commitment\""
+  },
+  {
+   "t": 488.65,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.39,
+   "event": "ch12-b1 node \"Priority\""
+  },
+  {
+   "t": 495.09,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.13,
+   "event": "ch12-b1 node \"Action\""
+  },
+  {
+   "t": 499.97,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.13,
+   "event": "ch12-b1 node \"Evidence\""
+  },
+  {
+   "t": 506.21,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.39,
+   "event": "ch12-b1 node \"Review\""
+  },
+  {
+   "t": 507.69,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.39,
+   "event": "ch12-b1 check 0"
+  },
+  {
+   "t": 507.87,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.13,
+   "event": "ch12-b1 check 1"
+  },
+  {
+   "t": 508.05,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.13,
+   "event": "ch12-b1 check 2"
+  },
+  {
+   "t": 508.23,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.39,
+   "event": "ch12-b1 check 3"
+  },
+  {
+   "t": 508.58,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch12-b1 complete (green)"
+  },
+  {
+   "t": 509.23,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch12-b2 chip \"Live property: tie it to the record\""
+  },
+  {
+   "t": 514.59,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch12-b2 chip \"Building a pipeline: tie it to your market\""
+  },
+  {
+   "t": 523.22,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch12-b3 callout"
+  },
+  {
+   "t": 532.33,
+   "kind": "hit",
+   "sound": "hit",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "cut to navy"
+  },
+  {
+   "t": 532.67,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch13 outro title"
+  },
+  {
+   "t": 535.53,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch13 tick 0"
+  },
+  {
+   "t": 538.09,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch13 tick 1"
+  },
+  {
+   "t": 540.33,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch13 tick 2"
+  },
+  {
+   "t": 542.99,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch13 tick 3"
+  },
+  {
+   "t": 552.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.34,
+   "event": "ch13 up next card"
+  },
+  {
+   "t": 582.85,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch14 end card"
+  }
+ ]
+}

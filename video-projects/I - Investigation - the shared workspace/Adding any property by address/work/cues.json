@@ -1,0 +1,427 @@
+{
+ "duration": 49.62,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 44.12,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 34.15,
+   "dur": 1,
+   "label": "[0,936,1920,2016]",
+   "auto": false,
+   "x": 0,
+   "y": -936,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 8.46,
+   "until": 10.4,
+   "r": "addHead"
+  },
+  {
+   "t": 11.6,
+   "until": 13.2,
+   "r": "addField"
+  },
+  {
+   "t": 14.16,
+   "until": 16.9,
+   "r": "suggList"
+  },
+  {
+   "t": 18.46,
+   "until": 19.3,
+   "r": "rowUnit"
+  },
+  {
+   "t": 19.46,
+   "until": 20.3,
+   "r": "num175"
+  },
+  {
+   "t": 20.46,
+   "until": 24.6,
+   "r": "rowBud"
+  },
+  {
+   "t": 20.71,
+   "until": 24.6,
+   "r": "rowBoa"
+  },
+  {
+   "t": 26.56,
+   "until": 28.8,
+   "r": "selectField"
+  },
+  {
+   "t": 29.84,
+   "until": 32.2,
+   "r": "selOpt"
+  },
+  {
+   "t": 32.82,
+   "until": 34.1,
+   "r": "selectField"
+  },
+  {
+   "t": 34.88,
+   "until": 35.8,
+   "r": "overview"
+  },
+  {
+   "t": 35.92,
+   "until": 38.7,
+   "r": "loadBtn"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 28.96,
+   "r": "selectField"
+  },
+  {
+   "t": 32.4,
+   "r": "selOpt"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.76,
+   "out": 4.22,
+   "text": "You can bring a property into Investigation even"
+  },
+  {
+   "t": 4.24,
+   "out": 6.84,
+   "text": "when it hasn't come from a real estate scan."
+  },
+  {
+   "t": 6.86,
+   "out": 10.48,
+   "text": "Start in the area labelled Add Property by Address."
+  },
+  {
+   "t": 10.5,
+   "out": 13.32,
+   "text": "Enter an Australian address into the search field"
+  },
+  {
+   "t": 13.34,
+   "out": 14.98,
+   "text": "and check any suggested matches"
+  },
+  {
+   "t": 15,
+   "out": 17,
+   "text": "carefully before selecting one."
+  },
+  {
+   "t": 17.02,
+   "out": 19.36,
+   "text": "Take particular care with unit numbers,"
+  },
+  {
+   "t": 19.38,
+   "out": 21.46,
+   "text": "street numbers, and suburbs."
+  },
+  {
+   "t": 21.48,
+   "out": 23.02,
+   "text": "An address that looks similar is"
+  },
+  {
+   "t": 23.04,
+   "out": 25.26,
+   "text": "not always the property you mean."
+  },
+  {
+   "t": 25.4,
+   "out": 28.86,
+   "text": "Just below, the Select Property for Investigation control"
+  },
+  {
+   "t": 28.88,
+   "out": 30.18,
+   "text": "lets you return to a property"
+  },
+  {
+   "t": 30.2,
+   "out": 32.3,
+   "text": "that's already in your workspace."
+  },
+  {
+   "t": 32.32,
+   "out": 34.38,
+   "text": "Once you have selected the correct site,"
+  },
+  {
+   "t": 34.4,
+   "out": 36.3,
+   "text": "check its details rather than assuming"
+  },
+  {
+   "t": 36.32,
+   "out": 38.92,
+   "text": "that everything has been verified automatically."
+  },
+  {
+   "t": 38.94,
+   "out": 41.7,
+   "text": "This step is about building a reliable shortlist"
+  },
+  {
+   "t": 41.72,
+   "out": 44.02,
+   "text": "so that your strategy and financial analysis"
+  },
+  {
+   "t": 44.04,
+   "out": 46.14,
+   "text": "are attached to the right property."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 6.7,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 8.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 11.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 18.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 19.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.71,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.56,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.96,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 29.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.4,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 32.82,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34.25,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 34.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 35.92,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 38.9,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 42.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 43.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 44.32,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 44.79,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 45.21,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 45.63,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 46.12,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

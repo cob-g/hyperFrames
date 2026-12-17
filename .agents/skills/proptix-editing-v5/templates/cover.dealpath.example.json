@@ -1,0 +1,19 @@
+{
+ "layout": "dealpath",
+ "series": "OPERATOR DEAL PATH",
+ "pill": "ASSESS",
+ "title": [
+  "Know Your",
+  "Numbers Before",
+  "You Commit"
+ ],
+ "desc": "Assess value, feasibility, risk and profitability before moving forward.",
+ "scene": "assess",
+ "white": 1,
+ "rings": [
+  "houses",
+  "calculator",
+  "chart",
+  "risk"
+ ]
+}

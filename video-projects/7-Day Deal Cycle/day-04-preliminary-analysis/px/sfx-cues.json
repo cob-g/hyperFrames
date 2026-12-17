@@ -1,0 +1,1377 @@
+{
+ "engine": "px-sfx.mjs (original synthesis, A major pentatonic)",
+ "level": 0,
+ "muted": [
+  "glide"
+ ],
+ "cues": [
+  {
+   "t": 5.24,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch01 headline \"Is there enough evidence?\""
+  },
+  {
+   "t": 5.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Buy Box\""
+  },
+  {
+   "t": 7.26,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Target market\""
+  },
+  {
+   "t": 8.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Shortlist\""
+  },
+  {
+   "t": 18.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Do I like it?\""
+  },
+  {
+   "t": 20.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 chip \"Enough evidence?\""
+  },
+  {
+   "t": 26.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 in #ov0"
+  },
+  {
+   "t": 30.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 in #ov1"
+  },
+  {
+   "t": 33.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 in #ov2"
+  },
+  {
+   "t": 36.76,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch01-b3 clears the stage"
+  },
+  {
+   "t": 37.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b3 meter \"Your preliminary assessment, in Proptix\""
+  },
+  {
+   "t": 41.96,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch01-b3 segment 0"
+  },
+  {
+   "t": 43.4,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch01-b3 segment 1"
+  },
+  {
+   "t": 45.1,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch01-b3 segment 2"
+  },
+  {
+   "t": 47.68,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 6,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch01-b3 segment 3"
+  },
+  {
+   "t": 50.96,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b3 meter \"A final purchase recommendation\""
+  },
+  {
+   "t": 53.66,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.4,
+   "event": "ch01-b3 meter strike"
+  },
+  {
+   "t": 61.77,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch02 headline \"One property, not ten\""
+  },
+  {
+   "t": 62.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"One priority property\""
+  },
+  {
+   "t": 65.96,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"Not every listing\""
+  },
+  {
+   "t": 73.54,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch02-b2 clears the stage"
+  },
+  {
+   "t": 74.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"Check the basic facts\""
+  },
+  {
+   "t": 78.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"Examine sold comparables\""
+  },
+  {
+   "t": 84.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"A value range, if supported\""
+  },
+  {
+   "t": 90.76,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"Scope, costs and constraints\""
+  },
+  {
+   "t": 96.66,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"A decision and a next action\""
+  },
+  {
+   "t": 101.02,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch02-b3 clears the stage"
+  },
+  {
+   "t": 101.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch02-b3 chip \"Hold\""
+  },
+  {
+   "t": 102.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch02-b3 chip \"Reject\""
+  },
+  {
+   "t": 106.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch02-b3 chip \"Reasons behind it\""
+  },
+  {
+   "t": 108.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch02-b3 chip \"Recorded in Proptix\""
+  },
+  {
+   "t": 113.95,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0,
+   "event": "dissolve to page"
+  },
+  {
+   "t": 114.84,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch03 headline \"A candidate becomes a question\""
+  },
+  {
+   "t": 116.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.35,
+   "event": "ch03-b1 node \"Day 2: where\""
+  },
+  {
+   "t": 118.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b1 node \"Day 3: candidates\""
+  },
+  {
+   "t": 123.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.35,
+   "event": "ch03-b1 node \"Day 4: evidence\""
+  },
+  {
+   "t": 136.78,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.35,
+   "event": "ch03-b1 check 0"
+  },
+  {
+   "t": 136.96,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b1 check 1"
+  },
+  {
+   "t": 137.14,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.35,
+   "event": "ch03-b1 check 2"
+  },
+  {
+   "t": 137.49,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch03-b1 complete (green)"
+  },
+  {
+   "t": 138.95,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b2 card \"Ready to acquire a property\""
+  },
+  {
+   "t": 140.34,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.18,
+   "event": "ch03-b2 strike"
+  },
+  {
+   "t": 148.55,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch03-b3 callout"
+  },
+  {
+   "t": 156.17,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch04 headline \"Every step is useful\""
+  },
+  {
+   "t": 156.92,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch04-b1 row \"Open the property\""
+  },
+  {
+   "t": 165.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch04-b1 row \"Review sold comparables\""
+  },
+  {
+   "t": 171.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch04-b1 row \"Judge value as a range\""
+  },
+  {
+   "t": 176.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch04-b1 row \"Costs and constraints\""
+  },
+  {
+   "t": 180.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch04-b1 row \"Proceed, hold or reject\""
+  },
+  {
+   "t": 190.17,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b2 card \"Nice numbers\""
+  },
+  {
+   "t": 191.88,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0.39,
+   "event": "ch04-b2 strike"
+  },
+  {
+   "t": 200.85,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch05 headline \"Facts, not marketing\""
+  },
+  {
+   "t": 203.91,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch05-b1 check \"Address and location\""
+  },
+  {
+   "t": 208.09,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch05-b1 check \"Land and dwelling details\""
+  },
+  {
+   "t": 210.43,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch05-b1 check \"Condition information\""
+  },
+  {
+   "t": 212.35,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch05-b1 check \"Price or guide\""
+  },
+  {
+   "t": 214.59,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.2,
+   "event": "ch05-b1 check \"Your strategy\""
+  },
+  {
+   "t": 219,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch05-b2 clears the stage"
+  },
+  {
+   "t": 219.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch05-b2 row \"“Renovator's delight”\""
+  },
+  {
+   "t": 223.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch05-b2 row \"“Subdivision potential”\""
+  },
+  {
+   "t": 226.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch05-b2 row \"The seller's guide\""
+  },
+  {
+   "t": 236.59,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch05-b3 callout"
+  },
+  {
+   "t": 252.91,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch06 headline \"Each lens, a different question\""
+  },
+  {
+   "t": 255.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.35,
+   "event": "ch06-b1 card 0"
+  },
+  {
+   "t": 261.12,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0.01,
+   "event": "ch06-b1 card 1"
+  },
+  {
+   "t": 273.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.37,
+   "event": "ch06-b1 card 2"
+  },
+  {
+   "t": 287.63,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch06-b2 callout"
+  },
+  {
+   "t": 304.41,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch07 headline \"Not every sale is a comparable\""
+  },
+  {
+   "t": 309.34,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.42,
+   "event": "ch07-b1 node \"Timing\""
+  },
+  {
+   "t": 317.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.21,
+   "event": "ch07-b1 node \"Location\""
+  },
+  {
+   "t": 324.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch07-b1 node \"Size and type\""
+  },
+  {
+   "t": 329.26,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.21,
+   "event": "ch07-b1 node \"Condition\""
+  },
+  {
+   "t": 331.47,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch07-b2 card \"Renovated 4-bed vs tired 3-bed\""
+  },
+  {
+   "t": 337.94,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.42,
+   "event": "ch07-b1 node \"Confirmed?\""
+  },
+  {
+   "t": 346.28,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.42,
+   "event": "ch07-b1 check 0"
+  },
+  {
+   "t": 346.46,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.21,
+   "event": "ch07-b1 check 1"
+  },
+  {
+   "t": 346.64,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch07-b1 check 2"
+  },
+  {
+   "t": 346.82,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.21,
+   "event": "ch07-b1 check 3"
+  },
+  {
+   "t": 347,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.42,
+   "event": "ch07-b1 check 4"
+  },
+  {
+   "t": 347.35,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch07-b1 complete (green)"
+  },
+  {
+   "t": 348.47,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch07-b3 callout"
+  },
+  {
+   "t": 357.45,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch08-b1 app"
+  },
+  {
+   "t": 357.99,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch08 headline \"Analyse it in Proptix\""
+  },
+  {
+   "t": 360.83,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch08-b1 nav click"
+  },
+  {
+   "t": 362.34,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 0"
+  },
+  {
+   "t": 364.57,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch08-b1 nav click"
+  },
+  {
+   "t": 367.07,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch08-b1 nav click"
+  },
+  {
+   "t": 374.12,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 0"
+  },
+  {
+   "t": 374.3,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch08-b1 row tag"
+  },
+  {
+   "t": 376.98,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 1"
+  },
+  {
+   "t": 378.65,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch08-b1 nav click"
+  },
+  {
+   "t": 380.58,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 0"
+  },
+  {
+   "t": 383.6,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 1"
+  },
+  {
+   "t": 383.78,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch08-b1 row tag"
+  },
+  {
+   "t": 385.52,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 2"
+  },
+  {
+   "t": 387.28,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch08-b1 row 3"
+  },
+  {
+   "t": 387.46,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch08-b1 row tag"
+  },
+  {
+   "t": 391.73,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch08-b2 callout"
+  },
+  {
+   "t": 405.93,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch09 headline \"A discipline, not a spreadsheet\""
+  },
+  {
+   "t": 416.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Date and price\""
+  },
+  {
+   "t": 418.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Proximity\""
+  },
+  {
+   "t": 419.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Land and building\""
+  },
+  {
+   "t": 421.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Condition and layout\""
+  },
+  {
+   "t": 423.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Main adjustment\""
+  },
+  {
+   "t": 425.27,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b2 card \"Average three prices\""
+  },
+  {
+   "t": 427.9,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.27,
+   "event": "ch09-b2 strike"
+  },
+  {
+   "t": 435.29,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b3 card \"Compare with completed sales\""
+  },
+  {
+   "t": 446.85,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch09-b4 callout"
+  },
+  {
+   "t": 458.13,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch10 headline \"Not due diligence yet\""
+  },
+  {
+   "t": 466.91,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b1 card \"A working view\""
+  },
+  {
+   "t": 473.75,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b2 card \"Approvals, price, title or finance\""
+  },
+  {
+   "t": 477.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b3 chip \"DA approval\""
+  },
+  {
+   "t": 479.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b3 chip \"Builder's price\""
+  },
+  {
+   "t": 481.52,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b3 chip \"Legal title\""
+  },
+  {
+   "t": 483.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b3 chip \"Finance terms\""
+  },
+  {
+   "t": 489.99,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch10-b4 callout"
+  },
+  {
+   "t": 503.55,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch11 headline \"What could stop the strategy?\""
+  },
+  {
+   "t": 505.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Condition and scope\""
+  },
+  {
+   "t": 510.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Planning and land\""
+  },
+  {
+   "t": 521.13,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch11-b2 card \"A CDC or DA route\""
+  },
+  {
+   "t": 528.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Costs and time\""
+  },
+  {
+   "t": 537.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Resale evidence\""
+  },
+  {
+   "t": 550.56,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.39,
+   "event": "ch11-b2 outline"
+  },
+  {
+   "t": 554.41,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch12 headline \"Proceed, hold or reject\""
+  },
+  {
+   "t": 556.12,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch12-b1 row \"Proceed\""
+  },
+  {
+   "t": 563.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch12-b1 row \"Hold\""
+  },
+  {
+   "t": 573.26,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch12-b1 row \"Reject\""
+  },
+  {
+   "t": 580.65,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch12-b2 callout"
+  },
+  {
+   "t": 598.61,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0.34,
+   "event": "ch12-b2 aside strike"
+  },
+  {
+   "t": 600.85,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch13-b1 app"
+  },
+  {
+   "t": 601.39,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch13 headline \"Close the task\""
+  },
+  {
+   "t": 602.75,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch13-b1 nav click"
+  },
+  {
+   "t": 605.34,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch13-b1 row 0"
+  },
+  {
+   "t": 605.52,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch13-b1 row tag"
+  },
+  {
+   "t": 609.88,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch13-b1 row 1"
+  },
+  {
+   "t": 614.58,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch13-b1 row 2"
+  },
+  {
+   "t": 619,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch13-b1 row 3"
+  },
+  {
+   "t": 619.18,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch13-b1 row tag"
+  },
+  {
+   "t": 623.37,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.41,
+   "event": "ch13-b1 nav click"
+  },
+  {
+   "t": 624.86,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch13-b1 row 0"
+  },
+  {
+   "t": 625.04,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.4,
+   "event": "ch13-b1 row tag"
+  },
+  {
+   "t": 628.35,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch13-b2 callout"
+  },
+  {
+   "t": 636.61,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0.34,
+   "event": "ch13-b2 aside strike"
+  },
+  {
+   "t": 644.72,
+   "kind": "hit",
+   "sound": "hit",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "cut to navy"
+  },
+  {
+   "t": 645.06,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch14 outro title"
+  },
+  {
+   "t": 647.8,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch14 tick 0"
+  },
+  {
+   "t": 650.96,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch14 tick 1"
+  },
+  {
+   "t": 655.28,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch14 tick 2"
+  },
+  {
+   "t": 660.08,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch14 tick 3"
+  },
+  {
+   "t": 665.78,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch14 tick 4"
+  },
+  {
+   "t": 671.61,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.34,
+   "event": "ch14 up next card"
+  },
+  {
+   "t": 695.84,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch15 end card"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "note": "Mix levels (dB). Tune here and re-run build-fc.py. Narration peaks ~-6 dBFS on A1; music -24..-28 under VO via clip gain + duck; SFX target peaks from the cue sheet.",
+ "voClipGainDb": 0.0,
+ "deessThresholdDb": -30.0,
+ "compThresholdDb": -20.0,
+ "compMakeupDb": 6.5,
+ "musicClipGainDb": -9.0,
+ "duckDb": -10.0,
+ "sfxTrimDb": 0.0,
+ "limiterCeilingDb": -1.6,
+ "masterBoostDb": 2.2,
+ "gagDropouts": [
+  [
+   51.4,
+   53.7
+  ],
+  [
+   123.25,
+   125.3
+  ],
+  [
+   157.72,
+   159.6
+  ],
+  [
+   166.62,
+   168.3
+  ],
+  [
+   263.0,
+   266.25
+  ],
+  [
+   344.45,
+   349.15
+  ],
+  [
+   450.45,
+   452.3
+  ]
+ ],
+ "voLimiterDb": -6.0,
+ "duckMergeGap": 1.4,
+ "gagNote": "music silent for each 'not' gag, back on the next downbeat: S02 playlist, S03 trophy, S04 same story, S05 7-day challenge, S07 progress bars, S09 frantic burst + silence, S12 ten tasks"
+}

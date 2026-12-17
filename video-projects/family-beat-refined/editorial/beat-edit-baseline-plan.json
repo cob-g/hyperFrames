@@ -1,0 +1,165 @@
+{
+  "version": "sulitin-glimpse-v2",
+  "fps": 30,
+  "duration": 30.9,
+  "canvas": [
+    1280,
+    720
+  ],
+  "story": "Reference spoken question and answer first; an unhurried candid family laugh with real sound; the reference song arrives as the photo tiles build; then a beat-shaped family montage with the game and officer, ending on the group.",
+  "reference_intro_end": 11.6,
+  "happy_source_audio": {
+    "source": "assets/footage/1779.mp4",
+    "sourceStart": 14.4,
+    "start": 11.5,
+    "duration": 5.066667
+  },
+  "song_offset": 4.4,
+  "shots": [
+    {
+      "id": "candid-happy",
+      "start": 11.5,
+      "end": 16.566667,
+      "kind": "video",
+      "source": "assets/footage/1779.mp4",
+      "mediaStart": 14.4,
+      "transition": "intro-dissolve",
+      "purpose": "Candid family laughter and original voices"
+    },
+    {
+      "id": "family-photo",
+      "start": 16.533333,
+      "end": 17.866667,
+      "kind": "photo",
+      "source": "assets/prepared/group-middle.jpg",
+      "transition": "tile-build",
+      "purpose": "Music payoff and the family portrait"
+    },
+    {
+      "id": "games",
+      "start": 17.533333,
+      "end": 18.666667,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 39.3,
+      "transition": "soft-wipe",
+      "purpose": "The family game"
+    },
+    {
+      "id": "reaction",
+      "start": 18.333333,
+      "end": 20.8,
+      "kind": "video",
+      "source": "assets/footage/1779.mp4",
+      "mediaStart": 25.8,
+      "transition": "gentle-push",
+      "purpose": "A laughing reaction"
+    },
+    {
+      "id": "officer",
+      "start": 20.466667,
+      "end": 23.766667,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 10.9,
+      "transition": "diagonal-wipe",
+      "purpose": "The officer at the family gathering"
+    },
+    {
+      "id": "table",
+      "start": 23.433333,
+      "end": 26.366667,
+      "kind": "video",
+      "source": "assets/footage/upright-1778-keyed.mp4",
+      "mediaStart": 14.2,
+      "transition": "soft-dissolve",
+      "purpose": "The game, closer in"
+    },
+    {
+      "id": "smiles",
+      "start": 26.033333,
+      "end": 27.166667,
+      "kind": "video",
+      "source": "assets/footage/1780.mp4",
+      "mediaStart": 58.0,
+      "transition": "soft-wipe",
+      "purpose": "Smiles around the game"
+    },
+    {
+      "id": "selfie",
+      "start": 26.833333,
+      "end": 28.5,
+      "kind": "photo",
+      "source": "assets/prepared/selfie.jpg",
+      "transition": "light-leak",
+      "purpose": "The group selfie"
+    },
+    {
+      "id": "group-close",
+      "start": 28.166667,
+      "end": 30.9,
+      "kind": "photo",
+      "source": "assets/prepared/group-close.jpg",
+      "transition": "soft-dissolve",
+      "purpose": "Closing family photograph"
+    }
+  ],
+  "beat_landings": [
+    {
+      "id": "photo-payoff",
+      "frame": 496,
+      "at": 16.533333,
+      "on": "hit"
+    },
+    {
+      "id": "game-reveal",
+      "frame": 536,
+      "at": 17.866667,
+      "on": "hit"
+    },
+    {
+      "id": "reaction",
+      "frame": 560,
+      "at": 18.666667,
+      "on": "hit"
+    },
+    {
+      "id": "memory-flash",
+      "frame": 600,
+      "at": 20.0,
+      "on": "hit"
+    },
+    {
+      "id": "officer",
+      "frame": 624,
+      "at": 20.8,
+      "on": "hit"
+    },
+    {
+      "id": "game-return",
+      "frame": 713,
+      "at": 23.766667,
+      "on": "hit"
+    },
+    {
+      "id": "smiles",
+      "frame": 791,
+      "at": 26.366667,
+      "on": "hit"
+    },
+    {
+      "id": "selfie",
+      "frame": 815,
+      "at": 27.166667,
+      "on": "hit"
+    },
+    {
+      "id": "final-portrait",
+      "frame": 855,
+      "at": 28.5,
+      "on": "hit"
+    }
+  ],
+  "effects": "A one-time 4x2 tile build, a two-frame family-memory glimpse and quick settles inspired by sulitin-edit; the song remains the music source.",
+  "note": "The candid scene is selected by visible reactions. The speech is noisy and is not presented as a transcript."
+}

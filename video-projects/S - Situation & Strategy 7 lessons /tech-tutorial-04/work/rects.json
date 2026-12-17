@@ -1,0 +1,224 @@
+{
+ "stepLoc": {
+  "plate": "page",
+  "r": [
+   869,
+   143,
+   1022,
+   201
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "radius": 30,
+  "approx": [
+   868,
+   146,
+   1042,
+   198
+  ],
+  "hug": true
+ },
+ "stepStrat": {
+  "plate": "page",
+  "r": [
+   1102,
+   143,
+   1249,
+   201
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "radius": 30,
+  "approx": [
+   1102,
+   146,
+   1254,
+   198
+  ],
+  "hug": true
+ },
+ "navTarget": {
+  "plate": "page",
+  "r": [
+   827,
+   27,
+   906,
+   67
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   826,
+   22,
+   908,
+   70
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "pageSub": {
+  "plate": "page",
+  "r": [
+   809,
+   282,
+   1284,
+   310
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "approx": [
+   815,
+   280,
+   1281,
+   306
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "homeHint": {
+  "plate": "page",
+  "r": [
+   194,
+   507,
+   681,
+   537
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   194,
+   506,
+   684,
+   534
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "homeInput": {
+  "plate": "page",
+  "r": [
+   200,
+   542,
+   1723,
+   589
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 6,
+  "approx": [
+   190,
+   534,
+   1732,
+   596
+  ],
+  "hug": true
+ },
+ "driveHead": {
+  "plate": "page",
+  "r": [
+   194,
+   619,
+   477,
+   653
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   190,
+   618,
+   480,
+   652
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "driveSub": {
+  "plate": "page",
+  "r": [
+   194,
+   671,
+   514,
+   701
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   194,
+   670,
+   520,
+   698
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "chip30": {
+  "plate": "page",
+  "r": [
+   200,
+   706,
+   290,
+   752
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "chip60": {
+  "plate": "page",
+  "r": [
+   290,
+   706,
+   396,
+   752
+  ],
+  "hug": true,
+  "radius": 4
+ },
+ "chip120": {
+  "plate": "page",
+  "r": [
+   396,
+   706,
+   492,
+   752
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "selCard": {
+  "plate": "page",
+  "r": [
+   200,
+   780,
+   1723,
+   906
+  ],
+  "snap": "box",
+  "contrast": 8,
+  "radius": 8,
+  "approx": [
+   192,
+   774,
+   1730,
+   912
+  ],
+  "hug": true
+ },
+ "btnSave": {
+  "plate": "page",
+  "r": [
+   200,
+   1170,
+   381,
+   1217
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   192,
+   1160,
+   392,
+   1226
+  ],
+  "hug": true
+ }
+}

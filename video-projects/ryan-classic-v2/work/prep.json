@@ -1,0 +1,65 @@
+{
+ "spell": {
+  "Vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vedora": "Vidorra",
+  "Viddora": "Vidorra"
+ },
+ "merge": [
+  [
+   "at clip one",
+   "@clip1"
+  ],
+  [
+   "at character",
+   "@character"
+  ]
+ ],
+ "found": {
+  "size": [
+   1024,
+   576
+  ],
+  "cutDur": 459.7,
+  "hold": 5.6,
+  "duration": 465.2,
+  "box": {
+   "x": 864,
+   "y": 415,
+   "s": 148,
+   "ring": [
+    862,
+    414,
+    151,
+    150
+   ]
+  },
+  "crop": [
+   0,
+   0,
+   852,
+   479
+  ],
+  "first": "S",
+  "states": [
+   {
+    "at": 95.9,
+    "s": "C"
+   },
+   {
+    "at": 225.8,
+    "s": "S"
+   }
+  ],
+  "joins": [
+   95.9,
+   232.5,
+   288.84,
+   361.75,
+   371.89,
+   404.51,
+   459.66
+  ]
+ }
+}

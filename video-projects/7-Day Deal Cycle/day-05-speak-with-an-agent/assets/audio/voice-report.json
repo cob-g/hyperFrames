@@ -1,0 +1,141 @@
+{
+ "fixed": [
+  "rapid-fire",
+  "You",
+  "assessment.",
+  "6,"
+ ],
+ "gaps": [
+  {
+   "after": "intelligence.",
+   "why": "chapter break",
+   "was": 1.03,
+   "now": 1.4,
+   "gap": [
+    53.74,
+    55.14
+   ]
+  },
+  {
+   "after": "call.",
+   "why": "chapter break",
+   "was": 1.01,
+   "now": 1.4,
+   "gap": [
+    106.78,
+    108.18
+   ]
+  },
+  {
+   "after": "decision.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    161.36,
+    162.76
+   ]
+  },
+  {
+   "after": "complex.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    217.66,
+    219.06
+   ]
+  },
+  {
+   "after": "listing.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    268.0,
+    269.4
+   ]
+  },
+  {
+   "after": "next.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    318.82,
+    320.22
+   ]
+  },
+  {
+   "after": "professional.",
+   "why": "chapter break",
+   "was": 1.31,
+   "now": 1.4,
+   "gap": [
+    372.72,
+    374.12
+   ]
+  },
+  {
+   "after": "memory.",
+   "why": "chapter break",
+   "was": 1.26,
+   "now": 1.4,
+   "gap": [
+    424.2,
+    425.6
+   ]
+  },
+  {
+   "after": "property.",
+   "why": "chapter break",
+   "was": 1.5,
+   "now": 1.4,
+   "gap": [
+    475.14,
+    476.54
+   ]
+  },
+  {
+   "after": "power.",
+   "why": "chapter break",
+   "was": 13.57,
+   "now": 1.4,
+   "gap": [
+    528.02,
+    529.42
+   ]
+  },
+  {
+   "after": "once.",
+   "why": "chapter break",
+   "was": 4.47,
+   "now": 1.4,
+   "gap": [
+    577.34,
+    578.74
+   ]
+  },
+  {
+   "after": "task.",
+   "why": "chapter break",
+   "was": 1.08,
+   "now": 1.4,
+   "gap": [
+    625.74,
+    627.14
+   ]
+  },
+  {
+   "after": "PropTIC's.",
+   "why": "chapter break",
+   "was": 1.15,
+   "now": 1.4,
+   "gap": [
+    673.64,
+    675.04
+   ]
+  }
+ ],
+ "duration": 728.96
+}

@@ -1,0 +1,585 @@
+{
+  "duration": 587.01,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Confirm your strategy",
+      "headline": "Establish your *starting position*",
+      "exitAt": 24.88
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 25.63,
+      "kicker": "In this lesson",
+      "headline": "Work from what you *have*",
+      "exitAt": 46.2
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 47.45,
+      "kicker": "Why it matters",
+      "headline": "Compelling isn't *practical*",
+      "exitAt": 95.9
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 96.65,
+      "kicker": "Lesson outcomes",
+      "headline": "Five practical *outcomes*",
+      "exitAt": 136.5
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 137.25,
+      "kicker": "Sort your information",
+      "headline": "Two simple *groups*",
+      "exitAt": 182
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 182.75,
+      "kicker": "Five readiness areas",
+      "headline": "Where you *really* are",
+      "exitAt": 234.42
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 235.17,
+      "kicker": "Readiness is alignment",
+      "headline": "Alignment, not *enthusiasm*",
+      "exitAt": 290.54
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 291.29,
+      "kicker": "Pressure-test your approach",
+      "headline": "Three early *tests*",
+      "exitAt": 339.54
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 340.29,
+      "kicker": "Review your profile",
+      "headline": "Your *Situation and Strategy*",
+      "exitAt": 389.12
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 389.87,
+      "kicker": "Name the gap",
+      "headline": "Four kinds of *gap*",
+      "exitAt": 434.26
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 435.01,
+      "kicker": "Your readiness status",
+      "headline": "Three simple *descriptions*",
+      "exitAt": 480.8
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 481.55,
+      "kicker": "Your practical action",
+      "headline": "Update your *STRIDE profile*",
+      "exitAt": 534.24
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "outro",
+      "start": 535.49,
+      "exitAt": 580.06
+    },
+    {
+      "id": "ch14",
+      "num": 12,
+      "type": "endcard",
+      "start": 580.81,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 5.65,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 6.05,
+      "what": "ch01 headline \"Establish your starting position\""
+    },
+    {
+      "t": 9.28,
+      "what": "ch01-b1 chip \"A clear plan\""
+    },
+    {
+      "t": 10.56,
+      "what": "ch01-b1 chip \"Real property activity\""
+    },
+    {
+      "t": 12.14,
+      "what": "ch01-b1 chip \"Consistent accountability\""
+    },
+    {
+      "t": 19.66,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 21.14,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 23.32,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 24.88,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 25.88,
+      "what": "ch02-b1 meter \"Starting your profile again\""
+    },
+    {
+      "t": 26.48,
+      "what": "ch02 headline \"Work from what you have\""
+    },
+    {
+      "t": 30.7,
+      "what": "ch02-b1 meter \"Working with your Proptix information\""
+    },
+    {
+      "t": 40.87,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 41.32,
+      "what": "ch02-b2 row \"A clearer primary strategy\""
+    },
+    {
+      "t": 43.42,
+      "what": "ch02-b2 row \"An honest view of your readiness\""
+    },
+    {
+      "t": 46.2,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 46.8,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 48.15,
+      "what": "ch03 headline \"Compelling isn't practical\""
+    },
+    {
+      "t": 51.32,
+      "what": "ch03-b1 card \"Your interests\""
+    },
+    {
+      "t": 58.81,
+      "what": "ch03-b2 clears the stage"
+    },
+    {
+      "t": 59.26,
+      "what": "ch03-b2 node \"Experience\""
+    },
+    {
+      "t": 61.28,
+      "what": "ch03-b2 focus 0"
+    },
+    {
+      "t": 66.9,
+      "what": "ch03-b2 node \"Strategy\""
+    },
+    {
+      "t": 68.7,
+      "what": "ch03-b2 focus 1"
+    },
+    {
+      "t": 73,
+      "what": "ch03-b2 node \"Resources\""
+    },
+    {
+      "t": 74.84,
+      "what": "ch03-b2 focus 2"
+    },
+    {
+      "t": 77.94,
+      "what": "ch03-b2 complete"
+    },
+    {
+      "t": 80.22,
+      "what": "ch03-b3 modal"
+    },
+    {
+      "t": 92.66,
+      "what": "ch03-b4 callout"
+    },
+    {
+      "t": 95.9,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 97.5,
+      "what": "ch04 headline \"Five practical outcomes\""
+    },
+    {
+      "t": 100.86,
+      "what": "ch04-b1 check \"Your STRIDE profile is reviewed\""
+    },
+    {
+      "t": 103.2,
+      "what": "ch04-b1 check \"One primary strategy\""
+    },
+    {
+      "t": 109.02,
+      "what": "ch04-b1 check \"A target market that fits it\""
+    },
+    {
+      "t": 113.3,
+      "what": "ch04-b1 check \"Finances and assumptions marked\""
+    },
+    {
+      "t": 119.62,
+      "what": "ch04-b1 check \"You know your next step's status\""
+    },
+    {
+      "t": 126.34,
+      "what": "ch04-b2 card \"Manufacture certainty\""
+    },
+    {
+      "t": 136.5,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 138.1,
+      "what": "ch05 headline \"Two simple groups\""
+    },
+    {
+      "t": 142.14,
+      "what": "ch05-b1 card \"What you know\""
+    },
+    {
+      "t": 151.96,
+      "what": "ch05-b2 card \"What still needs checking\""
+    },
+    {
+      "t": 174.86,
+      "what": "ch05-b3 callout"
+    },
+    {
+      "t": 182,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 183.6,
+      "what": "ch06 headline \"Where you really are\""
+    },
+    {
+      "t": 186,
+      "what": "ch06-b1 row \"Experience\""
+    },
+    {
+      "t": 192.76,
+      "what": "ch06-b1 row \"Primary strategy\""
+    },
+    {
+      "t": 200.5,
+      "what": "ch06-b1 row \"Target market\""
+    },
+    {
+      "t": 206.22,
+      "what": "ch06-b1 row \"Capital and finance\""
+    },
+    {
+      "t": 212.8,
+      "what": "ch06-b1 row \"Your pipeline\""
+    },
+    {
+      "t": 218.88,
+      "what": "ch06-b2 card \"For an earlier start\""
+    },
+    {
+      "t": 234.42,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 236.02,
+      "what": "ch07 headline \"Alignment, not enthusiasm\""
+    },
+    {
+      "t": 239.04,
+      "what": "ch07-b1 node \"Capability\""
+    },
+    {
+      "t": 244.94,
+      "what": "ch07-b1 node \"Capital\""
+    },
+    {
+      "t": 254.86,
+      "what": "ch07-b1 node \"Capacity\""
+    },
+    {
+      "t": 260.62,
+      "what": "ch07-b1 complete"
+    },
+    {
+      "t": 269.33,
+      "what": "ch07-b2 clears the stage"
+    },
+    {
+      "t": 269.78,
+      "what": "ch07-b2 card \"A major structural renovation\""
+    },
+    {
+      "t": 285.18,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 290.54,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 292.14,
+      "what": "ch08 headline \"Three early tests\""
+    },
+    {
+      "t": 294.76,
+      "what": "ch08-b1 node \"Capability\""
+    },
+    {
+      "t": 303.08,
+      "what": "ch08-b1 node \"Capacity\""
+    },
+    {
+      "t": 311.68,
+      "what": "ch08-b1 node \"Validation\""
+    },
+    {
+      "t": 319.13,
+      "what": "ch08-b1 complete (green)"
+    },
+    {
+      "t": 322.72,
+      "what": "ch08-b2 card \"Only look exciting\""
+    },
+    {
+      "t": 328.62,
+      "what": "ch08-b3 callout"
+    },
+    {
+      "t": 339.54,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 340.54,
+      "what": "ch09-b1 app"
+    },
+    {
+      "t": 341.14,
+      "what": "ch09 headline \"Your Situation and Strategy\""
+    },
+    {
+      "t": 345.34,
+      "what": "ch09-b1 row 0"
+    },
+    {
+      "t": 352.08,
+      "what": "ch09-b1 row 1"
+    },
+    {
+      "t": 357.5,
+      "what": "ch09-b1 row 2"
+    },
+    {
+      "t": 366.04,
+      "what": "ch09-b1 row 3"
+    },
+    {
+      "t": 371.44,
+      "what": "ch09-b1 nav 3"
+    },
+    {
+      "t": 380.86,
+      "what": "ch09-b2 callout"
+    },
+    {
+      "t": 389.12,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 390.12,
+      "what": "ch10-b1 card 0"
+    },
+    {
+      "t": 390.37,
+      "what": "ch10-b1 card 1"
+    },
+    {
+      "t": 390.62,
+      "what": "ch10-b1 card 2"
+    },
+    {
+      "t": 390.72,
+      "what": "ch10 headline \"Four kinds of gap\""
+    },
+    {
+      "t": 390.87,
+      "what": "ch10-b1 card 3"
+    },
+    {
+      "t": 393.4,
+      "what": "ch10-b1 focus 0"
+    },
+    {
+      "t": 399.12,
+      "what": "ch10-b1 focus 1"
+    },
+    {
+      "t": 406.16,
+      "what": "ch10-b1 focus 2"
+    },
+    {
+      "t": 415.18,
+      "what": "ch10-b1 focus 3"
+    },
+    {
+      "t": 428.08,
+      "what": "ch10-b2 callout"
+    },
+    {
+      "t": 434.26,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 435.86,
+      "what": "ch11 headline \"Three simple descriptions\""
+    },
+    {
+      "t": 438.74,
+      "what": "ch11-b1 row \"Confirmed\""
+    },
+    {
+      "t": 448.1,
+      "what": "ch11-b1 row \"Needs Review\""
+    },
+    {
+      "t": 457.5,
+      "what": "ch11-b1 row \"Pending External Advice\""
+    },
+    {
+      "t": 471.4,
+      "what": "ch11-b2 callout"
+    },
+    {
+      "t": 480.8,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 482.4,
+      "what": "ch12 headline \"Update your STRIDE profile\""
+    },
+    {
+      "t": 488.34,
+      "what": "ch12-b1 node \"Check\""
+    },
+    {
+      "t": 493.08,
+      "what": "ch12-b1 node \"Verify\""
+    },
+    {
+      "t": 500.32,
+      "what": "ch12-b1 node \"Note\""
+    },
+    {
+      "t": 506.58,
+      "what": "ch12-b1 node \"Choose\""
+    },
+    {
+      "t": 511.08,
+      "what": "ch12-b2 chip \"Confirmed\""
+    },
+    {
+      "t": 512.1,
+      "what": "ch12-b2 chip \"Needs Review\""
+    },
+    {
+      "t": 513.06,
+      "what": "ch12-b2 chip \"Pending External Advice\""
+    },
+    {
+      "t": 515.83,
+      "what": "ch12-b1 complete (green)"
+    },
+    {
+      "t": 524.84,
+      "what": "ch12-b3 callout"
+    },
+    {
+      "t": 534.24,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 534.99,
+      "what": "cut to navy"
+    },
+    {
+      "t": 535.29,
+      "what": "ch13 outro title"
+    },
+    {
+      "t": 541.7,
+      "what": "ch13 tick 0"
+    },
+    {
+      "t": 543.62,
+      "what": "ch13 tick 1"
+    },
+    {
+      "t": 546.32,
+      "what": "ch13 tick 2"
+    },
+    {
+      "t": 555.9,
+      "what": "ch13 up next card"
+    },
+    {
+      "t": 564.92,
+      "what": "ch13 closing statement"
+    },
+    {
+      "t": 580.06,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 580.91,
+      "what": "ch14 end card"
+    }
+  ]
+}

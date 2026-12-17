@@ -1,0 +1,249 @@
+{
+ "title": "Alex - Creative Elevation (skill test)",
+ "duration": 48,
+ "screen": {
+  "src": "assets/media/screen.mp4"
+ },
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "music": false,
+ "captions": {
+  "maxWords": 5,
+  "maxChars": 30,
+  "keywords": [
+   "Nimbus"
+  ]
+ },
+ "world": {
+  "hook": {
+   "name": "ALEX",
+   "nameAt": "Alex",
+   "kicker": "AI CONTENT CREATOR"
+  },
+  "proof": {
+   "at": "Today",
+   "countAt": "made",
+   "countDur": 1.6,
+   "prefix": "$",
+   "to": 2000,
+   "label": {
+    "text": "IN SALES",
+    "at": "sales"
+   },
+   "origin": {
+    "label": "DAY 1",
+    "chip": "BRAND NEW STORE",
+    "at": "brand new store"
+   }
+  },
+  "goal": {
+   "at": "I'm a level",
+   "from": {
+    "letter": "2",
+    "label": "LEVEL 2 SELLER",
+    "at": "level 2"
+   },
+   "plantAt": "seller.+0.2",
+   "chip": {
+    "text": "3 WEEKS IN",
+    "icon": "clock",
+    "at": "3 weeks ago"
+   },
+   "to": {
+    "letter": "3",
+    "label": "LEVEL 3"
+   },
+   "reachAt": "$50 away",
+   "gap": "$50 TO GO",
+   "goalAt": "level 3."
+  },
+  "method": {
+   "at": "I don't run",
+   "cards": [
+    "assets/media/ugc1.mp4",
+    "assets/media/ugc3.mp4",
+    "assets/media/still1.png",
+    "assets/media/ugc2.mp4",
+    "assets/media/ugc4.mp4"
+   ],
+   "not": [
+    {
+     "text": "ADS",
+     "icon": "dollar",
+     "at": "ads-0.25"
+    },
+    {
+     "text": "COLD OUTREACH",
+     "icon": "send",
+     "at": "cold-0.15"
+    }
+   ],
+   "strikeAt": "outreach.+0.15",
+   "allAt": "It is all organic",
+   "chip": {
+    "text": "100% ORGANIC",
+    "icon": "sparkle",
+    "at": "organic content+0.25"
+   }
+  },
+  "career": {
+   "at": "A little bit about",
+   "kicker": "ABOUT ALEX",
+   "kickerAt": "about me",
+   "segments": [
+    {
+     "label": "Designer",
+     "years": 6,
+     "yrs": "6 YRS",
+     "from": "designer",
+     "to": "6 years+0.3",
+     "yrsAt": "6 years",
+     "camAt": "designer-0.4"
+    },
+    {
+     "label": "Product manager",
+     "years": 2,
+     "yrs": "2 YRS",
+     "from": "product manager",
+     "to": "2 years+0.3",
+     "yrsAt": "2 years",
+     "camAt": "then a product-0.05"
+    },
+    {
+     "label": "Building with AI",
+     "years": 0.5,
+     "yrs": "NOW",
+     "gold": true,
+     "from": "build with AI",
+     "to": "with AI.+0.3",
+     "yrsAt": "now"
+    }
+   ]
+  },
+  "promise": {
+   "at": "In this video",
+   "kicker": "IN THIS VIDEO",
+   "title": "MY *AI CONTENT* WORKFLOW",
+   "stations": [
+    {
+     "n": "01",
+     "label": "What I build",
+     "icon": "play",
+     "at": "what I build"
+    },
+    {
+     "n": "02",
+     "label": "What I look for",
+     "icon": "search",
+     "at": "what I look for"
+    },
+    {
+     "n": "03",
+     "label": "How to do it",
+     "icon": "list",
+     "at": "how to do it"
+    }
+   ]
+  },
+  "enter": {
+   "lightAt": "First,",
+   "pushAt": "open-0.1",
+   "landAt": "Nimbus.+0.1"
+  },
+  "exit": {
+   "at": "Thanks",
+   "titleAt": "watching."
+  }
+ },
+ "beats": [
+  {
+   "type": "section",
+   "t": "Number 1",
+   "until": "Here's a tip-0.1",
+   "n": "01",
+   "icon": "layers",
+   "title": "Templates",
+   "sub": "start from a proven page",
+   "pos": [
+    960,
+    140
+   ]
+  },
+  {
+   "type": "tip",
+   "t": "Here's a tip",
+   "until": "Then you hit-0.1",
+   "title": "Film the same type of shot",
+   "cols": [
+    "You film",
+    "AI makes"
+   ],
+   "rows": [
+    {
+     "from": "image",
+     "label": "Desk",
+     "at": "Desk for desk"
+    },
+    {
+     "from": "globe",
+     "label": "Street",
+     "at": "Street for street"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "t": "Then you hit",
+   "until": "That one video",
+   "left": {
+    "media": "assets/media/ugc1.mp4",
+    "chip": {
+     "text": "Sent",
+     "at": "send"
+    }
+   },
+   "right": {
+    "media": "assets/media/editor.png",
+    "at": "within"
+   },
+   "timer": {
+    "text": "≈ 2 sec",
+    "at": "2 seconds"
+   },
+   "pill": {
+    "text": "In the editor",
+    "at": "editor"
+   }
+  },
+  {
+   "type": "payoff",
+   "t": "That one video",
+   "until": "Thanks",
+   "media": "assets/media/ugc4.mp4",
+   "tags": [
+    "Template",
+    "10 sec",
+    "Alex"
+   ],
+   "coins": {
+    "text": "1",
+    "label": "Video",
+    "at": "one video"
+   },
+   "to": 400,
+   "countAt": "$400",
+   "countDur": 1.0,
+   "label": {
+    "text": "in sales",
+    "at": "$400>"
+   },
+   "pill": {
+    "text": "From just one post",
+    "at": "just one post"
+   }
+  }
+ ]
+}

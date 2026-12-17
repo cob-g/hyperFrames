@@ -1,0 +1,138 @@
+{
+ "reNote": {
+  "plate": "re",
+  "r": [
+   399,
+   598,
+   1004,
+   618
+  ],
+  "band": true,
+  "radius": 4
+ },
+ "importBtn": {
+  "plate": "re",
+  "r": [
+   611,
+   552,
+   839,
+   595
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "modalBox": {
+  "plate": "modal",
+  "r": [
+   707,
+   377,
+   1227,
+   692
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "modalText": {
+  "plate": "modal",
+  "r": [
+   735,
+   466,
+   1196,
+   532
+  ],
+  "ringPad": 10
+ },
+ "chooseBtn": {
+  "plate": "modal",
+  "r": [
+   735,
+   553,
+   1199,
+   595
+  ],
+  "approx": [
+   730,
+   548,
+   1204,
+   600
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "importModal": {
+  "plate": "modal",
+  "r": [
+   1085.3,
+   632.0,
+   1199.0,
+   673.3
+  ],
+  "approx": [
+   1080,
+   627,
+   1204,
+   678
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true
+ },
+ "invTab": {
+  "plate": "inv",
+  "r": [
+   1068.8,
+   13.3,
+   1199.8,
+   73.3
+  ],
+  "approx": [
+   1062,
+   8,
+   1206,
+   78
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "addrField": {
+  "plate": "inv",
+  "r": [
+   178,
+   397,
+   666,
+   444
+  ],
+  "approx": [
+   172,
+   392,
+   671,
+   449
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "hug": true,
+  "radius": 6
+ },
+ "selectField": {
+  "plate": "inv",
+  "r": [
+   159,
+   524,
+   1757,
+   570
+  ],
+  "approx": [
+   154,
+   518,
+   1763,
+   576
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "hug": true,
+  "radius": 6
+ }
+}

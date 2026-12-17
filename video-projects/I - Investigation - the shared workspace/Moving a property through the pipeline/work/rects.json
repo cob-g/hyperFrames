@@ -1,0 +1,161 @@
+{
+ "pNew": {
+  "plate": "top",
+  "r": [
+   158,
+   104,
+   421,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   158,
+   104,
+   421,
+   148
+  ]
+ },
+ "pMaking": {
+  "plate": "top",
+  "r": [
+   425,
+   104,
+   688,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   425,
+   104,
+   688,
+   148
+  ]
+ },
+ "pContact": {
+  "plate": "top",
+  "r": [
+   692,
+   104,
+   956,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   692,
+   104,
+   956,
+   148
+  ]
+ },
+ "pFollow": {
+  "plate": "top",
+  "r": [
+   959,
+   104,
+   1222,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   959,
+   104,
+   1222,
+   148
+  ]
+ },
+ "pRevisit": {
+  "plate": "top",
+  "r": [
+   1226,
+   104,
+   1490,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   1226,
+   104,
+   1490,
+   148
+  ]
+ },
+ "pDecision": {
+  "plate": "top",
+  "r": [
+   1493,
+   104,
+   1756,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   1493,
+   104,
+   1756,
+   148
+  ]
+ },
+ "pNewO": {
+  "plate": "open",
+  "r": [
+   158,
+   104,
+   421,
+   148
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "hug": true,
+  "approx": [
+   158,
+   104,
+   421,
+   148
+  ]
+ },
+ "pipeline": {
+  "plate": "top",
+  "r": [
+   158,
+   104,
+   1756,
+   148
+  ],
+  "radius": 8,
+  "ringPad": 8
+ },
+ "card": {
+  "plate": "open",
+  "r": [
+   158,
+   166,
+   739,
+   274
+  ],
+  "radius": 10,
+  "hug": true
+ },
+ "arrow": {
+  "plate": "open",
+  "r": [
+   674,
+   204,
+   706,
+   236
+  ],
+  "radius": 16,
+  "hug": true
+ }
+}

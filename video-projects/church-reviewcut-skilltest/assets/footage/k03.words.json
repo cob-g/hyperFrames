@@ -1,0 +1,101 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "So,",
+   "start": 0.64,
+   "end": 0.72,
+   "nucleus": 0.7
+  },
+  {
+   "text": "there",
+   "start": 0.84,
+   "end": 1.1,
+   "nucleus": 0.9
+  },
+  {
+   "text": "was",
+   "start": 1.1,
+   "end": 1.38,
+   "nucleus": 1.18
+  },
+  {
+   "text": "an",
+   "start": 1.58,
+   "end": 1.68,
+   "nucleus": 1.58
+  },
+  {
+   "text": "ordinary",
+   "start": 1.82,
+   "end": 2.38,
+   "nucleus": 1.82
+  },
+  {
+   "text": "disciple",
+   "start": 2.46,
+   "end": 3.12,
+   "nucleus": 2.5
+  },
+  {
+   "text": "that",
+   "start": 4.04,
+   "end": 4.26,
+   "nucleus": 4.12
+  },
+  {
+   "text": "was",
+   "start": 4.34,
+   "end": 4.54,
+   "nucleus": 4.4
+  },
+  {
+   "text": "used",
+   "start": 4.72,
+   "end": 5.06,
+   "nucleus": 4.72
+  },
+  {
+   "text": "by",
+   "start": 5.2,
+   "end": 5.36,
+   "nucleus": 5.34
+  },
+  {
+   "text": "God",
+   "start": 5.46,
+   "end": 5.82,
+   "nucleus": 5.56
+  },
+  {
+   "text": "to",
+   "start": 7.3,
+   "end": 7.4,
+   "nucleus": 7.38
+  },
+  {
+   "text": "win",
+   "start": 7.48,
+   "end": 7.82,
+   "nucleus": 7.58
+  },
+  {
+   "text": "an",
+   "start": 8.38,
+   "end": 8.5,
+   "nucleus": 8.38
+  },
+  {
+   "text": "extraordinary",
+   "start": 8.66,
+   "end": 9.86,
+   "nucleus": 8.66
+  },
+  {
+   "text": "man.",
+   "start": 9.92,
+   "end": 10.22,
+   "nucleus": 10.0
+  }
+ ]
+}

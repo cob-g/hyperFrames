@@ -1,0 +1,12 @@
+{
+ "layout": "dealpath",
+ "series": "OPERATOR DEAL PATH",
+ "pill": "FUND",
+ "title": [
+  "Secure the",
+  "Right Funding"
+ ],
+ "white": 1,
+ "desc": "Map cash at every milestone, match sources to uses and close the gap.",
+ "scene": "fund"
+}

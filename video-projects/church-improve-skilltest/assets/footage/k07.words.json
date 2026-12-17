@@ -1,0 +1,47 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "Sige,",
+   "start": 0.62,
+   "end": 0.82,
+   "nucleus": 0.68
+  },
+  {
+   "text": "Lord,",
+   "start": 0.88,
+   "end": 1.2,
+   "nucleus": 0.96
+  },
+  {
+   "text": "hesitant",
+   "start": 1.78,
+   "end": 2.4,
+   "nucleus": 1.86
+  },
+  {
+   "text": "ako,",
+   "start": 2.48,
+   "end": 2.7,
+   "nucleus": 2.48
+  },
+  {
+   "text": "pero",
+   "start": 3.54,
+   "end": 3.94,
+   "nucleus": 3.64
+  },
+  {
+   "text": "susunod",
+   "start": 4.38,
+   "end": 5.0,
+   "nucleus": 4.48
+  },
+  {
+   "text": "ako.",
+   "start": 5.14,
+   "end": 5.34,
+   "nucleus": 5.14
+  }
+ ]
+}

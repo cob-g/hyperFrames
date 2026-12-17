@@ -1,0 +1,15 @@
+{
+ "series": "OPERATOR DEAL PATH",
+ "pill": "LESSON 04",
+ "title": ["Fund", "the Project"],
+ "desc": "Map cash at every milestone, match sources to uses, find the funding gap and track every lender condition.",
+ "panel": "FUND",
+ "rings": ["money", "layers", "chart", "file", "check"],
+ "features": [
+  { "icon": "money", "title": "Cash, not equity", "line": "Peak shortfall first" },
+  { "icon": "layers", "title": "Sources and uses", "line": "Matched to dates" },
+  { "icon": "file", "title": "Lender pack", "line": "Easy to assess" },
+  { "icon": "check", "title": "Conditions", "line": "Owner and due date" }
+ ],
+ "titleSize": 100
+}

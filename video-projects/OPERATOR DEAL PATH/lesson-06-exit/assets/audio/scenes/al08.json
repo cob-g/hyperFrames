@@ -1,0 +1,372 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr08/transcript.json",
+ "words": [
+  {
+   "text": "Your",
+   "start": 0.44,
+   "end": 0.58,
+   "nucleus": 0.44
+  },
+  {
+   "text": "final",
+   "start": 0.68,
+   "end": 0.98,
+   "nucleus": 0.82
+  },
+  {
+   "text": "proof",
+   "start": 1.04,
+   "end": 1.22,
+   "nucleus": 1.12
+  },
+  {
+   "text": "of",
+   "start": 1.28,
+   "end": 1.34,
+   "nucleus": 1.28
+  },
+  {
+   "text": "work",
+   "start": 1.4,
+   "end": 1.66,
+   "nucleus": 1.48
+  },
+  {
+   "text": "is",
+   "start": 1.8,
+   "end": 1.88,
+   "nucleus": 1.8
+  },
+  {
+   "text": "a",
+   "start": 1.92,
+   "end": 1.94,
+   "nucleus": 1.92
+  },
+  {
+   "text": "completed",
+   "start": 2.0,
+   "end": 2.6,
+   "nucleus": 2.04
+  },
+  {
+   "text": "exit",
+   "start": 2.72,
+   "end": 3.0,
+   "nucleus": 2.72
+  },
+  {
+   "text": "record,",
+   "start": 3.04,
+   "end": 3.4,
+   "nucleus": 3.08
+  },
+  {
+   "text": "financial",
+   "start": 3.82,
+   "end": 4.32,
+   "nucleus": 3.94
+  },
+  {
+   "text": "reconciliation",
+   "start": 4.36,
+   "end": 5.2,
+   "nucleus": 4.4
+  },
+  {
+   "text": "and",
+   "start": 5.58,
+   "end": 5.68,
+   "nucleus": 5.58
+  },
+  {
+   "text": "post-project",
+   "start": 5.74,
+   "end": 6.48,
+   "nucleus": 5.86
+  },
+  {
+   "text": "review.",
+   "start": 6.54,
+   "end": 6.82,
+   "nucleus": 6.58
+  },
+  {
+   "text": "If",
+   "start": 7.42,
+   "end": 7.48,
+   "nucleus": 7.42
+  },
+  {
+   "text": "you",
+   "start": 7.52,
+   "end": 7.6,
+   "nucleus": 7.52
+  },
+  {
+   "text": "haven't",
+   "start": 7.64,
+   "end": 7.92,
+   "nucleus": 7.7
+  },
+  {
+   "text": "exited",
+   "start": 7.96,
+   "end": 8.3,
+   "nucleus": 7.96
+  },
+  {
+   "text": "yet,",
+   "start": 8.34,
+   "end": 8.56,
+   "nucleus": 8.34
+  },
+  {
+   "text": "document",
+   "start": 8.96,
+   "end": 9.4,
+   "nucleus": 9.04
+  },
+  {
+   "text": "the",
+   "start": 9.44,
+   "end": 9.52,
+   "nucleus": 9.5
+  },
+  {
+   "text": "planned",
+   "start": 9.54,
+   "end": 9.9,
+   "nucleus": 9.68
+  },
+  {
+   "text": "route,",
+   "start": 9.98,
+   "end": 10.3,
+   "nucleus": 10.08
+  },
+  {
+   "text": "current",
+   "start": 10.52,
+   "end": 10.82,
+   "nucleus": 10.6
+  },
+  {
+   "text": "evidence",
+   "start": 10.88,
+   "end": 11.36,
+   "nucleus": 10.88
+  },
+  {
+   "text": "and",
+   "start": 11.5,
+   "end": 11.6,
+   "nucleus": 11.5
+  },
+  {
+   "text": "open",
+   "start": 11.72,
+   "end": 11.94,
+   "nucleus": 11.72
+  },
+  {
+   "text": "items",
+   "start": 12.1,
+   "end": 12.42,
+   "nucleus": 12.1
+  },
+  {
+   "text": "without",
+   "start": 12.46,
+   "end": 12.72,
+   "nucleus": 12.5
+  },
+  {
+   "text": "pretending",
+   "start": 12.76,
+   "end": 13.22,
+   "nucleus": 12.82
+  },
+  {
+   "text": "you",
+   "start": 13.24,
+   "end": 13.32,
+   "nucleus": 13.24
+  },
+  {
+   "text": "have",
+   "start": 13.34,
+   "end": 13.48,
+   "nucleus": 13.38
+  },
+  {
+   "text": "realized",
+   "start": 13.52,
+   "end": 13.94,
+   "nucleus": 13.56
+  },
+  {
+   "text": "the",
+   "start": 13.94,
+   "end": 14.02,
+   "nucleus": 14.0
+  },
+  {
+   "text": "result.",
+   "start": 14.06,
+   "end": 14.44,
+   "nucleus": 14.1
+  },
+  {
+   "text": "Bring",
+   "start": 15.04,
+   "end": 15.22,
+   "nucleus": 15.12
+  },
+  {
+   "text": "your",
+   "start": 15.26,
+   "end": 15.38,
+   "nucleus": 15.26
+  },
+  {
+   "text": "most",
+   "start": 15.42,
+   "end": 15.64,
+   "nucleus": 15.46
+  },
+  {
+   "text": "important",
+   "start": 15.7,
+   "end": 16.22,
+   "nucleus": 15.7
+  },
+  {
+   "text": "unresolved",
+   "start": 16.32,
+   "end": 16.82,
+   "nucleus": 16.32
+  },
+  {
+   "text": "question",
+   "start": 16.86,
+   "end": 17.28,
+   "nucleus": 16.9
+  },
+  {
+   "text": "to",
+   "start": 17.36,
+   "end": 17.42,
+   "nucleus": 17.4
+  },
+  {
+   "text": "the",
+   "start": 17.46,
+   "end": 17.54,
+   "nucleus": 17.5
+  },
+  {
+   "text": "appropriate",
+   "start": 17.58,
+   "end": 18.14,
+   "nucleus": 17.58
+  },
+  {
+   "text": "specialist.",
+   "start": 18.18,
+   "end": 18.8,
+   "nucleus": 18.28
+  },
+  {
+   "text": "From",
+   "start": 19.32,
+   "end": 19.48,
+   "nucleus": 19.4
+  },
+  {
+   "text": "here,",
+   "start": 19.56,
+   "end": 19.86,
+   "nucleus": 19.64
+  },
+  {
+   "text": "you",
+   "start": 20.24,
+   "end": 20.34,
+   "nucleus": 20.24
+  },
+  {
+   "text": "return",
+   "start": 20.38,
+   "end": 20.76,
+   "nucleus": 20.42
+  },
+  {
+   "text": "to",
+   "start": 20.8,
+   "end": 20.86,
+   "nucleus": 20.84
+  },
+  {
+   "text": "find",
+   "start": 20.96,
+   "end": 21.3,
+   "nucleus": 21.18
+  },
+  {
+   "text": "with",
+   "start": 21.36,
+   "end": 21.46,
+   "nucleus": 21.38
+  },
+  {
+   "text": "a",
+   "start": 21.48,
+   "end": 21.5,
+   "nucleus": 21.48
+  },
+  {
+   "text": "stronger",
+   "start": 21.6,
+   "end": 22.0,
+   "nucleus": 21.76
+  },
+  {
+   "text": "process,",
+   "start": 22.04,
+   "end": 22.58,
+   "nucleus": 22.16
+  },
+  {
+   "text": "sharper",
+   "start": 22.96,
+   "end": 23.32,
+   "nucleus": 23.08
+  },
+  {
+   "text": "judgment",
+   "start": 23.36,
+   "end": 23.84,
+   "nucleus": 23.44
+  },
+  {
+   "text": "and",
+   "start": 24.02,
+   "end": 24.14,
+   "nucleus": 24.02
+  },
+  {
+   "text": "better",
+   "start": 24.2,
+   "end": 24.42,
+   "nucleus": 24.24
+  },
+  {
+   "text": "evidence.",
+   "start": 24.5,
+   "end": 25.0,
+   "nucleus": 24.5
+  }
+ ]
+}

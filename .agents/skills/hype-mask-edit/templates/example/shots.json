@@ -1,0 +1,29 @@
+{
+  "width": 1080,
+  "height": 608,
+  "fps": 30,
+  "out": "assets/shots",
+  "shots": [
+    {"id": "trails", "src": "assets/footage/raw/pexels-7437432.mp4", "in": 1.0, "dur": 2.4, "grade": "cold"},
+    {"id": "garage", "src": "assets/footage/raw/pexels-28209492.mp4", "in": 0.0, "dur": 3.0, "focus": [0.45, 0.5], "zoom": 1.15, "grade": "moody", "looks": ["mosaic"]},
+    {"id": "garage-still", "src": "assets/footage/raw/pexels-28209492.mp4", "in": 0.0, "dur": 0.5, "freeze": true, "focus": [0.45, 0.5], "zoom": 1.15, "grade": "moody"},
+    {"id": "slatfill", "src": "assets/footage/raw/pexels-9607286.mp4", "in": 6.0, "dur": 2.4, "zoom": 1.1, "grade": "none", "looks": ["thermal"]},
+    {"id": "helmet-a", "src": "assets/footage/raw/pexels-4608280.mp4", "in": 2.0, "dur": 0.7, "anchor": {"by": "head", "x": 0.5, "y": 0.45, "size": 0.36}, "grade": "shade"},
+    {"id": "helmet-b", "src": "assets/footage/raw/pexels-4608280.mp4", "in": 33.0, "dur": 0.7, "anchor": {"by": "head", "x": 0.5, "y": 0.45, "size": 0.36}, "grade": "moody", "cutout": {"instances": "center"}},
+    {"id": "helmet-c", "src": "assets/footage/raw/pexels-9606652.mp4", "in": 3.0, "dur": 0.85, "anchor": {"by": "head", "x": 0.5, "y": 0.45, "size": 0.36}, "grade": "cold", "looks": ["zoomburst", "mosaic"], "cutout": {"instances": "center"}},
+    {"id": "wheelie", "src": "assets/footage/raw/pexels-9607286.mp4", "in": 1.0, "dur": 1.2, "anchor": {"by": "height", "x": 0.5, "y": 0.54, "size": 0.86}, "grade": "dusk", "cutout": {"instances": "largest", "fills": ["negative"]}},
+    {"id": "visor", "src": "assets/footage/raw/pexels-4608281.mp4", "in": 4.0, "dur": 1.2, "focus": [0.5, 0.42], "zoom": 1.05, "grade": "shade", "looks": ["thermal"]},
+    {"id": "side", "src": "assets/footage/raw/pexels-9607195.mp4", "in": 1.0, "dur": 0.9, "anchor": {"by": "head", "x": 0.46, "y": 0.3, "size": 0.15}, "grade": "dusk", "cutout": {"instances": "largest", "fillFrom": ["visor.thermal"]}},
+    {"id": "trees-a", "src": "assets/footage/raw/pexels-36509067.mp4", "in": 0.5, "dur": 0.85, "grade": "warm"},
+    {"id": "pass", "src": "assets/footage/raw/pexels-33825901.mp4", "in": 3.3, "dur": 1.2, "grade": "shade"},
+    {"id": "highway", "src": "assets/footage/raw/pexels-33109039.mp4", "in": 2.0, "dur": 1.6, "grade": "dusk"},
+    {"id": "kaleido", "src": "assets/footage/raw/pexels-36004894.mp4", "in": 1.0, "dur": 2.5, "grade": "warm", "looks": ["kaleido"]},
+    {"id": "night", "src": "assets/footage/raw/pexels-4922672.mp4", "in": 2.0, "dur": 1.9, "anchor": {"by": "height", "x": 0.5, "y": 0.52, "size": 0.9}, "grade": "night", "cutout": {"instances": "largest", "fills": ["negative"]}},
+    {"id": "ride", "src": "assets/footage/raw/pexels-4922672.mp4", "in": 4.0, "dur": 1.0, "grade": "cold", "looks": ["smear"]},
+    {"id": "dusk-hwy", "src": "assets/footage/raw/pexels-34528208.mp4", "in": 1.0, "dur": 0.65, "grade": "dusk"},
+    {"id": "leaves", "src": "assets/footage/raw/pexels-32638097.mp4", "in": 0.5, "dur": 0.65, "grade": "warm"},
+    {"id": "pass-freeze", "src": "assets/footage/raw/pexels-33825901.mp4", "in": 4.2, "dur": 0.65, "freeze": true, "anchor": {"by": "height", "x": 0.5, "y": 0.55, "size": 0.75}, "grade": "cold", "cutout": {"instances": "largest", "fills": ["negative"]}},
+    {"id": "trees-b", "src": "assets/footage/raw/pexels-36509067.mp4", "in": 4.0, "dur": 1.5, "grade": "warm"},
+    {"id": "sitter", "src": "assets/footage/raw/pexels-9606661.mp4", "in": 0.5, "dur": 1.8, "anchor": {"by": "height", "x": 0.46, "y": 0.52, "size": 0.92}, "grade": "warm", "looks": ["neon"], "cutout": {"instances": "largest", "choke": 12}}
+  ]
+}

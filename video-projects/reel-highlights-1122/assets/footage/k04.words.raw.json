@@ -1,0 +1,70 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "wala",
+   "start": 0.373,
+   "end": 0.763
+  },
+  {
+   "text": "pong",
+   "start": 0.763,
+   "end": 1.533
+  },
+  {
+   "text": "mission",
+   "start": 1.533,
+   "end": 2.073
+  },
+  {
+   "text": "kung",
+   "start": 2.073,
+   "end": 2.383
+  },
+  {
+   "text": "walang",
+   "start": 2.383,
+   "end": 2.843
+  },
+  {
+   "text": "authority",
+   "start": 2.843,
+   "end": 3.553
+  },
+  {
+   "text": "na",
+   "start": 3.553,
+   "end": 3.763
+  },
+  {
+   "text": "magbibigay",
+   "start": 3.763,
+   "end": 4.813
+  },
+  {
+   "text": "sa",
+   "start": 4.813,
+   "end": 5.023
+  },
+  {
+   "text": "atin",
+   "start": 5.023,
+   "end": 5.563
+  },
+  {
+   "text": "ng",
+   "start": 5.563,
+   "end": 5.713
+  },
+  {
+   "text": "mission",
+   "start": 5.713,
+   "end": 6.243
+  },
+  {
+   "text": "natin.",
+   "start": 6.243,
+   "end": 6.853
+  }
+ ]
+}

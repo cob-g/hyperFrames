@@ -1,0 +1,254 @@
+{
+ "iqr": {
+  "plate": "b",
+  "r": [
+   200,
+   369,
+   567,
+   441
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "resale": {
+  "plate": "b",
+  "r": [
+   585,
+   369,
+   951,
+   441
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "vacancy": {
+  "plate": "b",
+  "r": [
+   200,
+   457,
+   567,
+   531
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "absorb": {
+  "plate": "b",
+  "r": [
+   585,
+   457,
+   951,
+   531
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "dom": {
+  "plate": "b",
+  "r": [
+   200,
+   655,
+   574,
+   720
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "gross": {
+  "plate": "b",
+  "r": [
+   584,
+   655,
+   955,
+   720
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "growth": {
+  "plate": "b",
+  "r": [
+   964,
+   655,
+   1336,
+   720
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "metrics": {
+  "plate": "b",
+  "r": [
+   194,
+   363,
+   1725,
+   537
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "bdCells": {
+  "plate": "b",
+  "r": [
+   194,
+   649,
+   1725,
+   726
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowsAll": {
+  "plate": "b",
+  "r": [
+   194,
+   733,
+   1726,
+   923
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "land": {
+  "plate": "b",
+  "r": [
+   194,
+   735,
+   1726,
+   765
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "pop": {
+  "plate": "b",
+  "r": [
+   194,
+   767,
+   1726,
+   797
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "price": {
+  "plate": "b",
+  "r": [
+   194,
+   798,
+   1726,
+   828
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "market": {
+  "plate": "b",
+  "r": [
+   194,
+   830,
+   1726,
+   860
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "hazards": {
+  "plate": "b",
+  "r": [
+   194,
+   861,
+   1726,
+   891
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "median": {
+  "plate": "b",
+  "r": [
+   335,
+   618,
+   477,
+   644
+  ],
+  "approx": [
+   338,
+   618,
+   476,
+   644
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "bdLabel": {
+  "plate": "b",
+  "r": [
+   194,
+   619,
+   337,
+   645
+  ],
+  "approx": [
+   196,
+   618,
+   335,
+   644
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "finalVal": {
+  "plate": "b",
+  "r": [
+   1662,
+   938,
+   1726,
+   964
+  ],
+  "approx": [
+   1660,
+   936,
+   1726,
+   966
+  ],
+  "snap": "ink",
+  "pad": 6,
+  "hug": true,
+  "radius": 8
+ },
+ "openReport": {
+  "plate": "b",
+  "r": [
+   617,
+   551,
+   778,
+   593
+  ],
+  "approx": [
+   612,
+   546,
+   783,
+   598
+  ],
+  "snap": "box",
+  "contrast": 30,
+  "hug": true,
+  "radius": 6
+ },
+ "onMarket": {
+  "plate": "b",
+  "r": [
+   1348,
+   655,
+   1719,
+   720
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

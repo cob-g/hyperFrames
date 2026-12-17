@@ -1,0 +1,492 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr04/transcript.json",
+ "words": [
+  {
+   "text": "Property",
+   "start": 0.44,
+   "end": 0.76,
+   "nucleus": 0.54
+  },
+  {
+   "text": "transactions",
+   "start": 0.82,
+   "end": 1.48,
+   "nucleus": 0.9
+  },
+  {
+   "text": "are",
+   "start": 1.56,
+   "end": 1.66,
+   "nucleus": 1.56
+  },
+  {
+   "text": "deadline",
+   "start": 1.7,
+   "end": 2.1,
+   "nucleus": 1.76
+  },
+  {
+   "text": "driven.",
+   "start": 2.12,
+   "end": 2.44,
+   "nucleus": 2.2
+  },
+  {
+   "text": "Map",
+   "start": 2.96,
+   "end": 3.18,
+   "nucleus": 3.04
+  },
+  {
+   "text": "what",
+   "start": 3.26,
+   "end": 3.36,
+   "nucleus": 3.3
+  },
+  {
+   "text": "must",
+   "start": 3.4,
+   "end": 3.58,
+   "nucleus": 3.42
+  },
+  {
+   "text": "happen",
+   "start": 3.62,
+   "end": 3.88,
+   "nucleus": 3.66
+  },
+  {
+   "text": "before",
+   "start": 3.94,
+   "end": 4.22,
+   "nucleus": 3.98
+  },
+  {
+   "text": "signing,",
+   "start": 4.26,
+   "end": 4.66,
+   "nucleus": 4.42
+  },
+  {
+   "text": "immediately",
+   "start": 5.06,
+   "end": 5.58,
+   "nucleus": 5.06
+  },
+  {
+   "text": "after",
+   "start": 5.68,
+   "end": 5.9,
+   "nucleus": 5.68
+  },
+  {
+   "text": "exchange",
+   "start": 5.94,
+   "end": 6.52,
+   "nucleus": 5.94
+  },
+  {
+   "text": "and",
+   "start": 6.64,
+   "end": 6.72,
+   "nucleus": 6.64
+  },
+  {
+   "text": "before",
+   "start": 6.74,
+   "end": 7.02,
+   "nucleus": 6.78
+  },
+  {
+   "text": "settlement.",
+   "start": 7.06,
+   "end": 7.5,
+   "nucleus": 7.1
+  },
+  {
+   "text": "Identify",
+   "start": 8.12,
+   "end": 8.58,
+   "nucleus": 8.12
+  },
+  {
+   "text": "contract",
+   "start": 8.66,
+   "end": 9.1,
+   "nucleus": 8.72
+  },
+  {
+   "text": "review,",
+   "start": 9.14,
+   "end": 9.44,
+   "nucleus": 9.18
+  },
+  {
+   "text": "inspection",
+   "start": 9.96,
+   "end": 10.5,
+   "nucleus": 9.96
+  },
+  {
+   "text": "and",
+   "start": 10.54,
+   "end": 10.64,
+   "nucleus": 10.54
+  },
+  {
+   "text": "due",
+   "start": 10.66,
+   "end": 10.82,
+   "nucleus": 10.74
+  },
+  {
+   "text": "diligence",
+   "start": 10.84,
+   "end": 11.3,
+   "nucleus": 10.9
+  },
+  {
+   "text": "periods,",
+   "start": 11.32,
+   "end": 11.86,
+   "nucleus": 11.4
+  },
+  {
+   "text": "finance",
+   "start": 12.24,
+   "end": 12.7,
+   "nucleus": 12.38
+  },
+  {
+   "text": "dates,",
+   "start": 12.74,
+   "end": 13.12,
+   "nucleus": 12.82
+  },
+  {
+   "text": "deposit",
+   "start": 13.48,
+   "end": 13.9,
+   "nucleus": 13.52
+  },
+  {
+   "text": "due",
+   "start": 13.94,
+   "end": 14.12,
+   "nucleus": 14.02
+  },
+  {
+   "text": "dates",
+   "start": 14.14,
+   "end": 14.48,
+   "nucleus": 14.22
+  },
+  {
+   "text": "and",
+   "start": 14.6,
+   "end": 14.72,
+   "nucleus": 14.6
+  },
+  {
+   "text": "any",
+   "start": 14.84,
+   "end": 15.0,
+   "nucleus": 14.84
+  },
+  {
+   "text": "cooling",
+   "start": 15.1,
+   "end": 15.44,
+   "nucleus": 15.2
+  },
+  {
+   "text": "off",
+   "start": 15.46,
+   "end": 15.58,
+   "nucleus": 15.46
+  },
+  {
+   "text": "rules",
+   "start": 15.68,
+   "end": 15.94,
+   "nucleus": 15.74
+  },
+  {
+   "text": "applicable",
+   "start": 16.0,
+   "end": 16.42,
+   "nucleus": 16.0
+  },
+  {
+   "text": "to",
+   "start": 16.46,
+   "end": 16.52,
+   "nucleus": 16.5
+  },
+  {
+   "text": "the",
+   "start": 16.56,
+   "end": 16.62,
+   "nucleus": 16.6
+  },
+  {
+   "text": "state",
+   "start": 16.7,
+   "end": 17.04,
+   "nucleus": 16.82
+  },
+  {
+   "text": "and",
+   "start": 17.12,
+   "end": 17.24,
+   "nucleus": 17.12
+  },
+  {
+   "text": "contract.",
+   "start": 17.26,
+   "end": 17.84,
+   "nucleus": 17.34
+  },
+  {
+   "text": "Put",
+   "start": 18.86,
+   "end": 19.02,
+   "nucleus": 18.92
+  },
+  {
+   "text": "each",
+   "start": 19.16,
+   "end": 19.36,
+   "nucleus": 19.16
+  },
+  {
+   "text": "date",
+   "start": 19.46,
+   "end": 19.72,
+   "nucleus": 19.52
+  },
+  {
+   "text": "in",
+   "start": 19.8,
+   "end": 19.86,
+   "nucleus": 19.8
+  },
+  {
+   "text": "your",
+   "start": 19.88,
+   "end": 20.0,
+   "nucleus": 19.88
+  },
+  {
+   "text": "PropTix",
+   "start": 20.04,
+   "end": 20.42,
+   "nucleus": 20.14
+  },
+  {
+   "text": "tracker",
+   "start": 20.54,
+   "end": 20.88,
+   "nucleus": 20.64
+  },
+  {
+   "text": "with",
+   "start": 20.98,
+   "end": 21.12,
+   "nucleus": 21.04
+  },
+  {
+   "text": "an",
+   "start": 21.14,
+   "end": 21.2,
+   "nucleus": 21.14
+  },
+  {
+   "text": "owner.",
+   "start": 21.3,
+   "end": 21.56,
+   "nucleus": 21.3
+  },
+  {
+   "text": "Then",
+   "start": 22.12,
+   "end": 22.34,
+   "nucleus": 22.2
+  },
+  {
+   "text": "add",
+   "start": 22.54,
+   "end": 22.68,
+   "nucleus": 22.54
+  },
+  {
+   "text": "an",
+   "start": 22.7,
+   "end": 22.8,
+   "nucleus": 22.7
+  },
+  {
+   "text": "earlier",
+   "start": 22.92,
+   "end": 23.28,
+   "nucleus": 22.92
+  },
+  {
+   "text": "internal",
+   "start": 23.36,
+   "end": 23.78,
+   "nucleus": 23.36
+  },
+  {
+   "text": "deadline",
+   "start": 23.8,
+   "end": 24.28,
+   "nucleus": 23.86
+  },
+  {
+   "text": "to",
+   "start": 24.34,
+   "end": 24.4,
+   "nucleus": 24.38
+  },
+  {
+   "text": "allow",
+   "start": 24.48,
+   "end": 24.72,
+   "nucleus": 24.48
+  },
+  {
+   "text": "for",
+   "start": 24.8,
+   "end": 24.9,
+   "nucleus": 24.84
+  },
+  {
+   "text": "delays.",
+   "start": 24.92,
+   "end": 25.36,
+   "nucleus": 24.96
+  },
+  {
+   "text": "If",
+   "start": 26.38,
+   "end": 26.46,
+   "nucleus": 26.38
+  },
+  {
+   "text": "your",
+   "start": 26.48,
+   "end": 26.6,
+   "nucleus": 26.48
+  },
+  {
+   "text": "contract",
+   "start": 26.64,
+   "end": 27.12,
+   "nucleus": 26.72
+  },
+  {
+   "text": "needs",
+   "start": 27.16,
+   "end": 27.38,
+   "nucleus": 27.2
+  },
+  {
+   "text": "finance",
+   "start": 27.46,
+   "end": 27.88,
+   "nucleus": 27.6
+  },
+  {
+   "text": "approval",
+   "start": 27.9,
+   "end": 28.28,
+   "nucleus": 27.9
+  },
+  {
+   "text": "by",
+   "start": 28.34,
+   "end": 28.46,
+   "nucleus": 28.44
+  },
+  {
+   "text": "a",
+   "start": 28.5,
+   "end": 28.52,
+   "nucleus": 28.5
+  },
+  {
+   "text": "certain",
+   "start": 28.62,
+   "end": 28.88,
+   "nucleus": 28.68
+  },
+  {
+   "text": "date,",
+   "start": 28.94,
+   "end": 29.28,
+   "nucleus": 29.02
+  },
+  {
+   "text": "don't",
+   "start": 29.72,
+   "end": 29.92,
+   "nucleus": 29.78
+  },
+  {
+   "text": "schedule",
+   "start": 29.98,
+   "end": 30.32,
+   "nucleus": 30.1
+  },
+  {
+   "text": "your",
+   "start": 30.34,
+   "end": 30.46,
+   "nucleus": 30.34
+  },
+  {
+   "text": "first",
+   "start": 30.52,
+   "end": 30.78,
+   "nucleus": 30.58
+  },
+  {
+   "text": "broker",
+   "start": 30.82,
+   "end": 31.08,
+   "nucleus": 30.9
+  },
+  {
+   "text": "discussion",
+   "start": 31.12,
+   "end": 31.58,
+   "nucleus": 31.16
+  },
+  {
+   "text": "for",
+   "start": 31.64,
+   "end": 31.72,
+   "nucleus": 31.68
+  },
+  {
+   "text": "the",
+   "start": 31.74,
+   "end": 31.82,
+   "nucleus": 31.78
+  },
+  {
+   "text": "day",
+   "start": 31.84,
+   "end": 31.98,
+   "nucleus": 31.9
+  },
+  {
+   "text": "before.",
+   "start": 32.02,
+   "end": 32.36,
+   "nucleus": 32.06
+  }
+ ]
+}

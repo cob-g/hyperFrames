@@ -1,0 +1,253 @@
+{
+ "src": "work/raw.clean.mp4",
+ "transcript": "work/source.mistakes-transcript.json",
+ "pad": 0.07,
+ "maxGap": 5.0,
+ "keepGap": 0.26,
+ "tail": 0.18,
+ "hold": 3.0,
+ "crop": [
+  96,
+  66,
+  1594,
+  897
+ ],
+ "bubble": [
+  1695,
+  855,
+  202
+ ],
+ "segments": [
+  {
+   "label": "proof (cold open)",
+   "from": "I've already made about",
+   "to": "fashion niche on TikTok."
+  },
+  {
+   "label": "agenda",
+   "from": "So in today's video",
+   "to": "directly to TikTok."
+  },
+  {
+   "label": "software",
+   "from": "All right, to start off",
+   "to": "sign up for a plan."
+  },
+  {
+   "label": "dashboard",
+   "from": "So on the homepage",
+   "to": "data analytics like this."
+  },
+  {
+   "label": "find ideas",
+   "from": "Next, we can go to find ideas.",
+   "to": "section.",
+   "after": 103
+  },
+  {
+   "label": "8-9 tools",
+   "from": "So for me, this has been extremely helpful",
+   "to": "tremendously helpful."
+  },
+  {
+   "label": "fresh list",
+   "from": "And this is a fresh list",
+   "to": "trending right now on TikTok."
+  },
+  {
+   "label": "saturation",
+   "from": "The nice thing about the viral product section",
+   "to": "to achieve results,",
+   "tail": 0.12
+  },
+  {
+   "label": "not guaranteed",
+   "from": "None of that is guaranteed",
+   "to": "heavily saturated."
+  },
+  {
+   "label": "top three",
+   "from": "So for an example, these are the top three.",
+   "to": "double -sided fleece robe.",
+   "tail": 0.04
+  },
+  {
+   "label": "product data",
+   "from": "So it's telling me 14 creators",
+   "to": "I mean, it's fantastic."
+  },
+  {
+   "label": "dwindling = opportunity",
+   "from": "So you can see it's starting",
+   "to": "content for this product."
+  },
+  {
+   "label": "two options",
+   "from": "now if i wanted to create a video on this product",
+   "to": "AI video on it, either one.",
+   "after": 291
+  },
+  {
+   "label": "this example",
+   "from": "Let's use for this example",
+   "to": "a video with my character."
+  },
+  {
+   "label": "one-for-one tip",
+   "from": "I don't have a robe with me",
+   "to": "t -shirt, things like that."
+  },
+  {
+   "label": "directions",
+   "from": "We're going to say what should happen",
+   "to": "with at character."
+  },
+  {
+   "label": "scene",
+   "from": "And then we're going to replace the clip",
+   "to": "as the scene, natural."
+  },
+  {
+   "label": "choose a clip",
+   "from": "So I'm going to choose a clip.",
+   "to": "So I'm going to choose a clip."
+  },
+  {
+   "label": "film on phone",
+   "from": "what I love is you can film on phone.",
+   "to": "film on phone is going to pop up."
+  },
+  {
+   "label": "record",
+   "from": "You can see that it says film your clip",
+   "to": "come out that great"
+  },
+  {
+   "label": "use video",
+   "from": "once I have the video done",
+   "to": "send directly to Fedora here."
+  },
+  {
+   "label": "generate",
+   "from": "let's give it a minute to generate.",
+   "to": "let's give it a minute to generate.",
+   "tail": 0.04
+  },
+  {
+   "label": "result",
+   "from": "So if I were taking the motion control video",
+   "to": "this is exactly what it would look like."
+  },
+  {
+   "label": "realism",
+   "from": "take a watch super realistic",
+   "to": "backdrop looks really good",
+   "after": 489
+  },
+  {
+   "label": "messy is real",
+   "from": "one thing i want to point out",
+   "to": "this looks realistic",
+   "after": 505
+  },
+  {
+   "label": "freckles",
+   "from": "I love the freckles on her.",
+   "to": "I love the freckles on her."
+  },
+  {
+   "label": "post options",
+   "from": "So now the nice thing about",
+   "to": "post it when I want.",
+   "after": 545
+  },
+  {
+   "label": "post to TikTok",
+   "from": "Or I can post to TikTok",
+   "to": "And then I click post."
+  },
+  {
+   "label": "five seconds",
+   "from": "As simple as that, five seconds",
+   "to": "post them at my own time."
+  },
+  {
+   "label": "editing",
+   "from": "let me just show you guys the editing feature.",
+   "to": "go from there."
+  },
+  {
+   "label": "auto cut",
+   "from": "Now it can also auto cut.",
+   "to": "Now it can also auto cut."
+  },
+  {
+   "label": "cut styles",
+   "from": "you can do a natural, a short or a snappy",
+   "to": "things like that."
+  },
+  {
+   "label": "captions",
+   "from": "I can also add captions.",
+   "to": "I can also add captions.",
+   "after": 640
+  },
+  {
+   "label": "safe zone",
+   "from": "And then the safe zone",
+   "to": "integrated as well for you."
+  },
+  {
+   "label": "calendar",
+   "from": "So on calendar",
+   "to": "Everyone schedule post."
+  },
+  {
+   "label": "subscribe",
+   "from": "make sure you go ahead and subscribe",
+   "to": "avoid any sort of violations."
+  },
+  {
+   "label": "discord + sale",
+   "from": "Click the link down below.",
+   "to": "up until December 24th."
+  }
+ ],
+ "spell": {
+  "Vedora": "Vidorra",
+  "vedora": "Vidorra",
+  "Vidora": "Vidorra",
+  "vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vadora": "Vidorra",
+  "Caladata": "Kalodata",
+  "caladata": "Kalodata",
+  "Hicksfield": "Higgsfield",
+  "Comfort": "Comfrt",
+  "comfort": "Comfrt",
+  "Casey": "Cassie"
+ },
+ "merge": [
+  [
+   "Vidorra .io",
+   "Vidorra.io"
+  ],
+  [
+   "Cali data",
+   "Kalodata"
+  ],
+  [
+   "cap cut",
+   "CapCut"
+  ],
+  [
+   "Echo Tech",
+   "EchoTik"
+  ],
+  [
+   "north face",
+   "North Face"
+  ]
+ ]
+}

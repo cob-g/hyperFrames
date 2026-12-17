@@ -1,0 +1,478 @@
+{
+ "duration": 57.4,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 50,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 7.2,
+   "until": 8.05,
+   "r": "pipeline"
+  },
+  {
+   "t": 8.14,
+   "until": 8.75,
+   "r": "pNew"
+  },
+  {
+   "t": 8.86,
+   "until": 9.95,
+   "r": "pMaking"
+  },
+  {
+   "t": 10.06,
+   "until": 11.15,
+   "r": "pContact"
+  },
+  {
+   "t": 11.28,
+   "until": 12.05,
+   "r": "pFollow"
+  },
+  {
+   "t": 12.14,
+   "until": 12.95,
+   "r": "pRevisit"
+  },
+  {
+   "t": 13.06,
+   "until": 14.1,
+   "r": "pDecision"
+  },
+  {
+   "t": 14.76,
+   "until": 17.5,
+   "r": "pNew"
+  },
+  {
+   "t": 18.16,
+   "until": 20.15,
+   "r": "pMaking"
+  },
+  {
+   "t": 20.4,
+   "until": 23.3,
+   "r": "pContact"
+  },
+  {
+   "t": 23.5,
+   "until": 26.25,
+   "r": "pFollow"
+  },
+  {
+   "t": 26.6,
+   "until": 30.45,
+   "r": "pRevisit"
+  },
+  {
+   "t": 30.58,
+   "until": 32.3,
+   "r": "pMaking"
+  },
+  {
+   "t": 30.73,
+   "until": 32.3,
+   "r": "pContact"
+  },
+  {
+   "t": 30.88,
+   "until": 32.3,
+   "r": "pFollow"
+  },
+  {
+   "t": 32.58,
+   "until": 36.2,
+   "r": "pDecision"
+  },
+  {
+   "t": 36.44,
+   "until": 37,
+   "r": "pNew"
+  },
+  {
+   "t": 37.6,
+   "until": 38.8,
+   "r": "card"
+  },
+  {
+   "t": 39.02,
+   "until": 42.4,
+   "r": "arrow"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 37,
+   "r": "pNew"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.76,
+   "out": 4.4,
+   "text": "Your pipeline at the top of Investigation is"
+  },
+  {
+   "t": 4.42,
+   "out": 7.06,
+   "text": "a simple way to see what needs attention."
+  },
+  {
+   "t": 7.08,
+   "out": 9.96,
+   "text": "The six stages are New, Making Contact,"
+  },
+  {
+   "t": 9.98,
+   "out": 14.14,
+   "text": "Contact Made, Follow Up, Revisit and Decision Made."
+  },
+  {
+   "t": 14.16,
+   "out": 17.66,
+   "text": "Begin with New when a property first enters your workspace."
+  },
+  {
+   "t": 17.68,
+   "out": 20.16,
+   "text": "Move it to Making Contact when you're reaching out"
+  },
+  {
+   "t": 20.18,
+   "out": 23.4,
+   "text": "and Contact Made once you've spoken with the right person."
+  },
+  {
+   "t": 23.42,
+   "out": 26.28,
+   "text": "Follow Up reminds you there is an active next step,"
+  },
+  {
+   "t": 26.3,
+   "out": 29.3,
+   "text": "while Revisit keeps longer term opportunities visible"
+  },
+  {
+   "t": 29.32,
+   "out": 32.3,
+   "text": "without confusing them with live conversations."
+  },
+  {
+   "t": 32.5,
+   "out": 34.1,
+   "text": "Decision Made is for a property"
+  },
+  {
+   "t": 34.12,
+   "out": 36.34,
+   "text": "where you've resolved what to do next."
+  },
+  {
+   "t": 36.36,
+   "out": 38.62,
+   "text": "Opening a stage reveals property cards"
+  },
+  {
+   "t": 38.64,
+   "out": 40.18,
+   "text": "and an arrow beside a card shows"
+  },
+  {
+   "t": 40.2,
+   "out": 42.4,
+   "text": "an action for moving it forward."
+  },
+  {
+   "t": 42.54,
+   "out": 45.36,
+   "text": "Treat each change as a real status update,"
+  },
+  {
+   "t": 45.38,
+   "out": 47.64,
+   "text": "not a way of making the pipeline look busy."
+  },
+  {
+   "t": 47.66,
+   "out": 49.9,
+   "text": "Keep your research before advancing a property"
+  },
+  {
+   "t": 49.92,
+   "out": 52.04,
+   "text": "so the pipeline supports decisions"
+  },
+  {
+   "t": 52.06,
+   "out": 53.92,
+   "text": "rather than replacing them."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 6.9,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 7.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 8.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 8.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 10.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 11.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.76,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 18.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 30.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 30.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 37,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 37.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 39.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 42.5,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 45.94,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 48.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 50.2,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 50.67,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 51.09,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 51.51,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  }
+ ]
+}

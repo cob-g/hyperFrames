@@ -1,0 +1,254 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "contrast": [
+    {
+      "time": 6.697,
+      "selector": "span",
+      "text": "Teaching",
+      "ratio": 17.58,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(15,15,18)"
+    },
+    {
+      "time": 6.697,
+      "selector": "span",
+      "text": "Students",
+      "ratio": 17.58,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(15,15,18)"
+    },
+    {
+      "time": 6.697,
+      "selector": "span",
+      "text": "Registrar",
+      "ratio": 17.58,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(15,15,18)"
+    },
+    {
+      "time": 6.697,
+      "selector": "span",
+      "text": "Finance",
+      "ratio": 17.58,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(15,15,18)"
+    },
+    {
+      "time": 6.697,
+      "selector": "span",
+      "text": "Analytics",
+      "ratio": 17.58,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(15,15,18)"
+    },
+    {
+      "time": 6.697,
+      "selector": "div.opentitle",
+      "text": "It should feel like one.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 6.697,
+      "selector": "em",
+      "text": "one.",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 20.09,
+      "selector": "div.eyebrow",
+      "text": "EDUSPHERE AI VIRTUAL TEACHER",
+      "ratio": 5.49,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 20.09,
+      "selector": "#learn0",
+      "text": "Explanations",
+      "ratio": 14.16,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(217,217,223)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 20.09,
+      "selector": "span",
+      "text": "AI helps transform it into explanations, narration",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "div.eyebrow",
+      "text": "ONE CONNECTED STUDENT JOURNEY",
+      "ratio": 5.49,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "h1",
+      "text": "Every part.One record.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "#j0",
+      "text": "Enrollment",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "#j1",
+      "text": "Student records",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "#j2",
+      "text": "Finance",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "#j3",
+      "text": "Academic progress",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "div.record-caption",
+      "text": "ACTIVITY · DELA CRUZ, ANA",
+      "ratio": 5.49,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 33.483,
+      "selector": "span",
+      "text": "every part of the student journey stays connected.",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 46.877,
+      "selector": "div.eyebrow",
+      "text": "AI PROPOSES. THE TEACHER APPROVES.",
+      "ratio": 3.33,
+      "wcagAA": false,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 46.877,
+      "selector": "h1",
+      "text": "Human judgmentstays in charge.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(9,9,11)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 46.877,
+      "selector": "span",
+      "text": "Human judgment stays in charge.",
+      "ratio": 13.94,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(44,44,46)"
+    },
+    {
+      "time": 60.27,
+      "selector": "div.eyebrow",
+      "text": "EDUSPHERE AI",
+      "ratio": 5.49,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 60.27,
+      "selector": "h1.massive",
+      "text": "Complete schoolintelligence.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 60.27,
+      "selector": "span",
+      "text": "Complete School Intelligence.",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    }
+  ],
+  "contrastFailures": 1,
+  "_meta": {
+    "version": "0.7.109",
+    "latestVersion": "0.8.46",
+    "updateAvailable": true,
+    "deprecated": true
+  }
+}

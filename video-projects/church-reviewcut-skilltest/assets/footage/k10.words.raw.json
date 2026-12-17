@@ -1,0 +1,20 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Grace",
+   "start": 0.633,
+   "end": 1.193
+  },
+  {
+   "text": "over",
+   "start": 1.193,
+   "end": 2.073
+  },
+  {
+   "text": "judgment.",
+   "start": 2.073,
+   "end": 2.793
+  }
+ ]
+}

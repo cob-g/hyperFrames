@@ -1,0 +1,274 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/cob/.cache/hyperframes/whisper/models/ggml-medium.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,860"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4860
+			},
+			"text": " A school shouldn't feel like five systems stitched together."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,860",
+				"to": "00:00:07,020"
+			},
+			"offsets": {
+				"from": 4860,
+				"to": 7020
+			},
+			"text": " It should feel like one."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,020",
+				"to": "00:00:08,860"
+			},
+			"offsets": {
+				"from": 7020,
+				"to": 8860
+			},
+			"text": " Meet eduSphere AI."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:08,860",
+				"to": "00:00:13,420"
+			},
+			"offsets": {
+				"from": 8860,
+				"to": 13420
+			},
+			"text": " Teaching, students, registrar, finance, analytics."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:13,420",
+				"to": "00:00:15,620"
+			},
+			"offsets": {
+				"from": 13420,
+				"to": 15620
+			},
+			"text": " Connected by design."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,620",
+				"to": "00:00:17,440"
+			},
+			"offsets": {
+				"from": 15620,
+				"to": 17440
+			},
+			"text": " Upload a lesson."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:17,440",
+				"to": "00:00:23,200"
+			},
+			"offsets": {
+				"from": 17440,
+				"to": 23200
+			},
+			"text": " AI helps transform it into explanations, narration, questions, quizzes and learning"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:23,200",
+				"to": "00:00:25,160"
+			},
+			"offsets": {
+				"from": 23200,
+				"to": 25160
+			},
+			"text": " experiences."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,160",
+				"to": "00:00:27,560"
+			},
+			"offsets": {
+				"from": 25160,
+				"to": 27560
+			},
+			"text": " With the teacher in control."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:27,560",
+				"to": "00:00:33,120"
+			},
+			"offsets": {
+				"from": 27560,
+				"to": 33120
+			},
+			"text": " From enrollment and student records to finance and academic progress, every part of the student"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:33,120",
+				"to": "00:00:35,680"
+			},
+			"offsets": {
+				"from": 33120,
+				"to": 35680
+			},
+			"text": " journey stays connected."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:35,680",
+				"to": "00:00:39,780"
+			},
+			"offsets": {
+				"from": 35680,
+				"to": 39780
+			},
+			"text": " And across the institution, leaders can see what matters."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:39,780",
+				"to": "00:00:41,880"
+			},
+			"offsets": {
+				"from": 39780,
+				"to": 41880
+			},
+			"text": " Role-based access."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:41,880",
+				"to": "00:00:44,000"
+			},
+			"offsets": {
+				"from": 41880,
+				"to": 44000
+			},
+			"text": " Audit history."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:44,000",
+				"to": "00:00:46,280"
+			},
+			"offsets": {
+				"from": 44000,
+				"to": 46280
+			},
+			"text": " Teacher-governed AI."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:46,280",
+				"to": "00:00:49,160"
+			},
+			"offsets": {
+				"from": 46280,
+				"to": 49160
+			},
+			"text": " Human judgment stays in charge."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:49,160",
+				"to": "00:00:53,080"
+			},
+			"offsets": {
+				"from": 49160,
+				"to": 53080
+			},
+			"text": " This isn't another disconnected school system."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:53,080",
+				"to": "00:00:55,740"
+			},
+			"offsets": {
+				"from": 53080,
+				"to": 55740
+			},
+			"text": " It's one intelligent platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:55,740",
+				"to": "00:00:58,160"
+			},
+			"offsets": {
+				"from": 55740,
+				"to": 58160
+			},
+			"text": " eduSphere AI."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:58,160",
+				"to": "00:01:00,080"
+			},
+			"offsets": {
+				"from": 58160,
+				"to": 60080
+			},
+			"text": " One platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,080",
+				"to": "00:01:02,480"
+			},
+			"offsets": {
+				"from": 60080,
+				"to": 62480
+			},
+			"text": " Complete school intelligence."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,480",
+				"to": "00:01:04,400"
+			},
+			"offsets": {
+				"from": 62480,
+				"to": 64400
+			},
+			"text": " The school, intelligently connected."
+		}
+	]
+}

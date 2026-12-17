@@ -1,0 +1,275 @@
+{
+ "title": "Adding any property by address",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "sugg",
+  "sel"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 2016
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix · Investigation",
+  "question": "Is that address really<br>the <em>property you mean</em>?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 44.92,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 5.1,
+    "kicker": "Investigation · The shared workspace",
+    "title": "Adding any property <em>by&nbsp;address</em>",
+    "sub": "even when it hasn't come from a real estate scan",
+    "subAt": 2.46
+   },
+   {
+    "t": 37.3,
+    "until": 42.3,
+    "kicker": "Why this step matters",
+    "title": "A <em>reliable</em> shortlist",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 40.58,
+      "text": "Strategy and financial analysis"
+     },
+     {
+      "t": 42.0,
+      "text": "attached to the right property",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1762,
+    178
+   ],
+   "d": 144,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 44.75,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Investigation",
+   "Add",
+   "Address.",
+   "Select",
+   "Property",
+   "Investigation"
+  ],
+  "fixes": {
+   "labeled": "labelled",
+   "investigation": "Investigation"
+  },
+  "contextFixes": {
+   "labeled Add": "Add",
+   "Add property": "Property",
+   "Property by": "by",
+   "by address.": "Address.",
+   "the Select": "Select",
+   "Select property": "Property",
+   "for investigation": "Investigation"
+  },
+  "splitAt": [
+   27.36,
+   32.88,
+   34.8,
+   40.2,
+   42.52
+  ]
+ },
+ "recap": {
+  "at": 42.52,
+  "hold": 5.1,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "<b>Add property by address</b>: check every match",
+   "Unit numbers, street numbers and <b>suburbs</b>",
+   "<b>Check its details</b>, don't assume they're verified"
+  ],
+  "next": "Next: The four strategies, and how to choose"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 6.86,
+   "ring": "addHead",
+   "until": 8.8,
+   "_": "the area labelled Add Property by Address"
+  },
+  {
+   "t": 10.0,
+   "ring": "addField",
+   "until": 11.6,
+   "_": "Enter an Australian address into the search field"
+  },
+  {
+   "t": 11.7,
+   "plate": "sugg",
+   "_": "typed and searched (recorded 22-42.5 s)"
+  },
+  {
+   "t": 12.56,
+   "ring": "suggList",
+   "until": 15.3,
+   "_": "check any suggested matches carefully"
+  },
+  {
+   "t": 16.86,
+   "ring": "rowUnit",
+   "until": 17.7,
+   "_": "unit numbers"
+  },
+  {
+   "t": 17.86,
+   "ring": "num175",
+   "until": 18.7,
+   "_": "street numbers"
+  },
+  {
+   "t": 18.86,
+   "rings": [
+    "rowBud",
+    "rowBoa"
+   ],
+   "stagger": 0.25,
+   "until": 23.0,
+   "_": "suburbs; an address that looks similar (Lindsay / Lindsays)"
+  },
+  {
+   "t": 23.2,
+   "plate": "top"
+  },
+  {
+   "t": 24.96,
+   "ring": "selectField",
+   "until": 27.2,
+   "_": "the Select Property for Investigation control"
+  },
+  {
+   "t": 27.36,
+   "click": "selectField"
+  },
+  {
+   "t": 27.48,
+   "plate": "sel"
+  },
+  {
+   "t": 28.24,
+   "ring": "selOpt",
+   "until": 30.6,
+   "_": "a property that's already in your workspace"
+  },
+  {
+   "t": 30.8,
+   "click": "selOpt"
+  },
+  {
+   "t": 30.92,
+   "plate": "top"
+  },
+  {
+   "t": 31.22,
+   "ring": "selectField",
+   "until": 32.5,
+   "_": "Once you have selected the correct site"
+  },
+  {
+   "t": 32.55,
+   "cam": [
+    0,
+    936,
+    1920,
+    2016
+   ],
+   "s": 1,
+   "cy": 1393,
+   "dur": 1.0,
+   "stay": true,
+   "_": "down to the property details (recorded scroll)"
+  },
+  {
+   "t": 33.28,
+   "ring": "overview",
+   "until": 34.2,
+   "_": "check its details"
+  },
+  {
+   "t": 34.32,
+   "ring": "loadBtn",
+   "until": 37.1,
+   "_": "rather than assuming everything has been verified"
+  }
+ ]
+}

@@ -1,0 +1,690 @@
+{
+ "duration": 64.0,
+ "lines": [
+  {
+   "id": "l1",
+   "file": "l1b.wav",
+   "at": 4.2,
+   "words": [
+    {
+     "text": "Twenty-three",
+     "start": 4.2,
+     "end": 4.66
+    },
+    {
+     "text": "tabs.",
+     "start": 4.72,
+     "end": 5.16
+    },
+    {
+     "text": "A",
+     "start": 5.5,
+     "end": 5.52
+    },
+    {
+     "text": "spreadsheet",
+     "start": 5.6,
+     "end": 6.12
+    },
+    {
+     "text": "called",
+     "start": 6.12,
+     "end": 6.38
+    },
+    {
+     "text": "\"final,",
+     "start": 6.7,
+     "end": 7.12
+    },
+    {
+     "text": "final,",
+     "start": 7.26,
+     "end": 7.66
+    },
+    {
+     "text": "version",
+     "start": 7.8,
+     "end": 8.18
+    },
+    {
+     "text": "seven\".",
+     "start": 8.34,
+     "end": 8.66
+    },
+    {
+     "text": "A",
+     "start": 9.32,
+     "end": 9.34
+    },
+    {
+     "text": "course",
+     "start": 9.4,
+     "end": 9.72
+    },
+    {
+     "text": "you",
+     "start": 9.74,
+     "end": 9.84
+    },
+    {
+     "text": "paused",
+     "start": 9.86,
+     "end": 10.16
+    },
+    {
+     "text": "in",
+     "start": 10.2,
+     "end": 10.28
+    },
+    {
+     "text": "March.",
+     "start": 10.32,
+     "end": 10.8
+    },
+    {
+     "text": "And",
+     "start": 11.1,
+     "end": 11.26
+    },
+    {
+     "text": "a",
+     "start": 11.3,
+     "end": 11.32
+    },
+    {
+     "text": "brother-in-law",
+     "start": 11.4,
+     "end": 12.04
+    },
+    {
+     "text": "who",
+     "start": 12.18,
+     "end": 12.26
+    },
+    {
+     "text": "reckons",
+     "start": 12.32,
+     "end": 12.6
+    },
+    {
+     "text": "he",
+     "start": 12.62,
+     "end": 12.66
+    },
+    {
+     "text": "knows",
+     "start": 12.7,
+     "end": 12.92
+    },
+    {
+     "text": "the",
+     "start": 12.96,
+     "end": 13.04
+    },
+    {
+     "text": "area.",
+     "start": 13.12,
+     "end": 13.4
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "file": "l2a.wav",
+   "at": 15.0,
+   "words": [
+    {
+     "text": "Sound",
+     "start": 15.04,
+     "end": 15.26
+    },
+    {
+     "text": "familiar?",
+     "start": 15.28,
+     "end": 15.66
+    },
+    {
+     "text": "Most",
+     "start": 16.6,
+     "end": 16.86
+    },
+    {
+     "text": "investors",
+     "start": 16.9,
+     "end": 17.38
+    },
+    {
+     "text": "aren't",
+     "start": 17.56,
+     "end": 17.72
+    },
+    {
+     "text": "short",
+     "start": 17.84,
+     "end": 18.08
+    },
+    {
+     "text": "on",
+     "start": 18.12,
+     "end": 18.2
+    },
+    {
+     "text": "information.",
+     "start": 18.3,
+     "end": 18.98
+    },
+    {
+     "text": "They're",
+     "start": 19.58,
+     "end": 19.74
+    },
+    {
+     "text": "short",
+     "start": 19.78,
+     "end": 20.0
+    },
+    {
+     "text": "on",
+     "start": 20.04,
+     "end": 20.1
+    },
+    {
+     "text": "a",
+     "start": 20.14,
+     "end": 20.16
+    },
+    {
+     "text": "way",
+     "start": 20.2,
+     "end": 20.34
+    },
+    {
+     "text": "to",
+     "start": 20.38,
+     "end": 20.44
+    },
+    {
+     "text": "connect",
+     "start": 20.5,
+     "end": 20.9
+    },
+    {
+     "text": "it.",
+     "start": 20.96,
+     "end": 21.06
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "file": "l3a.wav",
+   "at": 22.2,
+   "words": [
+    {
+     "text": "That's",
+     "start": 22.28,
+     "end": 22.54
+    },
+    {
+     "text": "what",
+     "start": 22.58,
+     "end": 22.7
+    },
+    {
+     "text": "we've",
+     "start": 22.74,
+     "end": 22.88
+    },
+    {
+     "text": "built.",
+     "start": 22.9,
+     "end": 23.12
+    },
+    {
+     "text": "If",
+     "start": 23.98,
+     "end": 24.06
+    },
+    {
+     "text": "you've",
+     "start": 24.08,
+     "end": 24.24
+    },
+    {
+     "text": "been",
+     "start": 24.28,
+     "end": 24.44
+    },
+    {
+     "text": "with",
+     "start": 24.48,
+     "end": 24.6
+    },
+    {
+     "text": "us",
+     "start": 24.6,
+     "end": 24.7
+    },
+    {
+     "text": "through",
+     "start": 24.74,
+     "end": 25.02
+    },
+    {
+     "text": "Enterprise",
+     "start": 25.14,
+     "end": 25.56
+    },
+    {
+     "text": "Circle,",
+     "start": 25.58,
+     "end": 25.94
+    },
+    {
+     "text": "you'll",
+     "start": 26.06,
+     "end": 26.26
+    },
+    {
+     "text": "recognise",
+     "start": 26.3,
+     "end": 26.82
+    },
+    {
+     "text": "the",
+     "start": 26.86,
+     "end": 26.94
+    },
+    {
+     "text": "thinking.",
+     "start": 27.04,
+     "end": 27.46
+    },
+    {
+     "text": "What's",
+     "start": 28.02,
+     "end": 28.2
+    },
+    {
+     "text": "changed",
+     "start": 28.26,
+     "end": 28.8
+    },
+    {
+     "text": "is",
+     "start": 28.92,
+     "end": 29.06
+    },
+    {
+     "text": "everything",
+     "start": 29.26,
+     "end": 29.58
+    },
+    {
+     "text": "around",
+     "start": 29.58,
+     "end": 29.84
+    },
+    {
+     "text": "it.",
+     "start": 29.88,
+     "end": 29.98
+    },
+    {
+     "text": "In",
+     "start": 30.56,
+     "end": 30.62
+    },
+    {
+     "text": "the",
+     "start": 30.64,
+     "end": 30.7
+    },
+    {
+     "text": "next",
+     "start": 30.74,
+     "end": 30.94
+    },
+    {
+     "text": "ten",
+     "start": 30.98,
+     "end": 31.1
+    },
+    {
+     "text": "minutes,",
+     "start": 31.14,
+     "end": 31.46
+    },
+    {
+     "text": "I'll",
+     "start": 31.62,
+     "end": 31.72
+    },
+    {
+     "text": "show",
+     "start": 31.74,
+     "end": 31.88
+    },
+    {
+     "text": "you",
+     "start": 31.92,
+     "end": 32.02
+    },
+    {
+     "text": "how",
+     "start": 32.06,
+     "end": 32.16
+    },
+    {
+     "text": "Proptix",
+     "start": 32.22,
+     "end": 32.7
+    },
+    {
+     "text": "connects",
+     "start": 32.82,
+     "end": 33.18
+    },
+    {
+     "text": "learning,",
+     "start": 33.26,
+     "end": 33.72
+    },
+    {
+     "text": "research,",
+     "start": 34.0,
+     "end": 34.62
+    },
+    {
+     "text": "analysis,",
+     "start": 34.8,
+     "end": 35.4
+    },
+    {
+     "text": "people",
+     "start": 35.56,
+     "end": 35.92
+    },
+    {
+     "text": "and",
+     "start": 36.04,
+     "end": 36.18
+    },
+    {
+     "text": "action,",
+     "start": 36.26,
+     "end": 36.58
+    },
+    {
+     "text": "through",
+     "start": 36.98,
+     "end": 37.24
+    },
+    {
+     "text": "one",
+     "start": 37.32,
+     "end": 37.46
+    },
+    {
+     "text": "property,",
+     "start": 37.48,
+     "end": 37.8
+    },
+    {
+     "text": "from",
+     "start": 38.32,
+     "end": 38.44
+    },
+    {
+     "text": "first",
+     "start": 38.5,
+     "end": 38.74
+    },
+    {
+     "text": "idea",
+     "start": 38.84,
+     "end": 39.06
+    },
+    {
+     "text": "to",
+     "start": 39.42,
+     "end": 39.48
+    },
+    {
+     "text": "next",
+     "start": 39.54,
+     "end": 39.74
+    },
+    {
+     "text": "move.",
+     "start": 39.8,
+     "end": 40.04
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "file": "l4b.wav",
+   "at": 45.6,
+   "words": [
+    {
+     "text": "Every",
+     "start": 45.64,
+     "end": 45.94
+    },
+    {
+     "text": "good",
+     "start": 46.06,
+     "end": 46.24
+    },
+    {
+     "text": "property",
+     "start": 46.28,
+     "end": 46.6
+    },
+    {
+     "text": "decision",
+     "start": 46.66,
+     "end": 47.06
+    },
+    {
+     "text": "starts",
+     "start": 47.22,
+     "end": 47.6
+    },
+    {
+     "text": "in",
+     "start": 47.64,
+     "end": 47.7
+    },
+    {
+     "text": "the",
+     "start": 47.72,
+     "end": 47.78
+    },
+    {
+     "text": "same",
+     "start": 47.84,
+     "end": 48.08
+    },
+    {
+     "text": "place.",
+     "start": 48.08,
+     "end": 48.5
+    },
+    {
+     "text": "Not",
+     "start": 49.3,
+     "end": 49.44
+    },
+    {
+     "text": "with",
+     "start": 49.46,
+     "end": 49.56
+    },
+    {
+     "text": "a",
+     "start": 49.6,
+     "end": 49.62
+    },
+    {
+     "text": "listing.",
+     "start": 49.68,
+     "end": 50.04
+    },
+    {
+     "text": "With",
+     "start": 50.62,
+     "end": 50.76
+    },
+    {
+     "text": "you.",
+     "start": 50.78,
+     "end": 50.92
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "file": "l5i.wav",
+   "at": 52.4,
+   "words": [
+    {
+     "text": "Proptix",
+     "start": 52.6,
+     "end": 53.06
+    },
+    {
+     "text": "starts",
+     "start": 53.38,
+     "end": 53.74
+    },
+    {
+     "text": "with",
+     "start": 53.78,
+     "end": 53.92
+    },
+    {
+     "text": "your",
+     "start": 53.96,
+     "end": 54.14
+    },
+    {
+     "text": "situation:",
+     "start": 54.24,
+     "end": 54.82
+    },
+    {
+     "text": "what",
+     "start": 55.42,
+     "end": 55.54
+    },
+    {
+     "text": "you",
+     "start": 55.58,
+     "end": 55.68
+    },
+    {
+     "text": "want",
+     "start": 55.68,
+     "end": 55.8
+    },
+    {
+     "text": "to",
+     "start": 55.82,
+     "end": 55.86
+    },
+    {
+     "text": "achieve,",
+     "start": 55.9,
+     "end": 56.52
+    },
+    {
+     "text": "the",
+     "start": 56.7,
+     "end": 56.76
+    },
+    {
+     "text": "budget",
+     "start": 56.82,
+     "end": 57.12
+    },
+    {
+     "text": "you're",
+     "start": 57.14,
+     "end": 57.28
+    },
+    {
+     "text": "working",
+     "start": 57.28,
+     "end": 57.62
+    },
+    {
+     "text": "with,",
+     "start": 57.64,
+     "end": 57.86
+    },
+    {
+     "text": "how",
+     "start": 58.24,
+     "end": 58.36
+    },
+    {
+     "text": "much",
+     "start": 58.38,
+     "end": 58.52
+    },
+    {
+     "text": "time",
+     "start": 58.6,
+     "end": 58.92
+    },
+    {
+     "text": "you've",
+     "start": 58.94,
+     "end": 59.06
+    },
+    {
+     "text": "got,",
+     "start": 59.1,
+     "end": 59.36
+    },
+    {
+     "text": "and",
+     "start": 59.6,
+     "end": 59.74
+    },
+    {
+     "text": "how",
+     "start": 59.98,
+     "end": 60.1
+    },
+    {
+     "text": "much",
+     "start": 60.14,
+     "end": 60.3
+    },
+    {
+     "text": "risk",
+     "start": 60.38,
+     "end": 60.58
+    },
+    {
+     "text": "you're",
+     "start": 60.6,
+     "end": 60.74
+    },
+    {
+     "text": "comfortable",
+     "start": 60.74,
+     "end": 61.06
+    },
+    {
+     "text": "carrying.",
+     "start": 61.08,
+     "end": 61.48
+    }
+   ]
+  }
+ ]
+}

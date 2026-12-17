@@ -1,0 +1,20 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "are",
+   "start": 0.253,
+   "end": 1.233
+  },
+  {
+   "text": "on",
+   "start": 1.233,
+   "end": 1.373
+  },
+  {
+   "text": "assignment.",
+   "start": 1.373,
+   "end": 2.293
+  }
+ ]
+}

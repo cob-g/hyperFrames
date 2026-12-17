@@ -1,0 +1,128 @@
+{
+ "_notes": "The cut-only review reel, written by review-cut.mjs from review/selection.json. Plain captions, no design. After approval, copy these shots (with any framing fixes) into ce-plan.json.",
+ "title": "Beyond Ordinary",
+ "fps": 30,
+ "clips": {
+  "k01": "assets/footage/k01.mov",
+  "k02": "assets/footage/k02.mov",
+  "k03": "assets/footage/k03.mov",
+  "k04": "assets/footage/k04.mov",
+  "k05": "assets/footage/k05.mov",
+  "k06": "assets/footage/k06.mov",
+  "k07": "assets/footage/k07.mov",
+  "k08": "assets/footage/k08.mov",
+  "k09": "assets/footage/k09.mov",
+  "k10": "assets/footage/k10.mov",
+  "k11": "assets/footage/k11.mov",
+  "k12": "assets/footage/k12.mov",
+  "k13": "assets/footage/k13.mov"
+ },
+ "transcripts": {
+  "k01": "assets/footage/k01.words.json",
+  "k02": "assets/footage/k02.words.json",
+  "k03": "assets/footage/k03.words.json",
+  "k04": "assets/footage/k04.words.json",
+  "k05": "assets/footage/k05.words.json",
+  "k06": "assets/footage/k06.words.json",
+  "k07": "assets/footage/k07.words.json",
+  "k08": "assets/footage/k08.words.json",
+  "k09": "assets/footage/k09.words.json",
+  "k10": "assets/footage/k10.words.json",
+  "k11": "assets/footage/k11.words.json",
+  "k12": "assets/footage/k12.words.json",
+  "k13": "assets/footage/k13.words.json"
+ },
+ "brand": {
+  "wordmark": "north.cal"
+ },
+ "palette": {
+  "ink": "#0e2a30",
+  "cream": "#f2f1e5",
+  "gold": "#e4c37d"
+ },
+ "grade": "clean",
+ "openHit": false,
+ "endHold": 0.6,
+ "shots": [
+  {
+   "clip": "k01",
+   "in": 0.5,
+   "out": 2.8,
+   "scale": 1.85,
+   "follow": false,
+   "x": 0.565
+  },
+  {
+   "clip": "k02",
+   "in": 0.5,
+   "out": 5.333,
+   "scale": 2
+  },
+  {
+   "clip": "k03",
+   "in": 0.5,
+   "out": 10.4,
+   "scale": 2.25
+  },
+  {
+   "clip": "k04",
+   "in": 0.5,
+   "out": 3.1,
+   "scale": 2.1
+  },
+  {
+   "clip": "k05",
+   "in": 0.5,
+   "out": 6.933,
+   "scale": 2.15
+  },
+  {
+   "clip": "k06",
+   "in": 0.5,
+   "out": 4.067,
+   "scale": 2.3
+  },
+  {
+   "clip": "k07",
+   "in": 0.5,
+   "out": 5.667,
+   "scale": 1.95
+  },
+  {
+   "clip": "k08",
+   "in": 0.5,
+   "out": 4.134,
+   "scale": 2.05
+  },
+  {
+   "clip": "k09",
+   "in": 0.5,
+   "out": 6.7,
+   "scale": 2
+  },
+  {
+   "clip": "k10",
+   "in": 0.5,
+   "out": 3.166,
+   "scale": 2.25
+  },
+  {
+   "clip": "k11",
+   "in": 0.5,
+   "out": 2.366,
+   "scale": 2.1
+  },
+  {
+   "clip": "k12",
+   "in": 0.5,
+   "out": 4.1,
+   "scale": 2.15
+  },
+  {
+   "clip": "k13",
+   "in": 0.5,
+   "out": 9.266,
+   "scale": 2.3
+  }
+ ]
+}

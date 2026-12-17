@@ -1,0 +1,318 @@
+{
+  "typography": [
+    {
+      "role": "display",
+      "fontFamily": "Inter",
+      "fontSize": "128px",
+      "fontWeight": "600",
+      "lineHeight": "116.48px",
+      "letterSpacing": "-7.68px",
+      "color": "#09090B",
+      "sampleText": "One platform.Complete school intelligence."
+    },
+    {
+      "role": "body",
+      "fontFamily": "Inter",
+      "fontSize": "112px",
+      "fontWeight": "600",
+      "lineHeight": "106.4px",
+      "letterSpacing": "-6.72px",
+      "color": "#FFFFFF",
+      "sampleText": "A school shouldn't feel like five systems stitched together."
+    },
+    {
+      "role": "heading",
+      "fontFamily": "Inter",
+      "fontSize": "92px",
+      "fontWeight": "600",
+      "lineHeight": "88.32px",
+      "letterSpacing": "-4.6px",
+      "color": "#FFFFFF",
+      "sampleText": "Upload lesson.AI teaches.Teacher supervises."
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Inter",
+      "fontSize": "35px",
+      "fontWeight": "600",
+      "lineHeight": "35px",
+      "letterSpacing": "-1.4px",
+      "color": "#0B0B0C",
+      "sampleText": "Pythagorean Theorem"
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Inter",
+      "fontSize": "34px",
+      "fontWeight": "600",
+      "lineHeight": "35.7px",
+      "letterSpacing": "-1.36px",
+      "color": "#FFFFFF",
+      "sampleText": "AI-assisted teaching inside the LMS."
+    },
+    {
+      "role": "heading-3",
+      "fontFamily": "Inter",
+      "fontSize": "20px",
+      "fontWeight": "600",
+      "lineHeight": "30px",
+      "letterSpacing": "-0.6px",
+      "color": "#09090B",
+      "sampleText": "Good morning, Ms. Reyes."
+    },
+    {
+      "role": "link",
+      "fontFamily": "Inter",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "lineHeight": "24px",
+      "letterSpacing": "normal",
+      "color": "#09090B",
+      "sampleText": "EduSphereAI"
+    },
+    {
+      "role": "heading-4",
+      "fontFamily": "Inter",
+      "fontSize": "10px",
+      "fontWeight": "500",
+      "lineHeight": "15px",
+      "letterSpacing": "1.2px",
+      "color": "#86868B",
+      "sampleText": "Platform"
+    },
+    {
+      "role": "body-small",
+      "fontFamily": "Inter",
+      "fontSize": "10px",
+      "fontWeight": "400",
+      "lineHeight": "15px",
+      "letterSpacing": "normal",
+      "color": "#86868B",
+      "sampleText": "Lessons this term"
+    }
+  ],
+  "spacing": {
+    "observed": [
+      4,
+      6,
+      8,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      20,
+      24,
+      28
+    ],
+    "baseUnit": 4
+  },
+  "radius": [
+    "34px",
+    "999px"
+  ],
+  "shadows": [
+    {
+      "value": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.42) 0px 32px 70px 0px",
+      "count": 1
+    }
+  ],
+  "buttons": [],
+  "cards": [
+    {
+      "label": "card",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#0B0B0C",
+      "padding": "31px",
+      "borderRadius": "22px",
+      "border": "0px solid rgb(11, 11, 12)",
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.42) 0px 32px 70px 0px",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "276.469px"
+    },
+    {
+      "label": "card",
+      "background": "#0A0A0C",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "32px",
+      "borderRadius": "34px",
+      "border": "1px solid rgb(28, 31, 36)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "654px"
+    },
+    {
+      "label": "card",
+      "background": "#101114",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#FFFFFF",
+      "padding": "18px",
+      "borderRadius": "22px",
+      "border": "1px solid rgb(28, 31, 36)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "221px"
+    },
+    {
+      "label": "card",
+      "background": "#FFFFFF",
+      "backgroundImage": "",
+      "backdropFilter": "",
+      "color": "#09090B",
+      "padding": "0px",
+      "borderRadius": "22px",
+      "border": "1px solid rgb(217, 217, 223)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "400",
+      "height": "600px"
+    }
+  ],
+  "nav": {
+    "label": "navigation",
+    "background": "transparent",
+    "backgroundImage": "",
+    "backdropFilter": "",
+    "color": "#09090B",
+    "padding": "0px",
+    "borderRadius": "0px",
+    "border": "0px solid rgb(9, 9, 11)",
+    "boxShadow": "none",
+    "fontSize": "16px",
+    "fontWeight": "400",
+    "height": "64px"
+  },
+  "chips": [
+    {
+      "label": "See EduSphere AI",
+      "background": "#09090B",
+      "color": "#FFFFFF",
+      "padding": "0px 24px",
+      "borderRadius": "999px",
+      "border": "0px solid rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "15px",
+      "fontWeight": "500",
+      "height": "48px"
+    },
+    {
+      "label": "Explore the platform",
+      "background": "transparent",
+      "color": "#09090B",
+      "padding": "0px 4px",
+      "borderRadius": "999px",
+      "border": "0px solid rgb(9, 9, 11)",
+      "boxShadow": "none",
+      "fontSize": "16px",
+      "fontWeight": "500",
+      "height": "24px"
+    },
+    {
+      "label": "San Isidro Academy",
+      "background": "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      "color": "#FFFFFF",
+      "padding": "0px 12px",
+      "borderRadius": "999px",
+      "border": "1px solid oklab(0.999994 0.0000455678 0.0000200868 / 0.15)",
+      "boxShadow": "none",
+      "fontSize": "12px",
+      "fontWeight": "500",
+      "height": "32px"
+    },
+    {
+      "label": "Upload lesson",
+      "background": "#2A2725",
+      "color": "#FFFFFF",
+      "padding": "0px 12px",
+      "borderRadius": "999px",
+      "border": "0px solid rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "11px",
+      "fontWeight": "500",
+      "height": "32px"
+    }
+  ],
+  "statCells": [],
+  "tabs": [
+    {
+      "label": "09:41",
+      "background": "transparent",
+      "color": "oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px solid oklab(0.999994 0.0000455678 0.0000200868 / 0.4)",
+      "boxShadow": "none",
+      "fontSize": "11px",
+      "fontWeight": "400",
+      "height": "16.5px"
+    },
+    {
+      "label": "38,910",
+      "background": "transparent",
+      "color": "#FFFFFF",
+      "padding": "0px",
+      "borderRadius": "0px",
+      "border": "0px solid rgb(255, 255, 255)",
+      "boxShadow": "none",
+      "fontSize": "13px",
+      "fontWeight": "400",
+      "height": "19.5px"
+    }
+  ],
+  "backgrounds": [
+    {
+      "value": "radial-gradient(80% 50% at 50% 0%, rgb(255, 255, 255) 0%, rgba(255, 255, 255, 0) 70%), linear-gradient(rgb(243, 244, 247) 0%, rgb(233, 234, 239) 22%, rgb(243, 244, 247) 36%, rgb(248, 249, 251) 46%, rgb(230, 231, 236) 100%)",
+      "area": 3855960
+    },
+    {
+      "value": "radial-gradient(circle at 50% 28%, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0) 24%), radial-gradient(circle at 50% 48%, rgba(255, 255, 255, 0.07), rgba(0, 0, 0, 0) 36%), none",
+      "area": 1804800
+    },
+    {
+      "value": "radial-gradient(circle at 50% 110%, rgba(255, 255, 255, 0.14), rgba(0, 0, 0, 0) 60%)",
+      "area": 1408888
+    },
+    {
+      "value": "radial-gradient(30% 55% at 12% 40%, rgba(255, 255, 255, 0.9), rgba(0, 0, 0, 0) 68%), radial-gradient(40% 60% at 46% 30%, rgba(255, 255, 255, 0.95), rgba(0, 0, 0, 0) 68%), radial-gradient(32% 55% at 82% 45%, rgba(255, 255, 255, 0.9), rgba(0, 0, 0, 0) 68%)",
+      "area": 1354702
+    },
+    {
+      "value": "radial-gradient(26% 60% at 0% 60%, rgba(255, 255, 255, 0.85), rgba(0, 0, 0, 0) 68%), radial-gradient(30% 65% at 30% 55%, rgba(255, 255, 255, 0.8), rgba(0, 0, 0, 0) 68%), radial-gradient(34% 60% at 66% 50%, rgba(255, 255, 255, 0.9), rgba(0, 0, 0, 0) 68%), radial-gradient(24% 55% at 100% 62%, rgba(255, 255, 255, 0.85), rgba(0, 0, 0, 0) 68%)",
+      "area": 1195338
+    },
+    {
+      "value": "linear-gradient(rgba(236, 237, 241, 0) 0%, rgb(233, 234, 238) 35%, rgb(224, 225, 231) 100%)",
+      "area": 771180
+    }
+  ],
+  "glass": [
+    {
+      "backdropFilter": "blur(12px)",
+      "background": "oklab(0.999994 0.0000455678 0.0000200868 / 0.95)",
+      "border": "1px solid oklab(0 0 0 / 0.08)",
+      "borderRadius": "16px",
+      "boxShadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.12) 0px 18px 44px 0px",
+      "area": 29211
+    },
+    {
+      "backdropFilter": "blur(12px)",
+      "background": "oklab(0.999994 0.0000455678 0.0000200868 / 0.1)",
+      "border": "1px solid oklab(0.999994 0.0000455678 0.0000200868 / 0.15)",
+      "borderRadius": "999px",
+      "boxShadow": "",
+      "area": 9342
+    }
+  ]
+}

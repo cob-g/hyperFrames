@@ -1,0 +1,37 @@
+{
+ "step": 0.5,
+ "issues": [
+  {
+   "kind": "spill",
+   "text": "Not automatically development",
+   "ch": "ch01",
+   "by": "27 px into the padding",
+   "from": 30.75,
+   "to": 36.75
+  },
+  {
+   "kind": "spill",
+   "text": "Not automatically a profitable reno",
+   "ch": "ch01",
+   "by": "27 px into the padding",
+   "from": 34.25,
+   "to": 36.75
+  },
+  {
+   "kind": "spill",
+   "text": "Comparable sales",
+   "ch": "ch01",
+   "by": "4 px into the padding",
+   "from": 42.25,
+   "to": 42.25
+  },
+  {
+   "kind": "spill",
+   "text": "Costs and risks",
+   "ch": "ch01",
+   "by": "7 px into the padding",
+   "from": 45.25,
+   "to": 45.25
+  }
+ ]
+}

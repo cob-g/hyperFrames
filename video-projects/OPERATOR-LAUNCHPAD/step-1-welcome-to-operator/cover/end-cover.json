@@ -1,0 +1,14 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "LESSON 01",
+ "title": ["Lesson", "Complete"],
+ "desc": "Up next, Lesson 02: confirm your strategy and readiness for your 90-day plan.",
+ "panel": "COMPLETE",
+ "rings": ["target", "flag", "docsearch", "users", "trend"],
+ "features": [
+  {"icon": "check", "title": "Operator", "line": "What it's for"},
+  {"icon": "folder", "title": "Your work", "line": "Where it lives"},
+  {"icon": "help", "title": "Your support", "line": "Where to ask for help"},
+  {"icon": "arrow", "title": "Up next", "line": "Lesson 02 · Strategy"}
+ ]
+}

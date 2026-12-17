@@ -1,0 +1,46 @@
+{
+  "ok": true,
+  "errorCount": 0,
+  "warningCount": 4,
+  "infoCount": 2,
+  "findings": [
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 4 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/ui/teaching.png data-start= data-duration=",
+      "file": "/Users/cob/HyperFrames/video-projects/edusphere-cinematic-reveal/index.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 5 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/ui/audit-detail.png data-start= data-duration=",
+      "file": "/Users/cob/HyperFrames/video-projects/edusphere-cinematic-reveal/index.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 3 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/ui/registrar.png data-start= data-duration=",
+      "file": "/Users/cob/HyperFrames/video-projects/edusphere-cinematic-reveal/index.html"
+    },
+    {
+      "code": "duplicate_media_discovery_risk",
+      "severity": "warning",
+      "message": "Detected 2 matching img entries with the same source/start/duration.",
+      "fixHint": "Avoid duplicated media nodes that can be discovered twice during compilation.",
+      "snippet": "img src=assets/ui/approval-detail.png data-start= data-duration=",
+      "file": "/Users/cob/HyperFrames/video-projects/edusphere-cinematic-reveal/index.html"
+    }
+  ],
+  "filesScanned": 1,
+  "_meta": {
+    "version": "0.7.109",
+    "latestVersion": "0.8.46",
+    "updateAvailable": true
+  }
+}

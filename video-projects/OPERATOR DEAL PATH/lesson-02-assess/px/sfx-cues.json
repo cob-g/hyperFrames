@@ -1,0 +1,1098 @@
+{
+ "engine": "px-sfx.mjs (original synthesis, A major pentatonic)",
+ "level": 0,
+ "muted": [
+  "glide"
+ ],
+ "cues": [
+  {
+   "t": 3.44,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch01 headline \"A practical coaching lesson\""
+  },
+  {
+   "t": 12.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 in #ov0"
+  },
+  {
+   "t": 13.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 in #ov1"
+  },
+  {
+   "t": 14.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b1 in #ov2"
+  },
+  {
+   "t": 18.26,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch01-b2 clears the stage"
+  },
+  {
+   "t": 18.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 meter \"A repeatable decision process\""
+  },
+  {
+   "t": 19.82,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch01-b2 segment 1"
+  },
+  {
+   "t": 20.52,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch01-b2 segment 2"
+  },
+  {
+   "t": 22.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch01-b2 meter \"Rushing into a transaction\""
+  },
+  {
+   "t": 23.02,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.4,
+   "event": "ch01-b2 meter strike"
+  },
+  {
+   "t": 31.73,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch02 headline \"Explain, apply, record\""
+  },
+  {
+   "t": 33.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"Explain the Assess decision\""
+  },
+  {
+   "t": 36.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"Apply the checks to an opportunity\""
+  },
+  {
+   "t": 41.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b1 row \"Produce a clear record\""
+  },
+  {
+   "t": 48.5,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch02-b2 clears the stage"
+  },
+  {
+   "t": 48.98,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"What do I have evidence for?\""
+  },
+  {
+   "t": 50.96,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"What am I still assuming?\""
+  },
+  {
+   "t": 52.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch02-b2 row \"What is my next concrete action?\""
+  },
+  {
+   "t": 54.97,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch02-b3 callout"
+  },
+  {
+   "t": 61.05,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0,
+   "event": "dissolve to page"
+  },
+  {
+   "t": 61.94,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch03 headline \"One testable sentence\""
+  },
+  {
+   "t": 67.13,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b1 card \"Buy, renovate, resell\""
+  },
+  {
+   "t": 76.14,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "ch03-b1 outline"
+  },
+  {
+   "t": 78.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b2 chip \"Buyer demand\""
+  },
+  {
+   "t": 79.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b2 chip \"Purchase cost\""
+  },
+  {
+   "t": 80.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b2 chip \"Renovation scope\""
+  },
+  {
+   "t": 82.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch03-b2 chip \"Achievable sale price\""
+  },
+  {
+   "t": 84.03,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch03-b3 callout"
+  },
+  {
+   "t": 87.47,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0.34,
+   "event": "ch03-b3 aside strike"
+  },
+  {
+   "t": 92.23,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch04 headline \"Facts, opinions, guesses\""
+  },
+  {
+   "t": 96.07,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b1 card \"A settled comparable sale\""
+  },
+  {
+   "t": 100.97,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b2 card \"A written builder estimate\""
+  },
+  {
+   "t": 107.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b3 chip \"Verified\""
+  },
+  {
+   "t": 109.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b3 chip \"Indicative\""
+  },
+  {
+   "t": 110.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b3 chip \"Unverified\""
+  },
+  {
+   "t": 112.34,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch04-b3 chip \"Source and date\""
+  },
+  {
+   "t": 114.31,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch04-b4 callout"
+  },
+  {
+   "t": 121.69,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0.34,
+   "event": "ch04-b4 aside strike"
+  },
+  {
+   "t": 124.55,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch05 headline \"Comparable, not just highest\""
+  },
+  {
+   "t": 129.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b1 chip \"Suburb pocket\""
+  },
+  {
+   "t": 131.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b1 chip \"Land area\""
+  },
+  {
+   "t": 132.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b1 chip \"Bedrooms\""
+  },
+  {
+   "t": 133.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b1 chip \"Layout\""
+  },
+  {
+   "t": 134.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b2 chip \"Parking\""
+  },
+  {
+   "t": 134.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b2 chip \"Condition\""
+  },
+  {
+   "t": 135.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b2 chip \"Street appeal\""
+  },
+  {
+   "t": 136.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b2 chip \"Timing\""
+  },
+  {
+   "t": 137.79,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b3 card \"Adjust it down before you use it\""
+  },
+  {
+   "t": 144.88,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch05-b4 clears the stage"
+  },
+  {
+   "t": 145.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.35,
+   "event": "ch05-b4 card 0"
+  },
+  {
+   "t": 146.72,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0.01,
+   "event": "ch05-b4 card 1"
+  },
+  {
+   "t": 147.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.37,
+   "event": "ch05-b4 card 2"
+  },
+  {
+   "t": 148.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch05-b5 card \"Honest about uncertainty, ready to stress-test\""
+  },
+  {
+   "t": 153.71,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch05-b6 callout"
+  },
+  {
+   "t": 160.79,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch06 headline \"Every cost, every stage\""
+  },
+  {
+   "t": 162.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.39,
+   "event": "ch06-b1 node \"Acquisition\""
+  },
+  {
+   "t": 167.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.13,
+   "event": "ch06-b1 node \"Delivery\""
+  },
+  {
+   "t": 176.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.13,
+   "event": "ch06-b1 node \"Holding\""
+  },
+  {
+   "t": 183.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.39,
+   "event": "ch06-b1 node \"Exit\""
+  },
+  {
+   "t": 188.66,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.39,
+   "event": "ch06-b1 check 0"
+  },
+  {
+   "t": 188.84,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.13,
+   "event": "ch06-b1 check 1"
+  },
+  {
+   "t": 189.02,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.13,
+   "event": "ch06-b1 check 2"
+  },
+  {
+   "t": 189.2,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.39,
+   "event": "ch06-b1 check 3"
+  },
+  {
+   "t": 189.55,
+   "kind": "complete",
+   "sound": "complete",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch06-b1 complete (green)"
+  },
+  {
+   "t": 193.15,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch06-b3 callout"
+  },
+  {
+   "t": 201.91,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch07 headline \"Margin on cost\""
+  },
+  {
+   "t": 204.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch07-b1 row \"Sale proceeds\""
+  },
+  {
+   "t": 206.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch07-b1 row \"Total project costs\""
+  },
+  {
+   "t": 211.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch07-b1 row \"Indicative pre-tax profit\""
+  },
+  {
+   "t": 214.91,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch07-b2 card \"About 7.6%\""
+  },
+  {
+   "t": 221.51,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.39,
+   "event": "ch07-b2 outline"
+  },
+  {
+   "t": 226.35,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch07-b3 callout"
+  },
+  {
+   "t": 235.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0.34,
+   "event": "ch07-b3 aside strike"
+  },
+  {
+   "t": 238.15,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch08 headline \"What if you're wrong?\""
+  },
+  {
+   "t": 242.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch08-b1 row \"Sale price down 5%\""
+  },
+  {
+   "t": 245.19,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch08-b1 row \"Works budget up 10%\""
+  },
+  {
+   "t": 248,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch08-b1 row \"Three or six months longer\""
+  },
+  {
+   "t": 253.93,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch08-b2 card \"One at a time, then together\""
+  },
+  {
+   "t": 256.78,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.39,
+   "event": "ch08-b2 outline"
+  },
+  {
+   "t": 262.75,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch08-b3 callout"
+  },
+  {
+   "t": 268.83,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0.34,
+   "event": "ch08-b3 aside strike"
+  },
+  {
+   "t": 271.71,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch09 headline \"Numbers can't fix the site\""
+  },
+  {
+   "t": 277.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Permitted use\""
+  },
+  {
+   "t": 278.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Planning overlays\""
+  },
+  {
+   "t": 279.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Title\""
+  },
+  {
+   "t": 281.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b1 chip \"Access\""
+  },
+  {
+   "t": 282.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b2 chip \"Services\""
+  },
+  {
+   "t": 282.98,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b2 chip \"Structure\""
+  },
+  {
+   "t": 284.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b2 chip \"Approval pathway\""
+  },
+  {
+   "t": 287.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b3 card \"A development concept\""
+  },
+  {
+   "t": 288.94,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.27,
+   "event": "ch09-b3 strike"
+  },
+  {
+   "t": 290.47,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch09-b4 card \"A cheap renovation allowance\""
+  },
+  {
+   "t": 297.73,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch09-b5 callout"
+  },
+  {
+   "t": 306.47,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch10 headline \"Write it for a sceptic\""
+  },
+  {
+   "t": 309.98,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b1 chip \"Property\""
+  },
+  {
+   "t": 311.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b1 chip \"Strategy\""
+  },
+  {
+   "t": 311.92,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b1 chip \"Target price\""
+  },
+  {
+   "t": 313.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b1 chip \"Exit value range\""
+  },
+  {
+   "t": 315.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b2 chip \"Total costs\""
+  },
+  {
+   "t": 317.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b2 chip \"Expected margin\""
+  },
+  {
+   "t": 318.12,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b2 chip \"Downside sensitivity\""
+  },
+  {
+   "t": 319.97,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch10-b3 card \"The comps and your cost sources\""
+  },
+  {
+   "t": 325.82,
+   "kind": "out",
+   "sound": "whooshOut",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "ch10-b4 clears the stage"
+  },
+  {
+   "t": 326.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.26,
+   "event": "ch10-b4 card 0"
+  },
+  {
+   "t": 329.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0.28,
+   "event": "ch10-b4 card 1"
+  },
+  {
+   "t": 332.17,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch10-b5 callout"
+  },
+  {
+   "t": 338.195,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch11 headline \"Proceed, revise or decline\""
+  },
+  {
+   "t": 341.365,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Proceed\""
+  },
+  {
+   "t": 346.105,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Revise\""
+  },
+  {
+   "t": 350.665,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "ch11-b1 row \"Decline\""
+  },
+  {
+   "t": 357.475,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "ch11-b2 card \"Protects your capital\""
+  },
+  {
+   "t": 359.965,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0.39,
+   "event": "ch11-b2 outline"
+  },
+  {
+   "t": 362.315,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "ch11-b3 callout"
+  },
+  {
+   "t": 367.365,
+   "kind": "hit",
+   "sound": "hit",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "cut to navy"
+  },
+  {
+   "t": 367.705,
+   "kind": "rise",
+   "sound": "rise",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.29,
+   "event": "ch12 outro title"
+  },
+  {
+   "t": 368.925,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch12 tick 0"
+  },
+  {
+   "t": 372.045,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch12 tick 1"
+  },
+  {
+   "t": 373.225,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch12 tick 2"
+  },
+  {
+   "t": 375.025,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.41,
+   "event": "ch12 tick 3"
+  },
+  {
+   "t": 387.975,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.34,
+   "event": "ch12 up next card"
+  },
+  {
+   "t": 394.485,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "ch13 end card"
+  }
+ ]
+}

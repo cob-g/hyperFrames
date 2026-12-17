@@ -1,0 +1,134 @@
+[
+  {
+    "id": "opening",
+    "start": 0,
+    "end": 6.625,
+    "cls": "dark opening"
+  },
+  {
+    "id": "reveal",
+    "start": 6.625,
+    "end": 8.89,
+    "cls": "dark reveal"
+  },
+  {
+    "id": "mod0",
+    "start": 8.89,
+    "end": 9.7575,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod1",
+    "start": 9.7575,
+    "end": 10.270000000000001,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod2",
+    "start": 10.270000000000001,
+    "end": 10.92,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod3",
+    "start": 10.92,
+    "end": 11.495000000000001,
+    "cls": "dark module"
+  },
+  {
+    "id": "mod4",
+    "start": 11.495000000000001,
+    "end": 12.955,
+    "cls": "dark module"
+  },
+  {
+    "id": "connected",
+    "start": 12.955,
+    "end": 15.17,
+    "cls": "dark connected"
+  },
+  {
+    "id": "upload",
+    "start": 15.17,
+    "end": 17.06,
+    "cls": "light split"
+  },
+  {
+    "id": "lesson",
+    "start": 17.06,
+    "end": 24.7,
+    "cls": "dark lesson"
+  },
+  {
+    "id": "teacher",
+    "start": 24.7,
+    "end": 27.09,
+    "cls": "light split"
+  },
+  {
+    "id": "journey",
+    "start": 27.09,
+    "end": 35.23,
+    "cls": "dark journey"
+  },
+  {
+    "id": "institution",
+    "start": 35.23,
+    "end": 39.42,
+    "cls": "dark institution"
+  },
+  {
+    "id": "trust10",
+    "start": 39.42,
+    "end": 41.535,
+    "cls": "light split"
+  },
+  {
+    "id": "trust11",
+    "start": 41.535,
+    "end": 43.4,
+    "cls": "light split"
+  },
+  {
+    "id": "trust12",
+    "start": 43.4,
+    "end": 45.95,
+    "cls": "light split"
+  },
+  {
+    "id": "human",
+    "start": 45.95,
+    "end": 48.64,
+    "cls": "light statement"
+  },
+  {
+    "id": "difference",
+    "start": 48.64,
+    "end": 55.38,
+    "cls": "dark difference"
+  },
+  {
+    "id": "finalbrand",
+    "start": 55.38,
+    "end": 57.655,
+    "cls": "dark reveal"
+  },
+  {
+    "id": "one",
+    "start": 57.655,
+    "end": 59.73,
+    "cls": "dark statement"
+  },
+  {
+    "id": "intelligence",
+    "start": 59.73,
+    "end": 62.07,
+    "cls": "dark statement"
+  },
+  {
+    "id": "end",
+    "start": 62.07,
+    "end": 66.96666666666667,
+    "cls": "dark endframe"
+  }
+]

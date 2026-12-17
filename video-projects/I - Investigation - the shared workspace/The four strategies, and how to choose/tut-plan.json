@@ -1,0 +1,351 @@
+{
+ "title": "The four strategies, and how to choose",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "nb",
+  "sub",
+  "hyb"
+ ],
+ "plateDir": "assets/plates",
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix · Investigation",
+  "question": "One property, <em>four ways</em><br>to create value?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 61.08,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 4.3,
+    "kicker": "Investigation · The shared workspace",
+    "title": "The four strategies,<br><em>and how to choose</em>",
+    "sub": "different ways to create value from one property",
+    "subAt": 1.28
+   },
+   {
+    "t": 46.4,
+    "until": 53.7,
+    "kicker": "How to choose",
+    "title": "Compare the<br><em>whole picture</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 47.84,
+      "text": "Costs"
+     },
+     {
+      "t": 48.66,
+      "text": "Approvals"
+     },
+     {
+      "t": 50.04,
+      "text": "Time"
+     },
+     {
+      "t": 50.84,
+      "text": "Funding"
+     },
+     {
+      "t": 51.48,
+      "text": "Risk"
+     },
+     {
+      "t": 52.4,
+      "text": "not just a headline profit",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1762,
+    178
+   ],
+   "d": 144,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 60.91,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Renovation",
+   "Renovation,",
+   "New Build",
+   "Build",
+   "Construction,",
+   "Subdivision",
+   "Subdivision,",
+   "Hybrid",
+   "Hybrid.",
+   "New"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "organize": "organise",
+   "site-specific": "Site-specific"
+  },
+  "contextFixes": {
+   "tabs, renovation,": "Renovation,",
+   "Renovation, new": "New",
+   "New build": "Build",
+   "Build or": "or",
+   "or construction,": "Construction,",
+   "Construction, subdivision,": "Subdivision,",
+   "and hybrid.": "Hybrid.",
+   "The renovation": "Renovation",
+   "changes. New": "New",
+   "and subdivision": "Subdivision",
+   "the hybrid": "Hybrid"
+  },
+  "splitAt": []
+ },
+ "recap": {
+  "at": 56.6,
+  "hold": 7.2,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "<b>Four tabs</b>: Renovation, New Build, Subdivision, Hybrid",
+   "Hybrid options are <b>choices</b>, not a to-do list",
+   "Compare <b>costs, approvals, time, funding and risk</b>"
+  ],
+  "next": "Next: Moving a property through the pipeline"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 4.56,
+   "ring": "tabRow",
+   "until": 5.7,
+   "_": "four strategy tabs"
+  },
+  {
+   "t": 5.8,
+   "ring": "tabRen_top",
+   "until": 6.75,
+   "_": "Renovation"
+  },
+  {
+   "t": 6.84,
+   "ring": "tabNB_top",
+   "until": 8.45,
+   "_": "New Build or Construction"
+  },
+  {
+   "t": 8.54,
+   "ring": "tabSub_top",
+   "until": 9.35,
+   "_": "Subdivision"
+  },
+  {
+   "t": 9.44,
+   "ring": "tabHyb_top",
+   "until": 10.6,
+   "_": "Hybrid"
+  },
+  {
+   "t": 10.88,
+   "ring": "tabRen_top",
+   "until": 12.4,
+   "_": "The Renovation tab"
+  },
+  {
+   "t": 12.52,
+   "ring": "rowCos",
+   "until": 13.55,
+   "_": "cosmetic work"
+  },
+  {
+   "t": 13.64,
+   "ring": "rowStr",
+   "until": 15.0,
+   "_": "structural changes"
+  },
+  {
+   "t": 15.22,
+   "ring": "rowCos",
+   "until": 18.2,
+   "_": "a cosmetic renovation: lighter scope"
+  },
+  {
+   "t": 18.36,
+   "ring": "rowStr",
+   "until": 21.9,
+   "_": "structural: extensions or major layout changes"
+  },
+  {
+   "t": 22.16,
+   "ring": "tabNB_top",
+   "until": 22.55,
+   "_": "New Build"
+  },
+  {
+   "t": 22.55,
+   "click": "tabNB_top"
+  },
+  {
+   "t": 22.67,
+   "plate": "nb",
+   "_": "recorded 30.25 s"
+  },
+  {
+   "t": 23.34,
+   "ring": "nbOpts",
+   "until": 24.75,
+   "_": "building a new dwelling"
+  },
+  {
+   "t": 25.0,
+   "ring": "tabSub_nb",
+   "until": 25.4,
+   "_": "Subdivision"
+  },
+  {
+   "t": 25.4,
+   "click": "tabSub_nb"
+  },
+  {
+   "t": 25.52,
+   "plate": "sub",
+   "_": "recorded 43.75 s"
+  },
+  {
+   "t": 26.12,
+   "ring": "subNew",
+   "until": 27.95,
+   "_": "how the land might be split"
+  },
+  {
+   "t": 28.06,
+   "ring": "tabHyb_sub",
+   "until": 28.42,
+   "_": "Hybrid"
+  },
+  {
+   "t": 28.42,
+   "click": "tabHyb_sub"
+  },
+  {
+   "t": 28.54,
+   "plate": "hyb",
+   "_": "recorded 55 s"
+  },
+  {
+   "t": 28.76,
+   "ring": "hybList",
+   "until": 30.85,
+   "_": "combine selected approaches"
+  },
+  {
+   "t": 30.94,
+   "ring": "hRen",
+   "until": 32.85,
+   "_": "renovating an existing dwelling"
+  },
+  {
+   "t": 33.0,
+   "ring": "hSub",
+   "until": 34.85,
+   "_": "subdividing the land"
+  },
+  {
+   "t": 35.4,
+   "ring": "hybHead",
+   "until": 39.6,
+   "_": "the Hybrid options are choices"
+  },
+  {
+   "t": 41.32,
+   "ring": "hBuild",
+   "until": 42.75,
+   "_": "building on a new lot"
+  },
+  {
+   "t": 42.84,
+   "ring": "hSell",
+   "until": 44.05,
+   "_": "selling the vacant lot"
+  },
+  {
+   "t": 44.14,
+   "ring": "hNote",
+   "until": 46.3,
+   "_": "alternative exit paths"
+  },
+  {
+   "t": 54.6,
+   "ring": "tabRowH",
+   "until": 56.5,
+   "_": "helps you organise the options"
+  }
+ ],
+ "plateSize": {
+  "w": 1920,
+  "h": 1080
+ }
+}

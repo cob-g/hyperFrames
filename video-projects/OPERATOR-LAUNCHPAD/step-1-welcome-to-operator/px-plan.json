@@ -1,0 +1,1194 @@
+{
+ "_comment": "Operator Launchpad, Lesson 01 (Step 1): Welcome to Operator. Built with proptix-editing-v5. Anchors are transcript words. Cover generated with px5-cover.mjs from cover/cover.json. master.ceiling -3: this voice's AAC encode overshoots the default -1.5.",
+ "title": "Operator Launchpad, Lesson 01: Welcome to Operator",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR LAUNCHPAD",
+  "label": "Operator Launchpad · Lesson 01",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Orbit",
+   "Proptix",
+   "Operator",
+   "Deal Clinic",
+   "STRIDE",
+   "Enterprise Circle"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "Whether you're building",
+   "headlineAt": "Whether you're building",
+   "kicker": "Welcome to Operator",
+   "headline": "Clarity on what comes *next*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Your first serious pipeline",
+       "icon": "trend",
+       "at": "your first serious pipeline"
+      },
+      {
+       "text": "An existing opportunity",
+       "icon": "home",
+       "at": "an existing opportunity"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Direction",
+       "desc": "Where you're heading",
+       "icon": "pin",
+       "at": "your direction"
+      },
+      {
+       "title": "Next decision",
+       "desc": "What to decide next",
+       "icon": "flag",
+       "at": "your next decision"
+      },
+      {
+       "title": "Support",
+       "desc": "The help around you",
+       "icon": "users",
+       "at": "the support available"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "This lesson introduces",
+   "kicker": "In this lesson",
+   "headline": "What we'll cover",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "How Operator works",
+       "icon": "grid",
+       "at": "how the operator experience works"
+      },
+      {
+       "title": "What we expect from you",
+       "icon": "user",
+       "at": "what we expect from you"
+      },
+      {
+       "title": "Your first meaningful action",
+       "icon": "flag",
+       "at": "how to get ready"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Starting from zero",
+       "at": "You do not have to start",
+       "strikeAt": "from zero"
+      },
+      {
+       "label": "Building on your existing information",
+       "at": "We will work from",
+       "segments": [
+        {
+         "text": "Your information",
+         "hue": "blue",
+         "width": 0.55,
+         "at": "your existing information"
+        },
+        {
+         "text": "What matters next",
+         "hue": "green",
+         "width": 0.3,
+         "at": "what matters next"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The operator experience is about",
+   "kicker": "How Operator works",
+   "headline": "Execution, not *content*",
+   "beats": [
+    {
+     "type": "strike",
+     "area": "left-top",
+     "at": "not watching more content",
+     "label": "Watching more content",
+     "strikeAt": "more content",
+     "leaveAt": "We focus on three things"
+    },
+    {
+     "type": "chips",
+     "layout": "stack",
+     "area": [
+      1150,
+      0,
+      530,
+      300
+     ],
+     "items": [
+      {
+       "text": "A property strategy",
+       "icon": "target",
+       "at": "a property strategy"
+      },
+      {
+       "text": "Real opportunities",
+       "icon": "home",
+       "at": "real opportunities"
+      },
+      {
+       "text": "An operating rhythm",
+       "icon": "refresh",
+       "at": "a practical operating rhythm"
+      }
+     ]
+    },
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "hue": "blue",
+       "label": "Clarity",
+       "desc": "The deal you're pursuing",
+       "at": "clarity action",
+       "detail": {
+        "kicker": "Clarity means",
+        "title": "You know the deal and why"
+       }
+      },
+      {
+       "icon": "flag",
+       "hue": "green",
+       "label": "Action",
+       "desc": "Your next commitment",
+       "at": "action and evidence",
+       "detail": {
+        "kicker": "Action means",
+        "title": "Specific and realistic"
+       }
+      },
+      {
+       "icon": "docsearch",
+       "hue": "violet",
+       "label": "Evidence",
+       "desc": "What you actually did",
+       "at": "and evidence",
+       "detail": {
+        "kicker": "Evidence means",
+        "title": "Not how busy you felt"
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "Clarity means"
+      },
+      {
+       "index": 1,
+       "at": "Action means"
+      },
+      {
+       "index": 2,
+       "at": "Evidence means"
+      }
+     ],
+     "complete": {
+      "at": "how busy you felt"
+     },
+     "detailTop": 278
+    },
+    {
+     "type": "callout",
+     "at": "Both can represent",
+     "icon": "check",
+     "text": "Progress a deal or step back from a risk: both are *sound progress*."
+    }
+   ]
+  },
+  {
+   "at": "By the end of Operator Launch",
+   "kicker": "By the end of Launch",
+   "headline": "Five things should be *clear*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Your current situation",
+     "title": "Launch outcomes",
+     "icon": "flag",
+     "items": [
+      {
+       "text": "Your situation and strategy are in Proptix",
+       "at": "Your current situation"
+      },
+      {
+       "text": "One meaningful 90-day objective",
+       "at": "You have one meaningful"
+      },
+      {
+       "text": "Your weekly operating rhythm",
+       "at": "You understand how your weekly"
+      },
+      {
+       "text": "The right support route",
+       "at": "You know which support route"
+      },
+      {
+       "text": "First action, with an owner and a date",
+       "at": "And your first action"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "Launch is complete because",
+     "kicker": "Launch is complete",
+     "title": "When these outcomes exist",
+     "lines": [
+      "Not because you've watched the videos."
+     ],
+     "outlineAt": "these outcomes exist",
+     "outlineHue": "green",
+     "foot": {
+      "text": "Already current? Move quickly.",
+      "hue": "green",
+      "icon": "bolt",
+      "at": "you can move through"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Your learning property activity",
+   "kicker": "One working environment",
+   "headline": "Learning and work, *together*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "scatter",
+     "alignAt": "work together",
+     "area": [
+      0,
+      30,
+      1680,
+      190
+     ],
+     "items": [
+      {
+       "text": "Learning",
+       "icon": "book",
+       "at": "Your learning"
+      },
+      {
+       "text": "Property activity",
+       "icon": "home",
+       "at": "property activity"
+      },
+      {
+       "text": "Coaching",
+       "icon": "chat",
+       "at": "and coaching"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      225,
+      1000,
+      190
+     ],
+     "at": "is your working environment",
+     "icon": "laptop",
+     "kicker": "Proptix",
+     "title": "Your working environment",
+     "tags": [
+      {
+       "text": "Strategy",
+       "hue": "blue"
+      },
+      {
+       "text": "Opportunities",
+       "hue": "violet"
+      },
+      {
+       "text": "Analysis",
+       "hue": "amber"
+      },
+      {
+       "text": "Plans",
+       "hue": "green"
+      },
+      {
+       "text": "Actions",
+       "hue": "rose"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "stack",
+     "area": [
+      1080,
+      225,
+      600,
+      190
+     ],
+     "items": [
+      {
+       "text": "Learning resources: the process",
+       "icon": "book",
+       "at": "The learning resources"
+      },
+      {
+       "text": "Live support: better decisions",
+       "icon": "chat",
+       "at": "the live support available"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The important principle",
+     "icon": "refresh",
+     "text": "Tell your story *once*, then keep it current."
+    }
+   ]
+  },
+  {
+   "at": "This launch experience has five",
+   "kicker": "The launch sequence",
+   "headline": "Five focused *lessons*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Understand the Operator experience",
+       "icon": "user",
+       "hue": "blue",
+       "at": "First you are here"
+      },
+      {
+       "title": "Confirm your strategy and readiness",
+       "icon": "target",
+       "hue": "green",
+       "at": "Next you'll confirm"
+      },
+      {
+       "title": "Establish your 90-day execution plan",
+       "icon": "calendar",
+       "hue": "amber",
+       "at": "Then you'll establish"
+      },
+      {
+       "title": "How Orbit supports your weekly work",
+       "icon": "orbit",
+       "hue": "violet",
+       "at": "After that you'll learn"
+      },
+      {
+       "title": "Activate your first actions",
+       "icon": "send",
+       "hue": "rose",
+       "at": "Finally you'll activate"
+      }
+     ],
+     "active": {
+      "index": 0,
+      "label": "You are here",
+      "at": "you are here"
+     }
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "They are not a waiting room",
+     "kicker": "These lessons are not",
+     "title": "A waiting room",
+     "strike": {
+      "at": "waiting room"
+     },
+     "lines": [
+      "Keep progressing your deal while you complete Launch."
+     ],
+     "outlineAt": "you can keep progressing",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Orbit is the environment",
+   "kicker": "Where the work happens",
+   "headline": "Orbit, week after *week*",
+   "beats": [
+    {
+     "type": "hub",
+     "area": [
+      0,
+      0,
+      1020,
+      420
+     ],
+     "label": "ORBIT",
+     "at": "Orbit is the environment",
+     "sats": [
+      {
+       "text": "Learning",
+       "angle": 0,
+       "at": "your learning"
+      },
+      {
+       "text": "Live sessions",
+       "angle": 72,
+       "at": "live sessions"
+      },
+      {
+       "text": "Accountability",
+       "angle": 144,
+       "at": "accountability"
+      },
+      {
+       "text": "Coaching",
+       "angle": 216,
+       "at": "coaching"
+      },
+      {
+       "text": "Property decisions",
+       "angle": 288,
+       "at": "property decisions"
+      }
+     ],
+     "collapseAt": "You do not need to finish"
+    },
+    {
+     "type": "cards",
+     "cols": 1,
+     "cardHeight": 180,
+     "cursor": false,
+     "area": [
+      1150,
+      0,
+      530,
+      400
+     ],
+     "items": [
+      {
+       "kicker": "Need more opportunities?",
+       "desc": "Return to the 7-day deal cycle",
+       "icon": "refresh",
+       "hue": "blue",
+       "at": "If you need more opportunities"
+      },
+      {
+       "kicker": "Have a live property?",
+       "desc": "Use the resources for its stage",
+       "icon": "home",
+       "hue": "green",
+       "at": "If you have a live property"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your focus should always be",
+     "icon": "target",
+     "text": "Focus on the next *evidence-based step*."
+    }
+   ]
+  },
+  {
+   "at": "It's helpful to separate",
+   "kicker": "Three different ideas",
+   "headline": "Not competing *progress bars*",
+   "beats": [
+    {
+     "type": "list",
+     "style": "layers",
+     "area": [
+      0,
+      0,
+      1680,
+      330
+     ],
+     "items": [
+      {
+       "title": "Operator",
+       "desc": "Your membership level and the support available",
+       "icon": "user",
+       "hue": "blue",
+       "tag": {
+        "text": "Membership",
+        "hue": "blue"
+       },
+       "at": "Operator is your membership"
+      },
+      {
+       "title": "Launch and Orbit",
+       "desc": "Where you are in the Enterprise Circle experience",
+       "icon": "orbit",
+       "hue": "violet",
+       "tag": {
+        "text": "Where you are",
+        "hue": "violet"
+       },
+       "at": "Launch and Orbit describe"
+      },
+      {
+       "title": "STRIDE and property records",
+       "desc": "The investment and deal work you're doing",
+       "icon": "home",
+       "hue": "amber",
+       "tag": {
+        "text": "Deal work",
+        "hue": "amber"
+       },
+       "at": "Stride and your individual"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1100,
+      330
+     ],
+     "at": "You can be an operator",
+     "icon": "user",
+     "kicker": "Example",
+     "title": "An Operator in Orbit",
+     "kv": [
+      [
+       "Property A",
+       "Under investigation"
+      ],
+      [
+       "Property B",
+       "Moving toward delivery"
+      ]
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The aim is to make",
+     "icon": "check",
+     "text": "Make each reality *visible*, with the right next action."
+    }
+   ]
+  },
+  {
+   "at": "Your Proptix workspace is intended",
+   "kicker": "Your working environment",
+   "headline": "Your Proptix *workspace*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Your Proptix workspace is intended",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Strategy",
+       "icon": "target"
+      },
+      {
+       "text": "My 90-Day Plan",
+       "icon": "calendar"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Strategy",
+         "value": "Renovate & resell",
+         "icon": "target",
+         "hue": "blue"
+        },
+        {
+         "kicker": "90-day outcome",
+         "value": "Secure one viable project",
+         "icon": "flag",
+         "hue": "green"
+        },
+        {
+         "kicker": "Active opportunities",
+         "value": "3 in your pipeline",
+         "icon": "home",
+         "hue": "violet"
+        },
+        {
+         "kicker": "Next actions",
+         "value": "2 due this week",
+         "icon": "clock",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Goal",
+         "1 project in 12 months"
+        ],
+        [
+         "Budget",
+         "Up to $650k"
+        ]
+       ]
+      },
+      {
+       "title": "My 90-Day Plan",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Outcome",
+         "Secure one viable project"
+        ]
+       ]
+      },
+      {
+       "title": "Example property",
+       "icon": "home",
+       "rows": [
+        [
+         "Analysis",
+         "Feasibility, version 2"
+        ],
+        [
+         "Documents",
+         "Contract, building report"
+        ],
+        [
+         "Status",
+         "Under investigation"
+        ],
+        [
+         "Next milestone",
+         "Finance pre-approval"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Your profile and strategy should"
+      },
+      {
+       "nav": 3,
+       "at": "Each property should have"
+      },
+      {
+       "row": 3,
+       "at": "next milestone",
+       "tag": {
+        "text": "Next milestone",
+        "hue": "blue",
+        "icon": "flag"
+       }
+      },
+      {
+       "nav": 0,
+       "at": "As workspace features become"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your actions should be specific",
+     "icon": "check",
+     "text": "Specific enough to know what *completion* looks like."
+    }
+   ]
+  },
+  {
+   "at": "You don't need to spend all week",
+   "kicker": "Your weekly rhythm",
+   "headline": "A *sustainable* weekly rhythm",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "bolt",
+       "label": "Act",
+       "at": "Start with your most important"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Research",
+       "at": "Make time for targeted"
+      },
+      {
+       "icon": "chat",
+       "label": "Ask",
+       "at": "Use the appropriate session"
+      },
+      {
+       "icon": "check",
+       "label": "Review",
+       "at": "Then review the evidence"
+      }
+     ],
+     "complete": {
+      "at": "what comes next"
+     }
+    },
+    {
+     "type": "bars",
+     "area": [
+      200,
+      300,
+      1280,
+      230
+     ],
+     "charts": [
+      {
+       "title": "A sustainable weekly rhythm",
+       "hue": "blue",
+       "values": [
+        0.55,
+        0.55,
+        0.55,
+        0.55,
+        0.55,
+        0.55
+       ],
+       "at": "A sustainable weekly rhythm",
+       "trend": {
+        "at": "The purpose of accountability",
+        "tag": {
+         "text": "Measurable progress"
+        }
+       }
+      },
+      {
+       "title": "A burst, then silence",
+       "hue": "rose",
+       "values": [
+        0.9,
+        0.08,
+        0.04,
+        0.78,
+        0.05,
+        0.03
+       ],
+       "at": "a burst of frantic"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "The fastest way to make support",
+   "kicker": "Making support useful",
+   "headline": "Arrive with a clear *question*",
+   "beats": [
+    {
+     "type": "cards",
+     "cols": 4,
+     "cardHeight": 230,
+     "cursor": false,
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "at": "arrive with a clear question",
+     "items": [
+      {
+       "kicker": "Deal Clinic",
+       "desc": "Sourcing or feasibility",
+       "icon": "home",
+       "hue": "blue"
+      },
+      {
+       "kicker": "Strategy review",
+       "desc": "A strategic change",
+       "icon": "target",
+       "hue": "green"
+      },
+      {
+       "kicker": "Qualified specialist",
+       "desc": "Funding, planning, legal, building",
+       "icon": "users",
+       "hue": "violet"
+      },
+      {
+       "kicker": "Technical support",
+       "desc": "Platform access or usability",
+       "icon": "laptop",
+       "hue": "amber"
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "A sourcing or feasibility"
+      },
+      {
+       "index": 1,
+       "at": "A strategic change"
+      },
+      {
+       "index": 2,
+       "at": "Funding planning legal"
+      },
+      {
+       "index": 3,
+       "at": "Platform access"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      280,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "The property record",
+       "icon": "home",
+       "at": "bring the property record"
+      },
+      {
+       "text": "Your assumptions",
+       "icon": "edit",
+       "at": "your current assumptions"
+      },
+      {
+       "text": "Your documents",
+       "icon": "file",
+       "at": "the documents you have"
+      },
+      {
+       "text": "The decision",
+       "icon": "flag",
+       "at": "the decision you are trying"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Your support team can then",
+     "icon": "target",
+     "text": "Then support can focus on the *real constraint*."
+    }
+   ]
+  },
+  {
+   "at": "Your action after this lesson",
+   "kicker": "Your first action",
+   "headline": "Review your *Situation and Strategy*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "review your situation",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Situation",
+       "icon": "target"
+      },
+      {
+       "text": "My 90-Day Plan",
+       "icon": "calendar"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Strategy",
+         "value": "Renovate & resell",
+         "icon": "target",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Active opportunities",
+         "value": "3 in your pipeline",
+         "icon": "home",
+         "hue": "violet"
+        }
+       ]
+      },
+      {
+       "title": "Situation & Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Experience",
+         "2 renovations completed"
+        ],
+        [
+         "Strategy and goals",
+         "Renovate and resell"
+        ],
+        [
+         "Capital position",
+         "Being assessed"
+        ],
+        [
+         "Target markets",
+         "Regional QLD"
+        ]
+       ]
+      }
+     ],
+     "startView": 1,
+     "steps": [
+      {
+       "row": 0,
+       "at": "Confirm what is accurate",
+       "tag": {
+        "text": "Confirmed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 3,
+       "at": "update what has changed",
+       "tag": {
+        "text": "Updated",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 2,
+       "at": "mark anything uncertain",
+       "tag": {
+        "text": "Flagged to discuss",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      }
+     ]
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "You do not need to manufacture",
+     "title": "Not sure yet? *Flag it.*",
+     "chips": [
+      {
+       "text": "Borrowing capacity"
+      },
+      {
+       "text": "Funding"
+      },
+      {
+       "text": "Deal strategy"
+      }
+     ],
+     "line": {
+      "text": "Still being assessed? That's completely fine.",
+      "at": "is still being assessed"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "The goal is a truthful",
+     "icon": "check",
+     "text": "Your goal: a *truthful* starting point."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Before you move forward",
+   "title": [
+    "Before you",
+    "move forward."
+   ],
+   "titleAt": "Before you move forward",
+   "checklist": [
+    {
+     "text": "I can explain what Operator is for.",
+     "tickAt": "explain what the operator"
+    },
+    {
+     "text": "I know where my property work lives.",
+     "tickAt": "where your property work"
+    },
+    {
+     "text": "I know where to ask for help.",
+     "tickAt": "where you can ask"
+    },
+    {
+     "text": "I own one near-term action.",
+     "tickAt": "identify one near-term action"
+    }
+   ],
+   "upNext": {
+    "at": "In lesson 2",
+    "lesson": "Lesson 02",
+    "title": "Confirm your strategy and readiness",
+    "line": "So the 90-day plan we build next is realistic."
+   },
+   "closing": {
+    "at": "Remember you aren't measured",
+    "lines": [
+     "You aren't measured by the content you consume.",
+     "You're building a repeatable way to make *sound property decisions.*"
+    ],
+    "lines2At": "You are building"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Launchpad · Lesson 01 complete",
+   "next": "Next: Lesson 02, Confirm your strategy and readiness",
+   "hold": 6
+  }
+ ],
+ "master": {
+  "ceiling": -3
+ }
+}

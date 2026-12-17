@@ -1,0 +1,146 @@
+{
+ "fixed": [
+  "7",
+  "days",
+  "days",
+  "qualified",
+  "30",
+  "1,",
+  "2,",
+  "3,",
+  "4,"
+ ],
+ "gaps": [
+  {
+   "after": "line.",
+   "why": "chapter break",
+   "was": 1.2,
+   "now": 1.4,
+   "gap": [
+    48.8,
+    50.2
+   ]
+  },
+  {
+   "after": "intentions.",
+   "why": "chapter break",
+   "was": 1.05,
+   "now": 1.4,
+   "gap": [
+    93.08,
+    94.48
+   ]
+  },
+  {
+   "after": "precise.",
+   "why": "chapter break",
+   "was": 1.11,
+   "now": 1.4,
+   "gap": [
+    138.12,
+    139.52
+   ]
+  },
+  {
+   "after": "box.",
+   "why": "chapter break",
+   "was": 1.42,
+   "now": 1.4,
+   "gap": [
+    181.2,
+    182.6
+   ]
+  },
+  {
+   "after": "base.",
+   "why": "chapter break",
+   "was": 1.21,
+   "now": 1.4,
+   "gap": [
+    223.96,
+    225.36
+   ]
+  },
+  {
+   "after": "any.",
+   "why": "chapter break",
+   "was": 0.99,
+   "now": 1.4,
+   "gap": [
+    266.56,
+    267.96
+   ]
+  },
+  {
+   "after": "buyer.",
+   "why": "chapter break",
+   "was": 1.21,
+   "now": 1.4,
+   "gap": [
+    307.6,
+    309.0
+   ]
+  },
+  {
+   "after": "effort.",
+   "why": "chapter break",
+   "was": 1.02,
+   "now": 1.4,
+   "gap": [
+    353.16,
+    354.56
+   ]
+  },
+  {
+   "after": "weeks.",
+   "why": "chapter break",
+   "was": 1.13,
+   "now": 1.4,
+   "gap": [
+    395.76,
+    397.16
+   ]
+  },
+  {
+   "after": "achieved.",
+   "why": "chapter break",
+   "was": 1.16,
+   "now": 1.4,
+   "gap": [
+    441.58,
+    442.98
+   ]
+  },
+  {
+   "after": "control.",
+   "why": "chapter break",
+   "was": 1.22,
+   "now": 1.4,
+   "gap": [
+    485.22,
+    486.62
+   ]
+  },
+  {
+   "after": "timetable.",
+   "why": "chapter break",
+   "was": 1.02,
+   "now": 1.4,
+   "gap": [
+    527.88,
+    529.28
+   ]
+  },
+  {
+   "after": "next.",
+   "why": "chapter break",
+   "was": 1.5,
+   "now": 1.4,
+   "gap": [
+    577.38,
+    578.78
+   ]
+  }
+ ],
+ "duration": 627.98
+}

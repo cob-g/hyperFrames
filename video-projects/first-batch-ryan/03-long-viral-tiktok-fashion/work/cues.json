@@ -1,0 +1,1355 @@
+{
+ "duration": 481.4,
+ "takeovers": [
+  [
+   0,
+   8.19
+  ],
+  [
+   11.517,
+   19.93
+  ],
+  [
+   19.93,
+   21.89
+  ],
+  [
+   38.403,
+   41.023
+  ],
+  [
+   156.443,
+   158.593
+  ],
+  [
+   338.913,
+   341.633
+  ],
+  [
+   388.82,
+   391.28
+  ]
+ ],
+ "overlays": [
+  [
+   51.083,
+   75.157
+  ],
+  [
+   194.27,
+   211.15
+  ],
+  [
+   211.15,
+   222.637
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "payoff",
+   "t": 0,
+   "until": 8.19,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "chapters",
+   "t": 11.517,
+   "until": 19.93,
+   "tier": "tko"
+  },
+  {
+   "i": 2,
+   "type": "point",
+   "t": 19.93,
+   "until": 21.89,
+   "tier": "tko"
+  },
+  {
+   "i": 3,
+   "type": "callout",
+   "t": 23.29,
+   "until": 28.917,
+   "tier": "pin"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 31.057,
+   "until": 38.303,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "point",
+   "t": 38.403,
+   "until": 41.023,
+   "tier": "tko"
+  },
+  {
+   "i": 6,
+   "type": "stack",
+   "t": 51.083,
+   "until": 75.157,
+   "tier": "ovl"
+  },
+  {
+   "i": 7,
+   "type": "callout",
+   "t": 75.677,
+   "until": 87.837,
+   "tier": "pin"
+  },
+  {
+   "i": 8,
+   "type": "callout",
+   "t": 93.597,
+   "until": 108.183,
+   "tier": "pin"
+  },
+  {
+   "i": 9,
+   "type": "callout",
+   "t": 108.93,
+   "until": 114.717,
+   "tier": "pin"
+  },
+  {
+   "i": 10,
+   "type": "callout",
+   "t": 115.277,
+   "until": 129.817,
+   "tier": "pin"
+  },
+  {
+   "i": 11,
+   "type": "callout",
+   "t": 135.317,
+   "until": 146.677,
+   "tier": "pin"
+  },
+  {
+   "i": 12,
+   "type": "point",
+   "t": 156.443,
+   "until": 158.593,
+   "tier": "tko"
+  },
+  {
+   "i": 13,
+   "type": "callout",
+   "t": 164.263,
+   "until": 180.783,
+   "tier": "pin"
+  },
+  {
+   "i": 14,
+   "type": "callout",
+   "t": 180.833,
+   "until": 184.463,
+   "tier": "pin"
+  },
+  {
+   "i": 15,
+   "type": "tip",
+   "t": 194.27,
+   "until": 211.15,
+   "tier": "ovl"
+  },
+  {
+   "i": 16,
+   "type": "prompt",
+   "t": 211.15,
+   "until": 222.637,
+   "tier": "ovl"
+  },
+  {
+   "i": 17,
+   "type": "callout",
+   "t": 222.637,
+   "until": 235.537,
+   "tier": "pin"
+  },
+  {
+   "i": 18,
+   "type": "callout",
+   "t": 238.87,
+   "until": 249.91,
+   "tier": "pin"
+  },
+  {
+   "i": 19,
+   "type": "callout",
+   "t": 260.49,
+   "until": 273.137,
+   "tier": "pin"
+  },
+  {
+   "i": 20,
+   "type": "callout",
+   "t": 275.457,
+   "until": 281.64,
+   "tier": "pin"
+  },
+  {
+   "i": 21,
+   "type": "callout",
+   "t": 281.64,
+   "until": 283.287,
+   "tier": "pin"
+  },
+  {
+   "i": 22,
+   "type": "checklist",
+   "t": 295.833,
+   "until": 315.28,
+   "tier": "pin"
+  },
+  {
+   "i": 23,
+   "type": "callout",
+   "t": 322.92,
+   "until": 338.813,
+   "tier": "pin"
+  },
+  {
+   "i": 24,
+   "type": "point",
+   "t": 338.913,
+   "until": 341.633,
+   "tier": "tko"
+  },
+  {
+   "i": 25,
+   "type": "callout",
+   "t": 364.22,
+   "until": 368.02,
+   "tier": "pin"
+  },
+  {
+   "i": 26,
+   "type": "callout",
+   "t": 374.5,
+   "until": 380.44,
+   "tier": "pin"
+  },
+  {
+   "i": 27,
+   "type": "callout",
+   "t": 385.3,
+   "until": 388.72,
+   "tier": "pin"
+  },
+  {
+   "i": 28,
+   "type": "point",
+   "t": 388.82,
+   "until": 391.28,
+   "tier": "tko"
+  },
+  {
+   "i": 29,
+   "type": "callout",
+   "t": 401.02,
+   "until": 404.953,
+   "tier": "pin"
+  },
+  {
+   "i": 30,
+   "type": "callout",
+   "t": 404.953,
+   "until": 419.913,
+   "tier": "pin"
+  },
+  {
+   "i": 31,
+   "type": "callout",
+   "t": 421.367,
+   "until": 429.287,
+   "tier": "pin"
+  },
+  {
+   "i": 32,
+   "type": "callout",
+   "t": 429.287,
+   "until": 448.603,
+   "tier": "pin"
+  },
+  {
+   "i": 33,
+   "type": "callout",
+   "t": 448.653,
+   "until": 451.173,
+   "tier": "pin"
+  },
+  {
+   "i": 34,
+   "type": "recap",
+   "t": 451.173,
+   "until": 464.93,
+   "tier": "pin"
+  },
+  {
+   "i": 35,
+   "type": "callout",
+   "t": 465.9,
+   "until": 470.56,
+   "tier": "pin"
+  },
+  {
+   "i": 36,
+   "type": "callout",
+   "t": 471.42,
+   "until": 478.3,
+   "tier": "pin"
+  },
+  {
+   "i": 37,
+   "type": "endslate",
+   "t": 478.6,
+   "until": 481.4,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "payoff#0 START",
+   "said": "I've already made"
+  },
+  {
+   "t": 1.04,
+   "what": "payoff#0 count",
+   "said": "already made about $500"
+  },
+  {
+   "t": 2.3,
+   "what": "payoff#0 label",
+   "said": "$500 in commission,"
+  },
+  {
+   "t": 4.31,
+   "what": "payoff#0 pill",
+   "said": "working roughly two to two and a"
+  },
+  {
+   "t": 11.517,
+   "what": "chapters#1 START",
+   "said": "TikTok. So in today's"
+  },
+  {
+   "t": 14.177,
+   "what": "chapters#1 card 0",
+   "said": "down for you the software that"
+  },
+  {
+   "t": 15.977,
+   "what": "chapters#1 card 1",
+   "said": "use, how I find viral products,"
+  },
+  {
+   "t": 17.397,
+   "what": "chapters#1 card 2",
+   "said": "products, and how I post those"
+  },
+  {
+   "t": 19.93,
+   "what": "point#2 START",
+   "said": "TikTok. All right, to start"
+  },
+  {
+   "t": 23.29,
+   "what": "callout#3 START",
+   "said": "software that I use. This is called"
+  },
+  {
+   "t": 31.057,
+   "what": "callout#4 START",
+   "said": "homepage, you will see a dashboard"
+  },
+  {
+   "t": 38.403,
+   "what": "point#5 START",
+   "said": "analytics like this. Next, we"
+  },
+  {
+   "t": 51.083,
+   "what": "stack#6 START",
+   "said": "using probably eight or nine"
+  },
+  {
+   "t": 53.863,
+   "what": "stack#6 item 0",
+   "said": "with Claude, ChatGPT,"
+  },
+  {
+   "t": 54.963,
+   "what": "stack#6 item 1",
+   "said": "ChatGPT, Higgsfield,"
+  },
+  {
+   "t": 55.983,
+   "what": "stack#6 item 2",
+   "said": "Higgsfield, Daily Virals,"
+  },
+  {
+   "t": 57.663,
+   "what": "stack#6 item 3",
+   "said": "EchoTik, Kalodata,"
+  },
+  {
+   "t": 68.463,
+   "what": "stack#6 note",
+   "said": "for a 15 second"
+  },
+  {
+   "t": 71.243,
+   "what": "stack#6 strike",
+   "said": "which is crazy. So Vidorra really"
+  },
+  {
+   "t": 72.303,
+   "what": "stack#6 result",
+   "said": "Vidorra really simplifies that,"
+  },
+  {
+   "t": 75.677,
+   "what": "callout#7 START",
+   "said": "helpful. And this is a fresh"
+  },
+  {
+   "t": 93.597,
+   "what": "callout#8 START",
+   "said": "is going to be filtered already"
+  },
+  {
+   "t": 108.93,
+   "what": "callout#9 START",
+   "said": "So for an example, these are the top"
+  },
+  {
+   "t": 115.277,
+   "what": "callout#10 START",
+   "said": "robe. So it's telling me 14"
+  },
+  {
+   "t": 135.317,
+   "what": "callout#11 START",
+   "said": "at all, right? This all time"
+  },
+  {
+   "t": 156.443,
+   "what": "point#12 START",
+   "said": "i wanted to create a video"
+  },
+  {
+   "t": 164.263,
+   "what": "callout#13 START",
+   "said": "options right i could either motion control"
+  },
+  {
+   "t": 180.833,
+   "what": "callout#14 START",
+   "said": "AI avatar, or I could just"
+  },
+  {
+   "t": 194.27,
+   "what": "tip#15 START",
+   "said": "character. I don't have a"
+  },
+  {
+   "t": 204.39,
+   "what": "tip#15 row 0",
+   "said": "sure that you wear a bathrobe"
+  },
+  {
+   "t": 208.55,
+   "what": "tip#15 row 1",
+   "said": "sweatshirt, do a sweatshirt,"
+  },
+  {
+   "t": 209.61,
+   "what": "tip#15 row 2",
+   "said": "sweatshirt, t-shirt, t-shirt,"
+  },
+  {
+   "t": 211.15,
+   "what": "prompt#16 START",
+   "said": "things like that. We're going to"
+  },
+  {
+   "t": 215.79,
+   "what": "prompt#16 types \"replace\"",
+   "said": "going to say, replace"
+  },
+  {
+   "t": 216.67,
+   "what": "prompt#16 types \"the\"",
+   "said": "replace the person"
+  },
+  {
+   "t": 216.85,
+   "what": "prompt#16 types \"person\"",
+   "said": "replace the person"
+  },
+  {
+   "t": 217.69,
+   "what": "prompt#16 types \"in\"",
+   "said": "person at clip"
+  },
+  {
+   "t": 218.25,
+   "what": "prompt#16 types \"@clip1\"",
+   "said": "at clip one,"
+  },
+  {
+   "t": 219.23,
+   "what": "prompt#16 note 0",
+   "said": "one, which is going to be"
+  },
+  {
+   "t": 220.81,
+   "what": "prompt#16 types \"with\"",
+   "said": "myself, with"
+  },
+  {
+   "t": 221.95,
+   "what": "prompt#16 types \"@character\"",
+   "said": "at character."
+  },
+  {
+   "t": 222.637,
+   "what": "callout#17 START",
+   "said": "character. And then we're going"
+  },
+  {
+   "t": 238.87,
+   "what": "callout#18 START",
+   "said": "love is you can film on phone."
+  },
+  {
+   "t": 260.49,
+   "what": "callout#19 START",
+   "said": "sure you have good lighting"
+  },
+  {
+   "t": 275.457,
+   "what": "callout#20 START",
+   "said": "all I need to do is click use"
+  },
+  {
+   "t": 281.64,
+   "what": "callout#21 START",
+   "said": "Vidorra here. Let's give it a minute"
+  },
+  {
+   "t": 295.833,
+   "what": "checklist#22 START",
+   "said": "would look like. Take a watch"
+  },
+  {
+   "t": 300.553,
+   "what": "checklist#22 item 0",
+   "said": "you can see pulling up"
+  },
+  {
+   "t": 305.993,
+   "what": "checklist#22 item 1",
+   "said": "can see the little twills"
+  },
+  {
+   "t": 308.333,
+   "what": "checklist#22 item 2",
+   "said": "fabric hands nails"
+  },
+  {
+   "t": 310.373,
+   "what": "checklist#22 item 3",
+   "said": "perfect freckles look"
+  },
+  {
+   "t": 313.793,
+   "what": "checklist#22 item 4",
+   "said": "iphone looks good backdrop looks"
+  },
+  {
+   "t": 322.92,
+   "what": "callout#23 START",
+   "said": "with you this sort"
+  },
+  {
+   "t": 338.913,
+   "what": "point#24 START",
+   "said": "freckles on her. So now"
+  },
+  {
+   "t": 364.22,
+   "what": "callout#25 START",
+   "said": "actually even set who"
+  },
+  {
+   "t": 374.5,
+   "what": "callout#26 START",
+   "said": "simple as that, five seconds,"
+  },
+  {
+   "t": 385.3,
+   "what": "callout#27 START",
+   "said": "I can dump all"
+  },
+  {
+   "t": 388.82,
+   "what": "point#28 START",
+   "said": "own time. Let me just show"
+  },
+  {
+   "t": 401.02,
+   "what": "callout#29 START",
+   "said": "our editing, split this,"
+  },
+  {
+   "t": 404.953,
+   "what": "callout#30 START",
+   "said": "go from there. Now it can also"
+  },
+  {
+   "t": 421.367,
+   "what": "callout#31 START",
+   "said": "captions. And then the safe"
+  },
+  {
+   "t": 429.287,
+   "what": "callout#32 START",
+   "said": "well for you. So on calendar,"
+  },
+  {
+   "t": 448.653,
+   "what": "callout#33 START",
+   "said": "schedule post. Make sure you go ahead"
+  },
+  {
+   "t": 451.173,
+   "what": "recap#34 START",
+   "said": "follow. I will be doing"
+  },
+  {
+   "t": 458.933,
+   "what": "recap#34 active",
+   "said": "gets traction, how to find viral"
+  },
+  {
+   "t": 465.9,
+   "what": "callout#35 START",
+   "said": "Click the link down below. We have a free"
+  },
+  {
+   "t": 471.42,
+   "what": "callout#36 START",
+   "said": "And we also are running a 30"
+  },
+  {
+   "t": 478.6,
+   "what": "endslate#37 START",
+   "said": "24th."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "payoff#0 in"
+  },
+  {
+   "t": 0.35,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.34,
+   "event": "payoff tags"
+  },
+  {
+   "t": 0.49,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0.03,
+   "event": "payoff arrow"
+  },
+  {
+   "t": 1.04,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -26,
+   "pan": 0.23,
+   "event": "payoff#0 count rolls"
+  },
+  {
+   "t": 2.14,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -19,
+   "pan": 0.23,
+   "event": "payoff#0 lands"
+  },
+  {
+   "t": 2.3,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff label"
+  },
+  {
+   "t": 4.31,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff pill"
+  },
+  {
+   "t": 8.11,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 11.637,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 14.237,
+   "kind": "bubble",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": -0.23,
+   "event": "chapter The software"
+  },
+  {
+   "t": 16.037,
+   "kind": "bubble",
+   "pitch": 1,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "chapter Viral products"
+  },
+  {
+   "t": 17.457,
+   "kind": "bubble",
+   "pitch": 2,
+   "gainDb": -19,
+   "pan": 0.23,
+   "event": "chapter Post to TikTok"
+  },
+  {
+   "t": 19.93,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "door swing"
+  },
+  {
+   "t": 20.25,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Part 1 The  software "
+  },
+  {
+   "t": 21.89,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 23.31,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Vidorra.io"
+  },
+  {
+   "t": 31.077,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Your TikTok dashboard"
+  },
+  {
+   "t": 38.523,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 38.723,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Part 2 Find viral  products "
+  },
+  {
+   "t": 41.023,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 51.203,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "stack#6 in"
+  },
+  {
+   "t": 51.383,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "stack card"
+  },
+  {
+   "t": 53.863,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stack Claude + ChatGPT"
+  },
+  {
+   "t": 54.963,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stack Higgsfield"
+  },
+  {
+   "t": 55.983,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stack Daily Virals + EchoTik"
+  },
+  {
+   "t": 57.663,
+   "kind": "pop",
+   "pitch": 9,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stack Kalodata"
+  },
+  {
+   "t": 68.463,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "note"
+  },
+  {
+   "t": 71.243,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "strike"
+  },
+  {
+   "t": 72.403,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "card turns over"
+  },
+  {
+   "t": 72.703,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "reveal"
+  },
+  {
+   "t": 74.977,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -29,
+   "pan": 0,
+   "event": "stack#6 out"
+  },
+  {
+   "t": 75.697,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Fresh every morning"
+  },
+  {
+   "t": 93.617,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Filtered for saturation"
+  },
+  {
+   "t": 108.95,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Top 3 today"
+  },
+  {
+   "t": 115.297,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout 14 creators selling it today"
+  },
+  {
+   "t": 135.337,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout 156M views all time"
+  },
+  {
+   "t": 156.563,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 156.763,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Part 3 Make the  video "
+  },
+  {
+   "t": 158.593,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 164.283,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Option 1 · Motion control"
+  },
+  {
+   "t": 180.853,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Option 2 · AI video"
+  },
+  {
+   "t": 194.39,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "tip#15 in"
+  },
+  {
+   "t": 194.57,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "tip card"
+  },
+  {
+   "t": 204.49,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "tip row 0"
+  },
+  {
+   "t": 204.99,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "tip row 0 ok"
+  },
+  {
+   "t": 208.65,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "tip row 1"
+  },
+  {
+   "t": 209.15,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "tip row 1 ok"
+  },
+  {
+   "t": 209.71,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0,
+   "event": "tip row 2"
+  },
+  {
+   "t": 210.21,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "tip row 2 ok"
+  },
+  {
+   "t": 210.97,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -29,
+   "pan": 0,
+   "event": "tip#15 out"
+  },
+  {
+   "t": 211.45,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "prompt bar"
+  },
+  {
+   "t": 218.25,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "token @clip1"
+  },
+  {
+   "t": 219.23,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "note  = me, filmed on my phone"
+  },
+  {
+   "t": 221.95,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "token @character"
+  },
+  {
+   "t": 222.457,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -29,
+   "pan": 0,
+   "event": "prompt#16 out"
+  },
+  {
+   "t": 222.657,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Cassie + the fleece robe"
+  },
+  {
+   "t": 238.89,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Film on phone"
+  },
+  {
+   "t": 260.51,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Good, natural light"
+  },
+  {
+   "t": 275.477,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Sent straight to Vidorra"
+  },
+  {
+   "t": 281.66,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout About a minute"
+  },
+  {
+   "t": 295.933,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0.35,
+   "event": "checklist in"
+  },
+  {
+   "t": 300.753,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -23,
+   "pan": 0.35,
+   "event": "check Pulling the string"
+  },
+  {
+   "t": 306.193,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -23,
+   "pan": 0.35,
+   "event": "check Fabric twills"
+  },
+  {
+   "t": 308.533,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -23,
+   "pan": 0.35,
+   "event": "check Hands + nails"
+  },
+  {
+   "t": 310.573,
+   "kind": "check",
+   "pitch": 6,
+   "gainDb": -23,
+   "pan": 0.35,
+   "event": "check Freckles"
+  },
+  {
+   "t": 313.993,
+   "kind": "check",
+   "pitch": 7,
+   "gainDb": -23,
+   "pan": 0.35,
+   "event": "check Backdrop"
+  },
+  {
+   "t": 322.94,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Messy works"
+  },
+  {
+   "t": 339.033,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 339.233,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Part 4 Post to  TikTok "
+  },
+  {
+   "t": 341.633,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 364.24,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Who sees it"
+  },
+  {
+   "t": 374.52,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Posted in 5 seconds"
+  },
+  {
+   "t": 385.32,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Drafts"
+  },
+  {
+   "t": 388.94,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 389.14,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "point Part 5 Edit +  schedule "
+  },
+  {
+   "t": 391.28,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 401.04,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Split + delete"
+  },
+  {
+   "t": 404.973,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Auto cut"
+  },
+  {
+   "t": 421.387,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout TikTok Shop safe zone"
+  },
+  {
+   "t": 429.307,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Calendar"
+  },
+  {
+   "t": 448.673,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Subscribe"
+  },
+  {
+   "t": 451.223,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.19,
+   "event": "recap AI content"
+  },
+  {
+   "t": 451.383,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0.17,
+   "event": "recap Post to TikTok"
+  },
+  {
+   "t": 458.933,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "chapter 01 next"
+  },
+  {
+   "t": 465.92,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout Free Discord"
+  },
+  {
+   "t": 471.44,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "callout 30% off Vidorra"
+  },
+  {
+   "t": 479.2,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

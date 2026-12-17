@@ -1,0 +1,717 @@
+{
+ "q1Pill": {
+  "plate": "q1",
+  "r": [
+   887,
+   533,
+   1036,
+   576
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "approx": [
+   876,
+   530,
+   1046,
+   580
+  ],
+  "hug": true
+ },
+ "q1Text": {
+  "plate": "q1",
+  "r": [
+   498,
+   592,
+   1425,
+   633
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   300,
+   588,
+   1620,
+   636
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q2Pill": {
+  "plate": "q2",
+  "r": [
+   885,
+   533,
+   1037,
+   576
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "approx": [
+   876,
+   530,
+   1046,
+   580
+  ],
+  "hug": true
+ },
+ "q2Text": {
+  "plate": "q2",
+  "r": [
+   534,
+   592,
+   1389,
+   633
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   300,
+   588,
+   1620,
+   636
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q3Pill": {
+  "plate": "q3",
+  "r": [
+   885,
+   533,
+   1037,
+   576
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "approx": [
+   876,
+   530,
+   1046,
+   580
+  ],
+  "hug": true
+ },
+ "q3Text": {
+  "plate": "q3",
+  "r": [
+   664,
+   592,
+   1259,
+   633
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   300,
+   588,
+   1620,
+   636
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q4Pill": {
+  "plate": "q4",
+  "r": [
+   884,
+   533,
+   1038,
+   576
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "approx": [
+   876,
+   530,
+   1046,
+   580
+  ],
+  "hug": true
+ },
+ "q4Text": {
+  "plate": "q4",
+  "r": [
+   519,
+   592,
+   1404,
+   633
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   300,
+   588,
+   1620,
+   636
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5Pill": {
+  "plate": "q5",
+  "r": [
+   885,
+   533,
+   1037,
+   576
+  ],
+  "snap": "fill",
+  "radius": 20,
+  "approx": [
+   876,
+   530,
+   1046,
+   580
+  ],
+  "hug": true
+ },
+ "q5Text": {
+  "plate": "q5",
+  "r": [
+   643,
+   592,
+   1279,
+   633
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   300,
+   588,
+   1620,
+   636
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q1optA": {
+  "plate": "q1",
+  "r": [
+   204,
+   664,
+   507,
+   743
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q1optB": {
+  "plate": "q1",
+  "r": [
+   204,
+   762,
+   460,
+   840
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q1optC": {
+  "plate": "q1",
+  "r": [
+   204,
+   859,
+   430,
+   938
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q1optD": {
+  "plate": "q1",
+  "r": [
+   204,
+   957,
+   526,
+   1035
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q2optA": {
+  "plate": "q2",
+  "r": [
+   204,
+   664,
+   486,
+   743
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q2optB": {
+  "plate": "q2",
+  "r": [
+   204,
+   762,
+   430,
+   840
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q2optC": {
+  "plate": "q2",
+  "r": [
+   204,
+   859,
+   406,
+   938
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q2optD": {
+  "plate": "q2",
+  "r": [
+   204,
+   957,
+   709,
+   1035
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q3optA": {
+  "plate": "q3",
+  "r": [
+   204,
+   664,
+   615,
+   743
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q3optB": {
+  "plate": "q3",
+  "r": [
+   204,
+   762,
+   721,
+   840
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q3optC": {
+  "plate": "q3",
+  "r": [
+   204,
+   859,
+   555,
+   938
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q3optD": {
+  "plate": "q3",
+  "r": [
+   204,
+   957,
+   695,
+   1035
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q4optA": {
+  "plate": "q4",
+  "r": [
+   204,
+   664,
+   517,
+   743
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q4optB": {
+  "plate": "q4",
+  "r": [
+   204,
+   762,
+   663,
+   840
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q4optC": {
+  "plate": "q4",
+  "r": [
+   204,
+   859,
+   489,
+   938
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q4optD": {
+  "plate": "q4",
+  "r": [
+   204,
+   957,
+   615,
+   1035
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5optA": {
+  "plate": "q5",
+  "r": [
+   204,
+   664,
+   514,
+   743
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5optB": {
+  "plate": "q5",
+  "r": [
+   204,
+   762,
+   643,
+   840
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5optC": {
+  "plate": "q5",
+  "r": [
+   204,
+   859,
+   750,
+   938
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5optD": {
+  "plate": "q5",
+  "r": [
+   204,
+   957,
+   626,
+   1035
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5progress": {
+  "plate": "q5sel",
+  "r": [
+   160,
+   452,
+   1764,
+   470
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "q5pct": {
+  "plate": "q5sel",
+  "r": [
+   1629,
+   414,
+   1766,
+   444
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   1630,
+   414,
+   1765,
+   442
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "snapTitle": {
+  "plate": "snapshot",
+  "r": [
+   786,
+   157,
+   1137,
+   193
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   780,
+   152,
+   1145,
+   192
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "rowTime": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   455,
+   1708,
+   497
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowCap": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   503,
+   1708,
+   545
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowExp": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   551,
+   1708,
+   593
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowConf": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   599,
+   1708,
+   641
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowGoal": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   645,
+   1708,
+   687
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "pillExp": {
+  "plate": "snapshot",
+  "r": [
+   1573,
+   557,
+   1694,
+   588
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   1560,
+   556,
+   1700,
+   590
+  ],
+  "hug": true
+ },
+ "recHead": {
+  "plate": "snapshot",
+  "r": [
+   193,
+   739,
+   575,
+   776
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   192,
+   740,
+   580,
+   776
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "timePoor": {
+  "plate": "snapshot",
+  "r": [
+   227,
+   818,
+   338,
+   852
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   220,
+   816,
+   342,
+   852
+  ],
+  "hug": true
+ },
+ "expPoor": {
+  "plate": "snapshot",
+  "r": [
+   227,
+   969,
+   386,
+   1002
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   220,
+   966,
+   392,
+   1002
+  ],
+  "hug": true
+ },
+ "btnNextLoc": {
+  "plate": "snapshot",
+  "r": [
+   200,
+   1287,
+   411,
+   1339
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   192,
+   1282,
+   418,
+   1344
+  ],
+  "hug": true
+ },
+ "locTitle": {
+  "plate": "location",
+  "r": [
+   814,
+   240,
+   1110,
+   277
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   810,
+   240,
+   1112,
+   272
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "homeLabel": {
+  "plate": "location",
+  "r": [
+   193,
+   465,
+   363,
+   497
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   190,
+   464,
+   362,
+   498
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "homeInput": {
+  "plate": "location",
+  "r": [
+   200,
+   542,
+   1723,
+   589
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 6,
+  "approx": [
+   190,
+   534,
+   1732,
+   596
+  ],
+  "hug": true
+ },
+ "driveHead": {
+  "plate": "location",
+  "r": [
+   194,
+   619,
+   477,
+   653
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   190,
+   618,
+   472,
+   652
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "driveChips": {
+  "plate": "location",
+  "r": [
+   198,
+   706,
+   492,
+   752
+  ],
+  "snap": "box",
+  "contrast": 10,
+  "radius": 8,
+  "approx": [
+   190,
+   698,
+   502,
+   762
+  ],
+  "hug": true
+ },
+ "q2Phrase": {
+  "plate": "q2",
+  "r": [
+   998,
+   593,
+   1388,
+   632
+  ],
+  "snap": "ink",
+  "words": true,
+  "pad": 8,
+  "approx": [
+   1008,
+   592,
+   1394,
+   634
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

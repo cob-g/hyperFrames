@@ -1,0 +1,1006 @@
+{
+ "_comment": "Operator Launchpad, Lesson 02: Confirm Your Strategy and Readiness. Built with proptix-editing-v5. Anchors are transcript words (after script substitution). Cover generated with px5-cover.mjs from cover/cover.json.",
+ "title": "Operator Launchpad, Lesson 02: Confirm Your Strategy and Readiness",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR LAUNCHPAD",
+  "label": "Operator Launchpad · Lesson 02",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "STRIDE",
+   "Operator",
+   "Confirmed",
+   "Needs Review",
+   "Pending External Advice"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In the previous lesson",
+   "headlineAt": "In the previous lesson",
+   "kicker": "Confirm your strategy",
+   "headline": "Establish your *starting position*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "A clear plan",
+       "icon": "flag",
+       "at": "a clear plan"
+      },
+      {
+       "text": "Real property activity",
+       "icon": "home",
+       "at": "real property activity"
+      },
+      {
+       "text": "Consistent accountability",
+       "icon": "check",
+       "at": "consistent accountability"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Your goal",
+       "desc": "What you want to achieve",
+       "icon": "target",
+       "at": "what you want to achieve"
+      },
+      {
+       "title": "Your capacity",
+       "desc": "What you can take on",
+       "icon": "bolt",
+       "at": "what you can realistically"
+      },
+      {
+       "title": "Open checks",
+       "desc": "What still needs checking",
+       "icon": "docsearch",
+       "at": "what still needs checking"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "This is not about starting",
+   "kicker": "In this lesson",
+   "headline": "Work from what you *have*",
+   "beats": [
+    {
+     "type": "meter",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Starting your profile again",
+       "at": "This is not about starting",
+       "strikeAt": "your profile again"
+      },
+      {
+       "label": "Working with your Proptix information",
+       "at": "It's about working with",
+       "segments": [
+        {
+         "text": "Confirm what's accurate",
+         "hue": "green",
+         "width": 0.5,
+         "at": "confirming what's accurate"
+        },
+        {
+         "text": "Flag assumptions",
+         "hue": "amber",
+         "width": 0.35,
+         "at": "flagging assumptions"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "A clearer primary strategy",
+       "icon": "target",
+       "at": "a clearer primary strategy"
+      },
+      {
+       "title": "An honest view of your readiness",
+       "icon": "check",
+       "at": "an honest view"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Property projects can look",
+   "kicker": "Why it matters",
+   "headline": "Compelling isn't *practical*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1000,
+      300
+     ],
+     "at": "A strategy might fit",
+     "icon": "bulb",
+     "hue": "amber",
+     "kicker": "A strategy might fit",
+     "title": "Your interests",
+     "lines": [
+      "But not your experience, time or funding."
+     ]
+    },
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "user",
+       "hue": "blue",
+       "label": "Experience",
+       "desc": "What you've completed",
+       "at": "First experience",
+       "detail": {
+        "kicker": "Ask yourself",
+        "title": "What can you manage?"
+       }
+      },
+      {
+       "icon": "target",
+       "hue": "green",
+       "label": "Strategy",
+       "desc": "The value you'll create",
+       "at": "Second strategy",
+       "detail": {
+        "kicker": "Ask yourself",
+        "title": "What does success look like?"
+       }
+      },
+      {
+       "icon": "money",
+       "hue": "amber",
+       "label": "Resources",
+       "desc": "Capital, time and help",
+       "at": "Third resources",
+       "detail": {
+        "kicker": "Ask yourself",
+        "title": "What's actually available?"
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "What have you actually completed"
+      },
+      {
+       "index": 1,
+       "at": "What type of value"
+      },
+      {
+       "index": 2,
+       "at": "What capital borrowing capacity"
+      }
+     ],
+     "complete": {
+      "at": "specialist help may be available"
+     },
+     "detailTop": 278,
+     "clear": true
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "Separate things you know",
+     "title": "What you know vs. what you *think*",
+     "line": {
+      "text": "A rough borrowing estimate is not a lender approval.",
+      "at": "a rough borrowing estimate"
+     },
+     "no": {
+      "text": "An idea is not a costed, approved project.",
+      "at": "An attractive renovation idea"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Good decisions start",
+     "icon": "check",
+     "text": "Good decisions start when your plan reflects *reality*."
+    }
+   ]
+  },
+  {
+   "at": "At the end of this lesson",
+   "kicker": "Lesson outcomes",
+   "headline": "Five practical *outcomes*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Your stride profile",
+     "title": "By the end of this lesson",
+     "icon": "flag",
+     "items": [
+      {
+       "text": "Your STRIDE profile is reviewed",
+       "at": "Your stride profile"
+      },
+      {
+       "text": "One primary strategy",
+       "at": "You should be able to state"
+      },
+      {
+       "text": "A target market that fits it",
+       "at": "Your preferred location"
+      },
+      {
+       "text": "Finances and assumptions marked",
+       "at": "Your financial position"
+      },
+      {
+       "text": "You know your next step's status",
+       "at": "And you should know whether"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "None of this requires",
+     "kicker": "You don't need to",
+     "title": "Manufacture certainty",
+     "strike": {
+      "at": "manufacture certainty"
+     },
+     "lines": [
+      "Reveal what's known, and what's unresolved."
+     ],
+     "outlineAt": "what is unresolved",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "As you revisit your existing",
+   "kicker": "Sort your information",
+   "headline": "Two simple *groups*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      400
+     ],
+     "at": "Confirmed information might include",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "Confirmed",
+     "title": "What you know",
+     "lines": [
+      "Your genuine work experience",
+      "A property you already own",
+      "Funds you can access now",
+      "A market you've researched"
+     ],
+     "outlineAt": "Both groups are useful",
+     "outlineHue": "green"
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      400
+     ],
+     "at": "Open questions might include",
+     "icon": "help",
+     "hue": "amber",
+     "kicker": "Open questions",
+     "title": "What still needs checking",
+     "lines": [
+      "Will a lender finance it?",
+      "What the renovation will cost",
+      "Planning constraints on the site",
+      "The cash shortfall to delivery"
+     ],
+     "foot": {
+      "text": "Unconfirmed? Label it.",
+      "hue": "amber",
+      "icon": "flag",
+      "at": "label it accordingly"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "A well-documented unknown",
+     "icon": "flag",
+     "text": "A documented unknown is *manageable*. Label it."
+    }
+   ]
+  },
+  {
+   "at": "Review your readiness across",
+   "kicker": "Five readiness areas",
+   "headline": "Where you *really* are",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Experience",
+       "icon": "user",
+       "hue": "blue",
+       "at": "Experience what types"
+      },
+      {
+       "title": "Primary strategy",
+       "icon": "target",
+       "hue": "green",
+       "at": "Primary strategy"
+      },
+      {
+       "title": "Target market",
+       "icon": "pin",
+       "hue": "violet",
+       "at": "Target market does"
+      },
+      {
+       "title": "Capital and finance",
+       "icon": "money",
+       "hue": "amber",
+       "at": "Capital and finance"
+      },
+      {
+       "title": "Your pipeline",
+       "icon": "home",
+       "hue": "rose",
+       "at": "Finally your pipeline"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "There is no penalty",
+     "kicker": "No penalty",
+     "title": "For an earlier start",
+     "lines": [
+      "Your 90-day objective should reflect your real position."
+     ],
+     "outlineAt": "reflects your real position",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Think of readiness as alignment",
+   "kicker": "Readiness is alignment",
+   "headline": "Alignment, not *enthusiasm*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "users",
+       "hue": "blue",
+       "label": "Capability",
+       "desc": "Skills, experience, support",
+       "at": "Capability is about"
+      },
+      {
+       "icon": "money",
+       "hue": "amber",
+       "label": "Capital",
+       "desc": "Funds at every stage",
+       "at": "Capital is about"
+      },
+      {
+       "icon": "clock",
+       "hue": "violet",
+       "label": "Capacity",
+       "desc": "Time and attention",
+       "at": "Capacity is about"
+      }
+     ],
+     "complete": {
+      "at": "unexpected problems"
+     }
+    },
+    {
+     "type": "card",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1100,
+      330
+     ],
+     "at": "Imagine someone who wants",
+     "icon": "home",
+     "kicker": "Example",
+     "title": "A major structural renovation",
+     "kv": [
+      [
+       "Experience so far",
+       "Light cosmetic work"
+      ],
+      [
+       "Before committing",
+       "Confirm scope, specialists, costs"
+      ]
+     ],
+     "foot": {
+      "text": "Confirm scope first",
+      "hue": "green",
+      "icon": "check",
+      "at": "they need to confirm scope"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Your strategy should be ambitious",
+     "icon": "trend",
+     "text": "Ambitious enough to *move forward*, grounded enough to execute."
+    }
+   ]
+  },
+  {
+   "at": "Now pressure test the approach",
+   "kicker": "Pressure-test your approach",
+   "headline": "Three early *tests*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "users",
+       "label": "Capability",
+       "at": "First capability"
+      },
+      {
+       "icon": "clock",
+       "label": "Capacity",
+       "at": "Second capacity"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Validation",
+       "at": "Third validation"
+      }
+     ],
+     "complete": {
+      "at": "worth investigating"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1000,
+      130
+     ],
+     "at": "They help you avoid",
+     "kicker": "Avoid deals that",
+     "title": "Only look exciting",
+     "strike": {
+      "at": "look exciting"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "When your approach passes",
+     "icon": "calendar",
+     "text": "Pass the tests, then build your *90-day plan*."
+    }
+   ]
+  },
+  {
+   "at": "Open Proptix and review the situation",
+   "kicker": "Review your profile",
+   "headline": "Your *Situation and Strategy*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Open Proptix and review the situation",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Situation",
+       "icon": "target"
+      },
+      {
+       "text": "My 90-Day Plan",
+       "icon": "calendar"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Strategy",
+         "value": "Renovate & resell",
+         "icon": "target",
+         "hue": "blue"
+        },
+        {
+         "kicker": "Active opportunities",
+         "value": "2 in your pipeline",
+         "icon": "home",
+         "hue": "violet"
+        }
+       ]
+      },
+      {
+       "title": "Situation & Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Experience",
+         "2 renovations, self-managed"
+        ],
+        [
+         "Strategy",
+         "Renovate and resell"
+        ],
+        [
+         "Capital and finance",
+         "Cash now, equity not released"
+        ],
+        [
+         "Target market",
+         "Regional QLD"
+        ]
+       ]
+      },
+      {
+       "title": "My 90-Day Plan",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Outcome",
+         "Set in Lesson 03"
+        ]
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "home",
+       "rows": [
+        [
+         "Example property A",
+         "Early lead"
+        ],
+        [
+         "Example property B",
+         "Under review"
+        ]
+       ]
+      }
+     ],
+     "startView": 1,
+     "steps": [
+      {
+       "row": 0,
+       "at": "Start with your experience",
+       "tag": {
+        "text": "Reviewed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "Review the strategy currently",
+       "tag": {
+        "text": "Still the plan",
+        "hue": "blue",
+        "icon": "target"
+       }
+      },
+      {
+       "row": 2,
+       "at": "check your capital and finance",
+       "tag": {
+        "text": "Needs verifying",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "row": 3,
+       "at": "Check your target market",
+       "tag": {
+        "text": "Confirmed",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "nav": 3,
+       "at": "look at any opportunities"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Update what you can",
+     "icon": "edit",
+     "text": "Update it in Proptix. *Don't duplicate* your profile."
+    }
+   ]
+  },
+  {
+   "at": "When you find a gap",
+   "kicker": "Name the gap",
+   "headline": "Four kinds of *gap*",
+   "beats": [
+    {
+     "type": "cards",
+     "cols": 4,
+     "cardHeight": 280,
+     "cursor": false,
+     "area": [
+      0,
+      0,
+      1680,
+      280
+     ],
+     "at": "When you find a gap",
+     "items": [
+      {
+       "kicker": "Unknown",
+       "desc": "Information you don't have yet",
+       "quote": "A verified build estimate",
+       "icon": "help",
+       "hue": "amber"
+      },
+      {
+       "kicker": "Assumption",
+       "desc": "An estimate for an early decision",
+       "quote": "A proposed sale price",
+       "icon": "edit",
+       "hue": "violet"
+      },
+      {
+       "kicker": "External review",
+       "desc": "Check with a qualified adviser",
+       "quote": "Broker, planner, builder",
+       "icon": "users",
+       "hue": "blue"
+      },
+      {
+       "kicker": "Next action",
+       "desc": "The step that closes the gap",
+       "quote": "Record it, don't let it sit",
+       "icon": "flag",
+       "hue": "green"
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "An unknown is information"
+      },
+      {
+       "index": 1,
+       "at": "An assumption is"
+      },
+      {
+       "index": 2,
+       "at": "External review means"
+      },
+      {
+       "index": 3,
+       "at": "A next action is"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "You do need to know",
+     "icon": "alert",
+     "text": "Know which unknowns affect *funding, contracts or viability*."
+    }
+   ]
+  },
+  {
+   "at": "Use one of three simple",
+   "kicker": "Your readiness status",
+   "headline": "Three simple *descriptions*",
+   "beats": [
+    {
+     "type": "list",
+     "style": "layers",
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Confirmed",
+       "desc": "Accurate and supported for your next step",
+       "icon": "check",
+       "hue": "green",
+       "tag": {
+        "text": "Move ahead",
+        "hue": "green"
+       },
+       "at": "Confirmed means"
+      },
+      {
+       "title": "Needs Review",
+       "desc": "A key assumption or part of the plan needs discussion",
+       "icon": "help",
+       "hue": "amber",
+       "tag": {
+        "text": "Discuss",
+        "hue": "amber"
+       },
+       "at": "Needs review means"
+      },
+      {
+       "title": "Pending External Advice",
+       "desc": "Finance, legal, planning or construction to check",
+       "icon": "users",
+       "hue": "violet",
+       "tag": {
+        "text": "Get advice",
+        "hue": "violet"
+       },
+       "at": "Pending external advice means"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "For example you might be ready",
+     "icon": "flag",
+     "text": "Ready for market research isn't ready to *exchange a contract*."
+    }
+   ]
+  },
+  {
+   "at": "Now complete the practical action",
+   "kicker": "Your practical action",
+   "headline": "Update your *STRIDE profile*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "search",
+       "label": "Check",
+       "at": "First check your experience"
+      },
+      {
+       "icon": "check",
+       "label": "Verify",
+       "at": "Second verify"
+      },
+      {
+       "icon": "edit",
+       "label": "Note",
+       "at": "Third make a note"
+      },
+      {
+       "icon": "flag",
+       "label": "Choose",
+       "at": "Fourth choose"
+      }
+     ],
+     "complete": {
+      "at": "record your next follow-up"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      300,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Confirmed",
+       "icon": "check",
+       "hue": "green",
+       "at": "Confirmed Needs Review"
+      },
+      {
+       "text": "Needs Review",
+       "icon": "help",
+       "hue": "amber",
+       "at": "Needs Review or Pending"
+      },
+      {
+       "text": "Pending External Advice",
+       "icon": "users",
+       "hue": "violet",
+       "at": "Pending External Advice and record"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "You should be able to explain",
+     "icon": "target",
+     "text": "Your strategy in *one sentence*, and the one issue to fix first."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Well done",
+   "title": [
+    "Well done.",
+    "Your foundation is set."
+   ],
+   "titleAt": "Well done",
+   "checklist": [
+    {
+     "text": "I've reviewed my information.",
+     "tickAt": "You have reviewed your information"
+    },
+    {
+     "text": "I've clarified my strategy.",
+     "tickAt": "clarified the strategy"
+    },
+    {
+     "text": "I've separated facts from questions.",
+     "tickAt": "separated confirmed facts"
+    }
+   ],
+   "upNext": {
+    "at": "In lesson 3",
+    "lesson": "Lesson 03",
+    "title": "Your 90-day outcome",
+    "line": "Practical milestones and a first committed action."
+   },
+   "closing": {
+    "at": "Remember you don't need",
+    "lines": [
+     "You don't need to appear ready for everything.",
+     "You need to know what you're *ready to do next.*"
+    ],
+    "lines2At": "You need to know what"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Launchpad · Lesson 02 complete",
+   "next": "Next: Lesson 03, Your 90-day execution plan",
+   "hold": 6
+  }
+ ]
+}

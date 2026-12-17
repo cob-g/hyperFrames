@@ -1,0 +1,46 @@
+{
+  "project": "/Users/cob/HyperFrames/video-projects/edusphere-freeze-opening",
+  "duration": 87.866667,
+  "files": [
+    {
+      "path": "renders/edusphere-ai-freeze-opening-master-4k.mp4",
+      "bytes": 53466475,
+      "sha256": "273cc6b9bafd8b2814b135cec4312e64429589f6b8dc6801cff0c64fde6326fa"
+    },
+    {
+      "path": "renders/edusphere-ai-freeze-opening-preview-1080p.mp4",
+      "bytes": 7593040,
+      "sha256": "ad516e07bc13ccf9773c67f11125a64b6a8953225ad0ef48099323d150fc9ceb"
+    },
+    {
+      "path": "index.html",
+      "bytes": 92597,
+      "sha256": "f3664bec528a67cca43b412e76cc2498b109a1f141e6036f81dfc96e6cd1f5fd"
+    },
+    {
+      "path": "components.css",
+      "bytes": 8882,
+      "sha256": "945b6d5bd8123e4fa794ca31a533dfdbb8a460e722d3013cb9b4300283eecd35"
+    },
+    {
+      "path": "assets/narration-48k.wav",
+      "bytes": 12649782,
+      "sha256": "51bc2739c2381473b468360aad8089a303bef1212b0fe0836721f36b401093ff"
+    },
+    {
+      "path": "assets/final-mix.wav",
+      "bytes": 25305644,
+      "sha256": "eaaccfc08c0d9ddc8251d9459a70e38971605cb9fa26d6402ab18d9b9075961d"
+    },
+    {
+      "path": "assets/captions.json",
+      "bytes": 30747,
+      "sha256": "9822d2379cb18f273a2b6bba13b4d807c5ecac6dbb0d58d4d217a059352d00e0"
+    },
+    {
+      "path": "assets/subtitles.srt",
+      "bytes": 1920,
+      "sha256": "15c8d8be412ebdfa2c5176c009c33034b311606072810a2705194c7697d6a44d"
+    }
+  ]
+}

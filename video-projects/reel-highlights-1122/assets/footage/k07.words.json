@@ -1,0 +1,143 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "At",
+   "start": 1.48,
+   "end": 1.64,
+   "nucleus": 1.48
+  },
+  {
+   "text": "hanggat",
+   "start": 2.1,
+   "end": 2.76,
+   "nucleus": 2.18
+  },
+  {
+   "text": "merong",
+   "start": 3.06,
+   "end": 4.1,
+   "nucleus": 3.28
+  },
+  {
+   "text": "bansa,",
+   "start": 4.2,
+   "end": 4.74,
+   "nucleus": 4.28
+  },
+  {
+   "text": "lugar,",
+   "start": 5.2,
+   "end": 5.7,
+   "nucleus": 5.28
+  },
+  {
+   "text": "sulok",
+   "start": 5.94,
+   "end": 6.5,
+   "nucleus": 6.04
+  },
+  {
+   "text": "sa",
+   "start": 6.58,
+   "end": 6.66,
+   "nucleus": 6.64
+  },
+  {
+   "text": "mundo",
+   "start": 6.72,
+   "end": 7.06,
+   "nucleus": 6.78
+  },
+  {
+   "text": "na",
+   "start": 7.56,
+   "end": 7.64,
+   "nucleus": 7.62
+  },
+  {
+   "text": "hindi",
+   "start": 7.7,
+   "end": 7.98,
+   "nucleus": 7.76
+  },
+  {
+   "text": "pa",
+   "start": 8.12,
+   "end": 8.2,
+   "nucleus": 8.18
+  },
+  {
+   "text": "naaabot",
+   "start": 8.26,
+   "end": 8.9,
+   "nucleus": 8.34
+  },
+  {
+   "text": "ng",
+   "start": 9.22,
+   "end": 9.38,
+   "nucleus": 9.22
+  },
+  {
+   "text": "salita",
+   "start": 9.42,
+   "end": 9.78,
+   "nucleus": 9.48
+  },
+  {
+   "text": "ng",
+   "start": 9.92,
+   "end": 10.06,
+   "nucleus": 9.92
+  },
+  {
+   "text": "Panginoon,",
+   "start": 10.12,
+   "end": 10.68,
+   "nucleus": 10.18
+  },
+  {
+   "text": "hindi",
+   "start": 10.98,
+   "end": 11.22,
+   "nucleus": 11.04
+  },
+  {
+   "text": "pa",
+   "start": 11.34,
+   "end": 11.42,
+   "nucleus": 11.4
+  },
+  {
+   "text": "tapos",
+   "start": 11.5,
+   "end": 11.9,
+   "nucleus": 11.56
+  },
+  {
+   "text": "ang",
+   "start": 12.08,
+   "end": 12.18,
+   "nucleus": 12.08
+  },
+  {
+   "text": "mission",
+   "start": 12.24,
+   "end": 12.6,
+   "nucleus": 12.28
+  },
+  {
+   "text": "nating",
+   "start": 12.96,
+   "end": 13.4,
+   "nucleus": 13.04
+  },
+  {
+   "text": "lahat.",
+   "start": 13.62,
+   "end": 13.94,
+   "nucleus": 13.68
+  }
+ ]
+}

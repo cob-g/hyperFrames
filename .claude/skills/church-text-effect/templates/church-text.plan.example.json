@@ -1,0 +1,20 @@
+{
+  "title": "Sunday clip: he is faithful",
+  "video": { "src": "assets/clean.mp4", "start": 0, "fit": "cover", "position": "50% 50%" },
+  "transcript": "assets/transcript.json",
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "style": { "size": 62, "accent": "#d95053", "scrim": 0, "maxHold": 3 },
+  "defaults": { "anchor": "lower", "layout": "stack", "exit": "flash" },
+  "phrases": [
+    { "text": "Some of you walked in / *tired* this morning." },
+    { "text": "You've been carrying / what was never / yours to carry." },
+    { "text": "But hear me: / *grace* doesn't wait" },
+    { "text": "for you to get / it together." },
+    { "text": "It meets you / in the *middle* of it." },
+    { "text": "He is *faithful.*", "hero": "faithful", "invertAt": "faithful" },
+    { "text": "His mercies are / *new* every morning.", "ref": "Lamentations 3:23" },
+    { "text": "*For* / anyone / who needs / to hear it", "anchor": "chest", "leading": "tight" },
+    { "text": "you are / not too far / *gone.*" },
+    { "text": "and that's *grace.*", "layout": "stairs", "exit": "color" }
+  ]
+}

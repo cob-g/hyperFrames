@@ -1,0 +1,136 @@
+{
+ "fav": {
+  "plate": "card",
+  "r": [
+   203,
+   749,
+   416,
+   791
+  ],
+  "approx": [
+   198,
+   744,
+   421,
+   796
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "analyse": {
+  "plate": "card",
+  "r": [
+   429,
+   749,
+   636,
+   791
+  ],
+  "approx": [
+   424,
+   744,
+   642,
+   796
+  ],
+  "snap": "box",
+  "contrast": 20,
+  "hug": true,
+  "radius": 6
+ },
+ "mpTitle": {
+  "plate": "mp",
+  "r": [
+   168,
+   266,
+   338,
+   292
+  ],
+  "ringPad": 12
+ },
+ "mpPanel": {
+  "plate": "mp",
+  "r": [
+   168,
+   315,
+   848,
+   375
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "newChip": {
+  "plate": "mp",
+  "r": [
+   168.3,
+   106.0,
+   432.7,
+   151.6
+  ],
+  "approx": [
+   162,
+   102,
+   436,
+   154
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "newRow": {
+  "plate": "mp",
+  "r": [
+   186,
+   646,
+   482,
+   688
+  ],
+  "ringPad": 12
+ },
+ "invTab": {
+  "plate": "inv",
+  "r": [
+   1068.8,
+   13.3,
+   1199.8,
+   73.3
+  ],
+  "approx": [
+   1062,
+   8,
+   1206,
+   78
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "hug": true
+ },
+ "selectField": {
+  "plate": "inv",
+  "r": [
+   159,
+   524,
+   1757,
+   570
+  ],
+  "approx": [
+   154,
+   518,
+   1763,
+   576
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "hug": true,
+  "radius": 6
+ },
+ "valueHead": {
+  "plate": "inv",
+  "r": [
+   160,
+   600,
+   1384,
+   656
+  ],
+  "ringPad": 12
+ }
+}

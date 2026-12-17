@@ -1,0 +1,9 @@
+{
+  "technique": "Frozen incoming foreground slides ahead of a scaled background, then settles into a unified frame.",
+  "reference": "https://www.youtube.com/watch?v=HrZNImuaEBU",
+  "title": "SMOOTH FREEZE FRAME Transition | After Effects",
+  "creator": "Asim Nauwag",
+  "source": "Existing captured EduSphere UI; no tutorial footage reused",
+  "plates": "3840x2160 transparent PNG, local browser capture of existing composition",
+  "adaptation": "No bounce, rotation, shake, flash or third-party effects"
+}

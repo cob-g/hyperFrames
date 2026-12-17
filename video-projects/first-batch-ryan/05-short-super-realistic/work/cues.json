@@ -1,0 +1,246 @@
+{
+ "duration": 44.43,
+ "takeovers": [
+  [
+   0,
+   4.087
+  ]
+ ],
+ "overlays": [
+  [
+   4.187,
+   19.313
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "hook",
+   "t": 0,
+   "until": 4.087,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "checks",
+   "t": 4.187,
+   "until": 19.313,
+   "tier": "ovl"
+  },
+  {
+   "i": 2,
+   "type": "callout",
+   "t": 19.313,
+   "until": 26.337,
+   "tier": "pin"
+  },
+  {
+   "i": 3,
+   "type": "callout",
+   "t": 26.387,
+   "until": 30.75,
+   "tier": "pin"
+  },
+  {
+   "i": 4,
+   "type": "callout",
+   "t": 30.8,
+   "until": 39.953,
+   "tier": "pin"
+  },
+  {
+   "i": 5,
+   "type": "endslate",
+   "t": 41.753,
+   "until": 44.43,
+   "tier": "pin"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "hook#0 START",
+   "said": "Take a watch"
+  },
+  {
+   "t": 4.187,
+   "what": "checks#1 START",
+   "said": "here so you can see pulling"
+  },
+  {
+   "t": 4.687,
+   "what": "checks#1 item 0",
+   "said": "you can see pulling up"
+  },
+  {
+   "t": 10.127,
+   "what": "checks#1 item 1",
+   "said": "can see the little twills"
+  },
+  {
+   "t": 12.467,
+   "what": "checks#1 item 2",
+   "said": "fabric hands nails"
+  },
+  {
+   "t": 14.507,
+   "what": "checks#1 item 3",
+   "said": "perfect freckles look"
+  },
+  {
+   "t": 17.927,
+   "what": "checks#1 stamp",
+   "said": "iphone looks good backdrop looks"
+  },
+  {
+   "t": 19.313,
+   "what": "callout#2 START",
+   "said": "looks really good. One thing i want to"
+  },
+  {
+   "t": 26.387,
+   "what": "callout#3 START",
+   "said": "honest with you this sort"
+  },
+  {
+   "t": 30.8,
+   "what": "callout#4 START",
+   "said": "now having a perfectly"
+  },
+  {
+   "t": 41.753,
+   "what": "endslate#5 START",
+   "said": "on her."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 40,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 1.362,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 1"
+  },
+  {
+   "t": 2.725,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "hook swap 2"
+  },
+  {
+   "t": 4.007,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 4.067,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 4.487,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "checks card"
+  },
+  {
+   "t": 4.887,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Pulling the string"
+  },
+  {
+   "t": 10.327,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Fabric twills"
+  },
+  {
+   "t": 12.667,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Hands + nails"
+  },
+  {
+   "t": 14.707,
+   "kind": "check",
+   "pitch": 6,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "check Freckles"
+  },
+  {
+   "t": 17.927,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "stamp"
+  },
+  {
+   "t": 19.133,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -30,
+   "pan": -0.22,
+   "event": "checks#1 out"
+  },
+  {
+   "t": 19.333,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout \"What a mess?\""
+  },
+  {
+   "t": 26.407,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout This style works"
+  },
+  {
+   "t": 30.82,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -22,
+   "pan": -0.22,
+   "event": "callout Too perfect looks fake"
+  },
+  {
+   "t": 42.353,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "end slate"
+  }
+ ]
+}

@@ -345,3 +345,7 @@ Skip on small edits (fixing a color, adjusting one duration). Run on new composi
   - Shader transitions are in `@hyperframes/shader-transitions` (`packages/shader-transitions/`) — read package source, not skill files.
 
 GSAP patterns and effects are in the `/gsap` skill.
+
+## Local workspace audio library
+
+For bundled SFX and HeyGen music search in this student kit, read [Audio library](../../../docs/AUDIO-LIBRARY.md). Use `npm run audio:list` and `npm run audio:sfx` for offline effects. Online catalog access uses `npm run audio:login` and explicit search/download commands. Keep existing Kokoro narration local. Do not interpret missing catalog authentication as permission to install music generators or use paid APIs.

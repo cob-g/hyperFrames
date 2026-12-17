@@ -1,0 +1,33 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'renders/edusphere-ai-freeze-opening-master-4k.mp4':
+  Metadata:
+    minor_version   : 512;512
+    major_brand     : isom;isom
+    compatible_brands: isomiso2avc1mp41;isomiso2avc1mp41
+    hyperframes_version: 0.0.0-dev
+    hyperframes_renderer: hyperframes
+    encoder         : Lavf63.1.101
+  Duration: 00:01:27.87, start: 0.000000, bitrate: 4867 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 4669 kb/s, 30 fps, 30 tbr, 15360 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> wrapped_avframe (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    minor_version   : 512;512
+    major_brand     : isom;isom
+    compatible_brands: isomiso2avc1mp41;isomiso2avc1mp41
+    hyperframes_version: 0.0.0-dev
+    hyperframes_renderer: hyperframes
+    encoder         : Lavf63.1.101
+  Stream #0:0(und): Video: wrapped_avframe, yuv420p(tv, bt709, progressive), 192x108 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 30 fps, 30 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.101 wrapped_avframe
+      handler_name    : VideoHandler
+frame=   77 fps=0.0 q=-0.0 size=N/A time=00:00:02.56 bitrate=N/A speed=5.08x elapsed=0:00:00.50    frame=  185 fps=183 q=-0.0 size=N/A time=00:00:06.16 bitrate=N/A speed=6.12x elapsed=0:00:01.00    frame=  291 fps=193 q=-0.0 size=N/A time=00:00:09.70 bitrate=N/A speed=6.42x elapsed=0:00:01.51    frame=  417 fps=207 q=-0.0 size=N/A time=00:00:13.90 bitrate=N/A speed= 6.9x elapsed=0:00:02.01    frame=  533 fps=212 q=-0.0 size=N/A time=00:00:17.76 bitrate=N/A speed=7.06x elapsed=0:00:02.51    frame=  620 fps=206 q=-0.0 size=N/A time=00:00:20.66 bitrate=N/A speed=6.85x elapsed=0:00:03.01    frame=  698 fps=198 q=-0.0 size=N/A time=00:00:23.26 bitrate=N/A speed= 6.6x elapsed=0:00:03.52    frame=  828 fps=206 q=-0.0 size=N/A time=00:00:27.60 bitrate=N/A speed=6.85x elapsed=0:00:04.02    frame=  962 fps=212 q=-0.0 size=N/A time=00:00:32.06 bitrate=N/A speed=7.07x elapsed=0:00:04.53    frame= 1112 fps=221 q=-0.0 size=N/A time=00:00:37.06 bitrate=N/A speed=7.36x elapsed=0:00:05.03    frame= 1229 fps=222 q=-0.0 size=N/A time=00:00:40.96 bitrate=N/A speed= 7.4x elapsed=0:00:05.53    frame= 1339 fps=222 q=-0.0 size=N/A time=00:00:44.63 bitrate=N/A speed=7.39x elapsed=0:00:06.03    frame= 1462 fps=223 q=-0.0 size=N/A time=00:00:48.73 bitrate=N/A speed=7.45x elapsed=0:00:06.54    frame= 1602 fps=227 q=-0.0 size=N/A time=00:00:53.40 bitrate=N/A speed=7.58x elapsed=0:00:07.04    frame= 1717 fps=227 q=-0.0 size=N/A time=00:00:57.23 bitrate=N/A speed=7.58x elapsed=0:00:07.55    frame= 1874 fps=233 q=-0.0 size=N/A time=00:01:02.46 bitrate=N/A speed=7.75x elapsed=0:00:08.05    frame= 2019 fps=236 q=-0.0 size=N/A time=00:01:07.30 bitrate=N/A speed=7.86x elapsed=0:00:08.56    frame= 2141 fps=236 q=-0.0 size=N/A time=00:01:11.36 bitrate=N/A speed=7.88x elapsed=0:00:09.06    frame= 2323 fps=243 q=-0.0 size=N/A time=00:01:17.43 bitrate=N/A speed= 8.1x elapsed=0:00:09.56    frame= 2492 fps=248 q=-0.0 size=N/A time=00:01:23.06 bitrate=N/A speed=8.25x elapsed=0:00:10.06    frame= 2609 fps=247 q=-0.0 size=N/A time=00:01:26.96 bitrate=N/A speed=8.23x elapsed=0:00:10.56    [out#0/null @ 0xafec30300] video:1091KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame= 2636 fps=247 q=-0.0 Lsize=N/A time=00:01:27.86 bitrate=N/A speed=8.22x elapsed=0:00:10.69    

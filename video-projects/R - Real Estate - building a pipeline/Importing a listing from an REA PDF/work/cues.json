@@ -1,0 +1,427 @@
+{
+ "duration": 59.38,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 50.58,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 7.86,
+   "until": 13.05,
+   "r": "reNote"
+  },
+  {
+   "t": 13.22,
+   "until": 15.1,
+   "r": "importBtn"
+  },
+  {
+   "t": 15.88,
+   "until": 17.15,
+   "r": "modalBox"
+  },
+  {
+   "t": 17.3,
+   "until": 21.1,
+   "r": "chooseBtn"
+  },
+  {
+   "t": 21.58,
+   "until": 23.4,
+   "r": "importModal"
+  },
+  {
+   "t": 23.56,
+   "until": 27.7,
+   "r": "modalText"
+  },
+  {
+   "t": 29.32,
+   "until": 32.7,
+   "r": "chooseBtn"
+  },
+  {
+   "t": 38.96,
+   "until": 46.3,
+   "r": "selectField"
+  },
+  {
+   "t": 47.14,
+   "until": 47.85,
+   "r": "invTab"
+  },
+  {
+   "t": 47.92,
+   "until": 50.5,
+   "r": "addrField"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 14.9,
+   "r": "importBtn"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.72,
+   "out": 4.9,
+   "text": "Sometimes, you'll find a property outside a Proptix scan"
+  },
+  {
+   "t": 4.92,
+   "out": 7.76,
+   "text": "and want to bring the listing into your pipeline."
+  },
+  {
+   "t": 7.78,
+   "out": 9.5,
+   "text": "One option is to save a listing"
+  },
+  {
+   "t": 9.52,
+   "out": 12.98,
+   "text": "from realestate.com.au as a PDF"
+  },
+  {
+   "t": 13,
+   "out": 15.78,
+   "text": "and choose Import from REA PDF."
+  },
+  {
+   "t": 15.8,
+   "out": 17.2,
+   "text": "In the import window,"
+  },
+  {
+   "t": 17.22,
+   "out": 21.14,
+   "text": "select Choose PDF file to locate the listing brochure,"
+  },
+  {
+   "t": 21.16,
+   "out": 23.18,
+   "text": "then choose Import."
+  },
+  {
+   "t": 23.48,
+   "out": 26.02,
+   "text": "According to Proptix, it will look up the property"
+  },
+  {
+   "t": 26.04,
+   "out": 27.76,
+   "text": "and add it to your pipeline."
+  },
+  {
+   "t": 27.78,
+   "out": 29.22,
+   "text": "In this demonstration,"
+  },
+  {
+   "t": 29.24,
+   "out": 32.76,
+   "text": "we will show the import window without uploading a file."
+  },
+  {
+   "t": 32.96,
+   "out": 35.26,
+   "text": "Check the property address carefully."
+  },
+  {
+   "t": 35.28,
+   "out": 38.86,
+   "text": "Check the unit number, street, suburb and state."
+  },
+  {
+   "t": 38.88,
+   "out": 40.58,
+   "text": "A similar looking address can refer"
+  },
+  {
+   "t": 40.6,
+   "out": 42.54,
+   "text": "to a completely different property"
+  },
+  {
+   "t": 42.56,
+   "out": 44.3,
+   "text": "and the wrong selection can affect"
+  },
+  {
+   "t": 44.32,
+   "out": 46.38,
+   "text": "all the analysis that follows."
+  },
+  {
+   "t": 46.4,
+   "out": 48.24,
+   "text": "You can also use the separate address"
+  },
+  {
+   "t": 48.26,
+   "out": 50.48,
+   "text": "entry workflow in Investigation."
+  },
+  {
+   "t": 50.5,
+   "out": 53.3,
+   "text": "The goal is accurate property identification,"
+  },
+  {
+   "t": 53.32,
+   "out": 55.94,
+   "text": "not just a successful upload message."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 3.36,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 5.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 7.5,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 7.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.9,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 15.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.56,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 29.32,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 32.9,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 35.76,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 36.64,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 37.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 38.12,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 38.8,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 38.96,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 47.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.92,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 50.78,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 51.25,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 51.67,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 52.09,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 52.58,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

@@ -1,0 +1,296 @@
+{
+	"systeminfo": "WHISPER : VITISAI = 0 | COREML = 0 | OPENVINO = 0 | MTL : EMBED_LIBRARY = 1 | CPU : NEON = 1 | ARM_FMA = 1 | FP16_VA = 1 | MATMUL_INT8 = 1 | DOTPROD = 1 | SME = 1 | ACCELERATE = 1 | OPENMP = 1 | REPACK = 1 | ",
+	"model": {
+		"type": "medium",
+		"multilingual": false,
+		"vocab": 51864,
+		"audio": {
+			"ctx": 1500,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"text": {
+			"ctx": 448,
+			"state": 1024,
+			"head": 16,
+			"layer": 24
+		},
+		"mels": 80,
+		"ftype": 1
+	},
+	"params": {
+		"model": "/Users/cob/.cache/hyperframes/whisper/models/ggml-medium.en.bin",
+		"language": "en",
+		"translate": false
+	},
+	"result": {
+		"language": "en"
+	},
+	"transcription": [
+		{
+			"timestamps": {
+				"from": "00:00:00,000",
+				"to": "00:00:04,860"
+			},
+			"offsets": {
+				"from": 0,
+				"to": 4860
+			},
+			"text": " A school shouldn't feel like five systems stitched together."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:04,860",
+				"to": "00:00:07,200"
+			},
+			"offsets": {
+				"from": 4860,
+				"to": 7200
+			},
+			"text": " It should feel like one."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:07,200",
+				"to": "00:00:15,800"
+			},
+			"offsets": {
+				"from": 7200,
+				"to": 15800
+			},
+			"text": " Meet Edosphere AI, teaching, students, registrar, finance, analytics, connected by design, upload"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:15,800",
+				"to": "00:00:16,800"
+			},
+			"offsets": {
+				"from": 15800,
+				"to": 16800
+			},
+			"text": " a lesson."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:16,800",
+				"to": "00:00:25,160"
+			},
+			"offsets": {
+				"from": 16800,
+				"to": 25160
+			},
+			"text": " AI helps transform it into explanations, narration, questions, quizzes, and learning experiences."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:25,160",
+				"to": "00:00:30,360"
+			},
+			"offsets": {
+				"from": 25160,
+				"to": 30360
+			},
+			"text": " With the teacher in control, meet the adaptive AI tutor."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:30,360",
+				"to": "00:00:32,920"
+			},
+			"offsets": {
+				"from": 30360,
+				"to": 32920
+			},
+			"text": " What is the hypotenuse?"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:32,920",
+				"to": "00:00:37,880"
+			},
+			"offsets": {
+				"from": 32920,
+				"to": 37880
+			},
+			"text": " The longest side, opposite the right angle, let's try it together."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:37,880",
+				"to": "00:00:40,480"
+			},
+			"offsets": {
+				"from": 37880,
+				"to": 40480
+			},
+			"text": " Natural voice conversation."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:40,480",
+				"to": "00:00:45,160"
+			},
+			"offsets": {
+				"from": 40480,
+				"to": 45160
+			},
+			"text": " Adaptive hints and explanations, grounded in the teacher's materials."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:45,160",
+				"to": "00:00:48,360"
+			},
+			"offsets": {
+				"from": 45160,
+				"to": 48360
+			},
+			"text": " In English, Filipino or Taglish."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:48,360",
+				"to": "00:00:54,000"
+			},
+			"offsets": {
+				"from": 48360,
+				"to": 54000
+			},
+			"text": " From enrollment and student records, to finance and academic progress, every part of the student"
+		},
+		{
+			"timestamps": {
+				"from": "00:00:54,000",
+				"to": "00:00:56,560"
+			},
+			"offsets": {
+				"from": 54000,
+				"to": 56560
+			},
+			"text": " journey stays connected."
+		},
+		{
+			"timestamps": {
+				"from": "00:00:56,560",
+				"to": "00:01:00,680"
+			},
+			"offsets": {
+				"from": 56560,
+				"to": 60680
+			},
+			"text": " And across the institution, leaders can see what matters."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:00,680",
+				"to": "00:01:02,800"
+			},
+			"offsets": {
+				"from": 60680,
+				"to": 62800
+			},
+			"text": " Role-based access."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:02,800",
+				"to": "00:01:04,880"
+			},
+			"offsets": {
+				"from": 62800,
+				"to": 64880
+			},
+			"text": " Audit history."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:04,880",
+				"to": "00:01:07,200"
+			},
+			"offsets": {
+				"from": 64880,
+				"to": 67200
+			},
+			"text": " Teacher-governed AI."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:07,200",
+				"to": "00:01:09,920"
+			},
+			"offsets": {
+				"from": 67200,
+				"to": 69920
+			},
+			"text": " Human judgement stays in charge."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:09,920",
+				"to": "00:01:13,960"
+			},
+			"offsets": {
+				"from": 69920,
+				"to": 73960
+			},
+			"text": " This isn't another disconnected school system."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:13,960",
+				"to": "00:01:16,640"
+			},
+			"offsets": {
+				"from": 73960,
+				"to": 76640
+			},
+			"text": " It's one intelligent platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:16,640",
+				"to": "00:01:19,080"
+			},
+			"offsets": {
+				"from": 76640,
+				"to": 79080
+			},
+			"text": " Edosphere AI."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:19,080",
+				"to": "00:01:20,960"
+			},
+			"offsets": {
+				"from": 79080,
+				"to": 80960
+			},
+			"text": " One platform."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:20,960",
+				"to": "00:01:23,360"
+			},
+			"offsets": {
+				"from": 80960,
+				"to": 83360
+			},
+			"text": " Complete school intelligence."
+		},
+		{
+			"timestamps": {
+				"from": "00:01:23,360",
+				"to": "00:01:25,440"
+			},
+			"offsets": {
+				"from": 83360,
+				"to": 85440
+			},
+			"text": " The school, intelligently connected."
+		}
+	]
+}

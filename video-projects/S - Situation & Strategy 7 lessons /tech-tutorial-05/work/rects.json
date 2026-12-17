@@ -1,0 +1,363 @@
+{
+ "wArch": {
+  "plate": "page",
+  "r": [
+   186,
+   753,
+   326,
+   779
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "wHours": {
+  "plate": "page",
+  "r": [
+   689,
+   753,
+   781,
+   779
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "wCap": {
+  "plate": "page",
+  "r": [
+   1161,
+   753,
+   1316,
+   779
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "wTheory": {
+  "plate": "page",
+  "r": [
+   186,
+   784,
+   304,
+   810
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "wConf": {
+  "plate": "page",
+  "r": [
+   335,
+   784,
+   518,
+   810
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "wGrowth": {
+  "plate": "page",
+  "r": [
+   857,
+   784,
+   1005,
+   810
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "whyPara": {
+  "plate": "page",
+  "r": [
+   186,
+   749,
+   1676,
+   814
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "stratHead": {
+  "plate": "page",
+  "r": [
+   184,
+   352,
+   455,
+   446
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   186,
+   350,
+   460,
+   448
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "whoBlock": {
+  "plate": "page",
+  "r": [
+   184,
+   466,
+   822,
+   551
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   186,
+   464,
+   830,
+   548
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "laneHead": {
+  "plate": "page",
+  "r": [
+   186,
+   568,
+   346,
+   600
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   186,
+   562,
+   350,
+   596
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "whyHead": {
+  "plate": "page",
+  "r": [
+   185,
+   699,
+   377,
+   731
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   186,
+   696,
+   380,
+   730
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "howHead": {
+  "plate": "page",
+  "r": [
+   186,
+   831,
+   325,
+   863
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   186,
+   826,
+   330,
+   860
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "fwdBlock": {
+  "plate": "page",
+  "r": [
+   185,
+   1062,
+   980,
+   1147
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   186,
+   1056,
+   1120,
+   1146
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "recTitle": {
+  "plate": "page",
+  "r": [
+   840,
+   1258,
+   1083,
+   1288
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   836,
+   1256,
+   1090,
+   1288
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "wReno": {
+  "plate": "page",
+  "r": [
+   1059,
+   1294,
+   1165,
+   1317
+  ],
+  "snap": "ink",
+  "pad": 5,
+  "approx": [
+   1064,
+   1292,
+   1160,
+   1320
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "recPara": {
+  "plate": "page",
+  "r": [
+   617,
+   1291,
+   1305,
+   1349
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   600,
+   1290,
+   1320,
+   1348
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "overrideText": {
+  "plate": "page",
+  "r": [
+   623,
+   1352,
+   1298,
+   1410
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   600,
+   1354,
+   1320,
+   1402
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "dropdown": {
+  "plate": "page",
+  "r": [
+   799,
+   1468,
+   1124,
+   1510
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 6,
+  "approx": [
+   790,
+   1460,
+   1132,
+   1516
+  ],
+  "hug": true
+ },
+ "btnCoach": {
+  "plate": "page",
+  "r": [
+   846,
+   1528,
+   1077,
+   1575
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   836,
+   1520,
+   1090,
+   1582
+  ],
+  "hug": true
+ },
+ "stepP": {
+  "plate": "page",
+  "r": [
+   388,
+   144,
+   552,
+   200
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "radius": 30,
+  "approx": [
+   395,
+   140,
+   556,
+   205
+  ],
+  "hug": true
+ },
+ "stepS": {
+  "plate": "page",
+  "r": [
+   638,
+   144,
+   785,
+   200
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "radius": 30,
+  "approx": [
+   645,
+   140,
+   785,
+   205
+  ],
+  "hug": true
+ },
+ "stepL": {
+  "plate": "page",
+  "r": [
+   871,
+   144,
+   1016,
+   200
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "radius": 30,
+  "approx": [
+   878,
+   140,
+   1016,
+   205
+  ],
+  "hug": true
+ }
+}

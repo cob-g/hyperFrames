@@ -1,0 +1,1 @@
+{"source": "assets/source/screen-raw.mp4", "crop": [1920, 1080, 0, 0], "plates": {"top0": [0.5, 7.2, 10], "nbraw": [31.0, 43.3, 4], "subraw": [44.5, 54.7, 4], "hybraw": [56.0, 99.0, 4]}, "patches": [], "upscale": 2, "out": "assets/plates"}

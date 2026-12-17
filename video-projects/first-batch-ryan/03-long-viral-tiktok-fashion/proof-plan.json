@@ -1,0 +1,545 @@
+{
+ "title": "Ryan - Viral TikTok fashion (proof-first)",
+ "duration": 481.4,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "music": false,
+ "captions": {
+  "maxWords": 6,
+  "maxChars": 34,
+  "highlight": true,
+  "keywords": [
+   "Vidorra",
+   "Vidorra.io",
+   "Kalodata",
+   "Higgsfield",
+   "Claude",
+   "ChatGPT",
+   "EchoTik",
+   "Cassie",
+   "TikTok",
+   "GMV",
+   "Comfrt"
+  ],
+  "fixes": {
+   "7.50": "7:50",
+   "p.m.": "PM",
+   "duo": "duet"
+  }
+ },
+ "beats": [
+  {
+   "_": "proof in frame 1: the $500 he says + his own phone (TikTok Shop screen, $494) he holds up to the camera as he says it",
+   "type": "payoff",
+   "t": 0,
+   "until": "specifically-0.1",
+   "media": "assets/media/receipt.png",
+   "tags": [
+    "Today",
+    "AI fashion · TikTok"
+   ],
+   "prefix": "$",
+   "to": 500,
+   "countAt": "about-0.08",
+   "countDur": 1.1,
+   "label": {
+    "text": "in commission",
+    "at": "commission"
+   },
+   "pill": {
+    "text": "2-2.5 hours of work",
+    "at": "two to two"
+   },
+   "exit": "flash"
+  },
+  {
+   "type": "chapters",
+   "t": "So in today's video-0.1",
+   "until": "All right, to start off-0.1",
+   "kicker": "In this video",
+   "title": "AI fashion on *TikTok*",
+   "wall": [
+    "assets/media/still-robe.png",
+    "assets/media/still-cassie.png",
+    "assets/media/still-robe-close.png",
+    "assets/media/still-robe.png",
+    "assets/media/still-cassie.png",
+    "assets/media/still-robe-close.png"
+   ],
+   "cards": [
+    {
+     "icon": "globe",
+     "label": "The software",
+     "at": "the software"
+    },
+    {
+     "icon": "search",
+     "label": "Viral products",
+     "at": "viral products"
+    },
+    {
+     "icon": "send",
+     "label": "Post to TikTok",
+     "at": "how I post"
+    }
+   ]
+  },
+  {
+   "type": "point",
+   "t": "All right, to start off-0.1",
+   "until": "the software that I use-0.1",
+   "kicker": "Part 1",
+   "title": "The *software*",
+   "sub": "Vidorra"
+  },
+  {
+   "type": "callout",
+   "t": "This is called Vidorra-0.1",
+   "until": "So on the homepage-0.1",
+   "icon": "globe",
+   "title": "Vidorra.io",
+   "sub": "Sign up for a plan"
+  },
+  {
+   "type": "callout",
+   "t": "dashboard of your TikTok-0.1",
+   "until": "Next, we can go-0.2",
+   "icon": "chart",
+   "title": "Your TikTok dashboard",
+   "sub": "Link TikTok for analytics"
+  },
+  {
+   "type": "point",
+   "t": "Next, we can go to find ideas-0.1",
+   "until": "Over here on the left-0.1",
+   "kicker": "Part 2",
+   "title": "Find viral *products*",
+   "sub": "Daily viral, fresh every morning"
+  },
+  {
+   "_": "8-9 tools -> struck -> one",
+   "type": "stack",
+   "t": "eight or nine different tools-0.1",
+   "until": "And this is a fresh list-0.1",
+   "kicker": "Before Vidorra",
+   "items": [
+    {
+     "text": "Claude + ChatGPT",
+     "icon": "robot",
+     "at": "Claude"
+    },
+    {
+     "text": "Higgsfield",
+     "icon": "sparkle",
+     "at": "Higgsfield"
+    },
+    {
+     "text": "Daily Virals + EchoTik",
+     "icon": "chart",
+     "at": "Daily Virals"
+    },
+    {
+     "text": "Kalodata",
+     "icon": "search",
+     "at": "Kalodata"
+    }
+   ],
+   "note": {
+    "text": "All for one 15-second post",
+    "at": "15 second post"
+   },
+   "strike": {
+    "at": "So Vidorra really simplifies"
+   },
+   "result": {
+    "text": "One tool",
+    "sub": "Vidorra simplifies it",
+    "kicker": "Now",
+    "at": "simplifies"
+   }
+  },
+  {
+   "type": "callout",
+   "t": "fresh list-0.1",
+   "until": "The nice thing-0.1",
+   "icon": "clock",
+   "title": "Fresh every morning",
+   "sub": "Top products + trending videos"
+  },
+  {
+   "type": "callout",
+   "t": "filtered already-0.1",
+   "until": "heavily saturated>+0.2",
+   "icon": "layers",
+   "title": "Filtered for saturation",
+   "sub": "Over-saturated products filtered out"
+  },
+  {
+   "type": "callout",
+   "t": "these are the top three-0.1",
+   "until": "So it's telling me-0.1",
+   "icon": "trophy",
+   "title": "Top 3 today",
+   "sub": "#1: double-sided fleece robe"
+  },
+  {
+   "type": "callout",
+   "t": "14 creators-0.1",
+   "until": "So you can see it's starting-0.1",
+   "icon": "user",
+   "title": "14 creators selling it today",
+   "sub": "Reviews · stock · GMV · videos"
+  },
+  {
+   "type": "callout",
+   "t": "This all time-0.1",
+   "until": "And that could just mean-0.1",
+   "icon": "play",
+   "title": "156M views all time",
+   "sub": "Fewer creators now = your opening"
+  },
+  {
+   "type": "point",
+   "t": "create a video on this-0.1",
+   "until": "i all i-0.05",
+   "kicker": "Part 3",
+   "title": "Make the *video*",
+   "sub": "Motion control or AI video"
+  },
+  {
+   "type": "callout",
+   "t": "motion control it-0.1",
+   "until": "or I could just simply-0.1",
+   "icon": "phone",
+   "title": "Option 1 · Motion control",
+   "sub": "Film yourself, swap in your AI character"
+  },
+  {
+   "type": "callout",
+   "t": "or I could just simply-0.05",
+   "until": "Let's use for this example-0.1",
+   "icon": "sparkle",
+   "title": "Option 2 · AI video",
+   "sub": "Either one works"
+  },
+  {
+   "type": "tip",
+   "t": "I don't have a robe-0.1",
+   "until": "We're going to say what should happen-0.1",
+   "kicker": "Tip",
+   "title": "Wear what you sell",
+   "cols": [
+    "You film",
+    "AI makes"
+   ],
+   "rows": [
+    {
+     "from": "jacket",
+     "to": "jacket",
+     "label": "Bathrobe",
+     "at": "wear a bathrobe"
+    },
+    {
+     "from": "hoodie",
+     "to": "hoodie",
+     "label": "Sweatshirt",
+     "at": "do a sweatshirt"
+    },
+    {
+     "from": "shirt",
+     "to": "shirt",
+     "label": "T-shirt",
+     "at": "t-shirt"
+    }
+   ]
+  },
+  {
+   "type": "prompt",
+   "t": "We're going to say what should happen-0.1",
+   "until": "And then we're going to replace-0.1",
+   "kicker": "Directions",
+   "icon": "sparkle",
+   "words": [
+    {
+     "text": "replace",
+     "at": "replace"
+    },
+    {
+     "text": "the",
+     "at": "the person"
+    },
+    {
+     "text": "person",
+     "at": "person"
+    },
+    {
+     "text": "in",
+     "at": "at clip-0.1"
+    },
+    {
+     "text": "@clip1",
+     "at": "clip one",
+     "chip": true
+    },
+    {
+     "text": "with",
+     "at": "with at"
+    },
+    {
+     "text": "@character",
+     "at": "character",
+     "chip": true
+    }
+   ],
+   "notes": [
+    {
+     "token": "@clip1",
+     "text": " = me, filmed on my phone",
+     "at": "which is going to be myself"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "And then we're going to replace-0.1",
+   "until": "So I'm going to choose a clip-0.1",
+   "icon": "user",
+   "title": "Cassie + the fleece robe",
+   "sub": "Scene: my room, natural"
+  },
+  {
+   "type": "callout",
+   "t": "film on phone-0.1",
+   "until": "You can see that it says-0.1",
+   "icon": "phone",
+   "title": "Film on phone",
+   "sub": "Scan the QR code"
+  },
+  {
+   "type": "callout",
+   "t": "good lighting-0.1",
+   "until": "Once I have the video done-0.1",
+   "icon": "star",
+   "title": "Good, natural light",
+   "sub": "Not a dark, shadowy spot"
+  },
+  {
+   "type": "callout",
+   "t": "click use video-0.1",
+   "until": "Let's give it a minute-0.1",
+   "icon": "send",
+   "title": "Sent straight to Vidorra",
+   "sub": "Phone → the editor"
+  },
+  {
+   "type": "callout",
+   "t": "Let's give it a minute-0.1",
+   "until": "So if I were taking-0.1",
+   "icon": "clock",
+   "title": "About a minute",
+   "sub": "to generate"
+  },
+  {
+   "type": "checklist",
+   "t": "Take a watch-0.1",
+   "until": "One thing i want to point out-0.1",
+   "title": "The realism",
+   "items": [
+    {
+     "text": "Pulling the string",
+     "icon": "star",
+     "at": "pulling up on the string"
+    },
+    {
+     "text": "Fabric twills",
+     "icon": "shirt",
+     "at": "little twills"
+    },
+    {
+     "text": "Hands + nails",
+     "icon": "user",
+     "at": "hands nails"
+    },
+    {
+     "text": "Freckles",
+     "icon": "star",
+     "at": "freckles"
+    },
+    {
+     "text": "Backdrop",
+     "icon": "image",
+     "at": "backdrop"
+    }
+   ]
+  },
+  {
+   "type": "callout",
+   "t": "this sort of style works-0.1",
+   "until": "So now the nice thing-0.2",
+   "icon": "image",
+   "title": "Messy works",
+   "sub": "A perfect setup doesn't look real"
+  },
+  {
+   "type": "point",
+   "t": "So now the nice thing about Vidorra-0.1",
+   "until": "is there's a couple-0.0",
+   "kicker": "Part 4",
+   "title": "Post to *TikTok*",
+   "sub": "Without opening TikTok"
+  },
+  {
+   "type": "callout",
+   "t": "set who sees this video-0.1",
+   "until": "I can disclose-0.1",
+   "icon": "user",
+   "title": "Who sees it",
+   "sub": "Everyone · friends · only me"
+  },
+  {
+   "type": "callout",
+   "t": "five seconds-0.1",
+   "until": "That to me has been-0.1",
+   "icon": "bolt",
+   "title": "Posted in 5 seconds",
+   "sub": "Without opening TikTok"
+  },
+  {
+   "type": "callout",
+   "t": "dump all of these into drafts-0.1",
+   "until": "Let me just show you-0.2",
+   "icon": "layers",
+   "title": "Drafts",
+   "sub": "Post on your own time"
+  },
+  {
+   "type": "point",
+   "t": "Let me just show you guys the editing-0.1",
+   "until": "So let's say I didn't-0.1",
+   "kicker": "Part 5",
+   "title": "Edit + *schedule*",
+   "sub": "Split, auto cut, captions, calendar"
+  },
+  {
+   "type": "callout",
+   "t": "split this-0.1",
+   "until": "Now it can also auto cut-0.1",
+   "icon": "film",
+   "title": "Split + delete",
+   "sub": "Start on the action"
+  },
+  {
+   "type": "callout",
+   "t": "Now it can also auto cut-0.1",
+   "until": "I can also add captions-0.1",
+   "icon": "bolt",
+   "title": "Auto cut",
+   "sub": "Natural · short · snappy"
+  },
+  {
+   "type": "callout",
+   "t": "And then the safe zone-0.1",
+   "until": "So on calendar-0.1",
+   "icon": "shield",
+   "title": "TikTok Shop safe zone",
+   "sub": "Built in for captions"
+  },
+  {
+   "type": "callout",
+   "t": "So on calendar-0.1",
+   "until": "Make sure you go ahead-0.15",
+   "icon": "clock",
+   "title": "Calendar",
+   "sub": "Schedule posts ahead"
+  },
+  {
+   "type": "callout",
+   "t": "Make sure you go ahead and subscribe-0.1",
+   "until": "I will be doing-0.1",
+   "icon": "play",
+   "title": "Subscribe",
+   "sub": "Full tutorials coming"
+  },
+  {
+   "_": "callback to the chapter cards",
+   "type": "recap",
+   "t": "I will be doing-0.1",
+   "until": "Click the link-0.15",
+   "top": 130,
+   "items": [
+    {
+     "label": "AI content",
+     "icon": "sparkle"
+    },
+    {
+     "label": "Viral products",
+     "icon": "search"
+    },
+    {
+     "label": "Post to TikTok",
+     "icon": "send"
+    }
+   ],
+   "active": {
+    "at": "how to find viral products",
+    "index": 1
+   }
+  },
+  {
+   "type": "callout",
+   "t": "We have a free Discord-0.1",
+   "until": "And we also are running-0.1",
+   "icon": "user",
+   "title": "Free Discord",
+   "sub": "Free prompting + video generations"
+  },
+  {
+   "type": "callout",
+   "t": "running a 30-0.1",
+   "until": "December 24th.>",
+   "icon": "dollar",
+   "title": "30% off Vidorra",
+   "sub": "Flash sale until December 24th"
+  },
+  {
+   "type": "endslate",
+   "t": "December 24th.>+0.3",
+   "kicker": "Viral TikTok fashion",
+   "title": "Thanks for watching"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   96,
+   66,
+   1594,
+   897
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "punch": {
+  "screen": 1,
+  "cam": 1.08
+ },
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 202,
+  "margin": 23,
+  "shape": "circle",
+  "radius": 101,
+  "face": [
+   101,
+   101,
+   202
+  ],
+  "ring": false,
+  "glow": "edge",
+  "states": []
+ },
+ "_": "Ryan batch 1 / video 03 'Viral TikTok fashion' (13:46 raw -> ~8:01): proof-first. Cold open = his own line 'I've already made about $500 in commission, working roughly two to two and a half hours today...' (date + greeting cut); chapters from his agenda; numbered spine Part 1-5. Cut decisions: work/CUT-REVIEW.md.",
+ "fadeOut": 0.95
+}

@@ -1,0 +1,60 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Ito",
+   "start": 0.6,
+   "end": 0.6
+  },
+  {
+   "text": "yung",
+   "start": 0.6,
+   "end": 0.85
+  },
+  {
+   "text": "tipo",
+   "start": 0.85,
+   "end": 1.26
+  },
+  {
+   "text": "na",
+   "start": 1.26,
+   "end": 1.58
+  },
+  {
+   "text": "pag",
+   "start": 1.58,
+   "end": 1.89
+  },
+  {
+   "text": "nagsaserve",
+   "start": 1.89,
+   "end": 2.94
+  },
+  {
+   "text": "ka,",
+   "start": 2.94,
+   "end": 3.3
+  },
+  {
+   "text": "hindi",
+   "start": 3.58,
+   "end": 3.67
+  },
+  {
+   "text": "sa",
+   "start": 3.67,
+   "end": 3.82
+  },
+  {
+   "text": "malayuan.",
+   "start": 3.82,
+   "end": 4.68
+  },
+  {
+   "text": "Malapitan.",
+   "start": 5.62,
+   "end": 6.34
+  }
+ ]
+}

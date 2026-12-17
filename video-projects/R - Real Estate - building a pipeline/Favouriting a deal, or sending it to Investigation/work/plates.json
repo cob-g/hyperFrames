@@ -1,0 +1,7 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [1920, 1080, 0, 0],
+ "plates": { "card": [0.3, 6.9, 4], "mpraw": [41.0, 56.3, 1], "inv": [88.0, 138.0, 1] },
+ "patches": [ {"plate": "inv", "fill": [1540, 14, 1712, 80], "colorAt": [1525, 46], "why": "account name and avatar"} ],
+ "upscale": 2, "out": "assets/plates"
+}

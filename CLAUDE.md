@@ -22,6 +22,23 @@ For one stage, load the matching local skill:
 | --- | --- |
 | Reels, Shorts, and short advertisements | `short-form-edit` |
 | Existing May Shorts example maintenance | `short-form-video` |
+| Music-driven hype edits with masked transitions | `hype-mask-edit` |
+| Cinematic hero-voice game highlights with time-stops | `timestop-montage` |
+| Break down a reference video's editing and energy | `analyze-reference` |
+| Concise event films with minimal graphics and the simplicity style | `simplicity` |
+| AI-generated (or phone) fashion / lifestyle UGC clips into the approved Midnight V4 fit-check reel: beat-grid jump cuts, flash drop, zoom-whips, tilt-down vertical whip, photo freeze, fit-check stickers, double-tap hearts, "rate the fit" prompt, original R&B-trap song; plan + build + song + mix + QA | `ai-ugc-editing-style` |
+| Box-flash editorial captions for sermons, church media, and talking clips | `church-text-effect` |
+| Sermon and church reels in the approved church editing recipe (box-flash captions, paper glimpses, designed bed) | `church-editing-style-improve` |
+| SaaS / software tutorials from a screen recording + voiceover (framed recording, cursor-free plates, camera push-ins, rings on the named word, step labels, recap) | `technology-tut-editing-style` |
+| Full-screen v2 of the SaaS tutorial style (recording fills the screen, no header, side margins cropped; rings hug the real buttons; calm camera, rare gentle zooms); also avatar / presenter lessons (talking bubble, no music) | `technology-tut-editing-style-v2` |
+| The client-approved v5 Proptix lesson (silent cover still, navy opener cards, tutorial pages, navy caption pill, Australian VO, no music) on new content | `proptix-editing-v5` |
+| Screen-recording walkthroughs with a facecam bubble, word-by-word captions, dark/gold counters, progress bars and callouts, one sound per element (the Ryan style; one run reproduces the approved Classic edit: media prep + a QA check layer) | `ryan-skills` |
+| Vertical Shorts / Reels / TikTok in the Ryan style, the owner-approved split stage (app on top through a virtual camera, big word captions, his face as a large circle below; full-frame face hook + payoff; "COMMENT <word>" end card; cut + clip tool + prep + QA) | `ryan-reels` |
+| Creative Elevation of the Ryan style: one persistent world ("The Gold Line"), camera-as-edit storytelling, career to scale, push through a station into the app; no music | `ryan-creative-elevation` |
+| Ryan style in 3D ("depth"): app swings away like a door, carousels, odometer, split-flap, dominoes, flip-over cards; with a QA error-check script | `ryan-depth-style` |
+| Classic + depth Ryan styles merged ("the glass and the room": notes on the app in Classic, story objects in depth, light-on-glass transitions) | `combined` |
+| Proof-first edit from raw footage, the owner-approved Ryan 02 v4 recipe: combined's look on the structure of a creative benchmark (GaryVee, studied not copied): claim from its first word, numbered point cards, every typing moment as a big prompt bar, key-word captions, face-centre close ending on his last line, HD face, preview clips before the 10 Mbps render, packaging | `proof-first` |
+| The "Inside Proptix" ~10-min Australian marketing film (One Street. One Thread.: cyan thread, Sam + photo-real 14 Banksia Street, blonde host not Sage, evidence tags), built in parallel Orca Codex workers with temp voice, ducked bed, word captions, join QA | `inside-proptix` |
 | New motion-graphics video from a brief | `make-a-video` |
 | Website-inspired compositions | `website-to-hyperframes` |
 | Full raw-video edit | `edit-video` |
@@ -34,6 +51,7 @@ For one stage, load the matching local skill:
 | Preview, lint, and rendering | `hyperframes-cli` |
 | Timeline animation | `gsap` |
 | Install HyperFrames catalog blocks | `hyperframes-registry` |
+| Music, local sound effects, ducking and soundtrack finishing | `sound-design` |
 
 Before a creative session read `MOTION_PHILOSOPHY.md` and the project's DESIGN.md.
 The philosophy's fast sizzle pacing is a style reference. Give educational speech

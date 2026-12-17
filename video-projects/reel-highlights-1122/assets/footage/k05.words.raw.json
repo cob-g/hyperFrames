@@ -1,0 +1,90 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Alam",
+   "start": 0.567,
+   "end": 0.887
+  },
+  {
+   "text": "mo",
+   "start": 0.887,
+   "end": 1.077
+  },
+  {
+   "text": "kung",
+   "start": 1.077,
+   "end": 1.367
+  },
+  {
+   "text": "ano",
+   "start": 1.367,
+   "end": 1.637
+  },
+  {
+   "text": "yung",
+   "start": 1.637,
+   "end": 1.807
+  },
+  {
+   "text": "dapat",
+   "start": 1.807,
+   "end": 2.217
+  },
+  {
+   "text": "mong",
+   "start": 2.217,
+   "end": 2.537
+  },
+  {
+   "text": "gawin,",
+   "start": 2.537,
+   "end": 3.117
+  },
+  {
+   "text": "pero",
+   "start": 3.117,
+   "end": 3.447
+  },
+  {
+   "text": "hindi",
+   "start": 3.447,
+   "end": 3.807
+  },
+  {
+   "text": "mo",
+   "start": 3.807,
+   "end": 3.967
+  },
+  {
+   "text": "ginagawa,",
+   "start": 3.967,
+   "end": 4.807
+  },
+  {
+   "text": "that",
+   "start": 4.807,
+   "end": 6.157
+  },
+  {
+   "text": "is",
+   "start": 6.157,
+   "end": 7.027
+  },
+  {
+   "text": "sin",
+   "start": 7.027,
+   "end": 7.247
+  },
+  {
+   "text": "of",
+   "start": 7.247,
+   "end": 7.607
+  },
+  {
+   "text": "omission.",
+   "start": 7.607,
+   "end": 7.807
+  }
+ ]
+}

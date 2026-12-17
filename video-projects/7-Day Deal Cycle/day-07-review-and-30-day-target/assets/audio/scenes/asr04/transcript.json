@@ -1,0 +1,572 @@
+[
+  {
+    "text": "Here",
+    "start": 0.15,
+    "end": 0.32
+  },
+  {
+    "text": "is",
+    "start": 0.32,
+    "end": 0.5
+  },
+  {
+    "text": "the",
+    "start": 0.5,
+    "end": 0.72
+  },
+  {
+    "text": "structure",
+    "start": 0.72,
+    "end": 1.39
+  },
+  {
+    "text": "we're",
+    "start": 1.43,
+    "end": 1.82
+  },
+  {
+    "text": "going",
+    "start": 1.82,
+    "end": 2.06
+  },
+  {
+    "text": "to",
+    "start": 2.2,
+    "end": 2.27
+  },
+  {
+    "text": "use.",
+    "start": 2.28,
+    "end": 2.88
+  },
+  {
+    "text": "First,",
+    "start": 3.03,
+    "end": 3.39
+  },
+  {
+    "text": "review",
+    "start": 3.39,
+    "end": 3.74
+  },
+  {
+    "text": "the",
+    "start": 3.85,
+    "end": 3.94
+  },
+  {
+    "text": "actual",
+    "start": 4.05,
+    "end": 4.49
+  },
+  {
+    "text": "evidence",
+    "start": 4.49,
+    "end": 4.92
+  },
+  {
+    "text": "you",
+    "start": 5.08,
+    "end": 5.15
+  },
+  {
+    "text": "have",
+    "start": 5.16,
+    "end": 5.59
+  },
+  {
+    "text": "gathered.",
+    "start": 6,
+    "end": 6.24
+  },
+  {
+    "text": "Second,",
+    "start": 6.81,
+    "end": 6.96
+  },
+  {
+    "text": "assign",
+    "start": 6.96,
+    "end": 7.4
+  },
+  {
+    "text": "a",
+    "start": 7.4,
+    "end": 7.42
+  },
+  {
+    "text": "current",
+    "start": 7.54,
+    "end": 7.98
+  },
+  {
+    "text": "status",
+    "start": 8,
+    "end": 8.4
+  },
+  {
+    "text": "to",
+    "start": 8.4,
+    "end": 8.53
+  },
+  {
+    "text": "each",
+    "start": 8.6,
+    "end": 8.84
+  },
+  {
+    "text": "property",
+    "start": 8.84,
+    "end": 9.32
+  },
+  {
+    "text": "in",
+    "start": 9.32,
+    "end": 9.49
+  },
+  {
+    "text": "your",
+    "start": 9.49,
+    "end": 9.52
+  },
+  {
+    "text": "pipeline,",
+    "start": 9.52,
+    "end": 10.56
+  },
+  {
+    "text": "based",
+    "start": 10.56,
+    "end": 10.72
+  },
+  {
+    "text": "on",
+    "start": 10.81,
+    "end": 10.87
+  },
+  {
+    "text": "what",
+    "start": 10.87,
+    "end": 11.01
+  },
+  {
+    "text": "the",
+    "start": 11.06,
+    "end": 11.18
+  },
+  {
+    "text": "evidence",
+    "start": 11.18,
+    "end": 11.54
+  },
+  {
+    "text": "supports.",
+    "start": 12.06,
+    "end": 12.56
+  },
+  {
+    "text": "Third,",
+    "start": 12.71,
+    "end": 12.99
+  },
+  {
+    "text": "choose",
+    "start": 13.06,
+    "end": 13.29
+  },
+  {
+    "text": "your",
+    "start": 13.36,
+    "end": 13.62
+  },
+  {
+    "text": "main",
+    "start": 13.62,
+    "end": 13.87
+  },
+  {
+    "text": "blocker",
+    "start": 13.87,
+    "end": 14.31
+  },
+  {
+    "text": "and",
+    "start": 14.31,
+    "end": 14.5
+  },
+  {
+    "text": "separate",
+    "start": 14.5,
+    "end": 14.72
+  },
+  {
+    "text": "the",
+    "start": 14.84,
+    "end": 15.19
+  },
+  {
+    "text": "action",
+    "start": 15.19,
+    "end": 15.57
+  },
+  {
+    "text": "you",
+    "start": 15.69,
+    "end": 15.76
+  },
+  {
+    "text": "control",
+    "start": 15.76,
+    "end": 15.92
+  },
+  {
+    "text": "from",
+    "start": 15.92,
+    "end": 16.53
+  },
+  {
+    "text": "information",
+    "start": 16.53,
+    "end": 17.09
+  },
+  {
+    "text": "you",
+    "start": 17.18,
+    "end": 17.39
+  },
+  {
+    "text": "are",
+    "start": 17.55,
+    "end": 17.68
+  },
+  {
+    "text": "waiting",
+    "start": 17.9,
+    "end": 18.27
+  },
+  {
+    "text": "on.",
+    "start": 18.37,
+    "end": 18.84
+  },
+  {
+    "text": "Fourth,",
+    "start": 19.25,
+    "end": 19.38
+  },
+  {
+    "text": "choose",
+    "start": 19.38,
+    "end": 19.7
+  },
+  {
+    "text": "one",
+    "start": 19.81,
+    "end": 19.9
+  },
+  {
+    "text": "measurable",
+    "start": 19.99,
+    "end": 20.67
+  },
+  {
+    "text": "30-day",
+    "start": 20.67,
+    "end": 21.34
+  },
+  {
+    "text": "outcome",
+    "start": 21.34,
+    "end": 21.82
+  },
+  {
+    "text": "that",
+    "start": 21.97,
+    "end": 22.09
+  },
+  {
+    "text": "fits",
+    "start": 22.09,
+    "end": 22.2
+  },
+  {
+    "text": "your",
+    "start": 22.35,
+    "end": 22.63
+  },
+  {
+    "text": "circumstances",
+    "start": 22.81,
+    "end": 23.37
+  },
+  {
+    "text": "and",
+    "start": 23.51,
+    "end": 23.72
+  },
+  {
+    "text": "strategy.",
+    "start": 23.72,
+    "end": 24.51
+  },
+  {
+    "text": "Fifth,",
+    "start": 24.72,
+    "end": 25.1
+  },
+  {
+    "text": "set",
+    "start": 25.1,
+    "end": 25.29
+  },
+  {
+    "text": "a",
+    "start": 25.37,
+    "end": 25.4
+  },
+  {
+    "text": "practical",
+    "start": 25.4,
+    "end": 26.1
+  },
+  {
+    "text": "weekly",
+    "start": 26.1,
+    "end": 26.54
+  },
+  {
+    "text": "rhythm",
+    "start": 26.56,
+    "end": 26.73
+  },
+  {
+    "text": "and",
+    "start": 26.84,
+    "end": 27.27
+  },
+  {
+    "text": "save",
+    "start": 27.27,
+    "end": 27.69
+  },
+  {
+    "text": "the",
+    "start": 27.69,
+    "end": 27.81
+  },
+  {
+    "text": "first,",
+    "start": 27.81,
+    "end": 28.35
+  },
+  {
+    "text": "next",
+    "start": 28.53,
+    "end": 28.66
+  },
+  {
+    "text": "action.",
+    "start": 28.66,
+    "end": 29.44
+  },
+  {
+    "text": "You",
+    "start": 29.59,
+    "end": 29.6
+  },
+  {
+    "text": "may",
+    "start": 29.6,
+    "end": 29.76
+  },
+  {
+    "text": "find",
+    "start": 29.94,
+    "end": 29.97
+  },
+  {
+    "text": "that",
+    "start": 29.97,
+    "end": 30.17
+  },
+  {
+    "text": "some",
+    "start": 30.25,
+    "end": 30.3
+  },
+  {
+    "text": "parts",
+    "start": 30.41,
+    "end": 30.66
+  },
+  {
+    "text": "of",
+    "start": 30.66,
+    "end": 30.77
+  },
+  {
+    "text": "the",
+    "start": 30.77,
+    "end": 30.93
+  },
+  {
+    "text": "process",
+    "start": 30.93,
+    "end": 31.31
+  },
+  {
+    "text": "need",
+    "start": 31.31,
+    "end": 31.5
+  },
+  {
+    "text": "repeating",
+    "start": 31.5,
+    "end": 31.65
+  },
+  {
+    "text": "before",
+    "start": 31.72,
+    "end": 32.33
+  },
+  {
+    "text": "a",
+    "start": 32.33,
+    "end": 32.38
+  },
+  {
+    "text": "promising",
+    "start": 32.57,
+    "end": 32.8
+  },
+  {
+    "text": "deal",
+    "start": 32.88,
+    "end": 32.98
+  },
+  {
+    "text": "emerges.",
+    "start": 33.41,
+    "end": 34.24
+  },
+  {
+    "text": "That",
+    "start": 34.39,
+    "end": 34.5
+  },
+  {
+    "text": "is",
+    "start": 34.5,
+    "end": 34.74
+  },
+  {
+    "text": "normal.",
+    "start": 34.74,
+    "end": 35.24
+  },
+  {
+    "text": "A",
+    "start": 35.24,
+    "end": 35.67
+  },
+  {
+    "text": "repeatable",
+    "start": 35.67,
+    "end": 35.92
+  },
+  {
+    "text": "research",
+    "start": 35.92,
+    "end": 36.3
+  },
+  {
+    "text": "and",
+    "start": 36.42,
+    "end": 36.6
+  },
+  {
+    "text": "decision",
+    "start": 36.6,
+    "end": 37.1
+  },
+  {
+    "text": "process",
+    "start": 37.1,
+    "end": 37.38
+  },
+  {
+    "text": "is",
+    "start": 37.52,
+    "end": 37.65
+  },
+  {
+    "text": "far",
+    "start": 37.65,
+    "end": 37.83
+  },
+  {
+    "text": "more",
+    "start": 37.83,
+    "end": 38.08
+  },
+  {
+    "text": "useful",
+    "start": 38.37,
+    "end": 38.45
+  },
+  {
+    "text": "than",
+    "start": 38.45,
+    "end": 38.6
+  },
+  {
+    "text": "moving",
+    "start": 38.6,
+    "end": 39.05
+  },
+  {
+    "text": "on",
+    "start": 39.05,
+    "end": 39.21
+  },
+  {
+    "text": "with",
+    "start": 39.21,
+    "end": 39.44
+  },
+  {
+    "text": "unanswered",
+    "start": 39.44,
+    "end": 40.14
+  },
+  {
+    "text": "questions",
+    "start": 40.64,
+    "end": 40.83
+  },
+  {
+    "text": "simply",
+    "start": 40.83,
+    "end": 41.2
+  },
+  {
+    "text": "to",
+    "start": 41.32,
+    "end": 41.44
+  },
+  {
+    "text": "tick",
+    "start": 41.44,
+    "end": 41.73
+  },
+  {
+    "text": "a",
+    "start": 41.73,
+    "end": 41.77
+  },
+  {
+    "text": "box.",
+    "start": 41.84,
+    "end": 42.28
+  }
+]

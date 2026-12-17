@@ -1,0 +1,54 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "asr13/transcript.json",
+ "words": [
+  {
+   "text": "Great",
+   "start": 0.41,
+   "end": 0.73,
+   "nucleus": 0.57
+  },
+  {
+   "text": "work.",
+   "start": 0.79,
+   "end": 1.11,
+   "nucleus": 0.85
+  },
+  {
+   "text": "I'll",
+   "start": 1.77,
+   "end": 1.87,
+   "nucleus": 1.77
+  },
+  {
+   "text": "see",
+   "start": 1.91,
+   "end": 2.05,
+   "nucleus": 1.97
+  },
+  {
+   "text": "you",
+   "start": 2.09,
+   "end": 2.21,
+   "nucleus": 2.09
+  },
+  {
+   "text": "in",
+   "start": 2.37,
+   "end": 2.43,
+   "nucleus": 2.37
+  },
+  {
+   "text": "lesson",
+   "start": 2.49,
+   "end": 2.77,
+   "nucleus": 2.55
+  },
+  {
+   "text": "two.",
+   "start": 2.85,
+   "end": 3.05,
+   "nucleus": 3.03
+  }
+ ]
+}

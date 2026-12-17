@@ -1,0 +1,604 @@
+{
+  "duration": 402.23,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Lesson 04 · Fund",
+      "headline": "A practical *coaching* lesson",
+      "exitAt": 29.38
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 30.13,
+      "kicker": "By the end of this session",
+      "headline": "Explain, apply, *record*",
+      "exitAt": 60.94
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 62.19,
+      "kicker": "Cash, not equity",
+      "headline": "Equity is not *cash*",
+      "exitAt": 96.76
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 97.51,
+      "kicker": "Sources and uses",
+      "headline": "Two sides, *matched to dates*",
+      "exitAt": 131.62
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 132.37,
+      "kicker": "Lender requirements",
+      "headline": "Borrower *and* project",
+      "exitAt": 165.48
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 166.23,
+      "kicker": "Finance cost",
+      "headline": "More than *the rate*",
+      "exitAt": 199.06
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 199.81,
+      "kicker": "Worked example",
+      "headline": "Find the *funding gap*",
+      "exitAt": 234.28
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 235.03,
+      "kicker": "Capital options",
+      "headline": "Cost, risk and *control*",
+      "exitAt": 268.06
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 268.81,
+      "kicker": "Lender pack",
+      "headline": "Easy to *assess*",
+      "exitAt": 302.76
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 303.51,
+      "kicker": "Approval",
+      "headline": "A process, not *one call*",
+      "exitAt": 337.33
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 338.08,
+      "kicker": "Delivery-ready?",
+      "headline": "Reconcile *before* Deliver",
+      "exitAt": 367.49
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "outro",
+      "start": 368.74,
+      "exitAt": 395.28
+    },
+    {
+      "id": "ch13",
+      "num": 11,
+      "type": "endcard",
+      "start": 396.03,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 3.13,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 3.53,
+      "what": "ch01 headline \"A practical coaching lesson\""
+    },
+    {
+      "t": 11.8,
+      "what": "ch01-b1 in #ov0"
+    },
+    {
+      "t": 13.1,
+      "what": "ch01-b1 in #ov1"
+    },
+    {
+      "t": 14.54,
+      "what": "ch01-b1 in #ov2"
+    },
+    {
+      "t": 18.07,
+      "what": "ch01-b2 clears the stage"
+    },
+    {
+      "t": 18.52,
+      "what": "ch01-b2 meter \"A repeatable decision process\""
+    },
+    {
+      "t": 22.2,
+      "what": "ch01-b2 meter \"Rushing into a transaction\""
+    },
+    {
+      "t": 29.38,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 30.98,
+      "what": "ch02 headline \"Explain, apply, record\""
+    },
+    {
+      "t": 32.94,
+      "what": "ch02-b1 row \"Explain the Fund decision\""
+    },
+    {
+      "t": 36.08,
+      "what": "ch02-b1 row \"Apply the checks to an opportunity\""
+    },
+    {
+      "t": 40.44,
+      "what": "ch02-b1 row \"Produce a clear record\""
+    },
+    {
+      "t": 48.87,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 49.32,
+      "what": "ch02-b2 row \"What do I have evidence for?\""
+    },
+    {
+      "t": 51.6,
+      "what": "ch02-b2 row \"What am I still assuming?\""
+    },
+    {
+      "t": 53.28,
+      "what": "ch02-b2 row \"What is my next concrete action?\""
+    },
+    {
+      "t": 55.58,
+      "what": "ch02-b3 callout"
+    },
+    {
+      "t": 60.94,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 61.54,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 62.89,
+      "what": "ch03 headline \"Equity is not cash\""
+    },
+    {
+      "t": 63.66,
+      "what": "ch03-b1 card \"Substantial paper equity\""
+    },
+    {
+      "t": 70.38,
+      "what": "ch03-b2 card \"A broker's early estimate\""
+    },
+    {
+      "t": 78.86,
+      "what": "ch03-b3 chip \"Deposit\""
+    },
+    {
+      "t": 79.86,
+      "what": "ch03-b3 chip \"Stamp duty\""
+    },
+    {
+      "t": 80.96,
+      "what": "ch03-b3 chip \"Settlement\""
+    },
+    {
+      "t": 82,
+      "what": "ch03-b3 chip \"Works\""
+    },
+    {
+      "t": 82.94,
+      "what": "ch03-b3 chip \"Interest\""
+    },
+    {
+      "t": 83.82,
+      "what": "ch03-b3 chip \"Unexpected\""
+    },
+    {
+      "t": 85.86,
+      "what": "ch03-b4 callout"
+    },
+    {
+      "t": 96.76,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 98.36,
+      "what": "ch04 headline \"Two sides, matched to dates\""
+    },
+    {
+      "t": 100.7,
+      "what": "ch04-b1 card \"Every cash requirement\""
+    },
+    {
+      "t": 110.78,
+      "what": "ch04-b2 card \"Funds that pay them\""
+    },
+    {
+      "t": 121.02,
+      "what": "ch04-b3 callout"
+    },
+    {
+      "t": 131.62,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 133.22,
+      "what": "ch05 headline \"Borrower and project\""
+    },
+    {
+      "t": 137.06,
+      "what": "ch05-b1 chip \"Income and liabilities\""
+    },
+    {
+      "t": 138.92,
+      "what": "ch05-b1 chip \"Entity\""
+    },
+    {
+      "t": 140.36,
+      "what": "ch05-b1 chip \"Valuations\""
+    },
+    {
+      "t": 141.58,
+      "what": "ch05-b1 chip \"Feasibility\""
+    },
+    {
+      "t": 143.06,
+      "what": "ch05-b2 chip \"Planning status\""
+    },
+    {
+      "t": 145.06,
+      "what": "ch05-b2 chip \"Fixed-price build\""
+    },
+    {
+      "t": 146.3,
+      "what": "ch05-b2 chip \"Contractor\""
+    },
+    {
+      "t": 147.76,
+      "what": "ch05-b2 chip \"Security and guarantees\""
+    },
+    {
+      "t": 153.18,
+      "what": "ch05-b3 card \"100% of every cost, in one payment\""
+    },
+    {
+      "t": 160.02,
+      "what": "ch05-b4 callout"
+    },
+    {
+      "t": 165.48,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 167.08,
+      "what": "ch06 headline \"More than the rate\""
+    },
+    {
+      "t": 169.52,
+      "what": "ch06-b1 chip \"Establishment\""
+    },
+    {
+      "t": 170.94,
+      "what": "ch06-b1 chip \"Valuation\""
+    },
+    {
+      "t": 172.16,
+      "what": "ch06-b1 chip \"Lender legal\""
+    },
+    {
+      "t": 173.3,
+      "what": "ch06-b1 chip \"Ongoing\""
+    },
+    {
+      "t": 174.26,
+      "what": "ch06-b1 chip \"Line\""
+    },
+    {
+      "t": 174.56,
+      "what": "ch06-b1 chip \"Exit\""
+    },
+    {
+      "t": 176.62,
+      "what": "ch06-b2 card \"Interest on drawn balances, or structured differently\""
+    },
+    {
+      "t": 184.5,
+      "what": "ch06-b3 card \"Three more months: more interest, a later exit\""
+    },
+    {
+      "t": 192.14,
+      "what": "ch06-b4 callout"
+    },
+    {
+      "t": 199.06,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 200.66,
+      "what": "ch07 headline \"Find the funding gap\""
+    },
+    {
+      "t": 202.04,
+      "what": "ch07-b1 row \"Cash uses\""
+    },
+    {
+      "t": 205.66,
+      "what": "ch07-b1 row \"Operator contribution\""
+    },
+    {
+      "t": 208.84,
+      "what": "ch07-b1 row \"Potential facility\""
+    },
+    {
+      "t": 212.24,
+      "what": "ch07-b1 row \"Identified sources\""
+    },
+    {
+      "t": 215.7,
+      "what": "ch07-b2 card \"At least $100,000\""
+    },
+    {
+      "t": 224.32,
+      "what": "ch07-b3 callout"
+    },
+    {
+      "t": 234.28,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 235.88,
+      "what": "ch08 headline \"Cost, risk and control\""
+    },
+    {
+      "t": 240.08,
+      "what": "ch08-b1 card \"May look cheaper\""
+    },
+    {
+      "t": 245.34,
+      "what": "ch08-b2 card \"Helps liquidity\""
+    },
+    {
+      "t": 254.68,
+      "what": "ch08-b3 chip \"Who bears losses?\""
+    },
+    {
+      "t": 256.3,
+      "what": "ch08-b3 chip \"Who approves variations?\""
+    },
+    {
+      "t": 258.08,
+      "what": "ch08-b3 chip \"When is each paid?\""
+    },
+    {
+      "t": 259.86,
+      "what": "ch08-b3 chip \"More cash needed?\""
+    },
+    {
+      "t": 262.6,
+      "what": "ch08-b4 callout"
+    },
+    {
+      "t": 268.06,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 269.66,
+      "what": "ch09 headline \"Easy to assess\""
+    },
+    {
+      "t": 273.94,
+      "what": "ch09-b1 chip \"Borrower\""
+    },
+    {
+      "t": 275.4,
+      "what": "ch09-b1 chip \"Property\""
+    },
+    {
+      "t": 276.3,
+      "what": "ch09-b1 chip \"Strategy\""
+    },
+    {
+      "t": 277.24,
+      "what": "ch09-b1 chip \"Funding\""
+    },
+    {
+      "t": 278.58,
+      "what": "ch09-b1 chip \"Timeline\""
+    },
+    {
+      "t": 279.88,
+      "what": "ch09-b1 chip \"Exit\""
+    },
+    {
+      "t": 281.7,
+      "what": "ch09-b2 chip \"Contract\""
+    },
+    {
+      "t": 283.18,
+      "what": "ch09-b2 chip \"Feasibility\""
+    },
+    {
+      "t": 284.24,
+      "what": "ch09-b2 chip \"Comparable sales\""
+    },
+    {
+      "t": 285.84,
+      "what": "ch09-b2 chip \"Scope and quotes\""
+    },
+    {
+      "t": 287.18,
+      "what": "ch09-b2 chip \"Planning\""
+    },
+    {
+      "t": 289.28,
+      "what": "ch09-b3 card \"Your equity and the downside scenarios\""
+    },
+    {
+      "t": 297.22,
+      "what": "ch09-b4 callout"
+    },
+    {
+      "t": 302.76,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 304.36,
+      "what": "ch10 headline \"A process, not one call\""
+    },
+    {
+      "t": 308.4,
+      "what": "ch10-b1 node \"Feedback\""
+    },
+    {
+      "t": 309.78,
+      "what": "ch10-b1 node \"Conditional offer\""
+    },
+    {
+      "t": 310.78,
+      "what": "ch10-b1 node \"Formal approval\""
+    },
+    {
+      "t": 312.55,
+      "what": "ch10-b1 node \"Documents\""
+    },
+    {
+      "t": 313.87,
+      "what": "ch10-b1 node \"Conditions met\""
+    },
+    {
+      "t": 316.96,
+      "what": "ch10-b2 clears the stage"
+    },
+    {
+      "t": 317.41,
+      "what": "ch10-b2 app"
+    },
+    {
+      "t": 323.67,
+      "what": "ch10-b2 row 3"
+    },
+    {
+      "t": 326.73,
+      "what": "ch10-b2 row 0"
+    },
+    {
+      "t": 328.97,
+      "what": "ch10-b3 callout"
+    },
+    {
+      "t": 337.33,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 338.93,
+      "what": "ch11 headline \"Reconcile before Deliver\""
+    },
+    {
+      "t": 339.51,
+      "what": "ch11-b1 row \"Budget against committed sources\""
+    },
+    {
+      "t": 343.95,
+      "what": "ch11-b1 row \"Contingency and approvals\""
+    },
+    {
+      "t": 346.95,
+      "what": "ch11-b1 row \"Draw conditions, payment authority\""
+    },
+    {
+      "t": 349.41,
+      "what": "ch11-b1 row \"Who coordinates lender requests\""
+    },
+    {
+      "t": 352.19,
+      "what": "ch11-b2 card \"Not delivery-ready yet\""
+    },
+    {
+      "t": 358.49,
+      "what": "ch11-b3 callout"
+    },
+    {
+      "t": 367.49,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 368.24,
+      "what": "cut to navy"
+    },
+    {
+      "t": 368.54,
+      "what": "ch12 outro title"
+    },
+    {
+      "t": 368.59,
+      "what": "ch12 tick 0"
+    },
+    {
+      "t": 370.87,
+      "what": "ch12 tick 1"
+    },
+    {
+      "t": 372.19,
+      "what": "ch12 tick 2"
+    },
+    {
+      "t": 373.95,
+      "what": "ch12 tick 3"
+    },
+    {
+      "t": 378.17,
+      "what": "ch12 closing statement"
+    },
+    {
+      "t": 388.85,
+      "what": "ch12 up next card"
+    },
+    {
+      "t": 395.28,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 396.13,
+      "what": "ch13 end card"
+    }
+  ]
+}

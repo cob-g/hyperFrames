@@ -1,0 +1,6 @@
+{
+ "cap41": "Whisper spells it 'prioritize'; the caption appears 0.06 s before Sage says 'and' (86.83 s).",
+ "cap114": "Whisper merges 'B and C as' into 'B, and Cas'; the caption appears 0.06 s before Sage says 'B' (232.11 s) and stays until 'actual' ends.",
+ "cap182": "Whisper merges 'B and C with' into 'Band Cwith'; the caption appears 0.06 s before 'B' (373.35 s) and stays until 'or' ends.",
+ "cap144": "A one-word step label ('Fifth,'), 0.78 s on screen at 8 characters per second: readable, same as 'First,' to 'Fourth,'."
+}

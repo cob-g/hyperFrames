@@ -1,0 +1,1095 @@
+{
+ "duration": 48,
+ "takeovers": [
+  [
+   0,
+   1.72
+  ],
+  [
+   1.72,
+   3.06
+  ],
+  [
+   3.16,
+   7.02
+  ],
+  [
+   12.62,
+   14.7
+  ],
+  [
+   14.7,
+   16.4
+  ],
+  [
+   23.58,
+   27.78
+  ],
+  [
+   36.92,
+   40.22
+  ],
+  [
+   40.22,
+   43.64
+  ]
+ ],
+ "overlays": [
+  [
+   7.02,
+   12.62
+  ],
+  [
+   16.4,
+   23.58
+  ],
+  [
+   32.06,
+   36.92
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "hook",
+   "t": 0,
+   "until": 1.72,
+   "tier": "tko"
+  },
+  {
+   "i": 1,
+   "type": "title",
+   "t": 1.72,
+   "until": 3.06,
+   "tier": "tko"
+  },
+  {
+   "i": 2,
+   "type": "counter",
+   "t": 3.16,
+   "until": 7.02,
+   "tier": "tko"
+  },
+  {
+   "i": 3,
+   "type": "progress",
+   "t": 7.02,
+   "until": 12.62,
+   "tier": "ovl"
+  },
+  {
+   "i": 4,
+   "type": "compare",
+   "t": 12.62,
+   "until": 14.7,
+   "tier": "tko"
+  },
+  {
+   "i": 5,
+   "type": "phones",
+   "t": 14.7,
+   "until": 16.4,
+   "tier": "tko"
+  },
+  {
+   "i": 6,
+   "type": "timeline",
+   "t": 16.4,
+   "until": 23.58,
+   "tier": "ovl"
+  },
+  {
+   "i": 7,
+   "type": "chapters",
+   "t": 23.58,
+   "until": 27.78,
+   "tier": "tko"
+  },
+  {
+   "i": 8,
+   "type": "callout",
+   "t": 29.16,
+   "until": 30.42,
+   "tier": "pin"
+  },
+  {
+   "i": 9,
+   "type": "section",
+   "t": 30.42,
+   "until": 32.06,
+   "tier": "pin"
+  },
+  {
+   "i": 10,
+   "type": "tip",
+   "t": 32.06,
+   "until": 36.92,
+   "tier": "ovl"
+  },
+  {
+   "i": 11,
+   "type": "flow",
+   "t": 36.92,
+   "until": 40.22,
+   "tier": "tko"
+  },
+  {
+   "i": 12,
+   "type": "payoff",
+   "t": 40.22,
+   "until": 43.64,
+   "tier": "tko"
+  }
+ ],
+ "parts": [
+  {
+   "t": 0,
+   "what": "hook#0 START",
+   "said": "Hey and welcome back"
+  },
+  {
+   "t": 1.72,
+   "what": "title#1 START",
+   "said": "to the channel. My name is Alex."
+  },
+  {
+   "t": 2.2199999999999998,
+   "what": "title#1 kicker",
+   "said": "My name is Alex."
+  },
+  {
+   "t": 3.16,
+   "what": "counter#2 START",
+   "said": "Alex. Today I made almost"
+  },
+  {
+   "t": 3.72,
+   "what": "counter#2 count",
+   "said": "Today I made almost $2"
+  },
+  {
+   "t": 5.42,
+   "what": "counter#2 label",
+   "said": ",000 in sales on a brand"
+  },
+  {
+   "t": 6.02,
+   "what": "counter#2 pill",
+   "said": "in sales on a brand new store."
+  },
+  {
+   "t": 7.02,
+   "what": "progress#3 START",
+   "said": "new store. I'm a level 2"
+  },
+  {
+   "t": 8.44,
+   "what": "progress#3 fill 0",
+   "said": "2 seller. I started 3"
+  },
+  {
+   "t": 9,
+   "what": "progress#3 chip 0",
+   "said": "I started 3 weeks ago,"
+  },
+  {
+   "t": 10.58,
+   "what": "progress#3 fill 1",
+   "said": "ago, and I'm $50 away"
+  },
+  {
+   "t": 10.58,
+   "what": "progress#3 flag",
+   "said": "ago, and I'm $50 away"
+  },
+  {
+   "t": 11.82,
+   "what": "progress#3 unlock",
+   "said": "away from level 3."
+  },
+  {
+   "t": 12.62,
+   "what": "compare#4 START",
+   "said": "level 3. I don't run ads"
+  },
+  {
+   "t": 12.82,
+   "what": "compare#4 item 0",
+   "said": "3. I don't run ads"
+  },
+  {
+   "t": 13.3,
+   "what": "compare#4 stamp 0",
+   "said": "I don't run ads or cold outreach."
+  },
+  {
+   "t": 13.68,
+   "what": "compare#4 item 1",
+   "said": "don't run ads or cold outreach."
+  },
+  {
+   "t": 13.98,
+   "what": "compare#4 stamp 1",
+   "said": "run ads or cold outreach."
+  },
+  {
+   "t": 14.7,
+   "what": "phones#5 START",
+   "said": "outreach. It is all organic"
+  },
+  {
+   "t": 15.24,
+   "what": "phones#5 badge",
+   "said": "It is all organic content."
+  },
+  {
+   "t": 15.69,
+   "what": "phones#5 slider",
+   "said": "is all organic content."
+  },
+  {
+   "t": 16.4,
+   "what": "timeline#6 START",
+   "said": "content. A little bit about"
+  },
+  {
+   "t": 18.26,
+   "what": "timeline#6 node 0",
+   "said": "me. I was a designer for 6"
+  },
+  {
+   "t": 18.86,
+   "what": "timeline#6 node 0 chip",
+   "said": "a designer for 6 years,"
+  },
+  {
+   "t": 20.12,
+   "what": "timeline#6 node 1",
+   "said": "years, then a product manager"
+  },
+  {
+   "t": 20.46,
+   "what": "timeline#6 node 1 label",
+   "said": "then a product manager for 2"
+  },
+  {
+   "t": 21.14,
+   "what": "timeline#6 node 1 chip",
+   "said": "product manager for 2 years,"
+  },
+  {
+   "t": 22.54,
+   "what": "timeline#6 node 2",
+   "said": "and now I build with AI."
+  },
+  {
+   "t": 23.58,
+   "what": "chapters#7 START",
+   "said": "with AI. In this video I'll"
+  },
+  {
+   "t": 24.92,
+   "what": "chapters#7 card 0",
+   "said": "video I'll show you what I build,"
+  },
+  {
+   "t": 25.76,
+   "what": "chapters#7 card 1",
+   "said": "what I build, what I look for,"
+  },
+  {
+   "t": 27.02,
+   "what": "chapters#7 card 2",
+   "said": "look for, and how to do it."
+  },
+  {
+   "t": 29.16,
+   "what": "callout#8 START",
+   "said": "open this app called Nimbus."
+  },
+  {
+   "t": 30.42,
+   "what": "section#9 START",
+   "said": "Nimbus. Number 1."
+  },
+  {
+   "t": 32.06,
+   "what": "tip#10 START",
+   "said": "Templates. Here's a tip."
+  },
+  {
+   "t": 34.68,
+   "what": "tip#10 row 0",
+   "said": "of shot. Desk for desk."
+  },
+  {
+   "t": 35.8,
+   "what": "tip#10 row 1",
+   "said": "for desk. Street for street."
+  },
+  {
+   "t": 36.92,
+   "what": "flow#11 START",
+   "said": "for street. Then you hit send."
+  },
+  {
+   "t": 37.54,
+   "what": "flow#11 left chip",
+   "said": "Then you hit send. And"
+  },
+  {
+   "t": 38.26,
+   "what": "flow#11 right",
+   "said": "send. And within 2 seconds"
+  },
+  {
+   "t": 38.5,
+   "what": "flow#11 timer",
+   "said": "send. And within 2 seconds it's"
+  },
+  {
+   "t": 39.6,
+   "what": "flow#11 pill",
+   "said": "seconds it's in the editor. That"
+  },
+  {
+   "t": 40.22,
+   "what": "payoff#12 START",
+   "said": "the editor. That one video"
+  },
+  {
+   "t": 40.42,
+   "what": "payoff#12 coins",
+   "said": "editor. That one video made"
+  },
+  {
+   "t": 41.22,
+   "what": "payoff#12 count",
+   "said": "one video made $400 from"
+  },
+  {
+   "t": 41.9,
+   "what": "payoff#12 label",
+   "said": "made $400 from just"
+  },
+  {
+   "t": 42.44,
+   "what": "payoff#12 pill",
+   "said": "$400 from just one post."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "kind": "drone",
+   "pitch": 70,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "opening rumble bed"
+  },
+  {
+   "t": 0.41,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "hook turn 1"
+  },
+  {
+   "t": 0.84,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "hook turn 2"
+  },
+  {
+   "t": 1.27,
+   "kind": "shutter",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "hook turn 3"
+  },
+  {
+   "t": 1.72,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "door swing"
+  },
+  {
+   "t": 1.76,
+   "kind": "zip",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 2.02,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "cards thrown up"
+  },
+  {
+   "t": 2.98,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -11,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 3.04,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 3.72,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 3.813,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 3.866,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 3.924,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 3.988,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 4.062,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 4.15,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 4.26,
+   "kind": "tick",
+   "pitch": 8,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 4.417,
+   "kind": "tick",
+   "pitch": 9,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "odometer"
+  },
+  {
+   "t": 5.23,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "odometer lands"
+  },
+  {
+   "t": 5.42,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "counter label"
+  },
+  {
+   "t": 6.02,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "counter pill"
+  },
+  {
+   "t": 6.94,
+   "kind": "flash",
+   "pitch": 0,
+   "gainDb": -11,
+   "pan": 0,
+   "event": "white flash"
+  },
+  {
+   "t": 7,
+   "kind": "riser",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "riser into the white flash"
+  },
+  {
+   "t": 7.32,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "progress card"
+  },
+  {
+   "t": 9,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -17,
+   "pan": 0.23,
+   "event": "chip 3 weeks in"
+  },
+  {
+   "t": 10.58,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -17,
+   "pan": 0.13,
+   "event": "flag $50 to go"
+  },
+  {
+   "t": 11.82,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0.28,
+   "event": "unlock"
+  },
+  {
+   "t": 12.44,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "progress#3 out"
+  },
+  {
+   "t": 12.74,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 12.97,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": -0.14,
+   "event": "dealt Ads"
+  },
+  {
+   "t": 13.42,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": -0.14,
+   "event": "flip Ads"
+  },
+  {
+   "t": 13.83,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0.14,
+   "event": "dealt Cold outreach"
+  },
+  {
+   "t": 14.1,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0.14,
+   "event": "flip Cold outreach"
+  },
+  {
+   "t": 14.7,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "door swing"
+  },
+  {
+   "t": 15,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0,
+   "event": "carousel swings round"
+  },
+  {
+   "t": 15.24,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "badge"
+  },
+  {
+   "t": 15.81,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "slider"
+  },
+  {
+   "t": 16.4,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 16.52,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "timeline#6 in"
+  },
+  {
+   "t": 18.26,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -17,
+   "pan": -0.33,
+   "event": "node Designer"
+  },
+  {
+   "t": 18.86,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -17,
+   "pan": -0.33,
+   "event": "chip 6 YRS"
+  },
+  {
+   "t": 19.72,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": -0.16,
+   "event": "timeline line 1"
+  },
+  {
+   "t": 20.12,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "node Product"
+  },
+  {
+   "t": 21.14,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "chip 2 YRS"
+  },
+  {
+   "t": 22.14,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0.16,
+   "event": "timeline line 2"
+  },
+  {
+   "t": 22.54,
+   "kind": "chime",
+   "pitch": 6,
+   "gainDb": -16,
+   "pan": 0.33,
+   "event": "node AI builder"
+  },
+  {
+   "t": 23.4,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "timeline#6 out"
+  },
+  {
+   "t": 23.7,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 24.92,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -17,
+   "pan": -0.23,
+   "event": "chapter What I build"
+  },
+  {
+   "t": 25.76,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "chapter What I look for"
+  },
+  {
+   "t": 27.02,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -17,
+   "pan": 0.23,
+   "event": "chapter How to do it"
+  },
+  {
+   "t": 27.78,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "app returns"
+  },
+  {
+   "t": 29.18,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -17,
+   "pan": -0.03,
+   "event": "callout Nimbus"
+  },
+  {
+   "t": 29.46,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": -0.21,
+   "event": "callout arrow"
+  },
+  {
+   "t": 30.44,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "section 01 Templates"
+  },
+  {
+   "t": 30.44,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "section in"
+  },
+  {
+   "t": 32.18,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "tip#10 in"
+  },
+  {
+   "t": 32.36,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "tip card"
+  },
+  {
+   "t": 34.78,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "tip row 0"
+  },
+  {
+   "t": 35.28,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "tip row 0 ok"
+  },
+  {
+   "t": 35.9,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "tip row 1"
+  },
+  {
+   "t": 36.4,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "tip row 1 ok"
+  },
+  {
+   "t": 36.74,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "tip#10 out"
+  },
+  {
+   "t": 37.04,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "app swings away"
+  },
+  {
+   "t": 37.54,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": -0.29,
+   "event": "flow chip"
+  },
+  {
+   "t": 37.76,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": -0.06,
+   "event": "flow arrow"
+  },
+  {
+   "t": 38.26,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0.17,
+   "event": "flow result"
+  },
+  {
+   "t": 38.5,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0.18,
+   "event": "timer"
+  },
+  {
+   "t": 39.6,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -16,
+   "pan": 0.17,
+   "event": "flow pill"
+  },
+  {
+   "t": 40.22,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "door swing"
+  },
+  {
+   "t": 40.57,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -17,
+   "pan": -0.34,
+   "event": "payoff tags"
+  },
+  {
+   "t": 40.6,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.67,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.67,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0.03,
+   "event": "payoff arrow"
+  },
+  {
+   "t": 40.74,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.81,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.88,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.95,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 41.22,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.311,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.365,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.426,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.499,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.59,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.72,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#12 count"
+  },
+  {
+   "t": 41.9,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -17,
+   "pan": 0.23,
+   "event": "payoff label"
+  },
+  {
+   "t": 42.22,
+   "kind": "cash",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0.23,
+   "event": "payoff#12 lands"
+  },
+  {
+   "t": 42.44,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -17,
+   "pan": 0.23,
+   "event": "payoff pill"
+  },
+  {
+   "t": 43.64,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "app returns"
+  }
+ ]
+}

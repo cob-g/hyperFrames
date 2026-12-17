@@ -1,0 +1,178 @@
+{
+ "recPara": {
+  "plate": "page",
+  "r": [
+   616,
+   1291,
+   1304,
+   1349
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   600,
+   1290,
+   1320,
+   1348
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "overrideText": {
+  "plate": "page",
+  "r": [
+   622,
+   1352,
+   1297,
+   1410
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   600,
+   1354,
+   1320,
+   1402
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "dropdown": {
+  "plate": "page",
+  "r": [
+   798,
+   1468,
+   1123,
+   1510
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 6,
+  "approx": [
+   790,
+   1460,
+   1132,
+   1516
+  ],
+  "hug": true
+ },
+ "optList": {
+  "plate": "open",
+  "r": [
+   796,
+   1520,
+   1130,
+   1584
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "optSub": {
+  "plate": "open",
+  "r": [
+   803,
+   1556,
+   1117,
+   1584
+  ],
+  "snap": "fill",
+  "radius": 4,
+  "approx": [
+   800,
+   1552,
+   1124,
+   1584
+  ],
+  "hug": true
+ },
+ "stepS": {
+  "plate": "page",
+  "r": [
+   638,
+   144,
+   784,
+   200
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "radius": 30,
+  "approx": [
+   645,
+   140,
+   785,
+   205
+  ],
+  "hug": true
+ },
+ "sitHead": {
+  "plate": "situation",
+  "r": [
+   219,
+   493,
+   464,
+   526
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   205,
+   492,
+   560,
+   528
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "rowTime": {
+  "plate": "situation",
+  "r": [
+   214,
+   539,
+   1708,
+   581
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowCap": {
+  "plate": "situation",
+  "r": [
+   214,
+   587,
+   1708,
+   629
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "rowExp": {
+  "plate": "situation",
+  "r": [
+   214,
+   635,
+   1708,
+   677
+  ],
+  "hug": true,
+  "radius": 10
+ },
+ "recHead": {
+  "plate": "situation",
+  "r": [
+   192,
+   823,
+   574,
+   860
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   200,
+   822,
+   640,
+   858
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

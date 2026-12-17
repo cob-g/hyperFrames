@@ -1,0 +1,792 @@
+{
+ "duration": 48,
+ "takeovers": [
+  [
+   36.92,
+   40.22
+  ],
+  [
+   40.22,
+   43.64
+  ]
+ ],
+ "overlays": [
+  [
+   32.06,
+   36.82
+  ]
+ ],
+ "beats": [
+  {
+   "i": 0,
+   "type": "section",
+   "t": 30.42,
+   "until": 31.96,
+   "tier": "pin"
+  },
+  {
+   "i": 1,
+   "type": "tip",
+   "t": 32.06,
+   "until": 36.82,
+   "tier": "ovl"
+  },
+  {
+   "i": 2,
+   "type": "flow",
+   "t": 36.92,
+   "until": 40.22,
+   "tier": "tko"
+  },
+  {
+   "i": 3,
+   "type": "payoff",
+   "t": 40.22,
+   "until": 43.64,
+   "tier": "tko"
+  }
+ ],
+ "parts": [
+  {
+   "t": 3.1100000000000003,
+   "what": "camera -> chart (1.1s)",
+   "said": "Alex. Today I made almost"
+  },
+  {
+   "t": 6.97,
+   "what": "camera -> goal (1.2s)",
+   "said": "new store. I'm a level 2"
+  },
+  {
+   "t": 12.569999999999999,
+   "what": "camera -> method (1s)",
+   "said": "level 3. I don't run"
+  },
+  {
+   "t": 16.349999999999998,
+   "what": "camera -> world (rewind) (1.5s)",
+   "said": "organic content. A little bit about"
+  },
+  {
+   "t": 17.86,
+   "what": "camera -> Designer (1s)",
+   "said": "about me. I was a designer"
+  },
+  {
+   "t": 19.77,
+   "what": "camera -> Product manager (1s)",
+   "said": "6 years, then a product manager"
+  },
+  {
+   "t": 23.58,
+   "what": "camera -> promise (1.4s)",
+   "said": "with AI. In this video I'll"
+  },
+  {
+   "t": 28.52,
+   "what": "camera -> into station 01 (1.24s)",
+   "said": "First, open this app"
+  },
+  {
+   "t": 30.42,
+   "what": "section#0 START",
+   "said": "Nimbus. Number 1."
+  },
+  {
+   "t": 32.06,
+   "what": "tip#1 START",
+   "said": "Templates. Here's a tip."
+  },
+  {
+   "t": 34.68,
+   "what": "tip#1 row 0",
+   "said": "of shot. Desk for desk."
+  },
+  {
+   "t": 35.8,
+   "what": "tip#1 row 1",
+   "said": "for desk. Street for street."
+  },
+  {
+   "t": 36.92,
+   "what": "flow#2 START",
+   "said": "for street. Then you hit send."
+  },
+  {
+   "t": 37.54,
+   "what": "flow#2 left chip",
+   "said": "Then you hit send. And"
+  },
+  {
+   "t": 38.26,
+   "what": "flow#2 right",
+   "said": "send. And within 2 seconds"
+  },
+  {
+   "t": 38.5,
+   "what": "flow#2 timer",
+   "said": "send. And within 2 seconds it's"
+  },
+  {
+   "t": 39.6,
+   "what": "flow#2 pill",
+   "said": "seconds it's in the editor. That"
+  },
+  {
+   "t": 40.22,
+   "what": "payoff#3 START",
+   "said": "the editor. That one video"
+  },
+  {
+   "t": 40.42,
+   "what": "payoff#3 coins",
+   "said": "editor. That one video made"
+  },
+  {
+   "t": 41.22,
+   "what": "payoff#3 count",
+   "said": "one video made $400 from"
+  },
+  {
+   "t": 41.9,
+   "what": "payoff#3 label",
+   "said": "made $400 from just"
+  },
+  {
+   "t": 42.44,
+   "what": "payoff#3 pill",
+   "said": "$400 from just one post."
+  },
+  {
+   "t": 43.660000000000004,
+   "what": "camera -> back to the world (2.3s)",
+   "said": "post. Thanks for watching."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.1,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "the head appears"
+  },
+  {
+   "t": 2.26,
+   "kind": "zip",
+   "pitch": 0,
+   "gainDb": -18,
+   "pan": 0,
+   "event": "name"
+  },
+  {
+   "t": 3.58,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 3.605,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera chart"
+  },
+  {
+   "t": 3.964,
+   "kind": "tick",
+   "pitch": 1,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.17,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.338,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.487,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.621,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.746,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.863,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 4.973,
+   "kind": "tick",
+   "pitch": 8,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 5.079,
+   "kind": "tick",
+   "pitch": 9,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "count"
+  },
+  {
+   "t": 5.18,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "number lands"
+  },
+  {
+   "t": 6.02,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "origin"
+  },
+  {
+   "t": 7.44,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "from"
+  },
+  {
+   "t": 7.51,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera goal"
+  },
+  {
+   "t": 8.36,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "goal, ahead"
+  },
+  {
+   "t": 9,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "goal chip"
+  },
+  {
+   "t": 11.08,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "gap"
+  },
+  {
+   "t": 11.82,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "goal (still ahead)"
+  },
+  {
+   "t": 12.9,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "card 3"
+  },
+  {
+   "t": 13.02,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera method"
+  },
+  {
+   "t": 13.58,
+   "kind": "pop",
+   "pitch": 2,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "not 2"
+  },
+  {
+   "t": 14.13,
+   "kind": "deny",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "not these"
+  },
+  {
+   "t": 15.49,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "method chip"
+  },
+  {
+   "t": 17.025,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera world (rewind)"
+  },
+  {
+   "t": 18.16,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "Designer"
+  },
+  {
+   "t": 18.31,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera Designer"
+  },
+  {
+   "t": 18.86,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "6 YRS"
+  },
+  {
+   "t": 20.02,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "Product manager"
+  },
+  {
+   "t": 20.22,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera Product manager"
+  },
+  {
+   "t": 21.14,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "2 YRS"
+  },
+  {
+   "t": 22.18,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0,
+   "event": "NOW"
+  },
+  {
+   "t": 22.44,
+   "kind": "pop",
+   "pitch": 9,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "Building with AI"
+  },
+  {
+   "t": 24.21,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera promise"
+  },
+  {
+   "t": 24.58,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "stations"
+  },
+  {
+   "t": 24.92,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "station 1"
+  },
+  {
+   "t": 25.76,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "station 2"
+  },
+  {
+   "t": 27.02,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "station 3"
+  },
+  {
+   "t": 27.78,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -20,
+   "pan": 0,
+   "event": "station 01 lights"
+  },
+  {
+   "t": 29.078,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera into station 01"
+  },
+  {
+   "t": 30.44,
+   "kind": "pop",
+   "pitch": 6,
+   "gainDb": -17,
+   "pan": 0,
+   "event": "section 01 Templates"
+  },
+  {
+   "t": 30.44,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "section in"
+  },
+  {
+   "t": 32.18,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "tip#1 in"
+  },
+  {
+   "t": 32.36,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "tip card"
+  },
+  {
+   "t": 34.78,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "tip row 0"
+  },
+  {
+   "t": 35.28,
+   "kind": "check",
+   "pitch": 3,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "tip row 0 ok"
+  },
+  {
+   "t": 35.9,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0,
+   "event": "tip row 1"
+  },
+  {
+   "t": 36.4,
+   "kind": "check",
+   "pitch": 4,
+   "gainDb": -16,
+   "pan": 0,
+   "event": "tip row 1 ok"
+  },
+  {
+   "t": 36.64,
+   "kind": "out",
+   "pitch": 0,
+   "gainDb": -25,
+   "pan": 0,
+   "event": "tip#1 out"
+  },
+  {
+   "t": 37.08,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "light sweep"
+  },
+  {
+   "t": 37.54,
+   "kind": "pop",
+   "pitch": 4,
+   "gainDb": -17,
+   "pan": -0.29,
+   "event": "flow chip"
+  },
+  {
+   "t": 37.76,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": -0.06,
+   "event": "flow arrow"
+  },
+  {
+   "t": 38.26,
+   "kind": "land",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0.17,
+   "event": "flow result"
+  },
+  {
+   "t": 38.5,
+   "kind": "pop",
+   "pitch": 7,
+   "gainDb": -17,
+   "pan": 0.18,
+   "event": "timer"
+  },
+  {
+   "t": 39.6,
+   "kind": "check",
+   "pitch": 5,
+   "gainDb": -16,
+   "pan": 0.17,
+   "event": "flow pill"
+  },
+  {
+   "t": 40.34,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "payoff#3 in"
+  },
+  {
+   "t": 40.57,
+   "kind": "pop",
+   "pitch": 3,
+   "gainDb": -17,
+   "pan": -0.34,
+   "event": "payoff tags"
+  },
+  {
+   "t": 40.6,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.67,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.67,
+   "kind": "draw",
+   "pitch": 0,
+   "gainDb": -23,
+   "pan": 0.03,
+   "event": "payoff arrow"
+  },
+  {
+   "t": 40.74,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.81,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.88,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 40.95,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": -0.09,
+   "event": "coin"
+  },
+  {
+   "t": 41.22,
+   "kind": "tick",
+   "pitch": 0,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.311,
+   "kind": "tick",
+   "pitch": 2,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.365,
+   "kind": "tick",
+   "pitch": 3,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.426,
+   "kind": "tick",
+   "pitch": 4,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.499,
+   "kind": "tick",
+   "pitch": 5,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.59,
+   "kind": "tick",
+   "pitch": 6,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.72,
+   "kind": "tick",
+   "pitch": 7,
+   "gainDb": -21,
+   "pan": 0.23,
+   "event": "payoff#3 count"
+  },
+  {
+   "t": 41.9,
+   "kind": "pop",
+   "pitch": 5,
+   "gainDb": -17,
+   "pan": 0.23,
+   "event": "payoff label"
+  },
+  {
+   "t": 42.22,
+   "kind": "cash",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0.23,
+   "event": "payoff#3 lands"
+  },
+  {
+   "t": 42.44,
+   "kind": "pop",
+   "pitch": 8,
+   "gainDb": -17,
+   "pan": 0.23,
+   "event": "payoff pill"
+  },
+  {
+   "t": 44.695,
+   "kind": "whoosh",
+   "pitch": 0,
+   "gainDb": -24,
+   "pan": 0,
+   "event": "camera back to the world"
+  },
+  {
+   "t": 46.09,
+   "kind": "chime",
+   "pitch": 0,
+   "gainDb": -19,
+   "pan": 0,
+   "event": "title again"
+  }
+ ]
+}

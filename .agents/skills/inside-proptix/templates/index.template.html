@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>__TITLE__</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Outfit;src:url(assets/fonts/outfit.woff2)}
+@font-face{font-family:Inter;src:url(assets/fonts/inter.woff2)}
+*{box-sizing:border-box}
+html,body{margin:0;background:#001D43}
+#main{position:relative;width:1920px;height:1080px;overflow:hidden;background:#001D43;color:#F8FCFF;font-family:Inter,sans-serif}
+.scene{position:absolute;inset:0}
+#draft-chip{position:absolute;left:28px;top:24px;z-index:50;font:600 18px Inter;letter-spacing:1.5px;text-transform:uppercase;color:#FFD38A;background:#001D43cc;border:1px solid #FFD38A66;padding:8px 14px;border-radius:999px}
+#captions{position:absolute;left:0;right:0;bottom:56px;height:150px;z-index:40;pointer-events:none}
+.cap{position:absolute;left:50%;bottom:0;transform:translateX(-50%);max-width:1240px;text-align:center;font:500 40px/1.3 Inter;color:#F8FCFF;padding:14px 30px;border-radius:22px;background:#001D43d9;box-shadow:0 6px 24px #00112b55}
+.cap .w{opacity:.55}
+.cap .k{color:#7ED8FF}
+</style>
+</head>
+<body>
+<div id="main" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-width="1920" data-height="1080">
+
+
+  <!-- SCENES: one mount per scene, each its own track; add with the coordinator, never inside a worker -->
+  <!-- <div id="s1" class="scene" data-composition-id="s1-open" data-composition-src="compositions/s1-open.html" data-start="0" data-duration="45" data-track-index="1"></div> -->
+
+  <!-- VOICE:BEGIN (written by ip-timing.py) -->
+  <!-- VOICE:END -->
+
+  <!-- AUDIO-MIX:BEGIN (written by ip-audio-captions.mjs) -->
+  <!-- AUDIO-MIX:END -->
+
+  <div id="draft-chip">Draft · temp voice · host placeholder</div>
+
+  <div id="captions">
+  <!-- CAPTIONS:BEGIN -->
+  <!-- CAPTIONS:END -->
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+    // CAPTION-TWEENS:BEGIN
+    // CAPTION-TWEENS:END
+    tl.to({}, { duration: __DURATION__ }, 0);
+    window.__timelines["main"] = tl;
+  </script>
+</div>
+</body>
+</html>

@@ -1,0 +1,294 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "contrast": [
+    {
+      "time": 8.787,
+      "selector": "span",
+      "text": "EduSphere AI",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 8.787,
+      "selector": "div.reveal-note",
+      "text": "One platform. Complete school intelligence.",
+      "ratio": 7.73,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(161,161,166)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 8.787,
+      "selector": "span",
+      "text": "Meet EduSphere AI.",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 26.36,
+      "selector": "div.eyebrow",
+      "text": "TEACHER-GOVERNED AI",
+      "ratio": 5.64,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(97,97,105)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 26.36,
+      "selector": "h1",
+      "text": "In theteacher’s hands.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(9,9,11)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 26.36,
+      "selector": "span",
+      "text": "With the teacher in control.",
+      "ratio": 13.94,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(44,44,46)"
+    },
+    {
+      "time": 43.933,
+      "selector": "div.eyebrow",
+      "text": "EDUSPHERE AI · PERSONALIZED LEARNING",
+      "ratio": 5.49,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "h1",
+      "text": "Adaptive AI Tutor.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "span",
+      "text": "EduSphere Tutor",
+      "ratio": 16.26,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(24,24,28)"
+    },
+    {
+      "time": 43.933,
+      "selector": "span",
+      "text": "ILLUSTRATIVE CONVERSATION",
+      "ratio": 7.95,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(177,177,182)",
+      "bg": "rgb(28,28,33)"
+    },
+    {
+      "time": 43.933,
+      "selector": "div.lesson-context",
+      "text": "Grade 8 Mathematics Pythagorean Theorem",
+      "ratio": 14.9,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(32,32,37)"
+    },
+    {
+      "time": 43.933,
+      "selector": "span",
+      "text": "Pythagorean Theorem",
+      "ratio": 6.16,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(161,161,166)",
+      "bg": "rgb(34,34,39)"
+    },
+    {
+      "time": 43.933,
+      "selector": "small",
+      "text": "STUDENT",
+      "ratio": 5.64,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(97,97,105)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 43.933,
+      "selector": "p",
+      "text": "What is the hypotenuse?",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(9,9,11)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 43.933,
+      "selector": "small",
+      "text": "EDUSPHERE TUTOR",
+      "ratio": 9.32,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(177,177,182)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "p",
+      "text": "The longest side, opposite the right angle.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "text",
+      "text": "Hypotenuse",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "span",
+      "text": "Let’s try it together.",
+      "ratio": 9.32,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(177,177,182)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "#cap-voice",
+      "text": "Natural voice conversation",
+      "ratio": 14.24,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(217,217,223)",
+      "bg": "rgb(8,8,10)"
+    },
+    {
+      "time": 43.933,
+      "selector": "#cap-adapt",
+      "text": "Adaptive hints & explanations",
+      "ratio": 14.16,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(217,217,223)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "#cap-context",
+      "text": "Teacher materials as context",
+      "ratio": 14.16,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(217,217,223)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 43.933,
+      "selector": "span",
+      "text": "Natural voice conversation. Adaptive hints and exp",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 61.507,
+      "selector": "div.eyebrow",
+      "text": "TRUST BY DESIGN",
+      "ratio": 5.64,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(97,97,105)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 61.507,
+      "selector": "h1",
+      "text": "Role-based access.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(9,9,11)",
+      "bg": "rgb(245,245,247)"
+    },
+    {
+      "time": 61.507,
+      "selector": "span",
+      "text": "Role-based access.",
+      "ratio": 13.94,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(44,44,46)"
+    },
+    {
+      "time": 79.08,
+      "selector": "div.eyebrow",
+      "text": "EDUSPHERE AI",
+      "ratio": 5.49,
+      "wcagAA": true,
+      "large": false,
+      "fg": "rgb(134,134,139)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 79.08,
+      "selector": "h1.massive",
+      "text": "One platform.",
+      "ratio": 18.27,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(245,245,247)",
+      "bg": "rgb(9,9,11)"
+    },
+    {
+      "time": 79.08,
+      "selector": "span",
+      "text": "One Platform.",
+      "ratio": 19.9,
+      "wcagAA": true,
+      "large": true,
+      "fg": "rgb(255,255,255)",
+      "bg": "rgb(9,9,11)"
+    }
+  ],
+  "contrastFailures": 0,
+  "_meta": {
+    "version": "0.7.109",
+    "latestVersion": "0.8.50",
+    "updateAvailable": true,
+    "deprecated": true
+  }
+}

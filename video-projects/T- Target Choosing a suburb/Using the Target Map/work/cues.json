@@ -1,0 +1,509 @@
+{
+ "duration": 59.55,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 52.55,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 11.54,
+   "until": 12.05,
+   "r": "mapBox"
+  },
+  {
+   "t": 12.24,
+   "until": 13,
+   "r": "budHead"
+  },
+  {
+   "t": 12.49,
+   "until": 13,
+   "r": "kielsHead"
+  },
+  {
+   "t": 13.74,
+   "until": 15.2,
+   "r": "legend"
+  },
+  {
+   "t": 15.28,
+   "until": 17.1,
+   "r": "clustersTop"
+  },
+  {
+   "t": 17.3,
+   "until": 20.5,
+   "r": "homePin"
+  },
+  {
+   "t": 21.88,
+   "until": 23.1,
+   "r": "budScore"
+  },
+  {
+   "t": 22.18,
+   "until": 23.1,
+   "r": "kielsScore"
+  },
+  {
+   "t": 23.38,
+   "until": 25.6,
+   "r": "mapBox"
+  },
+  {
+   "t": 25.98,
+   "until": 27.6,
+   "r": "clustersTop"
+  },
+  {
+   "t": 27.9,
+   "until": 30.35,
+   "r": "homePin"
+  },
+  {
+   "t": 30.86,
+   "until": 31.65,
+   "r": "road"
+  },
+  {
+   "t": 31.7,
+   "until": 32.75,
+   "r": "park"
+  },
+  {
+   "t": 32.86,
+   "until": 34.7,
+   "r": "yandina"
+  },
+  {
+   "t": 36.32,
+   "until": 38.15,
+   "r": "clustersZoom"
+  },
+  {
+   "t": 38.24,
+   "until": 41.6,
+   "r": "adjGroup"
+  },
+  {
+   "t": 44.2,
+   "until": 45.3,
+   "r": "budScore"
+  },
+  {
+   "t": 45.38,
+   "until": 48.2,
+   "r": "budDrive"
+  },
+  {
+   "t": 45.68,
+   "until": 48.2,
+   "r": "kielsDrive"
+  }
+ ],
+ "clicks": [],
+ "captions": [
+  {
+   "t": 2.62,
+   "out": 4.04,
+   "text": "The Target page gives you more"
+  },
+  {
+   "t": 4.06,
+   "out": 6.1,
+   "text": "than a table of scored suburbs."
+  },
+  {
+   "t": 6.12,
+   "out": 7.76,
+   "text": "It also includes a map view"
+  },
+  {
+   "t": 7.78,
+   "out": 10.74,
+   "text": "which can make the geography easier to understand."
+  },
+  {
+   "t": 10.76,
+   "out": 13.04,
+   "text": "Scroll between the map and the list."
+  },
+  {
+   "t": 13.06,
+   "out": 14.3,
+   "text": "Notice how the tier colours"
+  },
+  {
+   "t": 14.32,
+   "out": 16.66,
+   "text": "help you identify clusters of suburbs"
+  },
+  {
+   "t": 16.68,
+   "out": 17.98,
+   "text": "and look for the home base pin"
+  },
+  {
+   "t": 18,
+   "out": 20.36,
+   "text": "that anchors your chosen radius."
+  },
+  {
+   "t": 20.6,
+   "out": 23.14,
+   "text": "The list is useful when you're comparing numbers."
+  },
+  {
+   "t": 23.16,
+   "out": 25.62,
+   "text": "The map helps you understand something different:"
+  },
+  {
+   "t": 25.64,
+   "out": 27.62,
+   "text": "which suburbs sit near each other,"
+  },
+  {
+   "t": 27.64,
+   "out": 30.4,
+   "text": "how they are positioned in relation to your home base,"
+  },
+  {
+   "t": 30.42,
+   "out": 32.76,
+   "text": "and where roads, natural boundaries or"
+  },
+  {
+   "t": 32.78,
+   "out": 35.42,
+   "text": "neighbouring areas may influence your search."
+  },
+  {
+   "t": 35.44,
+   "out": 36.9,
+   "text": "As you look around the map,"
+  },
+  {
+   "t": 36.92,
+   "out": 39.22,
+   "text": "consider whether several adjacent suburbs"
+  },
+  {
+   "t": 39.24,
+   "out": 42.22,
+   "text": "could form one manageable research area."
+  },
+  {
+   "t": 42.52,
+   "out": 45.04,
+   "text": "You might discover that an apparently attractive suburb"
+  },
+  {
+   "t": 45.06,
+   "out": 48.78,
+   "text": "is farther away or harder to reach than you expected."
+  },
+  {
+   "t": 48.8,
+   "out": 50.42,
+   "text": "Use the two views together."
+  },
+  {
+   "t": 50.44,
+   "out": 52.5,
+   "text": "The map does not replace the scoreboard"
+  },
+  {
+   "t": 52.52,
+   "out": 53.68,
+   "text": "and the scoreboard does not"
+  },
+  {
+   "t": 53.7,
+   "out": 56.1,
+   "text": "replace practical local knowledge."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 4.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 7.02,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 10.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 11.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.49,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 15.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.3,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.88,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 22.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 25.98,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 30.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.32,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 38.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 44.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 45.38,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 48.7,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 50.64,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 52.75,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 53.22,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 53.64,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 54.06,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 54.55,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

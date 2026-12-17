@@ -1,0 +1,431 @@
+{
+ "duration": 61.92,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 53.72,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 7.8,
+   "until": 12.5,
+   "r": "fav"
+  },
+  {
+   "t": 13.62,
+   "until": 21.2,
+   "r": "analyse"
+  },
+  {
+   "t": 21.4,
+   "until": 25.9,
+   "r": "fav"
+  },
+  {
+   "t": 21.7,
+   "until": 25.9,
+   "r": "analyse"
+  },
+  {
+   "t": 27.96,
+   "until": 29.1,
+   "r": "mpTitle"
+  },
+  {
+   "t": 28.56,
+   "until": 29.1,
+   "r": "mpPanel"
+  },
+  {
+   "t": 29.16,
+   "until": 31,
+   "r": "newChip"
+  },
+  {
+   "t": 31.18,
+   "until": 32.9,
+   "r": "newRow"
+  },
+  {
+   "t": 32.94,
+   "until": 34.9,
+   "r": "newChip"
+  },
+  {
+   "t": 33.14,
+   "until": 34.9,
+   "r": "newRow"
+  },
+  {
+   "t": 35.26,
+   "until": 36.6,
+   "r": "invTab"
+  },
+  {
+   "t": 36.72,
+   "until": 38.25,
+   "r": "selectField"
+  },
+  {
+   "t": 38.44,
+   "until": 41,
+   "r": "valueHead"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 34.9,
+   "r": "invTab"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.78,
+   "out": 3.82,
+   "text": "After reviewing your real estate results,"
+  },
+  {
+   "t": 3.84,
+   "out": 6.86,
+   "text": "you have two options for a property that interests you."
+  },
+  {
+   "t": 6.88,
+   "out": 9.24,
+   "text": "The first is Favourite This Deal."
+  },
+  {
+   "t": 9.26,
+   "out": 10.98,
+   "text": "Use this when you want to save a listing"
+  },
+  {
+   "t": 11,
+   "out": 12.54,
+   "text": "and come back to it later."
+  },
+  {
+   "t": 12.56,
+   "out": 15.34,
+   "text": "The second is Analyse This Property."
+  },
+  {
+   "t": 15.36,
+   "out": 18.14,
+   "text": "Choose this when the property deserves active work,"
+  },
+  {
+   "t": 18.16,
+   "out": 21.3,
+   "text": "including a closer look at its numbers and strategy."
+  },
+  {
+   "t": 21.32,
+   "out": 23.48,
+   "text": "Locate those options on a property card"
+  },
+  {
+   "t": 23.5,
+   "out": 26.14,
+   "text": "and select the action that suits your next step."
+  },
+  {
+   "t": 26.16,
+   "out": 28.88,
+   "text": "You can find saved properties in My Properties"
+  },
+  {
+   "t": 28.9,
+   "out": 30.94,
+   "text": "and see them in your pipeline."
+  },
+  {
+   "t": 31.1,
+   "out": 32.72,
+   "text": "In the example shown here,"
+  },
+  {
+   "t": 32.74,
+   "out": 35,
+   "text": "the property appears in the New stage."
+  },
+  {
+   "t": 35.02,
+   "out": 38.22,
+   "text": "From Investigation, you can open the property workspace"
+  },
+  {
+   "t": 38.24,
+   "out": 41.2,
+   "text": "and begin assessing how you might create value."
+  },
+  {
+   "t": 41.22,
+   "out": 43.98,
+   "text": "A favourite means, remember this property."
+  },
+  {
+   "t": 44,
+   "out": 46.92,
+   "text": "Analyse This Property takes you to Investigation,"
+  },
+  {
+   "t": 46.94,
+   "out": 49.58,
+   "text": "where you can start working on the opportunity."
+  },
+  {
+   "t": 49.96,
+   "out": 51.78,
+   "text": "Neither action confirms the property"
+  },
+  {
+   "t": 51.8,
+   "out": 53.62,
+   "text": "is suitable or profitable."
+  },
+  {
+   "t": 53.64,
+   "out": 55.42,
+   "text": "The next tutorial series takes you through"
+  },
+  {
+   "t": 55.44,
+   "out": 58.4,
+   "text": "the Investigation workspace in more detail."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 6.8,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 7.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 13.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.4,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 27.96,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.56,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 29.16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.18,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.94,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 33.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 1,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34.9,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 35.26,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.72,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 38.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 41.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 41.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 44.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 50.04,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 53.92,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 54.39,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 54.81,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 55.23,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  }
+ ]
+}

@@ -1,0 +1,1022 @@
+{
+ "_comment": "Operator Deal Path, Lesson 02: Assess. Built with proptix-editing-v5. Cover from cover/cover.json (cover-v2.png).",
+ "title": "Operator Deal Path, Lesson 02: Assess",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR DEAL PATH",
+  "label": "Operator Deal Path · Lesson 02",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Deal Clinic"
+  ],
+  "numberGlue": true,
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In this presentation",
+   "headlineAt": "In this presentation",
+   "kicker": "Lesson 02 · Assess",
+   "headline": "A practical *coaching* lesson",
+   "beats": [
+    {
+     "type": "rings",
+     "area": [
+      0,
+      30,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Check",
+       "desc": "What to look at",
+       "icon": "search",
+       "at": "what you should check"
+      },
+      {
+       "title": "Record",
+       "desc": "What to write down",
+       "icon": "edit",
+       "at": "what you should record"
+      },
+      {
+       "title": "Evidence",
+       "desc": "Progress in Proptix",
+       "icon": "file",
+       "at": "what evidence you'll need"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "A repeatable decision process",
+       "at": "The aim is to develop",
+       "segments": [
+        {
+         "text": "Check",
+         "hue": "blue",
+         "width": 0.3,
+         "at": "The aim is to develop"
+        },
+        {
+         "text": "Record",
+         "hue": "green",
+         "width": 0.3,
+         "at": "a repeatable"
+        },
+        {
+         "text": "Decide",
+         "hue": "violet",
+         "width": 0.3,
+         "at": "decision-making process"
+        }
+       ]
+      },
+      {
+       "label": "Rushing into a transaction",
+       "at": "not to rush",
+       "strikeAt": "a property transaction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this session",
+   "kicker": "By the end of this session",
+   "headline": "Explain, apply, *record*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Explain the Assess decision",
+       "icon": "help",
+       "at": "explain the decision"
+      },
+      {
+       "title": "Apply the checks to an opportunity",
+       "icon": "search",
+       "at": "apply the checks"
+      },
+      {
+       "title": "Produce a clear record",
+       "icon": "file",
+       "at": "produce a clear record"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What do I have evidence for?",
+       "icon": "check",
+       "at": "what do I already have"
+      },
+      {
+       "title": "What am I still assuming?",
+       "icon": "help",
+       "at": "What am I still assuming"
+      },
+      {
+       "title": "What is my next concrete action?",
+       "icon": "arrow",
+       "at": "And what is my next"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you are new to property",
+     "icon": "alert",
+     "text": "New to property projects? Start with a *hypothetical example*."
+    }
+   ]
+  },
+  {
+   "at": "A deal thesis is one",
+   "kicker": "Deal thesis",
+   "headline": "One *testable* sentence",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1680,
+      170
+     ],
+     "at": "For example buy",
+     "icon": "bulb",
+     "hue": "blue",
+     "kicker": "Example thesis",
+     "title": "Buy, renovate, resell",
+     "lines": [
+      "An under-improved family home, renovated for local owner-occupiers,",
+      "resold within a conservative supported price range."
+     ],
+     "outlineAt": "Notice that this is testable",
+     "outlineHue": "green"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      270,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Buyer demand",
+       "icon": "users",
+       "at": "challenge buyer demand"
+      },
+      {
+       "text": "Purchase cost",
+       "icon": "money",
+       "at": "purchase cost"
+      },
+      {
+       "text": "Renovation scope",
+       "icon": "edit",
+       "at": "renovation scope"
+      },
+      {
+       "text": "Achievable sale price",
+       "icon": "chart",
+       "at": "and achievable sale price"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you cannot articulate",
+     "icon": "edit",
+     "text": "Write *your thesis* before the spreadsheet.",
+     "aside": {
+      "text": "A complex spreadsheet first",
+      "at": "you are not ready",
+      "strikeAt": "complex spreadsheet"
+     }
+    }
+   ]
+  },
+  {
+   "at": "We need to separate facts",
+   "kicker": "Evidence",
+   "headline": "Facts, opinions, *guesses*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      240
+     ],
+     "at": "a Settled comparable sale",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "Stronger evidence",
+     "title": "A settled comparable sale",
+     "lines": [
+      "Not an optimistic listing price."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      240
+     ],
+     "at": "a written builder estimate",
+     "icon": "file",
+     "hue": "blue",
+     "kicker": "More useful",
+     "title": "A written builder estimate",
+     "lines": [
+      "Not an old project's assumption."
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      290,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Verified",
+       "icon": "check",
+       "hue": "green",
+       "at": "Mark key figures as verified"
+      },
+      {
+       "text": "Indicative",
+       "icon": "help",
+       "hue": "amber",
+       "at": "Indicative or unverified"
+      },
+      {
+       "text": "Unverified",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "or unverified"
+      },
+      {
+       "text": "Source and date",
+       "icon": "calendar",
+       "at": "where they came from"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Then prioritise validation",
+     "icon": "target",
+     "text": "Validate *what moves profit most* first.",
+     "aside": {
+      "text": "False confidence",
+      "at": "This small discipline",
+      "strikeAt": "false confidence"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Valuation is about comparability",
+   "kicker": "End value",
+   "headline": "Comparable, not just *highest*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Suburb pocket",
+       "icon": "pin",
+       "at": "Compare suburb pocket"
+      },
+      {
+       "text": "Land area",
+       "icon": "grid",
+       "at": "land area"
+      },
+      {
+       "text": "Bedrooms",
+       "icon": "home",
+       "at": "bedroom count"
+      },
+      {
+       "text": "Layout",
+       "icon": "layers",
+       "at": "layout"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Parking",
+       "icon": "dot",
+       "at": "parking"
+      },
+      {
+       "text": "Condition",
+       "icon": "shield",
+       "at": "condition"
+      },
+      {
+       "text": "Street appeal",
+       "icon": "bulb",
+       "at": "street appeal"
+      },
+      {
+       "text": "Timing",
+       "icon": "clock",
+       "at": "and timing"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      230,
+      1680,
+      110
+     ],
+     "at": "A renovated house on a superior",
+     "icon": "trend",
+     "hue": "amber",
+     "kicker": "Superior street",
+     "title": "Adjust it down before you use it"
+    },
+    {
+     "type": "cards",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      140
+     ],
+     "cols": 3,
+     "cardHeight": 140,
+     "style": "accent",
+     "cursor": false,
+     "items": [
+      {
+       "title": "Conservative",
+       "desc": "If the market is soft",
+       "icon": "shield",
+       "hue": "amber",
+       "at": "Build a conservative"
+      },
+      {
+       "title": "Base",
+       "desc": "What the comps support",
+       "icon": "chart",
+       "hue": "blue",
+       "at": "base"
+      },
+      {
+       "title": "Upside",
+       "desc": "If it goes well",
+       "icon": "trend",
+       "hue": "green",
+       "at": "and upside range"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      190,
+      1680,
+      110
+     ],
+     "at": "The range communicates",
+     "icon": "help",
+     "hue": "violet",
+     "kicker": "A range, not a number",
+     "title": "Honest about uncertainty, ready to stress-test"
+    },
+    {
+     "type": "callout",
+     "at": "Ask yourself if I removed",
+     "icon": "help",
+     "text": "Without your favourite comp, is *the end value still defensible?*"
+    }
+   ]
+  },
+  {
+   "at": "Now build the full cost stack",
+   "kicker": "Cost stack",
+   "headline": "Every cost, *every stage*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      240
+     ],
+     "items": [
+      {
+       "icon": "home",
+       "label": "Acquisition",
+       "desc": "Duty, legal, diligence, finance",
+       "at": "At acquisition"
+      },
+      {
+       "icon": "edit",
+       "label": "Delivery",
+       "desc": "Scope, trades, approvals, contingency",
+       "at": "During delivery"
+      },
+      {
+       "icon": "clock",
+       "label": "Holding",
+       "desc": "Finance, rates, utilities, land tax",
+       "at": "While you hold"
+      },
+      {
+       "icon": "send",
+       "label": "Exit",
+       "desc": "Agent, marketing, legal, settlement",
+       "at": "At exit"
+      }
+     ],
+     "complete": {
+      "at": "Seek specific tax advice"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      270,
+      1680,
+      100
+     ],
+     "at": "Seek specific tax advice",
+     "icon": "file",
+     "hue": "amber",
+     "kicker": "Tax",
+     "title": "Specific advice, not a blanket percentage"
+    },
+    {
+     "type": "callout",
+     "at": "Work through the timing",
+     "icon": "calendar",
+     "text": "A cost due before settlement is *a cash requirement*."
+    }
+   ]
+  },
+  {
+   "at": "Let's test the example",
+   "kicker": "Worked example",
+   "headline": "Margin on *cost*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Sale proceeds",
+       "desc": "$1.2 million",
+       "icon": "chart",
+       "hue": "blue",
+       "at": "Sale proceeds"
+      },
+      {
+       "title": "Total project costs",
+       "desc": "$1,115,000",
+       "icon": "money",
+       "hue": "amber",
+       "at": "less total project"
+      },
+      {
+       "title": "Indicative pre-tax profit",
+       "desc": "$85,000",
+       "icon": "check",
+       "hue": "green",
+       "at": "gives an indicative"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      380
+     ],
+     "at": "Divide",
+     "icon": "trend",
+     "kicker": "Margin on cost",
+     "title": "About 7.6%",
+     "lines": [
+      "$85,000 ÷ $1,115,000"
+     ],
+     "outlineAt": "on cost",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "More importantly",
+     "icon": "help",
+     "text": "Is that return *enough for your capital, time and risk?*",
+     "aside": {
+      "text": "Plenty of room for error",
+      "at": "modest margin means",
+      "strikeAt": "little room for error"
+     }
+    }
+   ]
+  },
+  {
+   "at": "A spreadsheet should tell you",
+   "kicker": "Stress test",
+   "headline": "What if you're *wrong*?",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Sale price down 5%",
+       "icon": "chart",
+       "hue": "rose",
+       "at": "Reduce the sale price"
+      },
+      {
+       "title": "Works budget up 10%",
+       "icon": "edit",
+       "hue": "amber",
+       "at": "Increase the works"
+      },
+      {
+       "title": "Three or six months longer",
+       "desc": "With the real holding cost",
+       "icon": "clock",
+       "hue": "violet",
+       "at": "Add three or six months"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      380
+     ],
+     "at": "Do these changes independently",
+     "icon": "layers",
+     "kicker": "Run them",
+     "title": "One at a time, then together",
+     "lines": [
+      "Still meets your threshold? Enough cash?"
+     ],
+     "outlineAt": "Ask whether the revised",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "If the downside case",
+     "icon": "alert",
+     "text": "A downside loss is *a real answer*. Don't hide it.",
+     "aside": {
+      "text": "Switch back to upside",
+      "at": "do not disguise it",
+      "strikeAt": "upside assumptions"
+     }
+    }
+   ]
+  },
+  {
+   "at": "The best-looking numbers",
+   "kicker": "Site and approvals",
+   "headline": "Numbers can't fix *the site*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Permitted use",
+       "icon": "check",
+       "at": "Check permitted use"
+      },
+      {
+       "text": "Planning overlays",
+       "icon": "layers",
+       "at": "planning overlays"
+      },
+      {
+       "text": "Title",
+       "icon": "file",
+       "at": "title issues"
+      },
+      {
+       "text": "Access",
+       "icon": "arrow",
+       "at": "access"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Services",
+       "icon": "bolt",
+       "at": "services"
+      },
+      {
+       "text": "Structure",
+       "icon": "shield",
+       "at": "structural condition"
+      },
+      {
+       "text": "Approval pathway",
+       "icon": "flag",
+       "at": "real approval pathways"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      220,
+      820,
+      200
+     ],
+     "at": "A development concept",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Not an approval",
+     "title": "A development concept",
+     "strike": {
+      "at": "is not an approval"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      220,
+      820,
+      200
+     ],
+     "at": "Likewise a cheap",
+     "icon": "alert",
+     "hue": "amber",
+     "kicker": "Means little",
+     "title": "A cheap renovation allowance",
+     "lines": [
+      "If it needs structural or asbestos work."
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Label unresolved matters",
+     "icon": "flag",
+     "text": "Unresolved? *A condition to verify*, and who can answer it."
+    }
+   ]
+  },
+  {
+   "at": "Present the deal",
+   "kicker": "One-page summary",
+   "headline": "Write it for a *sceptic*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Property",
+       "icon": "home",
+       "at": "show the property"
+      },
+      {
+       "text": "Strategy",
+       "icon": "target",
+       "at": "strategy"
+      },
+      {
+       "text": "Target price",
+       "icon": "money",
+       "at": "target acquisition price"
+      },
+      {
+       "text": "Exit value range",
+       "icon": "chart",
+       "at": "supported exit value"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Total costs",
+       "icon": "layers",
+       "at": "total project costs"
+      },
+      {
+       "text": "Expected margin",
+       "icon": "trend",
+       "at": "expected margin"
+      },
+      {
+       "text": "Downside sensitivity",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "and downside sensitivity"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      230,
+      1680,
+      110
+     ],
+     "at": "Attach the comps",
+     "icon": "link",
+     "hue": "green",
+     "kicker": "Attach",
+     "title": "The comps and your cost sources"
+    },
+    {
+     "type": "cards",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      150
+     ],
+     "cols": 2,
+     "cursor": false,
+     "items": [
+      {
+       "title": "“Does this end-value range withstand the comparables?”",
+       "icon": "chart",
+       "hue": "blue",
+       "at": "Does this"
+      },
+      {
+       "title": "“Which construction estimate needs validation?”",
+       "icon": "edit",
+       "hue": "violet",
+       "at": "Or which construction"
+      }
+     ],
+     "cardHeight": 150,
+     "style": "accent"
+    },
+    {
+     "type": "callout",
+     "at": "Good coaching",
+     "icon": "chat",
+     "text": "Bring *the evidence and the question* together."
+    }
+   ]
+  },
+  {
+   "at": "Every deal ends this stage",
+   "kicker": "Decision",
+   "headline": "Proceed, revise or *decline*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Proceed",
+       "desc": "Return and assumptions justify it",
+       "icon": "check",
+       "hue": "green",
+       "at": "Proceed to deeper"
+      },
+      {
+       "title": "Revise",
+       "desc": "Price, scope, funding or timeline",
+       "icon": "refresh",
+       "hue": "amber",
+       "at": "Revise if price"
+      },
+      {
+       "title": "Decline",
+       "desc": "A constraint or the return falls short",
+       "icon": "x",
+       "hue": "rose",
+       "at": "Decline if an essential"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      380
+     ],
+     "at": "Walking away early",
+     "icon": "shield",
+     "kicker": "Walking away early",
+     "title": "Protects your capital",
+     "lines": [
+      "It isn't failure."
+     ],
+     "outlineAt": "protecting your capital",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "Record your rationale",
+     "icon": "edit",
+     "text": "Record *why*, and learn from patterns across deals."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "For your checkpoint",
+   "title": [
+    "Your",
+    "checkpoint."
+   ],
+   "titleAt": "For your checkpoint",
+   "checklist": [
+    {
+     "text": "Feasibility uploaded.",
+     "tickAt": "upload your feasibility"
+    },
+    {
+     "text": "Comparables and cost assumptions.",
+     "tickAt": "cost assumptions"
+    },
+    {
+     "text": "Sensitivity scenarios.",
+     "tickAt": "sensitivity scenarios"
+    },
+    {
+     "text": "Proceed, revise or decline, and why.",
+     "tickAt": "Record whether you will"
+    }
+   ],
+   "closing": {
+    "at": "A statement like",
+    "lines": [
+     "“The deal looks profitable” isn't enough.",
+     "Show the base case *and its risks.*"
+    ],
+    "lines2At": "We want to see both"
+   },
+   "upNext": {
+    "at": "The next stage is",
+    "lesson": "Lesson 03",
+    "title": "Control",
+    "line": "Where legal and commercial commitments start to matter.",
+    "cta": "Up next"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Deal Path · Lesson 02 complete",
+   "next": "Next: Lesson 03 · Control",
+   "hold": 6
+  }
+ ]
+}

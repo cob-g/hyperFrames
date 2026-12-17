@@ -1,0 +1,167 @@
+{
+ "pactTitle": {
+  "plate": "top",
+  "r": [
+   154,
+   388,
+   467,
+   432
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   155,
+   386,
+   470,
+   428
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "stepCoach": {
+  "plate": "top",
+  "r": [
+   1331,
+   144,
+   1526,
+   200
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "radius": 30,
+  "approx": [
+   1330,
+   140,
+   1530,
+   205
+  ],
+  "hug": true
+ },
+ "formHead": {
+  "plate": "low",
+  "r": [
+   192,
+   338,
+   507,
+   375
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   190,
+   336,
+   510,
+   374
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "accField": {
+  "plate": "low",
+  "r": [
+   192,
+   646,
+   532,
+   734
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "toughField": {
+  "plate": "low",
+  "r": [
+   192,
+   752,
+   532,
+   842
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "resetField": {
+  "plate": "low",
+  "r": [
+   192,
+   860,
+   532,
+   946
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "consent": {
+  "plate": "low",
+  "r": [
+   192,
+   961,
+   526,
+   998
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   192,
+   962,
+   545,
+   998
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "accList": {
+  "plate": "accopen",
+  "r": [
+   198,
+   735,
+   525,
+   846
+  ],
+  "snap": "box",
+  "contrast": 6,
+  "radius": 6,
+  "approx": [
+   196,
+   730,
+   528,
+   846
+  ],
+  "hug": true
+ },
+ "toughList": {
+  "plate": "tough",
+  "r": [
+   198,
+   842,
+   525,
+   956
+  ],
+  "snap": "box",
+  "contrast": 6,
+  "radius": 6,
+  "approx": [
+   196,
+   838,
+   528,
+   962
+  ],
+  "hug": true
+ },
+ "toughLove": {
+  "plate": "tough",
+  "r": [
+   205,
+   913,
+   516,
+   945
+  ],
+  "snap": "fill",
+  "radius": 4,
+  "approx": [
+   200,
+   908,
+   524,
+   950
+  ],
+  "hug": true
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "step": 0.25,
+ "issues": [
+  {
+   "kind": "spill",
+   "text": "The right help, at the right time",
+   "ch": "ch01",
+   "by": "27 px into the padding",
+   "from": 27,
+   "to": 32
+  }
+ ]
+}

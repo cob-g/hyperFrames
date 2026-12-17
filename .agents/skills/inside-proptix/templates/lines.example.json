@@ -1,0 +1,37 @@
+{
+ "_note": "Voice lines of the film. at = absolute start (s). take = chosen WAV in work/vo/ (make takes with ip-tts.py; pick by ear + whisper check). Example = the first-minute draft (4 Dec 2026).",
+ "voice": "en-au-tutor-3",
+ "duration": 64.0,
+ "lines": [
+  {
+   "id": "l1",
+   "take": "l1b.wav",
+   "at": 4.2,
+   "text": "Twenty-three tabs. A spreadsheet called \"final, final, version seven\". A course you paused in March. And a brother-in-law who reckons he knows the area."
+  },
+  {
+   "id": "l2",
+   "take": "l2a.wav",
+   "at": 15.0,
+   "text": "Sound familiar? Most investors aren't short on information. They're short on a way to connect it."
+  },
+  {
+   "id": "l3",
+   "take": "l3a.wav",
+   "at": 22.2,
+   "text": "That's what we've built. If you've been with us through Enterprise Circle, you'll recognise the thinking. What's changed is everything around it. In the next ten minutes, I'll show you how Proptix connects learning, research, analysis, people and action, through one property, from first idea to next move."
+  },
+  {
+   "id": "l4",
+   "take": "l4b.wav",
+   "at": 45.6,
+   "text": "Every good property decision starts in the same place. Not with a listing. With you."
+  },
+  {
+   "id": "l5",
+   "take": "l5i.wav",
+   "at": 52.4,
+   "text": "Proptix starts with your situation: what you want to achieve, the budget you're working with, how much time you've got, and how much risk you're comfortable carrying."
+  }
+ ]
+}

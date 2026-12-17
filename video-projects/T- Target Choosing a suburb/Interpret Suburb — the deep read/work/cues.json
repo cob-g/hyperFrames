@@ -1,0 +1,655 @@
+{
+ "duration": 71.1,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 60.5,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 21.8,
+   "dur": 0.9,
+   "label": "[0,780,1920,1860]",
+   "auto": false,
+   "x": 0,
+   "y": -780,
+   "s": 1
+  },
+  {
+   "t": 26.2,
+   "dur": 0.9,
+   "label": "[0,1770,1920,2850]",
+   "auto": false,
+   "x": 0,
+   "y": -1770,
+   "s": 1
+  },
+  {
+   "t": 29.65,
+   "dur": 0.8,
+   "label": "[0,2360,1920,3440]",
+   "auto": false,
+   "x": 0,
+   "y": -2360,
+   "s": 1
+  },
+  {
+   "t": 32.45,
+   "dur": 0.8,
+   "label": "[0,3720,1920,4800]",
+   "auto": false,
+   "x": 0,
+   "y": -3720,
+   "s": 1
+  },
+  {
+   "t": 35.8,
+   "dur": 0.01,
+   "label": "[0,1770,1920,2850]",
+   "auto": false,
+   "x": 0,
+   "y": -1770,
+   "s": 1
+  },
+  {
+   "t": 45.9,
+   "dur": 1,
+   "label": "[0,3720,1920,4800]",
+   "auto": false,
+   "x": 0,
+   "y": -3720,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 6.24,
+   "until": 7.55,
+   "r": "budName"
+  },
+  {
+   "t": 7.66,
+   "until": 9.2,
+   "r": "interp"
+  },
+  {
+   "t": 9.38,
+   "until": 10.45,
+   "r": "budScore"
+  },
+  {
+   "t": 11.2,
+   "until": 16.45,
+   "r": "genText"
+  },
+  {
+   "t": 17.5,
+   "until": 19.3,
+   "r": "repHead"
+  },
+  {
+   "t": 19.55,
+   "until": 20.6,
+   "r": "verdictH"
+  },
+  {
+   "t": 20.65,
+   "until": 21.9,
+   "r": "metricsH"
+  },
+  {
+   "t": 22.42,
+   "until": 25,
+   "r": "comp"
+  },
+  {
+   "t": 25.2,
+   "until": 26.55,
+   "r": "buyer"
+  },
+  {
+   "t": 27.04,
+   "until": 28.7,
+   "r": "works"
+  },
+  {
+   "t": 28.82,
+   "until": 29.9,
+   "r": "avoid"
+  },
+  {
+   "t": 30.1,
+   "until": 31.5,
+   "r": "pipe"
+  },
+  {
+   "t": 31.56,
+   "until": 32.55,
+   "r": "risk"
+  },
+  {
+   "t": 32.86,
+   "until": 34.9,
+   "r": "actions"
+  },
+  {
+   "t": 42,
+   "until": 45.35,
+   "r": "avoid"
+  },
+  {
+   "t": 46.28,
+   "until": 49.2,
+   "r": "actions"
+  },
+  {
+   "t": 49.5,
+   "until": 52.7,
+   "r": "disclaimer"
+  },
+  {
+   "t": 53.38,
+   "until": 55,
+   "r": "actionsH"
+  },
+  {
+   "t": 55.1,
+   "until": 56.2,
+   "r": "act2"
+  },
+  {
+   "t": 56.28,
+   "until": 59.4,
+   "r": "act3"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 10.55,
+   "r": "interp"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.78,
+   "out": 3.26,
+   "text": "One of the most valuable features"
+  },
+  {
+   "t": 3.28,
+   "out": 5.8,
+   "text": "in Target is Interpret Suburb."
+  },
+  {
+   "t": 5.82,
+   "out": 7.56,
+   "text": "Once you've selected a suburb,"
+  },
+  {
+   "t": 7.58,
+   "out": 10.4,
+   "text": "use this action to move beyond the headline scores"
+  },
+  {
+   "t": 10.42,
+   "out": 13.78,
+   "text": "and see a deeper, strategy-specific analysis."
+  },
+  {
+   "t": 13.8,
+   "out": 16.46,
+   "text": "The report can take a little while to generate."
+  },
+  {
+   "t": 16.48,
+   "out": 19.36,
+   "text": "We'll cut that waiting time from the finished tutorial."
+  },
+  {
+   "t": 19.38,
+   "out": 22.32,
+   "text": "When it appears, work through the main sections."
+  },
+  {
+   "t": 22.34,
+   "out": 24.96,
+   "text": "Comparable property values by bedroom count,"
+  },
+  {
+   "t": 24.98,
+   "out": 28.72,
+   "text": "the likely buyer profile, what kinds of properties may work,"
+  },
+  {
+   "t": 28.74,
+   "out": 32.56,
+   "text": "what to avoid, the development pipeline, risk flags,"
+  },
+  {
+   "t": 32.58,
+   "out": 35.04,
+   "text": "and five suggested next actions."
+  },
+  {
+   "t": 35.06,
+   "out": 36.86,
+   "text": "I want you to pay particular attention"
+  },
+  {
+   "t": 36.88,
+   "out": 39.06,
+   "text": "to the what to avoid section before"
+  },
+  {
+   "t": 39.08,
+   "out": 41.66,
+   "text": "getting excited about a potential deal."
+  },
+  {
+   "t": 41.8,
+   "out": 42.94,
+   "text": "Its role is to show you"
+  },
+  {
+   "t": 42.96,
+   "out": 45.98,
+   "text": "what could go wrong or be mismatched for that market."
+  },
+  {
+   "t": 46,
+   "out": 49.24,
+   "text": "This analysis can help bring initial research together,"
+  },
+  {
+   "t": 49.26,
+   "out": 52.78,
+   "text": "but it does not remove the need to verify important facts."
+  },
+  {
+   "t": 52.8,
+   "out": 54.88,
+   "text": "You may see recommended next steps pointing"
+  },
+  {
+   "t": 54.9,
+   "out": 58.36,
+   "text": "to council records or external property data sources."
+  },
+  {
+   "t": 58.38,
+   "out": 60.4,
+   "text": "That's entirely appropriate."
+  },
+  {
+   "t": 60.42,
+   "out": 62.44,
+   "text": "Use Interpret Suburb as a structured"
+  },
+  {
+   "t": 62.46,
+   "out": 63.9,
+   "text": "research starting point,"
+  },
+  {
+   "t": 63.92,
+   "out": 65.28,
+   "text": "and then confirm the evidence"
+  },
+  {
+   "t": 65.3,
+   "out": 67.5,
+   "text": "relevant to a particular property."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 5.7,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 6.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 7.66,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 9.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 10.55,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 11.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 19.55,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.65,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.9,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 22.42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 25.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.3,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 27.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.82,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 29.75,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 30.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.56,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.55,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 32.86,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 35.9,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 37.28,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 38.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 41.75,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 42,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 46,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 46.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 49.5,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 53.38,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 55.1,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 56.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 60.7,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 61.17,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 61.59,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 62.01,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 62.5,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

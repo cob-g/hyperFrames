@@ -1,0 +1,53 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr13/transcript.json",
+ "words": [
+  {
+   "text": "Great",
+   "start": 0.41,
+   "end": 0.71,
+   "nucleus": 0.55
+  },
+  {
+   "text": "work!",
+   "start": 0.75,
+   "end": 1.07,
+   "nucleus": 0.81
+  },
+  {
+   "text": "I'll",
+   "start": 1.67,
+   "end": 1.77,
+   "nucleus": 1.67
+  },
+  {
+   "text": "see",
+   "start": 1.81,
+   "end": 1.95,
+   "nucleus": 1.87
+  },
+  {
+   "text": "you",
+   "start": 1.99,
+   "end": 2.11,
+   "nucleus": 1.99
+  },
+  {
+   "text": "in",
+   "start": 2.25,
+   "end": 2.33,
+   "nucleus": 2.25
+  },
+  {
+   "text": "lesson",
+   "start": 2.39,
+   "end": 2.69,
+   "nucleus": 2.45
+  },
+  {
+   "text": "3.",
+   "start": 2.97,
+   "end": 3.34
+  }
+ ]
+}

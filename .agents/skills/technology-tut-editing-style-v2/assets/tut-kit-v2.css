@@ -1,0 +1,86 @@
+/* technology-tut-editing-style-v2 kit. Inlined into index.html by build-tut-v2.mjs (the HyperFrames compiler
+   embeds only font families it finds as literal `font-family:` rules in an inline <style>).
+   Layout: a full-width stage that shows the recording behind a virtual camera (v2.2 default: no header,
+   the stage is the whole 1920x1080). With "header": true a slim white top bar (logo, step badge + title,
+   note pills, step rail) sits above it. Only rings, click pulses and the caption pill touch the app. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1920px; height: 1080px; background: #F4F8FE; overflow: hidden; }
+#main { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #F4F8FE; font-family: "Inter", sans-serif; color: #0B1F3B; -webkit-font-smoothing: antialiased; }
+#bg { position: absolute; inset: 0; background: radial-gradient(1200px 600px at 50% 0%, #FFFFFF 0%, rgba(255,255,255,0) 70%), #F4F8FE; }
+
+/* stage: the recording, full width (under the bar when the header is on; __BAR__ is 0 without it) */
+#stage { position: absolute; left: 0; top: __BAR__px; width: 1920px; height: __VH__px; transform-origin: 50% 50%; }
+#vp { position: absolute; inset: 0; overflow: hidden; background: #FFFFFF; }
+#world { position: absolute; left: 0; top: 0; width: __PW__px; height: __PH__px; transform-origin: 0 0; }
+.plate { position: absolute; left: 0; top: 0; width: __PW__px; height: __PH__px; }
+.ring { position: absolute; opacity: 0; pointer-events: none; }
+.click { position: absolute; border-radius: 50%; border-style: solid; border-color: #1D6DE8; opacity: 0; }
+
+/* optional top bar ("header": true): solid white, hairline + soft shadow onto the recording */
+#bar { position: absolute; left: 0; top: 0; width: 1920px; height: __BAR__px; background: #FFFFFF; border-bottom: 1px solid #DCE5F1; box-shadow: 0 6px 22px rgba(11,31,59,.08); z-index: 5; }
+#bar .brand { position: absolute; left: 36px; top: 0; height: __BAR__px; display: flex; align-items: center; }
+#bar .logo { height: 50px; width: auto; display: block; }
+#bar .brandtxt { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 30px; color: #0B2644; }
+#bar .sep { position: absolute; left: 262px; top: 24px; width: 2px; height: 48px; border-radius: 1px; background: #DCE5F1; }
+.head { position: absolute; left: 290px; top: 0; height: __BAR__px; display: flex; align-items: center; gap: 16px; }
+.badge { width: 58px; height: 58px; border-radius: 15px; background: #04213D; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 32px; opacity: 0; }
+.htext { display: flex; flex-direction: column; gap: 0; }
+.kick { font-family: "Inter", sans-serif; font-weight: 700; font-size: 16px; letter-spacing: .16em; text-transform: uppercase; color: #1556C4; opacity: 0; }
+.title { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 34px; line-height: 1.12; letter-spacing: -.015em; color: #0B1F3B; opacity: 0; white-space: nowrap; }
+.note { position: absolute; right: 372px; top: 22px; height: 52px; padding: 0 22px 0 14px; border-radius: 26px; display: flex; align-items: center; gap: 10px; font-family: "Inter", sans-serif; font-weight: 600; font-size: 23px; opacity: 0; border: 2px solid; background: #FFFFFF; white-space: nowrap; }
+.note .ni { width: 28px; height: 28px; display: inline-flex; } .note .ni svg { width: 28px; height: 28px; }
+.n-blue { color: #1556C4; border-color: #BCD3F7; } .n-amber { color: #8F5508; border-color: #F3C77E; background: #FEF6E8; }
+.n-rose { color: #B42645; border-color: #F2B3C2; background: #FDEFF2; } .n-green { color: #13875A; border-color: #A9DEC6; }
+#rail { position: absolute; right: 36px; top: 26px; display: flex; gap: 8px; }
+.chip { width: 44px; height: 44px; border-radius: 11px; border: 2px solid #C0CFE9; background: #FFFFFF; color: #7B8EAE; display: flex; align-items: center; justify-content: center; font-family: "Poppins", sans-serif; font-weight: 700; font-size: 22px; }
+
+/* recap: a full page inside the stage */
+#recap { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 0 300px; gap: 28px; opacity: 0; background: #F7FAFE; }
+#recap .rlogo { height: 64px; width: calc(64px * __LOGOAR__); align-self: flex-start; margin-bottom: 18px; background: center / contain no-repeat; }
+#recap .rl { display: flex; align-items: center; gap: 24px; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 50px; line-height: 1.2; color: #0B1F3B; opacity: 0; }
+#recap .rl b { color: #1D6DE8; font-weight: 700; }
+#recap .ck { flex: 0 0 auto; width: 62px; height: 62px; border-radius: 50%; background: #1BA571; display: inline-flex; align-items: center; justify-content: center; }
+#recap .ck svg { width: 36px; height: 36px; }
+#next { margin-top: 22px; align-self: flex-start; display: inline-flex; align-items: center; gap: 16px; padding: 20px 34px; border-radius: 18px; background: #04213D; color: #FFFFFF; font-family: "Inter", sans-serif; font-weight: 700; font-size: 34px; opacity: 0; }
+#next .arr { color: #7ED8FF; }
+
+/* cold open: logo + the viewer's question, full frame */
+#cold { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; opacity: 0; background: #F4F8FE; z-index: 6; }
+#cold .clogo { height: 72px; width: calc(72px * __LOGOAR__); margin-bottom: 18px; background: center / contain no-repeat; }
+#cold .ck2 { font-family: "Inter", sans-serif; font-weight: 700; font-size: 26px; letter-spacing: .16em; text-transform: uppercase; color: #1556C4; }
+#cold .q { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 84px; line-height: 1.1; letter-spacing: -.02em; text-align: center; color: #0B1F3B; max-width: 1400px; }
+#cold .q em { font-style: normal; color: #1D6DE8; }
+
+/* captions: solid dark pill over the bottom of the app, 2 lines max */
+#caps { position: absolute; inset: 0; pointer-events: none; z-index: 4; }
+.cap { position: absolute; left: 0; right: 0; bottom: 30px; display: flex; justify-content: center; opacity: 0; }
+.capin { max-width: 1400px; padding: 12px 32px 14px; border-radius: 16px; background: #1A334D; color: #FFFFFF; font-family: "Inter", sans-serif; font-weight: 600; font-size: 40px; line-height: 1.28; text-align: center; text-wrap: balance; box-shadow: 0 10px 30px rgba(11,31,59,.22); }
+.capin .k { color: #7ED8FF; }
+
+/* optional presenter (a talking-head clip whose audio is the voice): a portrait card on the page colour
+   and a side title. It cuts in over the app; the clip itself plays continuously, so it stays lip-synced. */
+#pres { position: absolute; inset: 0; z-index: 3; background: radial-gradient(1100px 700px at 70% 30%, #FFFFFF 0%, rgba(255,255,255,0) 70%), #F4F8FE; }
+#pwrap { position: absolute; inset: 0; z-index: 4; pointer-events: none; filter: drop-shadow(0 22px 34px rgba(11,31,59,.18)); }
+#pcard { position: absolute; overflow: hidden; background: #E9EEF6; transform-origin: 0 0; }
+/* the round bubble (presenter.pip): a white rim + blue line, and a halo that follows the voice */
+#pring { position: absolute; border-radius: 50%; box-shadow: 0 0 0 4px #FFFFFF, 0 0 0 7px rgba(29,109,232,.85); }
+#pglow { position: absolute; border-radius: 50%; box-shadow: 0 0 0 14px rgba(29,109,232,.30), 0 0 26px 16px rgba(29,109,232,.22); transform-origin: 50% 50%; }
+#pcard video { display: block; }
+.pside { position: absolute; top: 64px; right: 120px; height: 820px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 22px; opacity: 0; }
+.pside .plogo { height: 52px; width: calc(52px * __LOGOAR__); background: left center / contain no-repeat; margin-bottom: 26px; }
+.pside .pk { font-family: "Inter", sans-serif; font-weight: 700; font-size: 24px; letter-spacing: .16em; text-transform: uppercase; color: #1556C4; opacity: 0; }
+.pside .pt { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 74px; line-height: 1.08; letter-spacing: -.02em; color: #0B1F3B; opacity: 0; }
+.pside .pt em { font-style: normal; color: #1D6DE8; }
+.pside .pu { font-family: "Inter", sans-serif; font-weight: 500; font-size: 34px; line-height: 1.35; color: #42557A; opacity: 0; max-width: 820px; }
+.pside .pchip { margin-top: 8px; height: 58px; padding: 0 26px; border-radius: 29px; display: inline-flex; align-items: center; font-family: "Inter", sans-serif; font-weight: 600; font-size: 26px; border: 2px solid; background: #FFFFFF; opacity: 0; }
+.pside .pchip.n-blue { color: #1556C4; border-color: #9CB6D9; }
+.pside .pchip.n-rose { color: #C2325A; border-color: #EBA5B8; }
+.pside .pchip.n-green { color: #157F58; border-color: #96D3BA; }
+/* the bubble's container (ring, voice glow, name tag) travels as one: it grows beside the recap */
+#pbub { position: absolute; transform-origin: 0 0; }
+#pbub #pglow, #pbub #pring { left: 0; top: 0; width: 100%; height: 100%; }
+#ptag { position: absolute; height: 46px; border-radius: 23px; background: #FFFFFF; box-shadow: 0 6px 18px rgba(11,31,59,.16), 0 0 0 1px rgba(11,31,59,.06); display: flex; align-items: center; justify-content: center; gap: 8px; font-family: "Inter", sans-serif; font-size: 20px; color: #42557A; white-space: nowrap; }
+#ptag b { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 22px; color: #0B1F3B; }
+#ptag span { font-weight: 600; }
+.pside .prow { display: flex; flex-wrap: wrap; gap: 14px; max-width: 900px; margin-top: 10px; }
+.pside .prow .pchip { margin-top: 0; }

@@ -1,0 +1,80 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Kung",
+   "start": 0.61,
+   "end": 0.66
+  },
+  {
+   "text": "feeling",
+   "start": 0.66,
+   "end": 1
+  },
+  {
+   "text": "mo,",
+   "start": 1,
+   "end": 1.28
+  },
+  {
+   "text": "you",
+   "start": 1.38,
+   "end": 2
+  },
+  {
+   "text": "are",
+   "start": 2.02,
+   "end": 2.3
+  },
+  {
+   "text": "just",
+   "start": 2.3,
+   "end": 2.66
+  },
+  {
+   "text": "an",
+   "start": 2.66,
+   "end": 2.84
+  },
+  {
+   "text": "ordinary",
+   "start": 2.84,
+   "end": 3.24
+  },
+  {
+   "text": "person.",
+   "start": 3.24,
+   "end": 3.84
+  },
+  {
+   "text": "To",
+   "start": 4.16,
+   "end": 4.72
+  },
+  {
+   "text": "God,",
+   "start": 4.74,
+   "end": 5
+  },
+  {
+   "text": "you",
+   "start": 5.28,
+   "end": 5.92
+  },
+  {
+   "text": "are",
+   "start": 5.94,
+   "end": 6.4
+  },
+  {
+   "text": "beyond",
+   "start": 6.4,
+   "end": 7.26
+  },
+  {
+   "text": "ordinary.",
+   "start": 7.26,
+   "end": 8.22
+  }
+ ]
+}

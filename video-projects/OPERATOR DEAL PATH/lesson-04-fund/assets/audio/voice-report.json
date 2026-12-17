@@ -1,0 +1,122 @@
+{
+ "fixed": [
+  "100%",
+  "million",
+  "million,",
+  "million.",
+  "uncovered,"
+ ],
+ "gaps": [
+  {
+   "after": "examples.",
+   "why": "chapter break",
+   "was": 1.11,
+   "now": 1.4,
+   "gap": [
+    29.08,
+    30.48
+   ]
+  },
+  {
+   "after": "money.",
+   "why": "chapter break",
+   "was": 1.19,
+   "now": 1.4,
+   "gap": [
+    60.64,
+    62.04
+   ]
+  },
+  {
+   "after": "invoice?",
+   "why": "chapter break",
+   "was": 1.15,
+   "now": 1.4,
+   "gap": [
+    96.46,
+    97.86
+   ]
+  },
+  {
+   "after": "expenditure.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    131.32,
+    132.72
+   ]
+  },
+  {
+   "after": "checkpoint.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    165.18,
+    166.58
+   ]
+  },
+  {
+   "after": "placeholder.",
+   "why": "chapter break",
+   "was": 1.11,
+   "now": 1.4,
+   "gap": [
+    198.76,
+    200.16
+   ]
+  },
+  {
+   "after": "credible.",
+   "why": "chapter break",
+   "was": 1.08,
+   "now": 1.4,
+   "gap": [
+    233.98,
+    235.38
+   ]
+  },
+  {
+   "after": "committing.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    267.76,
+    269.16
+   ]
+  },
+  {
+   "after": "resolved.",
+   "why": "chapter break",
+   "was": 1.15,
+   "now": 1.4,
+   "gap": [
+    302.46,
+    303.86
+   ]
+  },
+  {
+   "after": "milestone.",
+   "why": "pause",
+   "was": 0.48,
+   "now": 1.4,
+   "gap": [
+    337.03,
+    338.43
+   ]
+  },
+  {
+   "after": "surprises.",
+   "why": "chapter break",
+   "was": 1.17,
+   "now": 1.4,
+   "gap": [
+    367.19,
+    368.59
+   ]
+  }
+ ],
+ "duration": 394.63
+}

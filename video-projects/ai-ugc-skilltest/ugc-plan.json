@@ -1,0 +1,32 @@
+{
+  "$comment": "Worked example: the approved 'Midnight Convenience Run' V4 edit. All times are FRAMES at 24 fps; one beat = 14 frames (102.857 BPM), one bar = 56 frames. Segments play back-to-back in this order.",
+  "title": "Midnight Convenience Run",
+  "slug": "MIDNIGHT_CONVENIENCE_RUN",
+  "version": "V4",
+  "fps": 24,
+  "beatFrames": 14,
+  "width": 1080,
+  "height": 1920,
+  "clips": {
+    "shot1": { "file": "assets/video/shot1_coffee_run.mp4", "role": "walk-out hook" },
+    "shot2": { "file": "assets/video/shot2_casual_pose.mp4", "role": "pose / gestures" },
+    "shot4": { "file": "assets/video/shot4_outfit_details.mp4", "role": "outfit details (tilt-down)" },
+    "shot3": { "file": "assets/video/shot3_look_back.mp4", "role": "look back (hero)", "denoise": true }
+  },
+  "segments": [
+    { "id": "A1", "clip": "shot1", "src": 12, "len": 56, "in": "open", "note": "walks out of the store, full outfit" },
+    { "id": "A2", "clip": "shot1", "src": 100, "len": 28, "in": "flash", "note": "jacket adjust + smile (THE DROP)" },
+    { "id": "B1", "clip": "shot2", "src": 63, "len": 28, "in": "whip", "note": "end of the sip (new location)" },
+    { "id": "B2", "clip": "shot2", "src": 101, "len": 28, "in": "punch", "note": "hair touch" },
+    { "id": "B3", "clip": "shot2", "src": 154, "len": 28, "in": "punch", "note": "smile to camera" },
+    { "id": "D", "clip": "shot4", "src": 36, "len": 84, "in": "whip", "push": true, "note": "outfit details: smile, then the camera tilts down" },
+    { "id": "C1", "clip": "shot3", "src": 59, "len": 56, "in": "vwhip", "note": "the tilt continues into her back; walks, turns, looks back" },
+    { "id": "FZ", "clip": "shot3", "src": 115, "len": 14, "in": "flash", "freeze": true, "note": "the 'photo': look-back smile" },
+    { "id": "C2", "clip": "shot3", "src": 116, "len": 22, "in": "resume", "note": "the smile holds; LAST FRAME = src 137" }
+  ],
+  "caption": { "text": "pov: midnight coffee run ☕", "until": "D" },
+  "fitCheck": { "segment": "D", "title": "fit check", "items": ["burgundy bomber", "white tee", "light-wash denim", "iced coffee ☕"] },
+  "likes": { "segment": "FZ" },
+  "prompt": { "text": "rate the fit 1–10 👇", "from": "FZ" },
+  "roomTone": { "clip": "shot1", "from": 0.1, "len": 1.3 }
+}

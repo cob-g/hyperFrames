@@ -1,0 +1,17 @@
+{
+  "_note": "Music bed + caption settings for ip-audio-captions.mjs. Bed section types: hero (pad+keys intro), statement (pad, keys, soft kick), lesson (full groove, arp lift for 2 bars), outro (drums out). pauseFrom = drums drop out from that time until the section start (a breath). Example = the first-minute draft (4 Dec 2026).",
+  "duration": 64,
+  "endAt": 61.6,
+  "bed": {
+    "sections": [
+      { "start": 0, "type": "hero" },
+      { "start": 15.6, "type": "statement", "pauseFrom": 14.5 },
+      { "start": 40.6, "type": "lesson", "pauseFrom": 40.1 },
+      { "start": 52.2, "type": "lesson" }
+    ],
+    "clearDb": -13,
+    "underVoiceDb": -21,
+    "fadeOut": 1.2
+  },
+  "keywords": ["proptix", "connect", "learning", "research", "analysis", "people", "action", "situation", "you.", "enterprise", "circle"]
+}

@@ -1,0 +1,326 @@
+[
+ {
+  "t": 2,
+  "kind": "land",
+  "sound": "land",
+  "pitch": 0,
+  "gainDb": -9,
+  "pan": 0,
+  "event": "open-home sign"
+ },
+ {
+  "t": 4.2,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 0,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "browser"
+ },
+ {
+  "t": 4.72,
+  "kind": "tick",
+  "sound": "tick",
+  "pitch": 0,
+  "gainDb": -21,
+  "pan": 0,
+  "event": "tab counter"
+ },
+ {
+  "t": 5.6,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 1,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "spreadsheet"
+ },
+ {
+  "t": 9.4,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 2,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "course"
+ },
+ {
+  "t": 9.86,
+  "kind": "click",
+  "sound": "click",
+  "pitch": 0,
+  "gainDb": -13,
+  "pan": 0,
+  "event": "pause"
+ },
+ {
+  "t": 10.88,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 3,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "inbox"
+ },
+ {
+  "t": 11.4,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 4,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "phone"
+ },
+ {
+  "t": 11.88,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 5,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "sticky"
+ },
+ {
+  "t": 12.32,
+  "kind": "tick",
+  "sound": "tick",
+  "pitch": 0,
+  "gainDb": -21,
+  "pan": 0,
+  "event": "statement"
+ },
+ {
+  "t": 14.6,
+  "kind": "hit",
+  "sound": "hit",
+  "pitch": 0,
+  "gainDb": -8,
+  "pan": 0,
+  "event": "thread pluck"
+ },
+ {
+  "t": 14.66,
+  "kind": "out",
+  "sound": "whooshOut",
+  "pitch": 0,
+  "gainDb": -23,
+  "pan": 0,
+  "event": "windows fall"
+ },
+ {
+  "t": 18.3,
+  "kind": "land",
+  "sound": "land",
+  "pitch": 0,
+  "gainDb": -9,
+  "pan": 0,
+  "event": "information"
+ },
+ {
+  "t": 20.5,
+  "kind": "land",
+  "sound": "land",
+  "pitch": 0,
+  "gainDb": -9,
+  "pan": 0,
+  "event": "connect"
+ },
+ {
+  "t": 21.9,
+  "kind": "swell",
+  "sound": "swell",
+  "pitch": 0,
+  "gainDb": -15,
+  "pan": 0,
+  "event": "into portrait"
+ },
+ {
+  "t": 25.14,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 1,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "Enterprise Circle chip"
+ },
+ {
+  "t": 33.26,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 0,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "learning"
+ },
+ {
+  "t": 34,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 1,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "research"
+ },
+ {
+  "t": 34.8,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 2,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "analysis"
+ },
+ {
+  "t": 35.56,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 3,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "people"
+ },
+ {
+  "t": 36.26,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 4,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "action"
+ },
+ {
+  "t": 37.32,
+  "kind": "whoosh",
+  "sound": "whoosh",
+  "pitch": 0,
+  "gainDb": -14,
+  "pan": 0,
+  "event": "into house"
+ },
+ {
+  "t": 40.4,
+  "kind": "wipe",
+  "sound": "wipe",
+  "pitch": 0,
+  "gainDb": -10,
+  "pan": 0,
+  "event": "into rings"
+ },
+ {
+  "t": 40.99,
+  "kind": "tick",
+  "sound": "tick",
+  "pitch": 0,
+  "gainDb": -21,
+  "pan": 0,
+  "event": "ring"
+ },
+ {
+  "t": 41.59,
+  "kind": "hit",
+  "sound": "hit",
+  "pitch": 0,
+  "gainDb": -8,
+  "pan": 0,
+  "event": "mark"
+ },
+ {
+  "t": 42.46,
+  "kind": "whoosh",
+  "sound": "whoosh",
+  "pitch": 0,
+  "gainDb": -14,
+  "pan": 0,
+  "event": "ring collapse"
+ },
+ {
+  "t": 42.94,
+  "kind": "resolve",
+  "sound": "resolve",
+  "pitch": 0,
+  "gainDb": -8,
+  "pan": 0,
+  "event": "title"
+ },
+ {
+  "t": 45.4,
+  "kind": "tick",
+  "sound": "tick",
+  "pitch": 0,
+  "gainDb": -21,
+  "pan": 0,
+  "event": "chapter"
+ },
+ {
+  "t": 49.68,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 2,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "listing"
+ },
+ {
+  "t": 50.62,
+  "kind": "land",
+  "sound": "land",
+  "pitch": 0,
+  "gainDb": -9,
+  "pan": 0,
+  "event": "with you"
+ },
+ {
+  "t": 52.2,
+  "kind": "wipe",
+  "sound": "wipe",
+  "pitch": 0,
+  "gainDb": -10,
+  "pan": 0,
+  "event": "frame opens"
+ },
+ {
+  "t": 52.6,
+  "kind": "click",
+  "sound": "click",
+  "pitch": 0,
+  "gainDb": -13,
+  "pan": 0,
+  "event": "S highlight"
+ },
+ {
+  "t": 55.9,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 0,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "primary goal"
+ },
+ {
+  "t": 56.82,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 1,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "capital"
+ },
+ {
+  "t": 58.6,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 2,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "time"
+ },
+ {
+  "t": 60.38,
+  "kind": "pop",
+  "sound": "pop",
+  "pitch": 3,
+  "gainDb": -12,
+  "pan": 0,
+  "event": "confidence"
+ }
+]

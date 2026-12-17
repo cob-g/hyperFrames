@@ -1,0 +1,865 @@
+{
+ "title": "Proptix · The six STRIDE tabs (v2)",
+ "brand": {
+  "name": "Proptix",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 984
+ },
+ "plates": [
+  "strategy",
+  "snapshot",
+  "target",
+  "invest",
+  "deal"
+ ],
+ "maxZoom": 2.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix platform tour",
+  "question": "Six tabs across the top.<br>What does <em>each one</em> do?"
+ },
+ "steps": [
+  {
+   "letter": "S",
+   "name": "Situation"
+  },
+  {
+   "letter": "T",
+   "name": "Target"
+  },
+  {
+   "letter": "R",
+   "name": "Real Estate"
+  },
+  {
+   "letter": "I",
+   "name": "Investigation"
+  },
+  {
+   "letter": "D",
+   "name": "Deal Zone"
+  },
+  {
+   "letter": "E",
+   "name": "Execute"
+  }
+ ],
+ "captions": {
+  "maxChars": 88,
+  "keywords": [
+   "Proptix",
+   "STRIDE",
+   "S-T-R-I-D-E",
+   "Situation",
+   "Target",
+   "Real",
+   "Estate",
+   "Investigation",
+   "Deal",
+   "Zone",
+   "Execute"
+  ],
+  "fixes": {
+   "PropTix,": "Proptix,",
+   "PropTix": "Proptix",
+   "PropDix": "Proptix",
+   "Stride,": "STRIDE,",
+   "Sis": "S is",
+   "Tis": "T is",
+   "Ris": "R is",
+   "Dis": "D is",
+   "Eis": "E is",
+   "situation.": "Situation.",
+   "target.": "Target.",
+   "investigation.": "Investigation.",
+   "execute.": "Execute.",
+   "zone.": "Zone.",
+   "zone": "Zone",
+   "deal": "Deal",
+   "real": "Real",
+   "estate.": "Estate."
+  },
+  "contextFixes": {
+   "use target": "Target"
+  },
+  "onsets": {
+   "16.89": 16.64,
+   "41.33": 41.13,
+   "51.67": 51.44
+  }
+ },
+ "avoid": [],
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "strategy",
+   "dur": 0,
+   "rail": "idle"
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 0.0,
+   "head": {
+    "kicker": "The STRIDE framework",
+    "title": "What does each tab do?",
+    "letter": "?"
+   }
+  },
+  {
+   "t": 0.55,
+   "pad": 0,
+   "dur": 1.1,
+   "_": "Across the top"
+  },
+  {
+   "t": 0.55,
+   "cam": "nav",
+   "dur": 1.0,
+   "_": "Across the top of Proptix, six tabs",
+   "pad": 0
+  },
+  {
+   "t": 2.46,
+   "rings": [
+    "tabS",
+    "tabT",
+    "tabR",
+    "tabI",
+    "tabD",
+    "tabE"
+   ],
+   "stagger": 0.09,
+   "until": 3.5,
+   "_": "six tabs"
+  },
+  {
+   "t": 3.5,
+   "cam": "BASE",
+   "_": "Together, they spell STRIDE"
+  },
+  {
+   "t": 5.0,
+   "cam": "nav",
+   "_": "S-T-R-I-D-E spelled",
+   "pad": 0
+  },
+  {
+   "t": 5.62,
+   "ringsAt": [
+    5.62,
+    6.08,
+    6.58,
+    7.08,
+    7.68,
+    8.18
+   ],
+   "targets": [
+    "tabS",
+    "tabT",
+    "tabR",
+    "tabI",
+    "tabD",
+    "tabE"
+   ],
+   "until": 9.0,
+   "railWalk": true,
+   "_": "S-T-R-I-D-E spelled, measured with tut-onsets.py --env"
+  },
+  {
+   "t": 8.6,
+   "rail": "on"
+  },
+  {
+   "t": 9.1,
+   "cam": "BASE",
+   "_": "the framework that gives the platform its order"
+  },
+  {
+   "t": 11.3,
+   "cam": "nav",
+   "_": "Each tab answers a different question",
+   "pad": 0
+  },
+  {
+   "t": 11.69,
+   "rings": [
+    "tabS",
+    "tabT",
+    "tabR",
+    "tabI",
+    "tabD",
+    "tabE"
+   ],
+   "stagger": 0.12,
+   "until": 15.6,
+   "_": "Each tab answers a different question"
+  },
+  {
+   "t": 14.4,
+   "cam": "BASE",
+   "_": "as you work towards a property decision"
+  },
+  {
+   "t": 15.9,
+   "rail": "idle"
+  },
+  {
+   "t": 16.3,
+   "cam": "nav",
+   "_": "S is Situation",
+   "pad": 0
+  },
+  {
+   "t": 16.5,
+   "step": 0
+  },
+  {
+   "t": 16.64,
+   "ring": "tabS",
+   "until": 18.25
+  },
+  {
+   "t": 18.1,
+   "cam": [
+    380,
+    140,
+    1100,
+    210
+   ],
+   "_": "the Situation step: click"
+  },
+  {
+   "t": 18.59,
+   "ring": "stepSitu",
+   "until": 19.6
+  },
+  {
+   "t": 18.95,
+   "click": "stepSitu"
+  },
+  {
+   "t": 19.1,
+   "plate": "snapshot"
+  },
+  {
+   "t": 19.35,
+   "cam": "BASE",
+   "_": "This is where Proptix learns about you (whole snapshot page)"
+  },
+  {
+   "t": 20.35,
+   "cam": [
+    200,
+    480,
+    1000,
+    790
+   ],
+   "_": "your circumstances, resources, goals"
+  },
+  {
+   "t": 20.6,
+   "ring": "curSit",
+   "until": 21.8,
+   "_": "your circumstances"
+  },
+  {
+   "t": 21.82,
+   "ring": "rowCap",
+   "until": 22.5,
+   "_": "resources"
+  },
+  {
+   "t": 22.5,
+   "ring": "rowGoal",
+   "until": 23.55,
+   "_": "goals"
+  },
+  {
+   "t": 23.45,
+   "cam": [
+    190,
+    805,
+    1000,
+    984
+   ],
+   "_": "the kind of opportunities"
+  },
+  {
+   "t": 23.85,
+   "ring": "recs",
+   "until": 25.35,
+   "_": "the kind of opportunities"
+  },
+  {
+   "t": 25.1,
+   "cam": "BASE",
+   "_": "It's the starting point"
+  },
+  {
+   "t": 25.3,
+   "cx": 1040,
+   "_": "It's the starting point"
+  },
+  {
+   "t": 25.75,
+   "ring": "stepSitu",
+   "until": 26.95
+  },
+  {
+   "t": 26.6,
+   "cam": [
+    600,
+    140,
+    1520,
+    210
+   ],
+   "cx": 1040,
+   "_": "everything that follows"
+  },
+  {
+   "t": 27.0,
+   "ring": "stepAfter",
+   "until": 29.45,
+   "_": "everything that follows"
+  },
+  {
+   "t": 29.45,
+   "pad": 0
+  },
+  {
+   "t": 29.45,
+   "cam": "nav",
+   "_": "T is Target: click",
+   "pad": 0
+  },
+  {
+   "t": 29.75,
+   "step": 1
+  },
+  {
+   "t": 29.99,
+   "ring": "tabT",
+   "until": 31.35
+  },
+  {
+   "t": 30.5,
+   "click": "tabT"
+  },
+  {
+   "t": 30.62,
+   "plate": "target"
+  },
+  {
+   "t": 31.2,
+   "cam": "BASE",
+   "_": "Once your situation is set (whole Target page)"
+  },
+  {
+   "t": 31.55,
+   "cy": 150
+  },
+  {
+   "t": 32.75,
+   "cam": [
+    150,
+    120,
+    760,
+    230
+   ],
+   "cy": 150,
+   "_": "you use Target"
+  },
+  {
+   "t": 33.29,
+   "ring": "tgtTitle",
+   "until": 34.4,
+   "_": "you use Target"
+  },
+  {
+   "t": 34.3,
+   "cy": 200
+  },
+  {
+   "t": 34.3,
+   "cam": [
+    280,
+    120,
+    1250,
+    260
+   ],
+   "_": "explore suburbs that may suit your profile and chosen strategy"
+  },
+  {
+   "t": 34.72,
+   "ring": "tgtDesc2",
+   "until": 38.0,
+   "_": "explore suburbs"
+  },
+  {
+   "t": 35.95,
+   "ring": "tgtDesc3",
+   "until": 38.0,
+   "_": "your profile"
+  },
+  {
+   "t": 36.75,
+   "ring": "tgtDesc1",
+   "until": 38.0,
+   "_": "and chosen strategy"
+  },
+  {
+   "t": 37.75,
+   "cam": "BASE",
+   "_": "The question here is"
+  },
+  {
+   "t": 38.0,
+   "pad": 0,
+   "cy": 738,
+   "dur": 0.9,
+   "_": "fast blurred move past the scoring status"
+  },
+  {
+   "t": 38.23,
+   "note": "Where should I be looking?",
+   "until": 41.0,
+   "icon": "q"
+  },
+  {
+   "t": 39.2,
+   "cam": [
+    700,
+    560,
+    1250,
+    900
+   ],
+   "dur": 1.1,
+   "_": "where should I be looking?"
+  },
+  {
+   "t": 39.4,
+   "dur": 1.4
+  },
+  {
+   "t": 40.8,
+   "pad": 0
+  },
+  {
+   "t": 40.8,
+   "cam": "nav",
+   "_": "R is Real Estate",
+   "pad": 0
+  },
+  {
+   "t": 40.95,
+   "step": 2
+  },
+  {
+   "t": 41.13,
+   "ring": "tabR",
+   "until": 42.95
+  },
+  {
+   "t": 42.6,
+   "cam": "BASE",
+   "_": "This is where you look for properties"
+  },
+  {
+   "t": 42.95,
+   "cy": 272
+  },
+  {
+   "t": 43.15,
+   "note": "Find properties in the suburbs you track",
+   "until": 51.0,
+   "icon": "pin"
+  },
+  {
+   "t": 44.45,
+   "cam": [
+    312,
+    285,
+    1020,
+    345
+   ],
+   "cy": 300,
+   "_": "the suburbs you're tracking"
+  },
+  {
+   "t": 44.99,
+   "ring": "btnMy",
+   "until": 48.9,
+   "_": "the suburbs you're tracking"
+  },
+  {
+   "t": 47.0,
+   "cam": "BASE",
+   "_": "In other words, you've selected your market"
+  },
+  {
+   "t": 48.45,
+   "cam": [
+    312,
+    285,
+    1020,
+    345
+   ],
+   "cy": 300,
+   "_": "now you're finding opportunities within it"
+  },
+  {
+   "t": 48.97,
+   "ring": "btnNext",
+   "until": 51.3,
+   "_": "finding opportunities within it"
+  },
+  {
+   "t": 51.1,
+   "pad": 0
+  },
+  {
+   "t": 51.1,
+   "cam": "nav",
+   "_": "I is Investigation: click",
+   "pad": 0
+  },
+  {
+   "t": 51.25,
+   "step": 3
+  },
+  {
+   "t": 51.44,
+   "ring": "tabI",
+   "until": 53.35
+  },
+  {
+   "t": 52.2,
+   "click": "tabI"
+  },
+  {
+   "t": 52.32,
+   "plate": "invest"
+  },
+  {
+   "t": 52.55,
+   "cam": "BASE",
+   "_": "the whole Investigation page"
+  },
+  {
+   "t": 53.75,
+   "cam": [
+    150,
+    120,
+    720,
+    530
+   ],
+   "_": "look more closely at an individual property"
+  },
+  {
+   "t": 54.19,
+   "ring": "invLead",
+   "until": 55.65,
+   "_": "look more closely"
+  },
+  {
+   "t": 55.73,
+   "ring": "invInput",
+   "until": 64.1,
+   "_": "an individual property"
+  },
+  {
+   "t": 57.4,
+   "cam": "BASE",
+   "_": "and work through the relevant analysis"
+  },
+  {
+   "t": 59.0,
+   "cam": [
+    160,
+    240,
+    700,
+    400
+   ],
+   "_": "test the numbers rather than relying on a listing"
+  },
+  {
+   "t": 59.31,
+   "note": "Test the numbers, not the listing",
+   "until": 64.1,
+   "icon": "calc"
+  },
+  {
+   "t": 62.6,
+   "cam": "BASE"
+  },
+  {
+   "t": 64.1,
+   "pad": 0
+  },
+  {
+   "t": 64.1,
+   "cam": "nav",
+   "_": "D is Deal Zone: click",
+   "pad": 0
+  },
+  {
+   "t": 64.4,
+   "step": 4
+  },
+  {
+   "t": 64.65,
+   "ring": "tabD",
+   "until": 65.7
+  },
+  {
+   "t": 65.25,
+   "click": "tabD"
+  },
+  {
+   "t": 65.38,
+   "plate": "deal"
+  },
+  {
+   "t": 65.6,
+   "cy": 200
+  },
+  {
+   "t": 65.7,
+   "cam": "BASE",
+   "_": "the process moves towards offer preparation (whole page)"
+  },
+  {
+   "t": 67.2,
+   "cam": [
+    150,
+    130,
+    930,
+    270
+   ],
+   "cy": 200,
+   "_": "offer preparation, once a property has progressed through your pipeline",
+   "stay": true
+  },
+  {
+   "t": 70.28,
+   "ring": "dealText",
+   "until": 72.2,
+   "_": "once a property has progressed"
+  },
+  {
+   "t": 72.3,
+   "ring": "dealPipe",
+   "until": 73.95,
+   "_": "through your pipeline"
+  },
+  {
+   "t": 73.9,
+   "pad": 0
+  },
+  {
+   "t": 73.9,
+   "cam": "nav",
+   "_": "Some Deal Zone functions are still being developed",
+   "pad": 0
+  },
+  {
+   "t": 74.12,
+   "note": "Some Deal Zone features are still in development",
+   "until": 81.6,
+   "tone": "amber",
+   "icon": "warn"
+  },
+  {
+   "t": 74.44,
+   "ring": "tabD",
+   "until": 81.0,
+   "tone": "amber"
+  },
+  {
+   "t": 76.4,
+   "cam": "BASE",
+   "_": "so use the tools currently available"
+  },
+  {
+   "t": 77.1,
+   "dur": 2.2,
+   "cx": 1225,
+   "_": "use the tools currently available: push in"
+  },
+  {
+   "t": 78.2,
+   "cam": [
+    1150,
+    14,
+    1460,
+    86
+   ],
+   "cx": 1225,
+   "_": "rather than assuming every step is live"
+  },
+  {
+   "t": 82.0,
+   "dur": 1.0,
+   "cx": 1222
+  },
+  {
+   "t": 82.0,
+   "cam": [
+    1100,
+    14,
+    1520,
+    86
+   ],
+   "cx": 1222,
+   "_": "Finally, E is Execute"
+  },
+  {
+   "t": 82.05,
+   "step": 5
+  },
+  {
+   "t": 83.1,
+   "ring": "tabE",
+   "until": 88.6,
+   "tone": "amber"
+  },
+  {
+   "t": 85.16,
+   "note": "Coming later: nothing to do here yet",
+   "until": 89.2,
+   "tone": "amber",
+   "icon": "clock"
+  },
+  {
+   "t": 85.5,
+   "cam": "BASE",
+   "_": "That part of the platform is coming later"
+  },
+  {
+   "t": 89.2,
+   "pad": 0
+  },
+  {
+   "t": 89.2,
+   "cam": "nav",
+   "_": "The key idea: move from left to right",
+   "pad": 0
+  },
+  {
+   "t": 89.45,
+   "head": {
+    "kicker": "The key idea",
+    "title": "Move from left to right",
+    "titleAt": 91.15,
+    "letter": "→"
+   },
+   "rail": "idle"
+  },
+  {
+   "t": 91.22,
+   "rings": [
+    "tabS",
+    "tabT",
+    "tabR",
+    "tabI",
+    "tabD",
+    "tabE"
+   ],
+   "stagger": 0.2,
+   "until": 93.0,
+   "railWalk": "cumulative",
+   "_": "Move from left to right"
+  },
+  {
+   "t": 93.2,
+   "cam": "BASE",
+   "_": "You generally can't skip straight to the end"
+  },
+  {
+   "t": 93.9,
+   "note": "You can’t skip straight to the end",
+   "until": 95.6,
+   "tone": "rose",
+   "icon": "no"
+  },
+  {
+   "t": 95.7,
+   "note": "Later stages build on earlier ones",
+   "until": 99.7,
+   "icon": "link"
+  },
+  {
+   "t": 96.2,
+   "cam": "nav",
+   "_": "the information you've created earlier",
+   "pad": 0
+  },
+  {
+   "t": 96.6,
+   "ring": "tabS",
+   "until": 99.7,
+   "tone": "green"
+  },
+  {
+   "t": 96.75,
+   "ring": "tabT",
+   "until": 99.7,
+   "tone": "green",
+   "_": "information you've created earlier"
+  },
+  {
+   "t": 99.8,
+   "dur": 1.6,
+   "_": "Once you understand the sequence"
+  },
+  {
+   "t": 99.8,
+   "cam": "BASE",
+   "dur": 1.2,
+   "_": "Once you understand the sequence"
+  },
+  {
+   "t": 99.82,
+   "rail": "done"
+  }
+ ],
+ "recap": {
+  "at": 103.75,
+  "hold": 4.3,
+  "title": "Navigating Proptix",
+  "lines": [
+   "Six tabs spell <b>STRIDE</b>",
+   "Each tab answers a different question",
+   "Move left to right: later stages need earlier ones"
+  ],
+  "next": "Up next: Lesson 0.3"
+ },
+ "music": {
+  "bpm": 92,
+  "gainDb": -15
+ },
+ "sfx": {
+  "level": -1
+ },
+ "bar": 96,
+ "captionZone": 190,
+ "camera": {
+  "hold": 2.4,
+  "zoomDur": 0.8,
+  "returnDur": 0.8,
+  "minBase": 0.9,
+  "ease": "power3.inOut",
+  "returnEase": "power2.inOut"
+ }
+}

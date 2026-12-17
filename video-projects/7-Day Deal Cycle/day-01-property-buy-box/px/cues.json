@@ -1,0 +1,638 @@
+{
+  "duration": 688.81,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Day 1 · Property Buy Box",
+      "headline": "Define your *Buy Box*",
+      "exitAt": 33.33
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 34.08,
+      "kicker": "Today's outcome",
+      "headline": "A *practical filter*",
+      "exitAt": 62.33
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 63.58,
+      "kicker": "Today's steps",
+      "headline": "Is it *worth my time*?",
+      "exitAt": 95.77
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 96.52,
+      "kicker": "Attractive isn't suitable",
+      "headline": "Not every deal is *yours*",
+      "exitAt": 143.85
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 144.6,
+      "kicker": "Start with STRIDE",
+      "headline": "S is for *Situation and Strategy*",
+      "exitAt": 195.03
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 195.78,
+      "kicker": "Five questions",
+      "headline": "Know your *position*",
+      "exitAt": 256.09
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 256.84,
+      "kicker": "Your search criteria",
+      "headline": "Five *elements*",
+      "exitAt": 305.65
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 306.4,
+      "kicker": "One primary strategy",
+      "headline": "Make a *deliberate* choice",
+      "exitAt": 361.07
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 361.82,
+      "kicker": "Two questions",
+      "headline": "Property type vs. *opportunity*",
+      "exitAt": 414.39
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 415.14,
+      "kicker": "Price range",
+      "headline": "Your *total* commitment",
+      "exitAt": 467.71
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 468.46,
+      "kicker": "Signals and deal breakers",
+      "headline": "Know what will *stop you*",
+      "exitAt": 522.51
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 523.26,
+      "kicker": "Test a listing",
+      "headline": "A sensible *first pass*",
+      "exitAt": 573.41
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "lesson",
+      "start": 574.16,
+      "kicker": "Save it in Proptix",
+      "headline": "Confirm your *Buy Box*",
+      "exitAt": 629.87
+    },
+    {
+      "id": "ch14",
+      "num": 13,
+      "type": "outro",
+      "start": 631.12,
+      "exitAt": 681.86
+    },
+    {
+      "id": "ch15",
+      "num": 13,
+      "type": "endcard",
+      "start": 682.61,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 4.8,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 5.2,
+      "what": "ch01 headline \"Define your Buy Box\""
+    },
+    {
+      "t": 16.39,
+      "what": "ch01-b1 chip \"Hours on listings\""
+    },
+    {
+      "t": 22.57,
+      "what": "ch01-b1 chip \"A beautiful renovation\""
+    },
+    {
+      "t": 24.17,
+      "what": "ch01-b1 chip \"A cheap block of land\""
+    },
+    {
+      "t": 25.53,
+      "what": "ch01-b1 chip \"A development opportunity\""
+    },
+    {
+      "t": 27.81,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 29.19,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 30.27,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 33.33,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 34.93,
+      "what": "ch02 headline \"A practical filter\""
+    },
+    {
+      "t": 41.41,
+      "what": "ch02-b1 meter \"Buying a property today\""
+    },
+    {
+      "t": 43.25,
+      "what": "ch02-b1 meter \"A full feasibility\""
+    },
+    {
+      "t": 45.25,
+      "what": "ch02-b1 meter \"Getting focused before the search\""
+    },
+    {
+      "t": 52.4,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 52.85,
+      "what": "ch02-b2 row \"A Buy Box you can actually use\""
+    },
+    {
+      "t": 56.11,
+      "what": "ch02-b2 row \"Not a wish list\""
+    },
+    {
+      "t": 57.31,
+      "what": "ch02-b2 row \"Not so broad that everything fits\""
+    },
+    {
+      "t": 60.95,
+      "what": "ch02-b2 row \"A practical filter\""
+    },
+    {
+      "t": 62.33,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 62.93,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 64.28,
+      "what": "ch03 headline \"Is it worth my time?\""
+    },
+    {
+      "t": 69.37,
+      "what": "ch03-b1 node \"Review\""
+    },
+    {
+      "t": 71.75,
+      "what": "ch03-b1 node \"Strategy\""
+    },
+    {
+      "t": 73.33,
+      "what": "ch03-b1 node \"Criteria\""
+    },
+    {
+      "t": 74.97,
+      "what": "ch03-b1 node \"Test\""
+    },
+    {
+      "t": 77.99,
+      "what": "ch03-b1 node \"Save\""
+    },
+    {
+      "t": 79.44,
+      "what": "ch03-b1 complete (green)"
+    },
+    {
+      "t": 83.77,
+      "what": "ch03-b2 chip \"Focus: know what you want\""
+    },
+    {
+      "t": 86.45,
+      "what": "ch03-b2 chip \"Filter: screen out what doesn't fit\""
+    },
+    {
+      "t": 89.49,
+      "what": "ch03-b2 chip \"Investigate what does\""
+    },
+    {
+      "t": 95.77,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 97.37,
+      "what": "ch04 headline \"Not every deal is yours\""
+    },
+    {
+      "t": 98.83,
+      "what": "ch04-b1 card \"Isn't automatically right for you\""
+    },
+    {
+      "t": 117.31,
+      "what": "ch04-b2 chip \"Renovations on Monday\""
+    },
+    {
+      "t": 118.91,
+      "what": "ch04-b2 chip \"Subdivisions on Tuesday\""
+    },
+    {
+      "t": 120.61,
+      "what": "ch04-b2 chip \"Knockdowns on Wednesday\""
+    },
+    {
+      "t": 128.23,
+      "what": "ch04-b3 callout"
+    },
+    {
+      "t": 143.85,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 145.45,
+      "what": "ch05 headline \"S is for Situation and Strategy\""
+    },
+    {
+      "t": 155.67,
+      "what": "ch05-b1 node \"Situation\""
+    },
+    {
+      "t": 170.77,
+      "what": "ch05-b1 node \"Target\""
+    },
+    {
+      "t": 171.93,
+      "what": "ch05-b1 node \"Pipeline\""
+    },
+    {
+      "t": 173.09,
+      "what": "ch05-b1 node \"Investigate\""
+    },
+    {
+      "t": 174.37,
+      "what": "ch05-b1 node \"Deal\""
+    },
+    {
+      "t": 175.01,
+      "what": "ch05-b1 node \"Execute\""
+    },
+    {
+      "t": 181.45,
+      "what": "ch05-b2 card \"Update or flag what's changed\""
+    },
+    {
+      "t": 191.63,
+      "what": "ch05-b3 callout"
+    },
+    {
+      "t": 195.03,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 196.63,
+      "what": "ch06 headline \"Know your position\""
+    },
+    {
+      "t": 201.45,
+      "what": "ch06-b1 check \"What am I trying to achieve?\""
+    },
+    {
+      "t": 214.11,
+      "what": "ch06-b1 check \"What matches my experience?\""
+    },
+    {
+      "t": 218.45,
+      "what": "ch06-b1 check \"What capital is genuinely available?\""
+    },
+    {
+      "t": 227.73,
+      "what": "ch06-b1 check \"Is borrowing confirmed or assumed?\""
+    },
+    {
+      "t": 238.09,
+      "what": "ch06-b1 check \"How much time can I commit?\""
+    },
+    {
+      "t": 245.09,
+      "what": "ch06-b2 card \"Don't guess\""
+    },
+    {
+      "t": 256.09,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 257.69,
+      "what": "ch07 headline \"Five elements\""
+    },
+    {
+      "t": 265.53,
+      "what": "ch07-b1 row \"Primary strategy\""
+    },
+    {
+      "t": 270.67,
+      "what": "ch07-b1 row \"Property type\""
+    },
+    {
+      "t": 276.15,
+      "what": "ch07-b1 row \"Indicative price range\""
+    },
+    {
+      "t": 284.17,
+      "what": "ch07-b1 row \"The opportunity\""
+    },
+    {
+      "t": 289.77,
+      "what": "ch07-b1 row \"Non-negotiables\""
+    },
+    {
+      "t": 295.97,
+      "what": "ch07-b2 card \"Your first filter\""
+    },
+    {
+      "t": 305.65,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 307.25,
+      "what": "ch08 headline \"Make a deliberate choice\""
+    },
+    {
+      "t": 320.29,
+      "what": "ch08-b1 row \"Cosmetic renovation\""
+    },
+    {
+      "t": 327.41,
+      "what": "ch08-b1 row \"Structural renovation\""
+    },
+    {
+      "t": 332.51,
+      "what": "ch08-b1 row \"Subdivision\""
+    },
+    {
+      "t": 337.33,
+      "what": "ch08-b1 row \"Knockdown and rebuild\""
+    },
+    {
+      "t": 342.17,
+      "what": "ch08-b1 row \"Small-scale development\""
+    },
+    {
+      "t": 345.75,
+      "what": "ch08-b2 card \"Choose one primary focus\""
+    },
+    {
+      "t": 361.07,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 362.67,
+      "what": "ch09 headline \"Property type vs. opportunity\""
+    },
+    {
+      "t": 366.71,
+      "what": "ch09-b1 card \"What are you looking for?\""
+    },
+    {
+      "t": 370.27,
+      "what": "ch09-b2 card \"What could create value?\""
+    },
+    {
+      "t": 401.75,
+      "what": "ch09-b3 callout"
+    },
+    {
+      "t": 414.39,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 415.99,
+      "what": "ch10 headline \"Your total commitment\""
+    },
+    {
+      "t": 421.83,
+      "what": "ch10-b1 node \"Purchase\""
+    },
+    {
+      "t": 427.37,
+      "what": "ch10-b1 node \"Acquisition\""
+    },
+    {
+      "t": 431.71,
+      "what": "ch10-b1 node \"Works\""
+    },
+    {
+      "t": 438.39,
+      "what": "ch10-b1 node \"Holding\""
+    },
+    {
+      "t": 442.17,
+      "what": "ch10-b1 node \"Contingency\""
+    },
+    {
+      "t": 446.09,
+      "what": "ch10-b2 card \"Your purchase budget\""
+    },
+    {
+      "t": 457.73,
+      "what": "ch10-b3 callout"
+    },
+    {
+      "t": 467.71,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 469.31,
+      "what": "ch11 headline \"Know what will stop you\""
+    },
+    {
+      "t": 478.37,
+      "what": "ch11-b1 card \"Worth investigating\""
+    },
+    {
+      "t": 495.39,
+      "what": "ch11-b2 card \"Move on, or pause\""
+    },
+    {
+      "t": 515.87,
+      "what": "ch11-b3 callout"
+    },
+    {
+      "t": 522.51,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 524.11,
+      "what": "ch12 headline \"A sensible first pass\""
+    },
+    {
+      "t": 526.05,
+      "what": "ch12-b1 card \"Is it worth investigating?\""
+    },
+    {
+      "t": 541.71,
+      "what": "ch12-b2 check \"Matches my primary strategy?\""
+    },
+    {
+      "t": 544.07,
+      "what": "ch12-b2 check \"The right type of property?\""
+    },
+    {
+      "t": 546.09,
+      "what": "ch12-b2 check \"Within my indicative range?\""
+    },
+    {
+      "t": 548.91,
+      "what": "ch12-b2 check \"A plausible source of value?\""
+    },
+    {
+      "t": 551.69,
+      "what": "ch12-b2 check \"Avoids my non-negotiables?\""
+    },
+    {
+      "t": 557.32,
+      "what": "ch12-b3 clears the stage"
+    },
+    {
+      "t": 557.77,
+      "what": "ch12-b3 row \"Investigate\""
+    },
+    {
+      "t": 561.51,
+      "what": "ch12-b3 row \"Pause and verify\""
+    },
+    {
+      "t": 566.05,
+      "what": "ch12-b3 row \"Move on\""
+    },
+    {
+      "t": 569.03,
+      "what": "ch12-b4 callout"
+    },
+    {
+      "t": 573.41,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 575.01,
+      "what": "ch13 headline \"Confirm your Buy Box\""
+    },
+    {
+      "t": 583.47,
+      "what": "ch13-b1 app"
+    },
+    {
+      "t": 583.47,
+      "what": "ch13-b1 nav 1"
+    },
+    {
+      "t": 590.21,
+      "what": "ch13-b1 nav 2"
+    },
+    {
+      "t": 593.59,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 602.51,
+      "what": "ch13-b1 row 1"
+    },
+    {
+      "t": 611.41,
+      "what": "ch13-b1 row 3"
+    },
+    {
+      "t": 616.17,
+      "what": "ch13-b2 callout"
+    },
+    {
+      "t": 629.87,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 630.62,
+      "what": "cut to navy"
+    },
+    {
+      "t": 630.92,
+      "what": "ch14 outro title"
+    },
+    {
+      "t": 635.47,
+      "what": "ch14 tick 0"
+    },
+    {
+      "t": 639.07,
+      "what": "ch14 tick 1"
+    },
+    {
+      "t": 643.07,
+      "what": "ch14 tick 2"
+    },
+    {
+      "t": 648.05,
+      "what": "ch14 tick 3"
+    },
+    {
+      "t": 655.27,
+      "what": "ch14 tick 4"
+    },
+    {
+      "t": 662.83,
+      "what": "ch14 closing statement"
+    },
+    {
+      "t": 671.65,
+      "what": "ch14 up next card"
+    },
+    {
+      "t": 681.86,
+      "what": "ch14 clears"
+    },
+    {
+      "t": 682.71,
+      "what": "ch15 end card"
+    }
+  ]
+}

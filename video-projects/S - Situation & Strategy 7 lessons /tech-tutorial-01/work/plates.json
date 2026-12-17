@@ -1,0 +1,21 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [1920, 1080, 0, 0],
+ "plates": {
+  "personality": [8.0, 18.2, 2],
+  "situation": [19.2, 28.8, 2],
+  "location": [29.6, 39.3, 2],
+  "strategy": [41.8, 63.8, 1],
+  "coach": [65.4, 74.6, 2],
+  "sitlow": [97.0, 139.0, 1]
+ },
+ "patches": [
+  { "plate": "personality", "from": "situation", "box": [380, 180, 520, 244], "why": "hovered Personality label + cursor" },
+  { "plate": "situation", "from": "personality", "box": [684, 180, 808, 244], "why": "hovered Situation label + cursor" },
+  { "plate": "location", "from": "situation", "box": [962, 180, 1086, 244], "why": "hovered Location label + cursor" },
+  { "plate": "strategy", "from": "location", "box": [1242, 180, 1364, 244], "why": "hovered Strategy label + cursor" },
+  { "plate": "coach", "from": "strategy", "box": [1518, 180, 1700, 244], "why": "hovered Coaching Pact label + cursor" },
+  { "plate": "*", "fill": [1708, 24, 1906, 98], "colorAt": [1660, 60], "why": "account name and avatar" }
+ ],
+ "upscale": 2, "out": "assets/plates"
+}

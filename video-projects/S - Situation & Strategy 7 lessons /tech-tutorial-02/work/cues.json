@@ -1,0 +1,686 @@
+{
+ "duration": 80.5,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 74.85,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 57.05,
+   "dur": 1.2,
+   "label": "[0,461,1920,1541]",
+   "auto": false,
+   "x": 0,
+   "y": -471,
+   "s": 1
+  },
+  {
+   "t": 68.25,
+   "dur": 0.01,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 6.64,
+   "until": 8.5,
+   "r": "qPill"
+  },
+  {
+   "t": 8.76,
+   "until": 10.3,
+   "r": "profHead"
+  },
+  {
+   "t": 11.8,
+   "until": 13.15,
+   "r": "profSub"
+  },
+  {
+   "t": 15.72,
+   "until": 17.55,
+   "r": "optA"
+  },
+  {
+   "t": 15.86,
+   "until": 17.55,
+   "r": "optB"
+  },
+  {
+   "t": 16,
+   "until": 17.55,
+   "r": "optC"
+  },
+  {
+   "t": 16.14,
+   "until": 17.55,
+   "r": "optD"
+  },
+  {
+   "t": 20.04,
+   "until": 20.9,
+   "r": "q5Text"
+  },
+  {
+   "t": 21.08,
+   "until": 22.5,
+   "r": "q19Text"
+  },
+  {
+   "t": 23.41,
+   "until": 25.4,
+   "r": "resPara"
+  },
+  {
+   "t": 26.23,
+   "until": 27.85,
+   "r": "stratHead"
+  },
+  {
+   "t": 28.31,
+   "until": 29.75,
+   "r": "progress"
+  },
+  {
+   "t": 29.85,
+   "until": 31,
+   "r": "q12Text"
+  },
+  {
+   "t": 32.17,
+   "until": 34.2,
+   "r": "optA30"
+  },
+  {
+   "t": 43.07,
+   "until": 43.9,
+   "r": "btnComplete"
+  },
+  {
+   "t": 47.03,
+   "until": 49.2,
+   "r": "resTitle"
+  },
+  {
+   "t": 49.99,
+   "until": 52,
+   "r": "resE"
+  },
+  {
+   "t": 53.77,
+   "until": 55.5,
+   "r": "resPara"
+  },
+  {
+   "t": 55.81,
+   "until": 56.9,
+   "r": "resE"
+  },
+  {
+   "t": 56.73,
+   "until": 59.9,
+   "r": "traitsHead"
+  },
+  {
+   "t": 57.83,
+   "until": 60.05,
+   "r": "strengthsHead"
+  },
+  {
+   "t": 60.15,
+   "until": 62,
+   "r": "weakHead"
+  },
+  {
+   "t": 62.61,
+   "until": 66.2,
+   "r": "btnReport"
+  },
+  {
+   "t": 67.67,
+   "until": 68.1,
+   "r": "btnNext"
+  },
+  {
+   "t": 73.33,
+   "until": 74.7,
+   "r": "stratHead"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 31.35,
+   "r": "optA30"
+  },
+  {
+   "t": 43.5,
+   "r": "btnComplete"
+  },
+  {
+   "t": 64.77,
+   "r": "btnReport"
+  },
+  {
+   "t": 68.13,
+   "r": "btnNext"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.84,
+   "out": 3.74,
+   "text": "The first part of your situation profile"
+  },
+  {
+   "t": 3.76,
+   "out": 5.98,
+   "text": "is the personality questionnaire."
+  },
+  {
+   "t": 6.02,
+   "out": 7.36,
+   "text": "You'll see 30 questions"
+  },
+  {
+   "t": 7.38,
+   "out": 10.32,
+   "text": "designed to identify your property operator style,"
+  },
+  {
+   "t": 10.34,
+   "out": 13.16,
+   "text": "described in Proptix as a compass archetype."
+  },
+  {
+   "t": 13.18,
+   "out": 14.86,
+   "text": "You are not being tested,"
+  },
+  {
+   "t": 14.88,
+   "out": 17.66,
+   "text": "and there is no correct personality to aim for."
+  },
+  {
+   "t": 17.68,
+   "out": 19.12,
+   "text": "The purpose is to understand"
+  },
+  {
+   "t": 19.14,
+   "out": 22.47,
+   "text": "how you prefer to make decisions and handle uncertainty,"
+  },
+  {
+   "t": 22.49,
+   "out": 25.41,
+   "text": "so the platform can communicate in a way that suits you"
+  },
+  {
+   "t": 25.43,
+   "out": 27.91,
+   "text": "and inform your strategy recommendation."
+  },
+  {
+   "t": 27.93,
+   "out": 30.95,
+   "text": "As you move through the questionnaire, read each prompt"
+  },
+  {
+   "t": 30.97,
+   "out": 34.61,
+   "text": "and choose the option that feels most like you in practice."
+  },
+  {
+   "t": 34.73,
+   "out": 36.31,
+   "text": "Don't spend time trying to predict"
+  },
+  {
+   "t": 36.33,
+   "out": 39.11,
+   "text": "which response will get the best property strategy."
+  },
+  {
+   "t": 39.13,
+   "out": 40.79,
+   "text": "That would defeat the purpose."
+  },
+  {
+   "t": 40.81,
+   "out": 42.49,
+   "text": "Once you've answered the questions,"
+  },
+  {
+   "t": 42.51,
+   "out": 44.65,
+   "text": "select Complete Assessment."
+  },
+  {
+   "t": 44.67,
+   "out": 45.83,
+   "text": "In some cases,"
+  },
+  {
+   "t": 45.85,
+   "out": 49.11,
+   "text": "Proptix may ask a few additional tiebreaker questions"
+  },
+  {
+   "t": 49.13,
+   "out": 51.87,
+   "text": "to help determine your primary archetype."
+  },
+  {
+   "t": 52.09,
+   "out": 55.11,
+   "text": "When you finish, you'll see your personality result,"
+  },
+  {
+   "t": 55.13,
+   "out": 56.63,
+   "text": "including your archetype,"
+  },
+  {
+   "t": 56.65,
+   "out": 59.45,
+   "text": "key traits, property investment strengths,"
+  },
+  {
+   "t": 59.47,
+   "out": 61.31,
+   "text": "and potential blind spots."
+  },
+  {
+   "t": 61.33,
+   "out": 62.51,
+   "text": "You can also select"
+  },
+  {
+   "t": 62.53,
+   "out": 64.53,
+   "text": "See My Full Property Operator Report"
+  },
+  {
+   "t": 64.55,
+   "out": 66.41,
+   "text": "to download your report."
+  },
+  {
+   "t": 66.69,
+   "out": 70.61,
+   "text": "When you're ready, select Next: Situation to continue."
+  },
+  {
+   "t": 70.63,
+   "out": 72.63,
+   "text": "Your archetype may also be reflected"
+  },
+  {
+   "t": 72.65,
+   "out": 74.81,
+   "text": "in your written strategy recommendation,"
+  },
+  {
+   "t": 74.83,
+   "out": 77.57,
+   "text": "which we'll explore in its own tutorial."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 5.9,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 6.64,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 8.76,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 11.8,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 15.72,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 16,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.04,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.41,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 26.23,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.31,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 29.85,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.35,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 32.17,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34.5,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 40.45,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 43.07,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 43.5,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 47.03,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 49.99,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 53.77,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 55.81,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 56.73,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 57.15,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 57.83,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 60.15,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 62.61,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 64.77,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 67.67,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 68.13,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 68.35,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 73.33,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 75.05,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 75.52,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 75.94,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 76.36,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 76.85,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

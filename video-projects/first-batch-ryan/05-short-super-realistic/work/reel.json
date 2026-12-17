@@ -1,0 +1,46 @@
+{
+ "src": "assets/media/raw.clean.mp4",
+ "transcript": "work/transcript-source.json",
+ "hold": 3.0,
+ "crop": [
+  96,
+  66,
+  1594,
+  897
+ ],
+ "bubble": [
+  1695,
+  855,
+  202
+ ],
+ "spell": {
+  "Vedora": "Vidorra",
+  "vedora": "Vidorra",
+  "Vidora": "Vidorra",
+  "vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vadora": "Vidorra",
+  "Caladata": "Kalodata",
+  "Casey": "Cassie"
+ },
+ "segments": [
+  {
+   "label": "realism",
+   "from": "take a watch super realistic",
+   "to": "backdrop looks really good",
+   "after": 489
+  },
+  {
+   "label": "messy is real",
+   "from": "one thing i want to point out",
+   "to": "this looks realistic",
+   "after": 505
+  },
+  {
+   "label": "freckles",
+   "from": "I love the freckles on her.",
+   "to": "I love the freckles on her."
+  }
+ ]
+}

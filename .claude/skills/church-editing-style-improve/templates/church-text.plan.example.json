@@ -1,0 +1,152 @@
+{
+  "_notes": "Box-flash caption layer for the film (church-text-effect). sync-captions.mjs sets duration, transcript, and every exit before a cut; set out only for designed exits (the question collapse, the word flight, a caption ending before a statement).",
+  "title": "Beyond Ordinary: box-flash captions",
+  "transcript": "ce/words.json",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "duration": 64.366667,
+  "style": {
+    "size": 64,
+    "weight": 540,
+    "serifScale": 1.3,
+    "heroScale": 2.6,
+    "serifWeight": 500,
+    "sansFont": "ce/fonts/Archivo-Latin-VF.ttf",
+    "serifFont": "ce/fonts/Fraunces-Italic-Latin-VF.ttf",
+    "ink": "#f2f1e5",
+    "box": "#f2f1e5",
+    "emInk": "#e4c37d",
+    "card": "#e4c37d",
+    "accent": "#0e2a30",
+    "glow": 0.45,
+    "shadow": "0 2px 12px rgba(8,16,12,0.55)",
+    "maxHold": 2.6
+  },
+  "css": ".ct-w{font-variation-settings:'wdth' 102}.ct-w.ct-em{font-variation-settings:'opsz' 48,'SOFT' 0,'WONK' 0}.ct-hero .ct-w{font-variation-settings:'opsz' 96,'SOFT' 0,'WONK' 0}/* type-stack statements, matching the church editing style's hero voices */.ce-kick .ct-w,.ce-kick .ct-w.ct-em{font-family:'CT Sans',sans-serif;font-style:normal;font-weight:700;font-variation-settings:'wdth' 110;letter-spacing:.07em}.ce-big .ct-w,.ce-big .ct-w.ct-em{font-family:'CT Sans',sans-serif;font-style:normal;font-weight:900;font-variation-settings:'wdth' 100;letter-spacing:-.008em}.ce-read .ct-w{font-family:'CT Serif',serif;font-style:italic;font-weight:500;font-variation-settings:'opsz' 24,'SOFT' 0,'WONK' 0;letter-spacing:-.005em}.ce-cardline .ct-w.ct-card{font-variation-settings:'opsz' 96,'SOFT' 0,'WONK' 0}",
+  "defaults": {
+    "anchor": {
+      "x": 0.5,
+      "y": 0.7,
+      "align": "center",
+      "valign": "middle"
+    },
+    "layout": "stack",
+    "exit": "flash"
+  },
+  "phrases": [
+    {
+      "text": "Ang sikat talaga si / Apostle *Paul.*"
+    },
+    {
+      "text": "Pero, *sino* yung unang / nag-share ng gospel",
+      "hero": "sino",
+      "heroUntil": 8.03,
+      "heroAt": 7.1667
+    },
+    {
+      "text": "sa kanya?",
+      "out": 7.1
+    },
+    {
+      "text": "So there was / an *ordinary* disciple"
+    },
+    {
+      "text": "that was used / by *God*"
+    },
+    {
+      "text": "And that is / *Ananias.*",
+      "out": 20.5
+    },
+    {
+      "text": "ANANIAS KNEW SAUL'S PAST, / *GOD* KNEW / Saul's future.",
+      "highlight": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5677083333333334,
+        "align": "center",
+        "valign": "top"
+      },
+      "stack": [
+        {
+          "class": "ce-kick",
+          "size": 30,
+          "height": 61
+        },
+        {
+          "class": "ce-big",
+          "size": 105,
+          "height": 122
+        },
+        {
+          "class": "ce-read",
+          "size": 62,
+          "height": 97
+        }
+      ]
+    },
+    {
+      "text": "*Submission* / over hesitation."
+    },
+    {
+      "text": "Sige, Lord, / hesitant ako,"
+    },
+    {
+      "text": "*Service* / over spectatorship."
+    },
+    {
+      "text": "Ito yung tipo na / pag nagsaserve ka,"
+    },
+    {
+      "text": "*Malapitan.*",
+      "hero": "Malapitan",
+      "out": 44.75,
+      "heroUntil": 45.97
+    },
+    {
+      "text": "*Grace* / over judgment."
+    },
+    {
+      "text": "He said, / *Brother* Saul."
+    },
+    {
+      "text": "From a *persecutor,* / he became a *preacher.*"
+    },
+    {
+      "text": "Kung feeling mo,"
+    },
+    {
+      "text": "you are just an / *ordinary* person."
+    },
+    {
+      "text": "TO *GOD*, YOU ARE / BEYOND / [*ordinary.*]",
+      "highlight": true,
+      "anchor": {
+        "x": 0.5,
+        "y": 0.5494791666666666,
+        "align": "center",
+        "valign": "top"
+      },
+      "stack": [
+        {
+          "class": "ce-kick",
+          "size": 30,
+          "height": 50
+        },
+        {
+          "class": "ce-big",
+          "size": 105,
+          "height": 122
+        },
+        {
+          "class": "ce-cardline",
+          "size": 150,
+          "height": 196
+        }
+      ],
+      "exit": "cut"
+    }
+  ]
+}

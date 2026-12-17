@@ -1,0 +1,257 @@
+{
+ "title": "Favouriting a deal, or sending it to Investigation",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "card",
+  "mp",
+  "inv"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1080
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Real Estate",
+  "question": "Save it for later, or<br><em>start working</em> on it?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 57.2,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 5.2,
+    "kicker": "Real Estate \u00b7 Building a pipeline",
+    "title": "Favourite, or send to <em>Investigation</em>",
+    "sub": "two options for a property that interests you",
+    "subAt": 2.4
+   },
+   {
+    "t": 39.6,
+    "until": 51.95,
+    "kicker": "What each action means",
+    "title": "Two actions, <em>two&nbsp;meanings</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 39.82,
+      "text": "Favourite = remember this property"
+     },
+     {
+      "t": 42.48,
+      "text": "Analyse = start working in Investigation",
+      "tone": "green"
+     },
+     {
+      "t": 48.44,
+      "text": "Neither confirms it's suitable or profitable",
+      "tone": "rose"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 57.0,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Favourite",
+   "This",
+   "Deal.",
+   "Analyse",
+   "Property.",
+   "Property",
+   "My",
+   "Properties",
+   "Investigation,",
+   "Investigation",
+   "New"
+  ],
+  "fixes": {
+   "favorite": "Favourite",
+   "analyze": "Analyse",
+   "Analyze": "Analyse",
+   "investigation,": "Investigation,",
+   "investigation": "Investigation",
+   "estate": "estate"
+  },
+  "contextFixes": {
+   "Favourite this": "This",
+   "This deal.": "Deal.",
+   "Analyse this": "This",
+   "This property.": "Property.",
+   "This property": "Property",
+   "the new": "New",
+   "A favorite": "favourite"
+  }
+ },
+ "recap": {
+  "at": 52.12,
+  "hold": 7.8,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "<b>Favourite</b>: save it and come back later",
+   "<b>Analyse</b>: open it in Investigation",
+   "Neither confirms it's <b>suitable or profitable</b>"
+  ]
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "card",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 6.2,
+   "ring": "fav",
+   "until": 10.9,
+   "_": "Favourite This Deal: save a listing and come back to it later"
+  },
+  {
+   "t": 12.02,
+   "ring": "analyse",
+   "until": 19.6,
+   "_": "Analyse This Property: active work, numbers and strategy"
+  },
+  {
+   "t": 19.8,
+   "rings": [
+    "fav",
+    "analyse"
+   ],
+   "stagger": 0.3,
+   "until": 24.3,
+   "_": "Locate those options on a property card"
+  },
+  {
+   "t": 24.45,
+   "plate": "mp",
+   "_": "My Properties (recorded)"
+  },
+  {
+   "t": 26.36,
+   "rings": [
+    "mpTitle",
+    "mpPanel"
+   ],
+   "stagger": 0.6,
+   "until": 27.5,
+   "_": "saved properties in My Properties"
+  },
+  {
+   "t": 27.56,
+   "ring": "newChip",
+   "until": 29.4,
+   "_": "and see them in your pipeline"
+  },
+  {
+   "t": 29.58,
+   "ring": "newRow",
+   "until": 31.3,
+   "_": "In the example shown here"
+  },
+  {
+   "t": 31.34,
+   "rings": [
+    "newChip",
+    "newRow"
+   ],
+   "stagger": 0.2,
+   "until": 33.3,
+   "_": "the property appears in the New stage"
+  },
+  {
+   "t": 33.3,
+   "click": "invTab"
+  },
+  {
+   "t": 33.42,
+   "plate": "inv"
+  },
+  {
+   "t": 33.66,
+   "ring": "invTab",
+   "until": 35.0,
+   "_": "From Investigation"
+  },
+  {
+   "t": 35.12,
+   "ring": "selectField",
+   "until": 36.65,
+   "_": "open the property workspace"
+  },
+  {
+   "t": 36.84,
+   "ring": "valueHead",
+   "until": 39.4,
+   "_": "begin assessing how you might create value"
+  }
+ ]
+}

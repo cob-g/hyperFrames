@@ -1,0 +1,710 @@
+{
+  "duration": 701.36,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "Day 6 · Complete a feasibility",
+      "headline": "Test the *numbers*",
+      "exitAt": 49.96
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 50.71,
+      "kicker": "Today's outcome",
+      "headline": "One property, one *feasibility*",
+      "exitAt": 101.36
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 102.61,
+      "kicker": "How it connects",
+      "headline": "From evidence to *assumptions*",
+      "exitAt": 149.48
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 150.23,
+      "kicker": "Five steps",
+      "headline": "Model, test, *decide*",
+      "exitAt": 195.52
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 196.27,
+      "kicker": "Choose the model",
+      "headline": "Match the model to the *strategy*",
+      "exitAt": 240.58
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 241.33,
+      "kicker": "Acquisition",
+      "headline": "The *all-in* acquisition cost",
+      "exitAt": 284.58
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 285.33,
+      "kicker": "Delivery costs",
+      "headline": "What creates the *uplift*",
+      "exitAt": 333.52
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 334.27,
+      "kicker": "Time and exit",
+      "headline": "The cost of *time*",
+      "exitAt": 388.02
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 388.77,
+      "kicker": "Worked example",
+      "headline": "Add up *every* cost",
+      "exitAt": 438.54
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 439.29,
+      "kicker": "Worked example",
+      "headline": "How the result is *produced*",
+      "exitAt": 489.78
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 490.53,
+      "kicker": "Stress test",
+      "headline": "Small changes *compound*",
+      "exitAt": 540.42
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 541.17,
+      "kicker": "Label your inputs",
+      "headline": "Documented, indicative, *unresolved*",
+      "exitAt": 590.6
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "lesson",
+      "start": 591.35,
+      "kicker": "In the platform",
+      "headline": "Save it in *Proptix*",
+      "exitAt": 643.38
+    },
+    {
+      "id": "ch14",
+      "num": 13,
+      "type": "outro",
+      "start": 644.63,
+      "exitAt": 694.41
+    },
+    {
+      "id": "ch15",
+      "num": 13,
+      "type": "endcard",
+      "start": 695.16,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 5.65,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 6.05,
+      "what": "ch01 headline \"Test the numbers\""
+    },
+    {
+      "t": 7.68,
+      "what": "ch01-b1 chip \"Buy Box\""
+    },
+    {
+      "t": 9.56,
+      "what": "ch01-b1 chip \"Market\""
+    },
+    {
+      "t": 11.36,
+      "what": "ch01-b1 chip \"Shortlist\""
+    },
+    {
+      "t": 13.28,
+      "what": "ch01-b1 chip \"Assessment\""
+    },
+    {
+      "t": 15.54,
+      "what": "ch01-b1 chip \"Agent feedback\""
+    },
+    {
+      "t": 26.92,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 29.68,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 31.86,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 36.09,
+      "what": "ch01-b3 clears the stage"
+    },
+    {
+      "t": 36.54,
+      "what": "ch01-b3 meter \"By the end of this lesson\""
+    },
+    {
+      "t": 49.96,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 51.56,
+      "what": "ch02 headline \"One property, one feasibility\""
+    },
+    {
+      "t": 54.62,
+      "what": "ch02-b1 row \"One feasibility\""
+    },
+    {
+      "t": 56.12,
+      "what": "ch02-b1 row \"Linked to your property\""
+    },
+    {
+      "t": 60.03,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 60.48,
+      "what": "ch02-b2 chip \"Price\""
+    },
+    {
+      "t": 62.12,
+      "what": "ch02-b2 chip \"Acquisition\""
+    },
+    {
+      "t": 64.34,
+      "what": "ch02-b2 chip \"Works\""
+    },
+    {
+      "t": 66.4,
+      "what": "ch02-b2 chip \"Holding and finance\""
+    },
+    {
+      "t": 68.48,
+      "what": "ch02-b2 chip \"Contingency\""
+    },
+    {
+      "t": 71.06,
+      "what": "ch02-b2 chip \"Exit\""
+    },
+    {
+      "t": 72.58,
+      "what": "ch02-b3 meter \"Know your inputs\""
+    },
+    {
+      "t": 89.14,
+      "what": "ch02-b3 meter \"Completed means attractive\""
+    },
+    {
+      "t": 93.94,
+      "what": "ch02-b4 callout"
+    },
+    {
+      "t": 101.36,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 101.96,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 103.31,
+      "what": "ch03 headline \"From evidence to assumptions\""
+    },
+    {
+      "t": 104.3,
+      "what": "ch03-b1 node \"Day 4: evidence\""
+    },
+    {
+      "t": 112.26,
+      "what": "ch03-b1 node \"Day 5: the agent\""
+    },
+    {
+      "t": 119.54,
+      "what": "ch03-b1 node \"Day 6: the numbers\""
+    },
+    {
+      "t": 122.87,
+      "what": "ch03-b1 complete (green)"
+    },
+    {
+      "t": 124.04,
+      "what": "ch03-b2 card \"Estimates aren't verified facts\""
+    },
+    {
+      "t": 135,
+      "what": "ch03-b3 callout"
+    },
+    {
+      "t": 145.1,
+      "what": "ch03-b4 card \"A model you can update\""
+    },
+    {
+      "t": 149.48,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 151.08,
+      "what": "ch04 headline \"Model, test, decide\""
+    },
+    {
+      "t": 152.32,
+      "what": "ch04-b1 row \"Choose the model\""
+    },
+    {
+      "t": 156.82,
+      "what": "ch04-b1 row \"Acquisition\""
+    },
+    {
+      "t": 162.68,
+      "what": "ch04-b1 row \"Delivery, holding and exit\""
+    },
+    {
+      "t": 168.6,
+      "what": "ch04-b1 row \"Test the downside\""
+    },
+    {
+      "t": 172.28,
+      "what": "ch04-b1 row \"Save and decide\""
+    },
+    {
+      "t": 180.64,
+      "what": "ch04-b2 card \"Make the gaps visible\""
+    },
+    {
+      "t": 195.52,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 197.12,
+      "what": "ch05 headline \"Match the model to the strategy\""
+    },
+    {
+      "t": 199.24,
+      "what": "ch05-b1 card 0"
+    },
+    {
+      "t": 202.38,
+      "what": "ch05-b1 card 1"
+    },
+    {
+      "t": 203.9,
+      "what": "ch05-b1 card 2"
+    },
+    {
+      "t": 219.46,
+      "what": "ch05-b2 card \"The type that matches your proposal\""
+    },
+    {
+      "t": 225.88,
+      "what": "ch05-b3 callout"
+    },
+    {
+      "t": 240.58,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 242.18,
+      "what": "ch06 headline \"The all-in acquisition cost\""
+    },
+    {
+      "t": 244.46,
+      "what": "ch06-b1 check \"Purchase price assumption\""
+    },
+    {
+      "t": 252.44,
+      "what": "ch06-b1 check \"Transfer duty\""
+    },
+    {
+      "t": 253.9,
+      "what": "ch06-b1 check \"Legal and conveyancing\""
+    },
+    {
+      "t": 255.88,
+      "what": "ch06-b1 check \"Searches and inspections\""
+    },
+    {
+      "t": 257.84,
+      "what": "ch06-b1 check \"Other buying costs\""
+    },
+    {
+      "t": 260.04,
+      "what": "ch06-b2 card \"Duty depends on your state\""
+    },
+    {
+      "t": 274.2,
+      "what": "ch06-b3 card \"More than the price\""
+    },
+    {
+      "t": 284.58,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 286.18,
+      "what": "ch07 headline \"What creates the uplift\""
+    },
+    {
+      "t": 290.24,
+      "what": "ch07-b1 card \"Works and trades\""
+    },
+    {
+      "t": 299.18,
+      "what": "ch07-b2 card \"Planning and design\""
+    },
+    {
+      "t": 313.1,
+      "what": "ch07-b3 chip \"Actual quotes\""
+    },
+    {
+      "t": 314.56,
+      "what": "ch07-b3 chip \"Scope documents\""
+    },
+    {
+      "t": 315.72,
+      "what": "ch07-b3 chip \"Professional advice\""
+    },
+    {
+      "t": 319.68,
+      "what": "ch07-b3 chip \"Label estimates\""
+    },
+    {
+      "t": 321.18,
+      "what": "ch07-b4 callout"
+    },
+    {
+      "t": 333.52,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 335.12,
+      "what": "ch08 headline \"The cost of time\""
+    },
+    {
+      "t": 338.66,
+      "what": "ch08-b1 card 0"
+    },
+    {
+      "t": 346.22,
+      "what": "ch08-b1 card 1"
+    },
+    {
+      "t": 354.42,
+      "what": "ch08-b2 card \"Indicative finance\""
+    },
+    {
+      "t": 360.22,
+      "what": "ch08-b1 card 2"
+    },
+    {
+      "t": 370.38,
+      "what": "ch08-b3 card \"The highest sale is your price\""
+    },
+    {
+      "t": 380.4,
+      "what": "ch08-b4 callout"
+    },
+    {
+      "t": 388.02,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 389.62,
+      "what": "ch09 headline \"Add up every cost\""
+    },
+    {
+      "t": 393.3,
+      "what": "ch09-b1 in #fx-box"
+    },
+    {
+      "t": 393.3,
+      "what": "ch09-b1 in #fx-r0"
+    },
+    {
+      "t": 397.23,
+      "what": "ch09-b1 in #fx-r1"
+    },
+    {
+      "t": 399.64,
+      "what": "ch09-b1 in #fx-r2"
+    },
+    {
+      "t": 401.72,
+      "what": "ch09-b1 in #fx-r3"
+    },
+    {
+      "t": 405.32,
+      "what": "ch09-b1 in #fx-r4"
+    },
+    {
+      "t": 407.94,
+      "what": "ch09-b1 in #fx-r5"
+    },
+    {
+      "t": 410.46,
+      "what": "ch09-b1 in #fx-r6"
+    },
+    {
+      "t": 413.86,
+      "what": "ch09-b1 in #fx-tot"
+    },
+    {
+      "t": 418.64,
+      "what": "ch09-b2 card \"Far above the $850,000\""
+    },
+    {
+      "t": 428.46,
+      "what": "ch09-b3 card \"Invented teaching figures\""
+    },
+    {
+      "t": 438.54,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 440.14,
+      "what": "ch10 headline \"How the result is produced\""
+    },
+    {
+      "t": 441.2,
+      "what": "ch10-b1 in #eq-a"
+    },
+    {
+      "t": 446.64,
+      "what": "ch10-b1 in #eq-m"
+    },
+    {
+      "t": 446.64,
+      "what": "ch10-b1 in #eq-b"
+    },
+    {
+      "t": 451.38,
+      "what": "ch10-b1 in #eq-e"
+    },
+    {
+      "t": 451.38,
+      "what": "ch10-b1 in #eq-c"
+    },
+    {
+      "t": 455.56,
+      "what": "ch10-b1 in #eq-p"
+    },
+    {
+      "t": 462.94,
+      "what": "ch10-b2 chip \"Resale evidence?\""
+    },
+    {
+      "t": 465.52,
+      "what": "ch10-b2 chip \"Every cost?\""
+    },
+    {
+      "t": 468.52,
+      "what": "ch10-b2 chip \"Finance and time?\""
+    },
+    {
+      "t": 471.54,
+      "what": "ch10-b2 chip \"Your criteria?\""
+    },
+    {
+      "t": 474.84,
+      "what": "ch10-b2 chip \"Tax and GST\""
+    },
+    {
+      "t": 482.82,
+      "what": "ch10-b3 callout"
+    },
+    {
+      "t": 489.78,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 491.38,
+      "what": "ch11 headline \"Small changes compound\""
+    },
+    {
+      "t": 494.78,
+      "what": "ch11-b1 in #st-r0"
+    },
+    {
+      "t": 501.58,
+      "what": "ch11-b1 in #st-r1"
+    },
+    {
+      "t": 507.28,
+      "what": "ch11-b1 in #st-r2"
+    },
+    {
+      "t": 517.08,
+      "what": "ch11-b1 in #st-r3"
+    },
+    {
+      "t": 526.6,
+      "what": "ch11-b1 in #st-r4"
+    },
+    {
+      "t": 529.04,
+      "what": "ch11-b2 callout"
+    },
+    {
+      "t": 540.42,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 542.02,
+      "what": "ch12 headline \"Documented, indicative, unresolved\""
+    },
+    {
+      "t": 545.3,
+      "what": "ch12-b1 card 0"
+    },
+    {
+      "t": 557.92,
+      "what": "ch12-b1 card 1"
+    },
+    {
+      "t": 564.64,
+      "what": "ch12-b1 card 2"
+    },
+    {
+      "t": 574.44,
+      "what": "ch12-b2 card \"What, by whom, by when?\""
+    },
+    {
+      "t": 581.52,
+      "what": "ch12-b3 callout"
+    },
+    {
+      "t": 590.6,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 591.6,
+      "what": "ch13-b1 app"
+    },
+    {
+      "t": 592.2,
+      "what": "ch13 headline \"Save it in Proptix\""
+    },
+    {
+      "t": 594.52,
+      "what": "ch13-b1 nav 2"
+    },
+    {
+      "t": 596.48,
+      "what": "ch13-b1 nav 3"
+    },
+    {
+      "t": 601.14,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 604.52,
+      "what": "ch13-b1 row 1"
+    },
+    {
+      "t": 605.76,
+      "what": "ch13-b1 row 2"
+    },
+    {
+      "t": 609.14,
+      "what": "ch13-b1 row 3"
+    },
+    {
+      "t": 619.06,
+      "what": "ch13-b2 modal"
+    },
+    {
+      "t": 636.18,
+      "what": "ch13-b1 nav 4"
+    },
+    {
+      "t": 636.28,
+      "what": "ch13-b2 modal closes"
+    },
+    {
+      "t": 638.76,
+      "what": "ch13-b1 row 0"
+    },
+    {
+      "t": 643.38,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 644.13,
+      "what": "cut to navy"
+    },
+    {
+      "t": 644.43,
+      "what": "ch14 outro title"
+    },
+    {
+      "t": 646.48,
+      "what": "ch14 tick 0"
+    },
+    {
+      "t": 649.1,
+      "what": "ch14 tick 1"
+    },
+    {
+      "t": 658.08,
+      "what": "ch14 tick 2"
+    },
+    {
+      "t": 666.04,
+      "what": "ch14 tick 3"
+    },
+    {
+      "t": 671.1,
+      "what": "ch14 closing statement"
+    },
+    {
+      "t": 677.32,
+      "what": "ch14 up next card"
+    },
+    {
+      "t": 694.41,
+      "what": "ch14 clears"
+    },
+    {
+      "t": 695.26,
+      "what": "ch15 end card"
+    }
+  ]
+}

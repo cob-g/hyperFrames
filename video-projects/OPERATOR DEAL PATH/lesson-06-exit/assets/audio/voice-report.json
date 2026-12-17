@@ -1,0 +1,130 @@
+{
+ "fixed": [
+  "$80,000",
+  "is",
+  "sitting"
+ ],
+ "gaps": [
+  {
+   "after": "Path.",
+   "why": "land \"In this presentation\" at 3.45 s",
+   "was": 0.56,
+   "now": 0.75,
+   "gap": [
+    2.7,
+    3.45
+   ]
+  },
+  {
+   "after": "examples.",
+   "why": "chapter break",
+   "was": 1.14,
+   "now": 1.4,
+   "gap": [
+    29.25,
+    30.65
+   ]
+  },
+  {
+   "after": "money.",
+   "why": "chapter break",
+   "was": 1.0,
+   "now": 1.4,
+   "gap": [
+    59.89,
+    61.29
+   ]
+  },
+  {
+   "after": "ago.",
+   "why": "pause",
+   "was": 0.84,
+   "now": 1.4,
+   "gap": [
+    91.83,
+    93.23
+   ]
+  },
+  {
+   "after": "refinancing.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    121.74,
+    123.14
+   ]
+  },
+  {
+   "after": "calculated.",
+   "why": "chapter break",
+   "was": 1.16,
+   "now": 1.4,
+   "gap": [
+    155.7,
+    157.1
+   ]
+  },
+  {
+   "after": "happened.",
+   "why": "pause",
+   "was": 0.68,
+   "now": 1.4,
+   "gap": [
+    187.76,
+    189.16
+   ]
+  },
+  {
+   "after": "step.",
+   "why": "chapter break",
+   "was": 1.18,
+   "now": 1.4,
+   "gap": [
+    219.26,
+    220.66
+   ]
+  },
+  {
+   "after": "structure.",
+   "why": "pause",
+   "was": 0.54,
+   "now": 1.4,
+   "gap": [
+    253.7,
+    255.1
+   ]
+  },
+  {
+   "after": "decision.",
+   "why": "chapter break",
+   "was": 1.38,
+   "now": 1.4,
+   "gap": [
+    283.34,
+    284.74
+   ]
+  },
+  {
+   "after": "coaching.",
+   "why": "pause",
+   "was": 0.96,
+   "now": 1.4,
+   "gap": [
+    314.64,
+    316.04
+   ]
+  },
+  {
+   "after": "next.",
+   "why": "chapter break",
+   "was": 13.31,
+   "now": 1.4,
+   "gap": [
+    341.66,
+    343.06
+   ]
+  }
+ ],
+ "duration": 368.22
+}

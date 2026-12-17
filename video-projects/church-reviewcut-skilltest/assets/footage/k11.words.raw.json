@@ -1,0 +1,25 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "He",
+   "start": 0.613,
+   "end": 0.613
+  },
+  {
+   "text": "said,",
+   "start": 0.613,
+   "end": 1.033
+  },
+  {
+   "text": "Brother",
+   "start": 1.173,
+   "end": 1.613
+  },
+  {
+   "text": "Saul.",
+   "start": 1.613,
+   "end": 2.053
+  }
+ ]
+}

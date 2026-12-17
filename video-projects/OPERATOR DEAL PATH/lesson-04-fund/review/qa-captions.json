@@ -1,0 +1,2597 @@
+{
+ "summary": {
+  "captions": 198,
+  "matched": 198,
+  "lead_median": 0.06,
+  "lead_p10_p90": [
+   0.05,
+   0.08
+  ],
+  "flags": {
+   "late": 0,
+   "early": 0,
+   "cut": 1,
+   "brief": 0,
+   "flicker": 0,
+   "unmatched": 0
+  }
+ },
+ "captions": [
+  {
+   "i": 1,
+   "text": "In this presentation we're focusing on Fund.",
+   "in": 3.52,
+   "out": 6.54,
+   "flags": [],
+   "spoken": [
+    3.58,
+    5.98
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 2,
+   "text": "This is a practical coaching lesson,",
+   "in": 6.54,
+   "out": 8.44,
+   "flags": [],
+   "spoken": [
+    6.6,
+    8.14
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 3,
+   "text": "so we're not just going to introduce",
+   "in": 8.44,
+   "out": 9.76,
+   "flags": [],
+   "spoken": [
+    8.5,
+    9.8
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 4,
+   "text": "concepts.",
+   "in": 9.76,
+   "out": 10.82,
+   "flags": [],
+   "spoken": [
+    9.82,
+    10.38
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 5,
+   "text": "We're going to work through what you",
+   "in": 10.82,
+   "out": 12.12,
+   "flags": [],
+   "spoken": [
+    10.88,
+    12.14
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 6,
+   "text": "should check,",
+   "in": 12.12,
+   "out": 13.14,
+   "flags": [],
+   "spoken": [
+    12.18,
+    12.66
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 7,
+   "text": "what you should record and what evidence",
+   "in": 13.14,
+   "out": 15.26,
+   "flags": [],
+   "spoken": [
+    13.2,
+    15.3
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 8,
+   "text": "you'll need to show progress in your",
+   "in": 15.26,
+   "out": 16.9,
+   "flags": [],
+   "spoken": [
+    15.32,
+    16.94
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 9,
+   "text": "Proptix workspace.",
+   "in": 16.9,
+   "out": 18.56,
+   "flags": [],
+   "spoken": [
+    16.96,
+    18.06
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 10,
+   "text": "The aim is to develop a repeatable",
+   "in": 18.56,
+   "out": 20.54,
+   "flags": [],
+   "spoken": [
+    18.64,
+    20.58
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 11,
+   "text": "decision-making process,",
+   "in": 20.54,
+   "out": 22.24,
+   "flags": [],
+   "spoken": [
+    20.62,
+    21.76
+   ],
+   "lead": 0.08,
+   "tail": 0.48
+  },
+  {
+   "i": 12,
+   "text": "not to rush into a property transaction.",
+   "in": 22.24,
+   "out": 24.7,
+   "flags": [],
+   "spoken": [
+    22.3,
+    24.1
+   ],
+   "lead": 0.06,
+   "tail": 0.6
+  },
+  {
+   "i": 13,
+   "text": "Keep your current strategy and any live",
+   "in": 24.7,
+   "out": 26.66,
+   "flags": [],
+   "spoken": [
+    24.76,
+    26.7
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 14,
+   "text": "opportunity in mind as we work through the",
+   "in": 26.66,
+   "out": 28.44,
+   "flags": [],
+   "spoken": [
+    26.72,
+    28.46
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 15,
+   "text": "examples.",
+   "in": 28.44,
+   "out": 29.5,
+   "flags": [],
+   "spoken": [
+    28.52,
+    29.08
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 16,
+   "text": "By the end of this session,",
+   "in": 30.42,
+   "out": 32.0,
+   "flags": [],
+   "spoken": [
+    30.48,
+    31.62
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 17,
+   "text": "I want you to be able to explain the",
+   "in": 32,
+   "out": 33.62,
+   "flags": [],
+   "spoken": [
+    32.08,
+    33.66
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 18,
+   "text": "decision that belongs in the Fund stage,",
+   "in": 33.62,
+   "out": 36.12,
+   "flags": [],
+   "spoken": [
+    33.68,
+    35.74
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 19,
+   "text": "apply the checks shown in these slides to",
+   "in": 36.12,
+   "out": 38.18,
+   "flags": [],
+   "spoken": [
+    36.18,
+    38.16
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 20,
+   "text": "a real or sample opportunity,",
+   "in": 38.18,
+   "out": 40.36,
+   "flags": [],
+   "spoken": [
+    38.24,
+    39.94
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 21,
+   "text": "and produce a clear record of your work.",
+   "in": 40.36,
+   "out": 42.92,
+   "flags": [],
+   "spoken": [
+    40.42,
+    42.44
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 22,
+   "text": "The learning outcomes on screen are the",
+   "in": 42.92,
+   "out": 44.78,
+   "flags": [],
+   "spoken": [
+    42.9,
+    44.74
+   ],
+   "lead": -0.02,
+   "tail": 0.04
+  },
+  {
+   "i": 23,
+   "text": "standard we're working towards.",
+   "in": 44.78,
+   "out": 46.66,
+   "flags": [],
+   "spoken": [
+    44.84,
+    46.24
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 24,
+   "text": "As we go,",
+   "in": 47.18,
+   "out": 48.12,
+   "flags": [],
+   "spoken": [
+    47.24,
+    47.64
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 25,
+   "text": "ask yourself:",
+   "in": 48.12,
+   "out": 49.36,
+   "flags": [],
+   "spoken": [
+    48.18,
+    48.8
+   ],
+   "lead": 0.06,
+   "tail": 0.56
+  },
+  {
+   "i": 26,
+   "text": "what do I already have evidence for,",
+   "in": 49.36,
+   "out": 51.64,
+   "flags": [],
+   "spoken": [
+    49.42,
+    51.12
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 27,
+   "text": "what am I still assuming,",
+   "in": 51.64,
+   "out": 53.32,
+   "flags": [],
+   "spoken": [
+    51.7,
+    52.82
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 28,
+   "text": "and what is my next concrete action?",
+   "in": 53.32,
+   "out": 55.62,
+   "flags": [],
+   "spoken": [
+    53.4,
+    55.18
+   ],
+   "lead": 0.08,
+   "tail": 0.44
+  },
+  {
+   "i": 29,
+   "text": "If you are new to property projects,",
+   "in": 55.62,
+   "out": 57.72,
+   "flags": [],
+   "spoken": [
+    55.68,
+    57.36
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 30,
+   "text": "work on a hypothetical example before",
+   "in": 57.72,
+   "out": 59.84,
+   "flags": [],
+   "spoken": [
+    57.78,
+    59.82
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 31,
+   "text": "using real money.",
+   "in": 59.84,
+   "out": 61.06,
+   "flags": [],
+   "spoken": [
+    59.9,
+    60.64
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 32,
+   "text": "Equity is not cash.",
+   "in": 61.98,
+   "out": 63.7,
+   "flags": [],
+   "spoken": [
+    62.04,
+    63.28
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 33,
+   "text": "A property can have substantial paper",
+   "in": 63.7,
+   "out": 65.5,
+   "flags": [],
+   "spoken": [
+    63.76,
+    65.48
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 34,
+   "text": "equity, while the owner still lacks the",
+   "in": 65.5,
+   "out": 67.44,
+   "flags": [],
+   "spoken": [
+    65.56,
+    67.46
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 35,
+   "text": "liquidity needed for a deposit or progress",
+   "in": 67.44,
+   "out": 69.56,
+   "flags": [],
+   "spoken": [
+    67.5,
+    69.56
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 36,
+   "text": "payment.",
+   "in": 69.56,
+   "out": 70.42,
+   "flags": [],
+   "spoken": [
+    69.62,
+    69.98
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 37,
+   "text": "And a broker's early estimate of borrowing",
+   "in": 70.42,
+   "out": 72.2,
+   "flags": [],
+   "spoken": [
+    70.5,
+    72.22
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 38,
+   "text": "capacity is not a binding facility.",
+   "in": 72.2,
+   "out": 74.64,
+   "flags": [],
+   "spoken": [
+    72.26,
+    74.16
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 39,
+   "text": "Start by identifying the cash required at",
+   "in": 74.64,
+   "out": 77.08,
+   "flags": [],
+   "spoken": [
+    74.7,
+    77.02
+   ],
+   "lead": 0.06,
+   "tail": 0.06
+  },
+  {
+   "i": 40,
+   "text": "each milestone:",
+   "in": 77.08,
+   "out": 78.44,
+   "flags": [],
+   "spoken": [
+    77.14,
+    78.02
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 41,
+   "text": "deposit,",
+   "in": 78.9,
+   "out": 79.9,
+   "flags": [],
+   "spoken": [
+    78.96,
+    79.48
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 42,
+   "text": "stamp duty,",
+   "in": 79.9,
+   "out": 81.0,
+   "flags": [],
+   "spoken": [
+    79.96,
+    80.56
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 43,
+   "text": "settlement,",
+   "in": 81,
+   "out": 82.04,
+   "flags": [],
+   "spoken": [
+    81.06,
+    81.6
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 44,
+   "text": "works, interest and unexpected",
+   "in": 82.04,
+   "out": 84.5,
+   "flags": [],
+   "spoken": [
+    82.12,
+    84.52
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 45,
+   "text": "expenditure.",
+   "in": 84.5,
+   "out": 85.6,
+   "flags": [],
+   "spoken": [
+    84.56,
+    85.18
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 46,
+   "text": "Your most important number may be the peak",
+   "in": 85.9,
+   "out": 88.02,
+   "flags": [],
+   "spoken": [
+    85.96,
+    88.02
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 47,
+   "text": "cash shortfall,",
+   "in": 88.02,
+   "out": 89.34,
+   "flags": [],
+   "spoken": [
+    88.08,
+    88.9
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 48,
+   "text": "not the total advertised loan amount.",
+   "in": 89.34,
+   "out": 91.76,
+   "flags": [],
+   "spoken": [
+    89.4,
+    91.34
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 49,
+   "text": "Ask yourself:",
+   "in": 91.76,
+   "out": 92.92,
+   "flags": [],
+   "spoken": [
+    91.82,
+    92.42
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 50,
+   "text": "if the lender delays a drawdown,",
+   "in": 92.92,
+   "out": 94.94,
+   "flags": [],
+   "spoken": [
+    92.98,
+    94.54
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 51,
+   "text": "how do you pay the next invoice?",
+   "in": 94.94,
+   "out": 96.88,
+   "flags": [],
+   "spoken": [
+    95.0,
+    96.48
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 52,
+   "text": "A sources and uses schedule has two sides.",
+   "in": 97.8,
+   "out": 100.74,
+   "flags": [],
+   "spoken": [
+    97.86,
+    100.24
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 53,
+   "text": "Uses are every cash requirement,",
+   "in": 100.74,
+   "out": 102.96,
+   "flags": [],
+   "spoken": [
+    100.8,
+    102.7
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 54,
+   "text": "including purchase,",
+   "in": 102.96,
+   "out": 104.3,
+   "flags": [],
+   "spoken": [
+    103.02,
+    104.04
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 55,
+   "text": "acquisition, design,",
+   "in": 104.3,
+   "out": 106.16,
+   "flags": [],
+   "spoken": [
+    104.36,
+    105.9
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 56,
+   "text": "approvals, construction,",
+   "in": 106.16,
+   "out": 108.2,
+   "flags": [],
+   "spoken": [
+    106.22,
+    107.88
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 57,
+   "text": "holding, finance and exit.",
+   "in": 108.2,
+   "out": 110.82,
+   "flags": [],
+   "spoken": [
+    108.26,
+    110.32
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 58,
+   "text": "Sources are the actual available or",
+   "in": 110.82,
+   "out": 113.08,
+   "flags": [],
+   "spoken": [
+    110.88,
+    113.1
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 59,
+   "text": "conditional funds that pay them:",
+   "in": 113.08,
+   "out": 114.98,
+   "flags": [],
+   "spoken": [
+    113.14,
+    114.54
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 60,
+   "text": "your cash, approved borrowing,",
+   "in": 114.98,
+   "out": 117.2,
+   "flags": [],
+   "spoken": [
+    115.04,
+    116.92
+   ],
+   "lead": 0.06,
+   "tail": 0.28
+  },
+  {
+   "i": 61,
+   "text": "permitted equity release and documented",
+   "in": 117.2,
+   "out": 119.32,
+   "flags": [],
+   "spoken": [
+    117.28,
+    119.36
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 62,
+   "text": "partner contributions.",
+   "in": 119.32,
+   "out": 121.06,
+   "flags": [],
+   "spoken": [
+    119.4,
+    120.48
+   ],
+   "lead": 0.08,
+   "tail": 0.58
+  },
+  {
+   "i": 63,
+   "text": "Match the amounts to dates.",
+   "in": 121.06,
+   "out": 122.9,
+   "flags": [],
+   "spoken": [
+    121.14,
+    122.46
+   ],
+   "lead": 0.08,
+   "tail": 0.44
+  },
+  {
+   "i": 64,
+   "text": "A funding source that arrives after a",
+   "in": 122.9,
+   "out": 124.72,
+   "flags": [],
+   "spoken": [
+    122.96,
+    124.72
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 65,
+   "text": "supplier is due",
+   "in": 124.72,
+   "out": 125.96,
+   "flags": [],
+   "spoken": [
+    124.78,
+    125.62
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 66,
+   "text": "is not a solution.",
+   "in": 125.96,
+   "out": 127.42,
+   "flags": [],
+   "spoken": [
+    126.02,
+    127.0
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 67,
+   "text": "Identify and resolve the gap before",
+   "in": 127.9,
+   "out": 130.1,
+   "flags": [],
+   "spoken": [
+    127.96,
+    130.12
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 68,
+   "text": "committing to expenditure.",
+   "in": 130.1,
+   "out": 131.74,
+   "flags": [],
+   "spoken": [
+    130.16,
+    131.32
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 69,
+   "text": "Lenders evaluate both the borrower and the",
+   "in": 132.66,
+   "out": 135.28,
+   "flags": [],
+   "spoken": [
+    132.72,
+    135.32
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 70,
+   "text": "project.",
+   "in": 135.28,
+   "out": 136.4,
+   "flags": [],
+   "spoken": [
+    135.34,
+    135.88
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 71,
+   "text": "They may ask for income and liabilities,",
+   "in": 136.4,
+   "out": 138.96,
+   "flags": [],
+   "spoken": [
+    136.46,
+    138.58
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 72,
+   "text": "entity information,",
+   "in": 138.96,
+   "out": 140.4,
+   "flags": [],
+   "spoken": [
+    139.02,
+    140.04
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 73,
+   "text": "valuations, completed feasibility,",
+   "in": 140.4,
+   "out": 143.1,
+   "flags": [],
+   "spoken": [
+    140.46,
+    142.7
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 74,
+   "text": "planning status,",
+   "in": 143.1,
+   "out": 144.48,
+   "flags": [],
+   "spoken": [
+    143.16,
+    144.04
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 75,
+   "text": "fixed-price build contracts,",
+   "in": 144.48,
+   "out": 146.34,
+   "flags": [],
+   "spoken": [
+    144.54,
+    146.1
+   ],
+   "lead": 0.06,
+   "tail": 0.24
+  },
+  {
+   "i": 76,
+   "text": "contractor details,",
+   "in": 146.34,
+   "out": 147.8,
+   "flags": [],
+   "spoken": [
+    146.42,
+    147.54
+   ],
+   "lead": 0.08,
+   "tail": 0.26
+  },
+  {
+   "i": 77,
+   "text": "security and guarantees.",
+   "in": 147.8,
+   "out": 149.82,
+   "flags": [],
+   "spoken": [
+    147.88,
+    149.36
+   ],
+   "lead": 0.08,
+   "tail": 0.46
+  },
+  {
+   "i": 78,
+   "text": "Requirements differ depending on lender",
+   "in": 149.82,
+   "out": 151.8,
+   "flags": [],
+   "spoken": [
+    149.46,
+    151.74
+   ],
+   "lead": -0.36,
+   "tail": 0.06
+  },
+  {
+   "i": 79,
+   "text": "and project type.",
+   "in": 151.8,
+   "out": 153.22,
+   "flags": [],
+   "spoken": [
+    151.86,
+    152.72
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 80,
+   "text": "Do not assume the lender will fund 100% of",
+   "in": 153.22,
+   "out": 156.24,
+   "flags": [],
+   "spoken": [
+    153.28,
+    156.2
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 81,
+   "text": "every cost or release the facility in a",
+   "in": 156.24,
+   "out": 158.74,
+   "flags": [],
+   "spoken": [
+    156.3,
+    158.7
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 82,
+   "text": "single payment.",
+   "in": 158.74,
+   "out": 160.06,
+   "flags": [],
+   "spoken": [
+    158.8,
+    159.56
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 83,
+   "text": "Ask what is excluded,",
+   "in": 160.06,
+   "out": 161.46,
+   "flags": [],
+   "spoken": [
+    160.12,
+    161.2
+   ],
+   "lead": 0.06,
+   "tail": 0.26
+  },
+  {
+   "i": 84,
+   "text": "when money can be drawn and what evidence",
+   "in": 161.46,
+   "out": 163.64,
+   "flags": [],
+   "spoken": [
+    161.54,
+    163.68
+   ],
+   "lead": 0.08,
+   "tail": -0.04
+  },
+  {
+   "i": 85,
+   "text": "is needed at every checkpoint.",
+   "in": 163.64,
+   "out": 165.6,
+   "flags": [],
+   "spoken": [
+    163.7,
+    165.18
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 86,
+   "text": "Finance cost is more than the quoted",
+   "in": 166.52,
+   "out": 168.46,
+   "flags": [],
+   "spoken": [
+    166.58,
+    168.46
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 87,
+   "text": "interest rate.",
+   "in": 168.46,
+   "out": 169.56,
+   "flags": [],
+   "spoken": [
+    168.52,
+    169.18
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 88,
+   "text": "Include establishment,",
+   "in": 169.56,
+   "out": 170.98,
+   "flags": [],
+   "spoken": [
+    169.62,
+    170.74
+   ],
+   "lead": 0.06,
+   "tail": 0.24
+  },
+  {
+   "i": 89,
+   "text": "valuation,",
+   "in": 170.98,
+   "out": 172.2,
+   "flags": [],
+   "spoken": [
+    171.06,
+    171.8
+   ],
+   "lead": 0.08,
+   "tail": 0.4
+  },
+  {
+   "i": 90,
+   "text": "lender legal, ongoing,",
+   "in": 172.2,
+   "out": 174.3,
+   "flags": [],
+   "spoken": [
+    172.26,
+    174.0
+   ],
+   "lead": 0.06,
+   "tail": 0.3
+  },
+  {
+   "i": 91,
+   "text": "line and exit fees where relevant.",
+   "in": 174.3,
+   "out": 176.66,
+   "flags": [],
+   "spoken": [
+    174.38,
+    176.18
+   ],
+   "lead": 0.08,
+   "tail": 0.48
+  },
+  {
+   "i": 92,
+   "text": "Depending on the facility,",
+   "in": 176.66,
+   "out": 178.24,
+   "flags": [],
+   "spoken": [
+    176.72,
+    177.8
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 93,
+   "text": "interest may accrue on drawn balances or",
+   "in": 178.24,
+   "out": 180.54,
+   "flags": [],
+   "spoken": [
+    178.3,
+    180.5
+   ],
+   "lead": 0.06,
+   "tail": 0.04
+  },
+  {
+   "i": 94,
+   "text": "be structured differently.",
+   "in": 180.54,
+   "out": 182.04,
+   "flags": [],
+   "spoken": [
+    180.5,
+    181.6
+   ],
+   "lead": -0.04,
+   "tail": 0.44
+  },
+  {
+   "i": 95,
+   "text": "Model the actual expected timing.",
+   "in": 182.28,
+   "out": 184.54,
+   "flags": [],
+   "spoken": [
+    182.36,
+    184.12
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 96,
+   "text": "Then add a delay scenario:",
+   "in": 184.54,
+   "out": 186.6,
+   "flags": [],
+   "spoken": [
+    184.6,
+    186.12
+   ],
+   "lead": 0.06,
+   "tail": 0.48
+  },
+  {
+   "i": 97,
+   "text": "three more months could create meaningful",
+   "in": 186.6,
+   "out": 188.68,
+   "flags": [],
+   "spoken": [
+    186.66,
+    188.68
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 98,
+   "text": "interest and holding costs and move your",
+   "in": 188.68,
+   "out": 191.02,
+   "flags": [],
+   "spoken": [
+    188.74,
+    191.04
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 99,
+   "text": "exit later.",
+   "in": 191.02,
+   "out": 192.18,
+   "flags": [],
+   "spoken": [
+    191.08,
+    191.68
+   ],
+   "lead": 0.06,
+   "tail": 0.5
+  },
+  {
+   "i": 100,
+   "text": "Refresh the feasibility whenever genuine",
+   "in": 192.18,
+   "out": 194.62,
+   "flags": [],
+   "spoken": [
+    192.24,
+    194.66
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 101,
+   "text": "indicative terms arrive rather than",
+   "in": 194.62,
+   "out": 196.74,
+   "flags": [],
+   "spoken": [
+    194.68,
+    196.76
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 102,
+   "text": "relying on an optimistic placeholder.",
+   "in": 196.74,
+   "out": 199.18,
+   "flags": [],
+   "spoken": [
+    196.8,
+    198.76
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 103,
+   "text": "Let's review the simplified gap.",
+   "in": 200.1,
+   "out": 202.08,
+   "flags": [],
+   "spoken": [
+    200.16,
+    201.62
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 104,
+   "text": "If the project needs $1.5 million in cash",
+   "in": 202.08,
+   "out": 205.02,
+   "flags": [],
+   "spoken": [
+    202.16,
+    204.98
+   ],
+   "lead": 0.08,
+   "tail": 0.04
+  },
+  {
+   "i": 105,
+   "text": "uses, but the operator can contribute",
+   "in": 205.02,
+   "out": 207.46,
+   "flags": [],
+   "spoken": [
+    205.08,
+    207.14
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 106,
+   "text": "$250,000 and a potential facility is",
+   "in": 207.46,
+   "out": 210.61,
+   "flags": [],
+   "spoken": [
+    207.32,
+    210.22
+   ],
+   "lead": -0.14,
+   "tail": 0.39
+  },
+  {
+   "i": 107,
+   "text": "$1.15 million, identified sources total",
+   "in": 210.61,
+   "out": 213.82,
+   "flags": [],
+   "spoken": [
+    210.51,
+    213.76
+   ],
+   "lead": -0.1,
+   "tail": 0.06
+  },
+  {
+   "i": 108,
+   "text": "$1.4 million.",
+   "in": 213.82,
+   "out": 215.74,
+   "flags": [],
+   "spoken": [
+    213.8,
+    215.02
+   ],
+   "lead": -0.02,
+   "tail": 0.72
+  },
+  {
+   "i": 109,
+   "text": "That leaves at least $100,000 uncovered,",
+   "in": 215.74,
+   "out": 218.72,
+   "flags": [],
+   "spoken": [
+    215.8,
+    218.36
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 110,
+   "text": "even before buffer and timing",
+   "in": 218.72,
+   "out": 220.22,
+   "flags": [],
+   "spoken": [
+    218.78,
+    220.24
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 111,
+   "text": "restrictions.",
+   "in": 220.22,
+   "out": 221.36,
+   "flags": [],
+   "spoken": [
+    220.28,
+    220.94
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 112,
+   "text": "The future sales profit does not pay a",
+   "in": 221.36,
+   "out": 223.24,
+   "flags": [],
+   "spoken": [
+    221.42,
+    223.26
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 113,
+   "text": "builder today.",
+   "in": 223.24,
+   "out": 224.36,
+   "flags": [],
+   "spoken": [
+    223.3,
+    223.9
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 114,
+   "text": "The correct response is to reduce uses,",
+   "in": 224.36,
+   "out": 227.3,
+   "flags": [],
+   "spoken": [
+    224.42,
+    226.84
+   ],
+   "lead": 0.06,
+   "tail": 0.46
+  },
+  {
+   "i": 115,
+   "text": "source properly documented additional capital,",
+   "in": 227.3,
+   "out": 230.24,
+   "flags": [],
+   "spoken": [
+    227.36,
+    229.72
+   ],
+   "lead": 0.06,
+   "tail": 0.52
+  },
+  {
+   "i": 116,
+   "text": "renegotiate the structure or decline until",
+   "in": 230.24,
+   "out": 232.82,
+   "flags": [],
+   "spoken": [
+    230.3,
+    232.8
+   ],
+   "lead": 0.06,
+   "tail": 0.02
+  },
+  {
+   "i": 117,
+   "text": "financing is credible.",
+   "in": 232.82,
+   "out": 234.4,
+   "flags": [],
+   "spoken": [
+    232.88,
+    233.98
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 118,
+   "text": "Compare capital options in terms of total",
+   "in": 235.32,
+   "out": 237.64,
+   "flags": [],
+   "spoken": [
+    235.38,
+    237.64
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 119,
+   "text": "cost, risk and control.",
+   "in": 237.64,
+   "out": 239.88,
+   "flags": [],
+   "spoken": [
+    237.7,
+    239.46
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 120,
+   "text": "Senior debt might appear cheaper but can",
+   "in": 240.12,
+   "out": 242.28,
+   "flags": [],
+   "spoken": [
+    240.18,
+    242.3
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 121,
+   "text": "involve strict draw conditions and",
+   "in": 242.28,
+   "out": 244.2,
+   "flags": [],
+   "spoken": [
+    242.34,
+    244.22
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 122,
+   "text": "guarantees.",
+   "in": 244.2,
+   "out": 245.38,
+   "flags": [],
+   "spoken": [
+    244.26,
+    244.94
+   ],
+   "lead": 0.06,
+   "tail": 0.44
+  },
+  {
+   "i": 123,
+   "text": "Private or joint venture capital may help",
+   "in": 245.38,
+   "out": 247.6,
+   "flags": [],
+   "spoken": [
+    245.44,
+    247.62
+   ],
+   "lead": 0.06,
+   "tail": -0.02
+  },
+  {
+   "i": 124,
+   "text": "with liquidity but could introduce profit",
+   "in": 247.6,
+   "out": 249.78,
+   "flags": [],
+   "spoken": [
+    247.66,
+    249.78
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 125,
+   "text": "sharing, governance obligations and",
+   "in": 249.78,
+   "out": 252.28,
+   "flags": [],
+   "spoken": [
+    249.84,
+    252.28
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 126,
+   "text": "security or priority disputes.",
+   "in": 252.28,
+   "out": 254.72,
+   "flags": [],
+   "spoken": [
+    252.34,
+    254.18
+   ],
+   "lead": 0.06,
+   "tail": 0.54
+  },
+  {
+   "i": 127,
+   "text": "Ask who bears losses,",
+   "in": 254.72,
+   "out": 256.34,
+   "flags": [],
+   "spoken": [
+    254.78,
+    256.02
+   ],
+   "lead": 0.06,
+   "tail": 0.32
+  },
+  {
+   "i": 128,
+   "text": "who can approve variations,",
+   "in": 256.34,
+   "out": 258.12,
+   "flags": [],
+   "spoken": [
+    256.4,
+    257.78
+   ],
+   "lead": 0.06,
+   "tail": 0.34
+  },
+  {
+   "i": 129,
+   "text": "when each party gets paid and what happens",
+   "in": 258.12,
+   "out": 260.54,
+   "flags": [],
+   "spoken": [
+    258.2,
+    260.56
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 130,
+   "text": "if the project needs more cash.",
+   "in": 260.54,
+   "out": 262.64,
+   "flags": [],
+   "spoken": [
+    260.6,
+    262.06
+   ],
+   "lead": 0.06,
+   "tail": 0.58
+  },
+  {
+   "i": 131,
+   "text": "Have finance, legal and tax professionals",
+   "in": 262.64,
+   "out": 265.36,
+   "flags": [],
+   "spoken": [
+    262.72,
+    265.34
+   ],
+   "lead": 0.08,
+   "tail": 0.02
+  },
+  {
+   "i": 132,
+   "text": "assess any proposed arrangement before",
+   "in": 265.36,
+   "out": 267.32,
+   "flags": [],
+   "spoken": [
+    265.42,
+    267.36
+   ],
+   "lead": 0.06,
+   "tail": -0.04
+  },
+  {
+   "i": 133,
+   "text": "committing.",
+   "in": 267.32,
+   "out": 268.18,
+   "flags": [],
+   "spoken": [
+    267.38,
+    267.76
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 134,
+   "text": "A strong lender pack makes the project",
+   "in": 269.1,
+   "out": 271.26,
+   "flags": [],
+   "spoken": [
+    269.16,
+    271.14
+   ],
+   "lead": 0.06,
+   "tail": 0.12
+  },
+  {
+   "i": 135,
+   "text": "easy to assess.",
+   "in": 271.26,
+   "out": 272.82,
+   "flags": [],
+   "spoken": [
+    271.34,
+    272.22
+   ],
+   "lead": 0.08,
+   "tail": 0.6
+  },
+  {
+   "i": 136,
+   "text": "Begin with a concise summary of the",
+   "in": 272.82,
+   "out": 274.56,
+   "flags": [],
+   "spoken": [
+    272.9,
+    274.58
+   ],
+   "lead": 0.08,
+   "tail": -0.02
+  },
+  {
+   "i": 137,
+   "text": "borrower,",
+   "in": 274.56,
+   "out": 275.44,
+   "flags": [],
+   "spoken": [
+    274.62,
+    275.04
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 138,
+   "text": "property,",
+   "in": 275.44,
+   "out": 276.34,
+   "flags": [],
+   "spoken": [
+    275.5,
+    275.92
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 139,
+   "text": "strategy,",
+   "in": 276.34,
+   "out": 277.28,
+   "flags": [],
+   "spoken": [
+    276.4,
+    276.88
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 140,
+   "text": "requested funding,",
+   "in": 277.28,
+   "out": 278.62,
+   "flags": [],
+   "spoken": [
+    277.36,
+    278.34
+   ],
+   "lead": 0.08,
+   "tail": 0.28
+  },
+  {
+   "i": 141,
+   "text": "delivery timeline and exit.",
+   "in": 278.62,
+   "out": 281.16,
+   "flags": [],
+   "spoken": [
+    278.7,
+    280.66
+   ],
+   "lead": 0.08,
+   "tail": 0.5
+  },
+  {
+   "i": 142,
+   "text": "Support it with contract details,",
+   "in": 281.16,
+   "out": 283.22,
+   "flags": [],
+   "spoken": [
+    281.22,
+    282.86
+   ],
+   "lead": 0.06,
+   "tail": 0.36
+  },
+  {
+   "i": 143,
+   "text": "feasibility,",
+   "in": 283.22,
+   "out": 284.28,
+   "flags": [],
+   "spoken": [
+    283.28,
+    283.86
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 144,
+   "text": "comparable sales,",
+   "in": 284.28,
+   "out": 285.88,
+   "flags": [],
+   "spoken": [
+    284.36,
+    285.46
+   ],
+   "lead": 0.08,
+   "tail": 0.42
+  },
+  {
+   "i": 145,
+   "text": "scope, quotes and planning position.",
+   "in": 285.88,
+   "out": 288.64,
+   "flags": [],
+   "spoken": [
+    285.94,
+    288.22
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 146,
+   "text": "Show your equity contribution and downside",
+   "in": 289.32,
+   "out": 291.68,
+   "flags": [],
+   "spoken": [
+    289.4,
+    291.52
+   ],
+   "lead": 0.08,
+   "tail": 0.16
+  },
+  {
+   "i": 147,
+   "text": "scenarios.",
+   "in": 291.68,
+   "out": 292.88,
+   "flags": [],
+   "spoken": [
+    291.82,
+    292.4
+   ],
+   "lead": 0.14,
+   "tail": 0.48
+  },
+  {
+   "i": 148,
+   "text": "Keep a version number and a register of",
+   "in": 292.88,
+   "out": 294.82,
+   "flags": [],
+   "spoken": [
+    292.94,
+    294.82
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 149,
+   "text": "requests so nothing gets missed.",
+   "in": 294.82,
+   "out": 297.26,
+   "flags": [],
+   "spoken": [
+    294.88,
+    296.88
+   ],
+   "lead": 0.06,
+   "tail": 0.38
+  },
+  {
+   "i": 150,
+   "text": "A lender pack is not a sales brochure;",
+   "in": 297.26,
+   "out": 299.92,
+   "flags": [],
+   "spoken": [
+    297.34,
+    299.48
+   ],
+   "lead": 0.08,
+   "tail": 0.44
+  },
+  {
+   "i": 151,
+   "text": "uncertainties should be disclosed and",
+   "in": 299.92,
+   "out": 301.9,
+   "flags": [],
+   "spoken": [
+    299.98,
+    301.9
+   ],
+   "lead": 0.06,
+   "tail": 0.0
+  },
+  {
+   "i": 152,
+   "text": "resolved.",
+   "in": 301.9,
+   "out": 302.88,
+   "flags": [],
+   "spoken": [
+    302.2,
+    302.48
+   ],
+   "lead": 0.3,
+   "tail": 0.4
+  },
+  {
+   "i": 153,
+   "text": "Finance approval is a process,",
+   "in": 303.8,
+   "out": 306.0,
+   "flags": [],
+   "spoken": [
+    303.86,
+    305.6
+   ],
+   "lead": 0.06,
+   "tail": 0.4
+  },
+  {
+   "i": 154,
+   "text": "not one phone call.",
+   "in": 306,
+   "out": 307.46,
+   "flags": [],
+   "spoken": [
+    306.06,
+    307.04
+   ],
+   "lead": 0.06,
+   "tail": 0.42
+  },
+  {
+   "i": 155,
+   "text": "There may be preliminary feedback,",
+   "in": 307.92,
+   "out": 309.82,
+   "flags": [],
+   "spoken": [
+    308.0,
+    309.64
+   ],
+   "lead": 0.08,
+   "tail": 0.18
+  },
+  {
+   "i": 156,
+   "text": "a conditional offer, formal",
+   "in": 309.82,
+   "out": 311.46,
+   "flags": [
+    "cut"
+   ],
+   "spoken": [
+    309.88,
+    311.68
+   ],
+   "lead": 0.06,
+   "tail": -0.22
+  },
+  {
+   "i": 157,
+   "text": "approval,",
+   "in": 311.69,
+   "out": 312.59,
+   "flags": [],
+   "spoken": [
+    311.72,
+    312.18
+   ],
+   "lead": 0.03,
+   "tail": 0.41
+  },
+  {
+   "i": 158,
+   "text": "document execution and conditions to",
+   "in": 312.59,
+   "out": 314.75,
+   "flags": [],
+   "spoken": [
+    312.66,
+    314.74
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 159,
+   "text": "satisfy before settlement or drawdown.",
+   "in": 314.75,
+   "out": 317.45,
+   "flags": [],
+   "spoken": [
+    314.82,
+    317.06
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 160,
+   "text": "Keep each condition in a tracker with",
+   "in": 317.45,
+   "out": 319.49,
+   "flags": [],
+   "spoken": [
+    317.52,
+    319.42
+   ],
+   "lead": 0.07,
+   "tail": 0.07
+  },
+  {
+   "i": 161,
+   "text": "owner and due date.",
+   "in": 319.49,
+   "out": 321.01,
+   "flags": [],
+   "spoken": [
+    319.54,
+    320.6
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 162,
+   "text": "Confirm the lender's expiry dates and",
+   "in": 321.49,
+   "out": 323.71,
+   "flags": [],
+   "spoken": [
+    321.56,
+    323.72
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 163,
+   "text": "whether approvals,",
+   "in": 323.71,
+   "out": 324.77,
+   "flags": [],
+   "spoken": [
+    323.78,
+    324.7
+   ],
+   "lead": 0.07,
+   "tail": 0.07
+  },
+  {
+   "i": 164,
+   "text": "insurance, borrower funds or valuations",
+   "in": 324.77,
+   "out": 327.75,
+   "flags": [],
+   "spoken": [
+    324.82,
+    327.74
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 165,
+   "text": "are outstanding.",
+   "in": 327.75,
+   "out": 329.01,
+   "flags": [],
+   "spoken": [
+    327.8,
+    328.6
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 166,
+   "text": "A conditional approval should never be",
+   "in": 329.01,
+   "out": 330.83,
+   "flags": [],
+   "spoken": [
+    329.08,
+    330.8
+   ],
+   "lead": 0.07,
+   "tail": 0.03
+  },
+  {
+   "i": 167,
+   "text": "treated as cleared money.",
+   "in": 330.83,
+   "out": 332.65,
+   "flags": [],
+   "spoken": [
+    330.88,
+    332.02
+   ],
+   "lead": 0.05,
+   "tail": 0.63
+  },
+  {
+   "i": 168,
+   "text": "Your role is to prevent a surprise funding",
+   "in": 332.65,
+   "out": 334.89,
+   "flags": [],
+   "spoken": [
+    332.72,
+    334.9
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 169,
+   "text": "failure close to a critical milestone.",
+   "in": 334.89,
+   "out": 337.45,
+   "flags": [],
+   "spoken": [
+    334.94,
+    337.04
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 170,
+   "text": "Before Deliver,",
+   "in": 338.37,
+   "out": 339.55,
+   "flags": [],
+   "spoken": [
+    338.44,
+    339.14
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 171,
+   "text": "reconcile the latest project budget",
+   "in": 339.55,
+   "out": 341.47,
+   "flags": [],
+   "spoken": [
+    339.62,
+    341.42
+   ],
+   "lead": 0.07,
+   "tail": 0.05
+  },
+  {
+   "i": 172,
+   "text": "against committed sources and timing.",
+   "in": 341.47,
+   "out": 343.99,
+   "flags": [],
+   "spoken": [
+    341.52,
+    343.52
+   ],
+   "lead": 0.05,
+   "tail": 0.47
+  },
+  {
+   "i": 173,
+   "text": "Confirm contingency,",
+   "in": 343.99,
+   "out": 345.57,
+   "flags": [],
+   "spoken": [
+    344.04,
+    345.16
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 174,
+   "text": "required approvals,",
+   "in": 345.57,
+   "out": 346.99,
+   "flags": [],
+   "spoken": [
+    345.64,
+    346.72
+   ],
+   "lead": 0.07,
+   "tail": 0.27
+  },
+  {
+   "i": 175,
+   "text": "draw conditions, payment authority and the",
+   "in": 346.99,
+   "out": 349.67,
+   "flags": [],
+   "spoken": [
+    347.06,
+    349.68
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 176,
+   "text": "person coordinating lender requests.",
+   "in": 349.67,
+   "out": 352.23,
+   "flags": [],
+   "spoken": [
+    349.72,
+    351.72
+   ],
+   "lead": 0.05,
+   "tail": 0.51
+  },
+  {
+   "i": 177,
+   "text": "If you cannot pay a committed invoice",
+   "in": 352.23,
+   "out": 353.99,
+   "flags": [],
+   "spoken": [
+    352.28,
+    354.0
+   ],
+   "lead": 0.05,
+   "tail": -0.01
+  },
+  {
+   "i": 178,
+   "text": "under a realistic delay scenario,",
+   "in": 353.99,
+   "out": 356.13,
+   "flags": [],
+   "spoken": [
+    354.06,
+    355.7
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 179,
+   "text": "you are not yet delivery-ready.",
+   "in": 356.13,
+   "out": 357.99,
+   "flags": [],
+   "spoken": [
+    356.18,
+    357.58
+   ],
+   "lead": 0.05,
+   "tail": 0.41
+  },
+  {
+   "i": 180,
+   "text": "Document the funding position and solve",
+   "in": 358.53,
+   "out": 360.55,
+   "flags": [],
+   "spoken": [
+    358.6,
+    360.6
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 181,
+   "text": "that issue first.",
+   "in": 360.55,
+   "out": 361.97,
+   "flags": [],
+   "spoken": [
+    360.62,
+    361.56
+   ],
+   "lead": 0.07,
+   "tail": 0.41
+  },
+  {
+   "i": 182,
+   "text": "Financial discipline here gives the",
+   "in": 361.97,
+   "out": 363.61,
+   "flags": [],
+   "spoken": [
+    362.04,
+    363.66
+   ],
+   "lead": 0.07,
+   "tail": -0.05
+  },
+  {
+   "i": 183,
+   "text": "project a better chance of surviving",
+   "in": 363.61,
+   "out": 365.55,
+   "flags": [],
+   "spoken": [
+    363.68,
+    365.54
+   ],
+   "lead": 0.07,
+   "tail": 0.01
+  },
+  {
+   "i": 184,
+   "text": "normal execution surprises.",
+   "in": 365.55,
+   "out": 367.61,
+   "flags": [],
+   "spoken": [
+    365.62,
+    367.18
+   ],
+   "lead": 0.07,
+   "tail": 0.43
+  },
+  {
+   "i": 185,
+   "text": "Upload your sources and uses schedule,",
+   "in": 368.53,
+   "out": 370.81,
+   "flags": [],
+   "spoken": [
+    368.6,
+    370.46
+   ],
+   "lead": 0.07,
+   "tail": 0.35
+  },
+  {
+   "i": 186,
+   "text": "lender information pack and conditions",
+   "in": 370.81,
+   "out": 372.77,
+   "flags": [],
+   "spoken": [
+    370.88,
+    372.78
+   ],
+   "lead": 0.07,
+   "tail": -0.01
+  },
+  {
+   "i": 187,
+   "text": "register.",
+   "in": 372.77,
+   "out": 373.89,
+   "flags": [],
+   "spoken": [
+    372.82,
+    373.26
+   ],
+   "lead": 0.05,
+   "tail": 0.63
+  },
+  {
+   "i": 188,
+   "text": "Show the amount and timing of any funding",
+   "in": 373.89,
+   "out": 376.05,
+   "flags": [],
+   "spoken": [
+    373.96,
+    376.08
+   ],
+   "lead": 0.07,
+   "tail": -0.03
+  },
+  {
+   "i": 189,
+   "text": "gap and your plan to close it.",
+   "in": 376.05,
+   "out": 378.11,
+   "flags": [],
+   "spoken": [
+    376.1,
+    377.6
+   ],
+   "lead": 0.05,
+   "tail": 0.51
+  },
+  {
+   "i": 190,
+   "text": "If approvals are still pending,",
+   "in": 378.11,
+   "out": 379.75,
+   "flags": [],
+   "spoken": [
+    378.18,
+    379.56
+   ],
+   "lead": 0.07,
+   "tail": 0.19
+  },
+  {
+   "i": 191,
+   "text": "state that clearly.",
+   "in": 379.75,
+   "out": 381.19,
+   "flags": [],
+   "spoken": [
+    379.8,
+    380.58
+   ],
+   "lead": 0.05,
+   "tail": 0.61
+  },
+  {
+   "i": 192,
+   "text": "Use specialist sessions to resolve",
+   "in": 381.19,
+   "out": 382.97,
+   "flags": [],
+   "spoken": [
+    381.24,
+    382.96
+   ],
+   "lead": 0.05,
+   "tail": 0.01
+  },
+  {
+   "i": 193,
+   "text": "specific funding questions rather than",
+   "in": 382.97,
+   "out": 385.17,
+   "flags": [],
+   "spoken": [
+    383.02,
+    385.2
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 194,
+   "text": "assuming the right finance structure will",
+   "in": 385.17,
+   "out": 387.13,
+   "flags": [],
+   "spoken": [
+    385.22,
+    387.16
+   ],
+   "lead": 0.05,
+   "tail": -0.03
+  },
+  {
+   "i": 195,
+   "text": "appear later.",
+   "in": 387.13,
+   "out": 388.25,
+   "flags": [],
+   "spoken": [
+    387.18,
+    387.82
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  },
+  {
+   "i": 196,
+   "text": "The next stage is Deliver,",
+   "in": 388.89,
+   "out": 390.75,
+   "flags": [],
+   "spoken": [
+    388.96,
+    390.36
+   ],
+   "lead": 0.07,
+   "tail": 0.39
+  },
+  {
+   "i": 197,
+   "text": "where budget and timing discipline become",
+   "in": 390.75,
+   "out": 392.77,
+   "flags": [],
+   "spoken": [
+    390.8,
+    392.82
+   ],
+   "lead": 0.05,
+   "tail": -0.05
+  },
+  {
+   "i": 198,
+   "text": "a weekly responsibility.",
+   "in": 392.77,
+   "out": 394.45,
+   "flags": [],
+   "spoken": [
+    392.82,
+    394.02
+   ],
+   "lead": 0.05,
+   "tail": 0.43
+  }
+ ]
+}

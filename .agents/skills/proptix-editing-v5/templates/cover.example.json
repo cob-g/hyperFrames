@@ -1,0 +1,39 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "LESSON 01",
+ "title": [
+  "Welcome to",
+  "Operator"
+ ],
+ "desc": "A practical introduction to how Operator works, what we expect from you, and your first meaningful action.",
+ "panel": "OPERATOR",
+ "rings": [
+  "target",
+  "flag",
+  "docsearch",
+  "users",
+  "trend"
+ ],
+ "features": [
+  {
+   "icon": "target",
+   "title": "Get clear",
+   "line": "Know your direction"
+  },
+  {
+   "icon": "flag",
+   "title": "Take action",
+   "line": "Realistic next steps"
+  },
+  {
+   "icon": "docsearch",
+   "title": "Show evidence",
+   "line": "What you've really done"
+  },
+  {
+   "icon": "users",
+   "title": "Use your support",
+   "line": "The right route for you"
+  }
+ ]
+}

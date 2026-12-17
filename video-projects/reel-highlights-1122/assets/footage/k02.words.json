@@ -1,0 +1,59 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "At",
+   "start": 0.68,
+   "end": 0.78,
+   "nucleus": 0.68
+  },
+  {
+   "text": "pag",
+   "start": 0.82,
+   "end": 0.96,
+   "nucleus": 0.88
+  },
+  {
+   "text": "may",
+   "start": 1.02,
+   "end": 1.1,
+   "nucleus": 1.06
+  },
+  {
+   "text": "assignment",
+   "start": 1.1,
+   "end": 1.58,
+   "nucleus": 1.1
+  },
+  {
+   "text": "tayo,",
+   "start": 1.6,
+   "end": 1.94,
+   "nucleus": 1.68
+  },
+  {
+   "text": "ano",
+   "start": 2.66,
+   "end": 2.84,
+   "nucleus": 2.66
+  },
+  {
+   "text": "po",
+   "start": 2.92,
+   "end": 3.02,
+   "nucleus": 3.0
+  },
+  {
+   "text": "ang",
+   "start": 3.56,
+   "end": 3.78,
+   "nucleus": 3.56
+  },
+  {
+   "text": "ginagawa?",
+   "start": 3.84,
+   "end": 4.42,
+   "nucleus": 3.9
+  }
+ ]
+}

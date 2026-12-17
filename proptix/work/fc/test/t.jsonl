@@ -1,0 +1,3 @@
+{"id":"file.newProject","params":{"name":"fc-test"}}
+{"id":"file.newSequence","params":{"name":"Test","width":1920,"height":1080,"fps":30,"sampleRate":48000,"video":2,"audio":3}}
+{"id":"file.import","params":{"paths":["/Users/cob/HyperFrames/proptix/browsing-the-app-demo-one.mp4","/Users/cob/HyperFrames/proptix/audio/cold-open-take3-48k.wav"]}}

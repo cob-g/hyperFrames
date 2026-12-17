@@ -1,0 +1,617 @@
+[
+  {
+    "text": "When",
+    "start": 0,
+    "end": 0.28
+  },
+  {
+    "text": "you",
+    "start": 0.28,
+    "end": 0.49
+  },
+  {
+    "text": "look",
+    "start": 0.49,
+    "end": 0.82
+  },
+  {
+    "text": "at",
+    "start": 0.82,
+    "end": 0.91
+  },
+  {
+    "text": "the",
+    "start": 1.11,
+    "end": 1.12
+  },
+  {
+    "text": "detail",
+    "start": 1.12,
+    "end": 1.54
+  },
+  {
+    "text": "behind",
+    "start": 1.54,
+    "end": 1.92
+  },
+  {
+    "text": "a",
+    "start": 1.99,
+    "end": 2.03
+  },
+  {
+    "text": "suburb's",
+    "start": 2.03,
+    "end": 2.5
+  },
+  {
+    "text": "score,",
+    "start": 2.6,
+    "end": 3.14
+  },
+  {
+    "text": "you'll",
+    "start": 3.14,
+    "end": 3.41
+  },
+  {
+    "text": "see",
+    "start": 3.73,
+    "end": 3.8
+  },
+  {
+    "text": "a",
+    "start": 3.8,
+    "end": 3.85
+  },
+  {
+    "text": "heading",
+    "start": 3.95,
+    "end": 4.4
+  },
+  {
+    "text": "called",
+    "start": 4.4,
+    "end": 4.83
+  },
+  {
+    "text": "Scoring",
+    "start": 4.92,
+    "end": 5.4
+  },
+  {
+    "text": "Breakdown.",
+    "start": 5.4,
+    "end": 6
+  },
+  {
+    "text": "PropTix",
+    "start": 6,
+    "end": 6.52
+  },
+  {
+    "text": "considers",
+    "start": 7.11,
+    "end": 7.21
+  },
+  {
+    "text": "your",
+    "start": 7.21,
+    "end": 7.49
+  },
+  {
+    "text": "chosen",
+    "start": 7.53,
+    "end": 7.92
+  },
+  {
+    "text": "strategy",
+    "start": 7.99,
+    "end": 8.5
+  },
+  {
+    "text": "when",
+    "start": 8.6,
+    "end": 8.87
+  },
+  {
+    "text": "identifying",
+    "start": 8.91,
+    "end": 9.39
+  },
+  {
+    "text": "suburbs",
+    "start": 9.74,
+    "end": 10.25
+  },
+  {
+    "text": "for",
+    "start": 10.25,
+    "end": 10.47
+  },
+  {
+    "text": "you.",
+    "start": 10.55,
+    "end": 10.95
+  },
+  {
+    "text": "The",
+    "start": 11,
+    "end": 11.2
+  },
+  {
+    "text": "factors",
+    "start": 11.2,
+    "end": 11.66
+  },
+  {
+    "text": "relevant",
+    "start": 12.11,
+    "end": 12.19
+  },
+  {
+    "text": "to",
+    "start": 12.19,
+    "end": 12.32
+  },
+  {
+    "text": "renovation,",
+    "start": 12.32,
+    "end": 13.11
+  },
+  {
+    "text": "subdivision",
+    "start": 13.11,
+    "end": 13.83
+  },
+  {
+    "text": "and",
+    "start": 13.83,
+    "end": 13.92
+  },
+  {
+    "text": "construction",
+    "start": 14.08,
+    "end": 14.83
+  },
+  {
+    "text": "can",
+    "start": 14.83,
+    "end": 15.03
+  },
+  {
+    "text": "be",
+    "start": 15.03,
+    "end": 15.13
+  },
+  {
+    "text": "different.",
+    "start": 15.16,
+    "end": 15.95
+  },
+  {
+    "text": "Look",
+    "start": 16,
+    "end": 16.28
+  },
+  {
+    "text": "at",
+    "start": 16.28,
+    "end": 16.42
+  },
+  {
+    "text": "the",
+    "start": 16.42,
+    "end": 16.63
+  },
+  {
+    "text": "Scoring",
+    "start": 16.77,
+    "end": 17.12
+  },
+  {
+    "text": "Breakdown.",
+    "start": 17.12,
+    "end": 18
+  },
+  {
+    "text": "It",
+    "start": 18,
+    "end": 18.11
+  },
+  {
+    "text": "shows",
+    "start": 18.11,
+    "end": 18.4
+  },
+  {
+    "text": "the",
+    "start": 18.4,
+    "end": 18.5
+  },
+  {
+    "text": "factors",
+    "start": 18.6,
+    "end": 18.92
+  },
+  {
+    "text": "contributing",
+    "start": 18.99,
+    "end": 19.4
+  },
+  {
+    "text": "to",
+    "start": 19.73,
+    "end": 19.79
+  },
+  {
+    "text": "the",
+    "start": 19.79,
+    "end": 19.96
+  },
+  {
+    "text": "score",
+    "start": 19.96,
+    "end": 20.25
+  },
+  {
+    "text": "you",
+    "start": 20.25,
+    "end": 20.42
+  },
+  {
+    "text": "can",
+    "start": 20.42,
+    "end": 20.59
+  },
+  {
+    "text": "see.",
+    "start": 20.59,
+    "end": 20.96
+  },
+  {
+    "text": "If",
+    "start": 21,
+    "end": 21.12
+  },
+  {
+    "text": "someone",
+    "start": 21.12,
+    "end": 21.56
+  },
+  {
+    "text": "else",
+    "start": 21.56,
+    "end": 22.11
+  },
+  {
+    "text": "shares",
+    "start": 22.11,
+    "end": 22.19
+  },
+  {
+    "text": "their",
+    "start": 22.19,
+    "end": 22.49
+  },
+  {
+    "text": "score",
+    "start": 22.53,
+    "end": 22.81
+  },
+  {
+    "text": "for",
+    "start": 22.81,
+    "end": 23
+  },
+  {
+    "text": "the",
+    "start": 23,
+    "end": 23.17
+  },
+  {
+    "text": "same",
+    "start": 23.19,
+    "end": 23.43
+  },
+  {
+    "text": "suburb,",
+    "start": 23.43,
+    "end": 23.92
+  },
+  {
+    "text": "you",
+    "start": 23.99,
+    "end": 24.15
+  },
+  {
+    "text": "should",
+    "start": 24.15,
+    "end": 24.4
+  },
+  {
+    "text": "not",
+    "start": 24.46,
+    "end": 24.6
+  },
+  {
+    "text": "compare",
+    "start": 24.73,
+    "end": 25
+  },
+  {
+    "text": "the",
+    "start": 25,
+    "end": 25.25
+  },
+  {
+    "text": "two",
+    "start": 25.25,
+    "end": 25.47
+  },
+  {
+    "text": "scores,",
+    "start": 25.55,
+    "end": 26
+  },
+  {
+    "text": "unless",
+    "start": 26,
+    "end": 26.36
+  },
+  {
+    "text": "you're",
+    "start": 26.36,
+    "end": 26.72
+  },
+  {
+    "text": "using",
+    "start": 26.72,
+    "end": 27.12
+  },
+  {
+    "text": "the",
+    "start": 27.12,
+    "end": 27.2
+  },
+  {
+    "text": "same",
+    "start": 27.2,
+    "end": 27.44
+  },
+  {
+    "text": "strategy",
+    "start": 27.44,
+    "end": 27.91
+  },
+  {
+    "text": "and",
+    "start": 27.91,
+    "end": 28.1
+  },
+  {
+    "text": "assumptions.",
+    "start": 28.1,
+    "end": 28.87
+  },
+  {
+    "text": "The",
+    "start": 29,
+    "end": 29.24
+  },
+  {
+    "text": "best",
+    "start": 29.24,
+    "end": 29.55
+  },
+  {
+    "text": "way",
+    "start": 29.55,
+    "end": 29.82
+  },
+  {
+    "text": "to",
+    "start": 29.82,
+    "end": 29.95
+  },
+  {
+    "text": "use",
+    "start": 30.11,
+    "end": 30.19
+  },
+  {
+    "text": "this",
+    "start": 30.19,
+    "end": 30.49
+  },
+  {
+    "text": "screen",
+    "start": 30.53,
+    "end": 30.92
+  },
+  {
+    "text": "is",
+    "start": 30.99,
+    "end": 31.08
+  },
+  {
+    "text": "to",
+    "start": 31.08,
+    "end": 31.16
+  },
+  {
+    "text": "ask",
+    "start": 31.16,
+    "end": 31.26
+  },
+  {
+    "text": "whether",
+    "start": 31.27,
+    "end": 31.5
+  },
+  {
+    "text": "the",
+    "start": 31.61,
+    "end": 31.69
+  },
+  {
+    "text": "scoring",
+    "start": 31.69,
+    "end": 31.87
+  },
+  {
+    "text": "matches",
+    "start": 32.08,
+    "end": 33
+  },
+  {
+    "text": "the",
+    "start": 33,
+    "end": 33.11
+  },
+  {
+    "text": "type",
+    "start": 33.11,
+    "end": 33.25
+  },
+  {
+    "text": "of",
+    "start": 33.25,
+    "end": 33.32
+  },
+  {
+    "text": "project",
+    "start": 33.32,
+    "end": 33.57
+  },
+  {
+    "text": "you",
+    "start": 33.57,
+    "end": 33.68
+  },
+  {
+    "text": "actually",
+    "start": 33.68,
+    "end": 33.95
+  },
+  {
+    "text": "intend",
+    "start": 34.14,
+    "end": 34.35
+  },
+  {
+    "text": "to",
+    "start": 34.35,
+    "end": 34.46
+  },
+  {
+    "text": "pursue.",
+    "start": 34.46,
+    "end": 35
+  },
+  {
+    "text": "We'll",
+    "start": 35,
+    "end": 35.35
+  },
+  {
+    "text": "explore",
+    "start": 35.82,
+    "end": 35.85
+  },
+  {
+    "text": "the",
+    "start": 35.85,
+    "end": 36.12
+  },
+  {
+    "text": "strategy",
+    "start": 36.12,
+    "end": 36.58
+  },
+  {
+    "text": "options",
+    "start": 36.66,
+    "end": 37.13
+  },
+  {
+    "text": "elsewhere.",
+    "start": 37.13,
+    "end": 37.87
+  },
+  {
+    "text": "Here,",
+    "start": 38,
+    "end": 38.37
+  },
+  {
+    "text": "the",
+    "start": 38.37,
+    "end": 38.55
+  },
+  {
+    "text": "key",
+    "start": 38.55,
+    "end": 38.835
+  },
+  {
+    "text": "point",
+    "start": 38.835,
+    "end": 39.12
+  },
+  {
+    "text": "is",
+    "start": 39.12,
+    "end": 39.16
+  },
+  {
+    "text": "to",
+    "start": 39.16,
+    "end": 39.28
+  },
+  {
+    "text": "consider",
+    "start": 39.28,
+    "end": 39.74
+  },
+  {
+    "text": "your",
+    "start": 39.79,
+    "end": 40.02
+  },
+  {
+    "text": "strategy",
+    "start": 40.02,
+    "end": 40.5
+  },
+  {
+    "text": "and",
+    "start": 40.61,
+    "end": 40.69
+  },
+  {
+    "text": "assumptions",
+    "start": 40.69,
+    "end": 41.37
+  },
+  {
+    "text": "before",
+    "start": 41.37,
+    "end": 41.74
+  },
+  {
+    "text": "you",
+    "start": 41.74,
+    "end": 41.85
+  },
+  {
+    "text": "compare",
+    "start": 41.95,
+    "end": 42.35
+  },
+  {
+    "text": "scores.",
+    "start": 42.35,
+    "end": 42.95
+  }
+]

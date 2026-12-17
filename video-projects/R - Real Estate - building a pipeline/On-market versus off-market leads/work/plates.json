@@ -1,0 +1,7 @@
+{
+ "source": "assets/source/screen-raw.mp4",
+ "crop": [1920, 1080, 0, 0],
+ "plates": { "on": [0.5, 5.7, 2], "openraw": [33.0, 76.0, 1], "off": [77.5, 99.0, 1] },
+ "patches": [ {"plate": "*", "fill": [1540, 14, 1712, 80], "colorAt": [1525, 46], "why": "account name and avatar"} ],
+ "upscale": 2, "out": "assets/plates"
+}

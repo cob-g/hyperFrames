@@ -1,0 +1,994 @@
+{
+ "_comment": "Operator Launchpad, Lesson 05: Activate Your First Actions. Built with proptix-editing-v5. Cover from cover/cover.json.",
+ "title": "Operator Launchpad, Lesson 05: Activate Your First Actions",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR LAUNCHPAD",
+  "label": "Operator Launchpad · Lesson 05",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Orbit",
+   "Proptix",
+   "Operator",
+   "Operator Launch",
+   "Operator Execution"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "You have now worked through",
+   "headlineAt": "You have now worked through",
+   "kicker": "Activate your first actions",
+   "headline": "Bring it all *together*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Operator experience",
+       "icon": "user",
+       "at": "what the operator experience"
+      },
+      {
+       "text": "Strategy and readiness",
+       "icon": "target",
+       "at": "reviewed your strategy"
+      },
+      {
+       "text": "90-day plan",
+       "icon": "calendar",
+       "at": "set a 90-day execution plan"
+      },
+      {
+       "text": "Orbit",
+       "icon": "orbit",
+       "at": "learned how Orbit supports"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "The next action",
+       "desc": "That moves your objective",
+       "icon": "flag",
+       "at": "identify the next action"
+      },
+      {
+       "title": "A clear owner",
+       "desc": "Who is responsible",
+       "icon": "user",
+       "at": "make the responsibility clear"
+      },
+      {
+       "title": "Proof it's done",
+       "desc": "How you'll know",
+       "icon": "check",
+       "at": "record how you will know"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this lesson",
+   "kicker": "In this lesson",
+   "headline": "Point to it in *Proptix*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "A specific next action",
+       "icon": "flag",
+       "at": "a specific next action"
+      },
+      {
+       "title": "An owner",
+       "icon": "user",
+       "at": "an owner"
+      },
+      {
+       "title": "A due date",
+       "icon": "calendar",
+       "at": "a due date"
+      },
+      {
+       "title": "A review point",
+       "icon": "refresh",
+       "at": "a review point"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "There are three pieces to activation",
+   "kicker": "Three pieces",
+   "headline": "Priority, commitment, *evidence*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "hue": "blue",
+       "label": "Priority",
+       "desc": "What matters most now",
+       "at": "The first is priority",
+       "detail": {
+        "kicker": "For example",
+        "title": "One suitable opportunity"
+       }
+      },
+      {
+       "icon": "flag",
+       "hue": "green",
+       "label": "Commitment",
+       "desc": "An action, a realistic date",
+       "at": "The second is commitment",
+       "detail": {
+        "kicker": "Make it",
+        "title": "Something someone can complete"
+       }
+      },
+      {
+       "icon": "docsearch",
+       "hue": "violet",
+       "label": "Evidence",
+       "desc": "What shows it's done",
+       "at": "The third is evidence",
+       "detail": {
+        "kicker": "For example",
+        "title": "A quote, a shortlist, a decision"
+       }
+      }
+     ],
+     "focus": [
+      {
+       "index": 0,
+       "at": "With everything you could work on"
+      },
+      {
+       "index": 1,
+       "at": "Turn that priority into"
+      },
+      {
+       "index": 2,
+       "at": "in advance what will show"
+      }
+     ],
+     "complete": {
+      "at": "thinking about the project"
+     },
+     "detailTop": 278
+    },
+    {
+     "type": "callout",
+     "at": "If you have these three things",
+     "icon": "refresh",
+     "text": "Three things: the foundation of your *weekly rhythm*."
+    }
+   ]
+  },
+  {
+   "at": "Before you lock in an action",
+   "kicker": "Five checks",
+   "headline": "Before you *lock it in*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "One does it directly",
+     "title": "Your action",
+     "icon": "check",
+     "items": [
+      {
+       "text": "Supports your 90-day objective",
+       "at": "One does it directly"
+      },
+      {
+       "text": "Plain, specific language",
+       "at": "Two can you describe"
+      },
+      {
+       "text": "One owner, a realistic date",
+       "at": "Three is there one clear"
+      },
+      {
+       "text": "Blockers identified",
+       "at": "Four have you identified"
+      },
+      {
+       "text": "Evidence and a review date",
+       "at": "Five what evidence"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "A commitment like look into finance",
+     "kicker": "Hard to manage",
+     "title": "\"Look into finance\"",
+     "strike": {
+      "at": "is difficult to manage"
+     },
+     "lines": [
+      "Clear: request the lender's documents and record the response by Thursday."
+     ],
+     "outlineAt": "tells you what to do",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Your 90 day outcome gives you direction",
+   "kicker": "Outcome vs. task",
+   "headline": "Direction, not a *task*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      330
+     ],
+     "at": "Imagine an operator whose goal",
+     "icon": "search",
+     "hue": "blue",
+     "kicker": "Sourcing",
+     "title": "A pipeline of renovations",
+     "lines": [
+      "First action: contact two agents about shortlisted properties."
+     ],
+     "outlineAt": "contact two agents",
+     "outlineHue": "blue"
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      330
+     ],
+     "at": "Another operator may already",
+     "icon": "home",
+     "hue": "green",
+     "kicker": "Live deal",
+     "title": "Reach the next milestone",
+     "lines": [
+      "First action: get a revised builder scope, update the costs."
+     ],
+     "outlineAt": "obtain a revised builder scope",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "The principle is the same",
+     "icon": "target",
+     "text": "An action within your influence that unlocks the *next decision*."
+    }
+   ]
+  },
+  {
+   "at": "Here's a simple way to write",
+   "kicker": "Write your commitment",
+   "headline": "A simple *formula*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Priority",
+       "at": "Start with one priority"
+      },
+      {
+       "icon": "bolt",
+       "label": "Action verb",
+       "at": "Use an action verb"
+      },
+      {
+       "icon": "check",
+       "label": "Done",
+       "at": "Define what done looks like"
+      },
+      {
+       "icon": "user",
+       "label": "Owner, date",
+       "at": "Assign the person"
+      },
+      {
+       "icon": "alert",
+       "label": "Risks",
+       "at": "Finally record what could stop"
+      }
+     ],
+     "complete": {
+      "at": "from being completed"
+     }
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "Suppose your priority is",
+     "title": "Write it *clearly*",
+     "closeAt": "That gives you a clear task",
+     "no": {
+      "text": "\"Work on the budget\"",
+      "at": "Rather than writing"
+     },
+     "line": {
+      "text": "\"Request an itemised quote, save it to the property record by Friday.\"",
+      "at": "Request an itemised quotation"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "If another person must respond",
+     "icon": "users",
+     "text": "Someone else responding? Record it as a *dependency*."
+    }
+   ]
+  },
+  {
+   "at": "A good commitment also needs",
+   "kicker": "A workable rhythm",
+   "headline": "Now, before, *at review*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      410
+     ],
+     "items": [
+      {
+       "icon": "flag",
+       "hue": "blue",
+       "label": "Now",
+       "desc": "Choose and start",
+       "at": "Now open the plan"
+      },
+      {
+       "icon": "bolt",
+       "hue": "green",
+       "label": "Before the due date",
+       "desc": "Do the work, follow up",
+       "at": "Before the due date"
+      },
+      {
+       "icon": "check",
+       "hue": "violet",
+       "label": "At review",
+       "desc": "Confirm, then reset",
+       "at": "At review confirm"
+      }
+     ],
+     "complete": {
+      "at": "next action has changed"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "If you hit a blocker",
+     "icon": "alert",
+     "text": "Hit a blocker? *Raise it early*, don't wait."
+    }
+   ]
+  },
+  {
+   "at": "Not every task in a property project",
+   "kicker": "Who owns it",
+   "headline": "Record owners *separately*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Information to obtain",
+       "icon": "search",
+       "at": "obtain information"
+      },
+      {
+       "text": "Coaching feedback",
+       "icon": "chat",
+       "at": "waiting for coaching feedback"
+      },
+      {
+       "text": "External specialists",
+       "icon": "users",
+       "at": "an external specialist"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "layers",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Client action",
+       "desc": "\"Send the revised feasibility for review.\"",
+       "icon": "user",
+       "hue": "blue",
+       "tag": {
+        "text": "You",
+        "hue": "blue"
+       },
+       "at": "A client action might be"
+      },
+      {
+       "title": "Support action",
+       "desc": "\"Provide feedback on the key assumptions.\"",
+       "icon": "users",
+       "hue": "green",
+       "tag": {
+        "text": "Support",
+        "hue": "green"
+       },
+       "at": "A support action might be"
+      },
+      {
+       "title": "External dependency",
+       "desc": "\"Await the builder's written scope.\"",
+       "icon": "alert",
+       "hue": "amber",
+       "tag": {
+        "text": "External",
+        "hue": "amber"
+       },
+       "at": "An external dependency"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "You remain responsible",
+     "icon": "check",
+     "text": "An external delay isn't a *personal failure*."
+    }
+   ]
+  },
+  {
+   "at": "Your first action depends on where",
+   "kicker": "Your stage, your action",
+   "headline": "Start where you *are*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Sourcing",
+       "desc": "Research a market, add to your pipeline",
+       "icon": "search",
+       "hue": "blue",
+       "at": "If you're still sourcing"
+      },
+      {
+       "title": "Investigating",
+       "desc": "Verify comparables, get a cost estimate",
+       "icon": "docsearch",
+       "hue": "violet",
+       "at": "If you're investigating"
+      },
+      {
+       "title": "Acquisition and funding",
+       "desc": "Prepare documents, confirm a review",
+       "icon": "money",
+       "hue": "amber",
+       "at": "If you're progressing acquisition"
+      },
+      {
+       "title": "Delivering",
+       "desc": "Reconcile a budget, confirm a milestone",
+       "icon": "home",
+       "hue": "green",
+       "at": "And if you're already delivering"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "You may also have more than one",
+     "kicker": "More than one property?",
+     "title": "That's normal",
+     "lines": [
+      "Act on what matters most for your 90-day priority."
+     ],
+     "outlineAt": "Choose the action that matters most",
+     "outlineHue": "green",
+     "foot": {
+      "text": "Legal or lending? Ask a professional.",
+      "hue": "amber",
+      "icon": "shield",
+      "at": "Any legally binding"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Now let's record your commitment",
+   "kicker": "Record it in Proptix",
+   "headline": "Capture your *next action*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Open Proptix and return",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Situation",
+       "icon": "target"
+      },
+      {
+       "text": "My 90-Day Plan",
+       "icon": "calendar"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "home"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "90-day outcome",
+         "value": "Two supported feasibility reviews",
+         "icon": "flag",
+         "hue": "green"
+        },
+        {
+         "kicker": "Next actions",
+         "value": "1 to record",
+         "icon": "check",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "Situation & Strategy",
+       "icon": "target",
+       "rows": [
+        [
+         "Strategy",
+         "Renovate and resell"
+        ]
+       ]
+      },
+      {
+       "title": "My 90-Day Plan",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Outcome",
+         "Two supported feasibility reviews"
+        ],
+        [
+         "Day 30",
+         "Validate renovation costs"
+        ]
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "home",
+       "rows": [
+        [
+         "Example property A",
+         "Investigating"
+        ],
+        [
+         "Example property B",
+         "Early lead"
+        ]
+       ]
+      },
+      {
+       "title": "My Actions",
+       "icon": "check",
+       "rows": [
+        [
+         "Task",
+         "Request an itemised quotation"
+        ],
+        [
+         "Owner and date",
+         "You, by next Friday"
+        ],
+        [
+         "Depends on",
+         "Builder's written scope"
+        ],
+        [
+         "Evidence",
+         "Quote saved to property A"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 2,
+       "at": "return to the strategy and 90-day plan"
+      },
+      {
+       "nav": 3,
+       "at": "Review your current property"
+      },
+      {
+       "nav": 4,
+       "at": "Then capture the next action"
+      },
+      {
+       "row": 0,
+       "at": "include the task",
+       "tag": {
+        "text": "Task",
+        "hue": "blue",
+        "icon": "flag"
+       }
+      },
+      {
+       "row": 1,
+       "at": "owner target date",
+       "tag": {
+        "text": "Owner, date",
+        "hue": "green",
+        "icon": "user"
+       }
+      },
+      {
+       "row": 2,
+       "at": "any dependency",
+       "tag": {
+        "text": "Dependency",
+        "hue": "amber",
+        "icon": "alert"
+       }
+      },
+      {
+       "row": 3,
+       "at": "and the evidence you expect",
+       "tag": {
+        "text": "Evidence",
+        "hue": "violet",
+        "icon": "docsearch"
+       }
+      },
+      {
+       "zoom": 3,
+       "scale": 1.3,
+       "at": "Link the action to the property"
+      },
+      {
+       "unzoom": true,
+       "at": "Before you leave the screen"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Before you leave the screen",
+     "icon": "check",
+     "text": "Could you return tomorrow and know *exactly what you committed to*?"
+    }
+   ]
+  },
+  {
+   "at": "Property work rarely runs exactly",
+   "kicker": "When things change",
+   "headline": "Update the *record*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "New comparables",
+       "icon": "chart",
+       "at": "receive new comparable sales"
+      },
+      {
+       "text": "A planning restriction",
+       "icon": "alert",
+       "at": "discover a planning restriction"
+      },
+      {
+       "text": "A quote increase",
+       "icon": "money",
+       "at": "have a quote increase"
+      },
+      {
+       "text": "A slow response",
+       "icon": "clock",
+       "at": "wait longer than expected"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1150,
+      420
+     ],
+     "items": [
+      {
+       "title": "Blocked",
+       "desc": "Note what's missing, and the next follow-up",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "If you are blocked"
+      },
+      {
+       "title": "New information",
+       "desc": "Revisit the assumption and the decision",
+       "icon": "docsearch",
+       "hue": "violet",
+       "at": "If new information changes"
+      },
+      {
+       "title": "Complete",
+       "desc": "Record evidence, close it, set the next move",
+       "icon": "check",
+       "hue": "green",
+       "at": "If your action is complete"
+      },
+      {
+       "title": "Priorities shift",
+       "desc": "Review against your 90-day objective",
+       "icon": "target",
+       "hue": "blue",
+       "at": "And if your priorities"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "This creates a reliable history",
+     "icon": "file",
+     "text": "A reliable history, and support that starts from *current information*."
+    }
+   ]
+  },
+  {
+   "at": "This is your practical exercise",
+   "kicker": "Your practical exercise",
+   "headline": "Make your *first commitment*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "target",
+       "label": "Priority",
+       "at": "First open your 90-day"
+      },
+      {
+       "icon": "flag",
+       "label": "Action",
+       "at": "Second define one specific"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Evidence",
+       "at": "Third record the evidence"
+      },
+      {
+       "icon": "calendar",
+       "label": "Review",
+       "at": "And fourth choose your next review"
+      }
+     ],
+     "complete": {
+      "at": "your next review point"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      300,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Live property: tie it to the record",
+       "icon": "home",
+       "at": "If you're reviewing a live property"
+      },
+      {
+       "text": "Building a pipeline: tie it to your market",
+       "icon": "search",
+       "at": "If you're still building"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The aim is to leave",
+     "icon": "check",
+     "text": "A real, sensible commitment *you can execute*."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Congratulations on completing",
+   "title": [
+    "Operator Launch,",
+    "complete."
+   ],
+   "titleAt": "Congratulations on completing",
+   "checklist": [
+    {
+     "text": "Strategy and readiness clarified.",
+     "tickAt": "You have clarified your strategy"
+    },
+    {
+     "text": "A 90-day objective defined.",
+     "tickAt": "defined a 90-day objective"
+    },
+    {
+     "text": "How Orbit supports my week.",
+     "tickAt": "understood how Orbit"
+    },
+    {
+     "text": "My first action activated.",
+     "tickAt": "and activated your first action"
+    }
+   ],
+   "upNext": {
+    "at": "From here keep using",
+    "kicker": "What's next",
+    "lesson": "Operator Execution",
+    "title": "Find, Assess, Control, Fund, Deliver, Exit",
+    "line": "Use the resources that match your live projects.",
+    "cta": "Follow through in Orbit"
+   },
+   "closing": {
+    "at": "Keep your plan current",
+    "lines": [
+     "Keep your plan current and stay accountable.",
+     "Progress is built through *repeated, informed decisions.*"
+    ],
+    "lines2At": "Progress is built"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Launchpad · Lesson 05 complete",
+   "next": "Next: follow through in Orbit",
+   "hold": 6
+  }
+ ]
+}

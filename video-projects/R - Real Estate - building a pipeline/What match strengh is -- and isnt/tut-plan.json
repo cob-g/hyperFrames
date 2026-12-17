@@ -1,0 +1,262 @@
+{
+ "title": "What match strength is \u2014 and isn't",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "A",
+  "B",
+  "C",
+  "D"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1080
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Real Estate",
+  "question": "Does a high <em>match</em><br>mean a good deal?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 57.44,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 4.6,
+    "kicker": "Real Estate \u00b7 Building a pipeline",
+    "title": "What match strength <em>is&nbsp;and&nbsp;isn't</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 1.46,
+      "text": "High match strength"
+     },
+     {
+      "t": 3.7,
+      "text": "Can still be a poor investment",
+      "tone": "rose"
+     }
+    ]
+   },
+   {
+    "t": 10.8,
+    "until": 16.7,
+    "kicker": "Match strength is",
+    "title": "A relevant <em>signal</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 12.7,
+      "text": "Not a feasibility result",
+      "tone": "rose"
+     },
+     {
+      "t": 14.12,
+      "text": "Not a valuation",
+      "tone": "rose"
+     },
+     {
+      "t": 15.24,
+      "text": "Not a guarantee of profit",
+      "tone": "rose"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 57.3,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix"
+  ],
+  "fixes": {},
+  "splitAt": [
+   21.7,
+   29.28,
+   42.42
+  ]
+ },
+ "recap": {
+  "at": 51.98,
+  "hold": 8.2,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Match strength = fit with your <b>strategy</b>",
+   "Not a <b>valuation</b> or a <b>guarantee</b>",
+   "Use it to decide what to <b>investigate first</b>"
+  ],
+  "next": "Next: On-market versus off-market leads"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "A",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 5.6,
+   "ring": "matchA",
+   "until": 9.95,
+   "_": "Match strength ... how closely a listing aligns with your strategy (88%)"
+  },
+  {
+   "t": 18.45,
+   "ring": "matchA",
+   "until": 20.3,
+   "_": "a property with a 90% match"
+  },
+  {
+   "t": 20.42,
+   "ring": "condA",
+   "tone": "amber",
+   "until": 21.65,
+   "_": "that needs expensive work (condition unknown)"
+  },
+  {
+   "t": 22.02,
+   "ring": "priceA",
+   "tone": "amber",
+   "until": 24.1,
+   "_": "or a price well above market value"
+  },
+  {
+   "t": 24.2,
+   "plate": "B",
+   "_": "recorded scroll"
+  },
+  {
+   "t": 24.88,
+   "ring": "analyseB",
+   "until": 26.7,
+   "_": "You still need to test the numbers and risks"
+  },
+  {
+   "t": 26.94,
+   "plate": "C",
+   "_": "recorded scroll"
+  },
+  {
+   "t": 28.64,
+   "ring": "matchC",
+   "until": 31.3,
+   "_": "a property with a lower match (71%)"
+  },
+  {
+   "t": 31.92,
+   "plate": "D",
+   "_": "recorded scroll"
+  },
+  {
+   "t": 32.9,
+   "ring": "matchD",
+   "until": 35.9,
+   "_": "Compare the range of percentages in your results (62%)"
+  },
+  {
+   "t": 36.44,
+   "ring": "priceD",
+   "tone": "amber",
+   "until": 38.9,
+   "_": "unusually cheap or inconsistent (price N/A)"
+  },
+  {
+   "t": 40.6,
+   "ring": "bulletsD",
+   "until": 42.5,
+   "_": "the explanatory bullet points beneath the scores"
+  },
+  {
+   "t": 42.6,
+   "ring": "propRowD",
+   "until": 45.2,
+   "_": "verify the property-specific details"
+  },
+  {
+   "t": 45.62,
+   "rings": [
+    "matchD",
+    "bulletsD"
+   ],
+   "stagger": 1.06,
+   "until": 48.9,
+   "_": "the percentage and the explanations as starting points"
+  },
+  {
+   "t": 49.0,
+   "plate": "C",
+   "_": "Analyse This Property is clear of the captions here"
+  },
+  {
+   "t": 49.86,
+   "ring": "analyseC",
+   "until": 51.9,
+   "_": "make your own decision through investigation"
+  }
+ ]
+}

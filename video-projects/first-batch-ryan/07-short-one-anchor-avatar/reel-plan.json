@@ -1,0 +1,137 @@
+{
+ "title": "Ryan - One anchor avatar (Short)",
+ "duration": 38,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "headline": {
+  "kicker": "AI UGC tip",
+  "text": "One *anchor*|avatar"
+ },
+ "captions": {
+  "maxWords": 4,
+  "maxChars": 22,
+  "keywords": [
+   "Vidorra",
+   "Kalodata",
+   "Higgsfield",
+   "Cassie",
+   "AI",
+   "UGC"
+  ],
+  "fixes": {
+   "i'll": "I'll",
+   "i'm": "I'm",
+   "i": "I",
+   "duo": "duet"
+  }
+ },
+ "beats": [
+  {
+   "_": "the same AI face three times: the idea itself",
+   "type": "hook",
+   "t": 0,
+   "until": "it can be overwhelming-0.1",
+   "clips": [
+    "assets/media/cassie-photo.png",
+    "assets/media/sheet-front.png",
+    "assets/media/result.mp4"
+   ],
+   "exit": "flash"
+  },
+  {
+   "type": "callout",
+   "t": "whole bunch of characters-0.1",
+   "until": "And to be very honest-0.15",
+   "icon": "user",
+   "title": "Lots of characters?",
+   "sub": "Overwhelming for beginners"
+  },
+  {
+   "type": "callout",
+   "t": "the best pages-0.1",
+   "until": "the best AI content-0.15",
+   "icon": "trophy",
+   "title": "The best pages",
+   "sub": "repeat the same face"
+  },
+  {
+   "type": "phones",
+   "t": "consistent anchor-0.6",
+   "until": "So Cassie is-0.1",
+   "center": "assets/media/result.mp4",
+   "sides": [
+    "assets/media/cassie-photo.png",
+    "assets/media/sheet-front.png"
+   ],
+   "badge": {
+    "text": "One anchor avatar",
+    "icon": "user",
+    "at": "anchor avatar"
+   },
+   "exit": "gold"
+  },
+  {
+   "type": "callout",
+   "t": "So Cassie is-0.1",
+   "until": "So I use her-0.15",
+   "icon": "star",
+   "title": "Cassie",
+   "sub": "My traditional UGC affiliate"
+  },
+  {
+   "type": "callout",
+   "t": "So I use her-0.1",
+   "until": "right now, we're at-0.15",
+   "icon": "cart",
+   "title": "Most of my products",
+   "sub": "One face, every product"
+  },
+  {
+   "type": "section",
+   "t": "1.7K-0.2",
+   "until": "nice week for me.>",
+   "icon": "chart",
+   "title": "1.7K this week",
+   "sub": "So far, week ending today"
+  },
+  {
+   "type": "endslate",
+   "t": "nice week for me.>+0.3",
+   "kicker": "AI UGC tip",
+   "title": "Follow for more",
+   "sub": "Full video on the channel"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   66,
+   1680,
+   945
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 250,
+  "pos": [
+   770,
+   280
+  ],
+  "shape": "circle",
+  "face": [
+   101,
+   101,
+   202
+  ],
+  "ring": false,
+  "glow": "edge",
+  "radius": 125,
+  "states": []
+ },
+ "music": false
+}

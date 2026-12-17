@@ -1,0 +1,1068 @@
+{
+ "_comment": "Operator Deal Path, Lesson 05: Deliver. Built with proptix-editing-v5. Cover from cover/cover.json (cover-v1.png). VO = part1 + part2 (paragraph 12) joined.",
+ "title": "Operator Deal Path, Lesson 05: Deliver",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR DEAL PATH",
+  "label": "Operator Deal Path · Lesson 05",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Deal Clinic"
+  ],
+  "numberGlue": true,
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In this presentation",
+   "headlineAt": "In this presentation",
+   "kicker": "Lesson 05 · Deliver",
+   "headline": "A practical *coaching* lesson",
+   "beats": [
+    {
+     "type": "rings",
+     "area": [
+      0,
+      30,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Check",
+       "desc": "What to look at",
+       "icon": "search",
+       "at": "what you should check"
+      },
+      {
+       "title": "Record",
+       "desc": "What to write down",
+       "icon": "edit",
+       "at": "what you should record"
+      },
+      {
+       "title": "Evidence",
+       "desc": "Progress in Proptix",
+       "icon": "file",
+       "at": "what evidence you'll need"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "A repeatable decision process",
+       "at": "The aim is to develop",
+       "segments": [
+        {
+         "text": "Check",
+         "hue": "blue",
+         "width": 0.3,
+         "at": "The aim is to develop"
+        },
+        {
+         "text": "Record",
+         "hue": "green",
+         "width": 0.3,
+         "at": "a repeatable"
+        },
+        {
+         "text": "Decide",
+         "hue": "violet",
+         "width": 0.3,
+         "at": "decision-making process"
+        }
+       ]
+      },
+      {
+       "label": "Rushing into a transaction",
+       "at": "not to rush",
+       "strikeAt": "a property transaction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this session",
+   "kicker": "By the end of this session",
+   "headline": "Explain, apply, *record*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Explain the Deliver decision",
+       "icon": "help",
+       "at": "explain the decision"
+      },
+      {
+       "title": "Apply the checks to an opportunity",
+       "icon": "search",
+       "at": "apply the checks"
+      },
+      {
+       "title": "Produce a clear record",
+       "icon": "file",
+       "at": "produce a clear record"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What do I have evidence for?",
+       "icon": "check",
+       "at": "what do I already have"
+      },
+      {
+       "title": "What am I still assuming?",
+       "icon": "help",
+       "at": "What am I still assuming"
+      },
+      {
+       "title": "What is my next concrete action?",
+       "icon": "arrow",
+       "at": "And what is my next"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you are new to property",
+     "icon": "alert",
+     "text": "New to property projects? Start with a *hypothetical example*."
+    }
+   ]
+  },
+  {
+   "at": "Before any work begins",
+   "kicker": "Scope",
+   "headline": "Define *finished*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Included?",
+       "icon": "check",
+       "hue": "green",
+       "at": "What is included"
+      },
+      {
+       "text": "Excluded?",
+       "icon": "x",
+       "hue": "rose",
+       "at": "What is excluded"
+      },
+      {
+       "text": "What standard?",
+       "icon": "target",
+       "at": "What standard must"
+      },
+      {
+       "text": "Who approves changes?",
+       "icon": "user",
+       "at": "And who has authority"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Drawings",
+       "icon": "edit",
+       "at": "into drawings"
+      },
+      {
+       "text": "Specifications",
+       "icon": "file",
+       "at": "specifications"
+      },
+      {
+       "text": "Responsibilities",
+       "icon": "users",
+       "at": "responsibilities"
+      },
+      {
+       "text": "Milestones",
+       "icon": "flag",
+       "at": "and milestones"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      220,
+      1680,
+      110
+     ],
+     "at": "If your builder believes",
+     "icon": "alert",
+     "hue": "rose",
+     "kicker": "A mismatch becomes a variation",
+     "title": "The builder excludes the driveway; your feasibility includes it"
+    },
+    {
+     "type": "callout",
+     "at": "Align the documents",
+     "icon": "layers",
+     "text": "Align *the documents and the people* before you start."
+    }
+   ]
+  },
+  {
+   "at": "A project that is financially",
+   "kicker": "Ready to start",
+   "headline": "Approved and *mobilised*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Permissions",
+       "icon": "file",
+       "at": "Confirm planning"
+      },
+      {
+       "text": "Inspections",
+       "icon": "docsearch",
+       "at": "inspections"
+      },
+      {
+       "text": "Insurances",
+       "icon": "shield",
+       "at": "insurances"
+      },
+      {
+       "text": "Written contracts",
+       "icon": "edit",
+       "at": "written contracts"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Safety",
+       "icon": "alert",
+       "at": "safety requirements"
+      },
+      {
+       "text": "Payment schedules",
+       "icon": "calendar",
+       "at": "payment schedules"
+      },
+      {
+       "text": "Finance draws",
+       "icon": "money",
+       "at": "and finance draw"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      220,
+      820,
+      200
+     ],
+     "at": "Don't mistake a verbal",
+     "icon": "chat",
+     "hue": "rose",
+     "kicker": "Not a complete contract",
+     "title": "A verbal quote",
+     "strike": {
+      "at": "for a complete contract"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      220,
+      820,
+      200
+     ],
+     "at": "or a lender's willingness",
+     "icon": "money",
+     "hue": "rose",
+     "kicker": "Not approval to commence",
+     "title": "A lender willing to fund",
+     "strike": {
+      "at": "for approval to commence"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Make a ready",
+     "icon": "check",
+     "text": "A *ready-to-start checklist*, with a professional on every item."
+    }
+   ]
+  },
+  {
+   "at": "Every construction timeline",
+   "kicker": "Programme",
+   "headline": "Every task has *dependencies*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Critical path",
+       "icon": "flag",
+       "at": "Identify critical"
+      },
+      {
+       "text": "Approvals",
+       "icon": "check",
+       "at": "approvals"
+      },
+      {
+       "text": "Selections",
+       "icon": "layers",
+       "at": "selections"
+      },
+      {
+       "text": "Utilities",
+       "icon": "bolt",
+       "at": "utilities"
+      },
+      {
+       "text": "Subcontractors",
+       "icon": "users",
+       "at": "and subcontractor"
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "area": [
+      0,
+      140,
+      1680,
+      140
+     ],
+     "cols": 3,
+     "cardHeight": 140,
+     "style": "accent",
+     "cursor": false,
+     "items": [
+      {
+       "title": "On time",
+       "desc": "Reviewed weekly",
+       "icon": "check",
+       "hue": "green",
+       "at": "distinguish on"
+      },
+      {
+       "title": "At risk",
+       "desc": "Watch it",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "at risk"
+      },
+      {
+       "title": "Delayed",
+       "desc": "Replan",
+       "icon": "clock",
+       "hue": "rose",
+       "at": "and delayed tasks"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "When something slips",
+     "icon": "refresh",
+     "text": "When it slips: *what does it affect, and who replans?*",
+     "aside": {
+      "text": "A beautiful calendar",
+      "at": "A beautiful calendar",
+      "strikeAt": "nobody updates it"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Cost control means",
+   "kicker": "Cost control",
+   "headline": "Look *forward*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "items": [
+      {
+       "icon": "file",
+       "label": "Original budget",
+       "at": "Track your original budget"
+      },
+      {
+       "icon": "edit",
+       "label": "Committed orders",
+       "at": "committed orders"
+      },
+      {
+       "icon": "money",
+       "label": "Payments made",
+       "at": "payments made"
+      },
+      {
+       "icon": "trend",
+       "label": "Cost to complete",
+       "at": "forecast costs to complete"
+      },
+      {
+       "icon": "shield",
+       "label": "Contingency left",
+       "at": "and remaining contingency"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      270,
+      1680,
+      110
+     ],
+     "at": "For every proposed variation",
+     "icon": "edit",
+     "hue": "amber",
+     "kicker": "Every variation",
+     "title": "Reason, cost, programme impact and approval"
+    },
+    {
+     "type": "callout",
+     "at": "Recalculate the expected",
+     "icon": "chart",
+     "text": "Recalculate *the final return* when changes occur.",
+     "aside": {
+      "text": "Just a small upgrade",
+      "at": "Without a written process",
+      "strikeAt": "the profit buffer"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Here is an example",
+   "kicker": "Worked example",
+   "headline": "Update the *forecast*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "Original forecast profit",
+       "desc": "$140,000",
+       "icon": "chart",
+       "hue": "green",
+       "at": "If your original forecast"
+      },
+      {
+       "title": "Unforeseen works",
+       "desc": "−$35,000",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "in unforeseen works"
+      },
+      {
+       "title": "Added holding costs",
+       "desc": "−$18,000",
+       "icon": "clock",
+       "hue": "amber",
+       "at": "in added holding costs"
+      },
+      {
+       "title": "Revised forecast",
+       "desc": "$87,000, before any price movement",
+       "icon": "trend",
+       "hue": "blue",
+       "at": "reduce the forecast"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "This isn't a reason",
+     "icon": "refresh",
+     "kicker": "Not a reason to panic",
+     "title": "Update the forecast now",
+     "lines": [
+      "Necessary? Deferrable?",
+      "Is the strategy still valid?"
+     ],
+     "outlineAt": "Which work is genuinely",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "A responsible Operator",
+     "icon": "check",
+     "text": "A responsible Operator *adapts when evidence changes*."
+    }
+   ]
+  },
+  {
+   "at": "Problems are normal",
+   "kicker": "Issue register",
+   "headline": "No *invisible* surprises",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Your issue register",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Issues",
+       "icon": "alert"
+      },
+      {
+       "text": "Programme",
+       "icon": "calendar"
+      }
+     ],
+     "views": [
+      {
+       "title": "Issue register",
+       "icon": "alert",
+       "rows": [
+        [
+         "What happened",
+         "Example: subfloor rot found"
+        ],
+        [
+         "Impact and severity",
+         "Cost and time · high"
+        ],
+        [
+         "Evidence",
+         "Builder photos, report"
+        ],
+        [
+         "Owner, due date",
+         "Builder · example date"
+        ]
+       ]
+      },
+      {
+       "title": "Programme",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Next milestone",
+         "Example date"
+        ]
+       ]
+      }
+     ],
+     "startView": 0,
+     "steps": [
+      {
+       "row": 1,
+       "at": "probability or severity",
+       "tag": {
+        "text": "Severity",
+        "hue": "amber",
+        "icon": "alert"
+       }
+      },
+      {
+       "row": 3,
+       "at": "owner target date",
+       "tag": {
+        "text": "Owned",
+        "hue": "green",
+        "icon": "user"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Safety structural",
+     "icon": "shield",
+     "text": "Safety, structural, compliance: *straight to qualified professionals*."
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "The issue",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "Here is the issue"
+      },
+      {
+       "title": "The financial impact",
+       "icon": "money",
+       "hue": "amber",
+       "at": "the financial impact"
+      },
+      {
+       "title": "What you've already checked",
+       "icon": "check",
+       "hue": "green",
+       "at": "what we've already checked"
+      },
+      {
+       "title": "The decision you need",
+       "icon": "flag",
+       "hue": "blue",
+       "at": "and the decision we need"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "When bringing a problem",
+     "icon": "chat",
+     "kicker": "Deal Clinic",
+     "title": "Be specific"
+    }
+   ]
+  },
+  {
+   "at": "Start preparing for completion",
+   "kicker": "Completion",
+   "headline": "Prepare *before* handover",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Certificates",
+       "icon": "file",
+       "at": "Confirm required certificates"
+      },
+      {
+       "text": "Inspections",
+       "icon": "docsearch",
+       "at": "inspections"
+      },
+      {
+       "text": "Defects",
+       "icon": "alert",
+       "at": "defects rectification"
+      },
+      {
+       "text": "Manuals",
+       "icon": "book",
+       "at": "manuals"
+      },
+      {
+       "text": "Warranties",
+       "icon": "shield",
+       "at": "and warranties"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Final accounts",
+       "icon": "money",
+       "at": "Review final accounts"
+      },
+      {
+       "text": "Retentions",
+       "icon": "clock",
+       "at": "retentions"
+      },
+      {
+       "text": "Lender requirements",
+       "icon": "file",
+       "at": "and lender requirements"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      200,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Agent discussions",
+       "icon": "chat",
+       "hue": "green",
+       "at": "agent discussions"
+      },
+      {
+       "text": "Valuation evidence",
+       "icon": "chart",
+       "hue": "green",
+       "at": "valuation evidence"
+      },
+      {
+       "text": "Market conditions",
+       "icon": "trend",
+       "hue": "green",
+       "at": "and market conditions"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The project is not finished",
+     "icon": "check",
+     "text": "Looking complete *isn't finished*: paperwork, payments, obligations."
+    }
+   ]
+  },
+  {
+   "at": "Each week ask three questions",
+   "kicker": "Weekly rhythm",
+   "headline": "Progress, not *busy*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      140
+     ],
+     "cols": 3,
+     "cardHeight": 140,
+     "style": "accent",
+     "cursor": false,
+     "items": [
+      {
+       "title": "What moved forward?",
+       "icon": "trend",
+       "hue": "green",
+       "at": "what moved forward"
+      },
+      {
+       "title": "What changed?",
+       "icon": "refresh",
+       "hue": "amber",
+       "at": "what changed"
+      },
+      {
+       "title": "What happens next?",
+       "icon": "arrow",
+       "hue": "blue",
+       "at": "and what happens next"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      165,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Milestones completed",
+       "icon": "flag",
+       "at": "milestones completed"
+      },
+      {
+       "text": "Forecast to complete",
+       "icon": "chart",
+       "at": "an updated forecast"
+      },
+      {
+       "text": "Current issue list",
+       "icon": "alert",
+       "at": "a current issue list"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      275,
+      1680,
+      100
+     ],
+     "at": "You don't personally need",
+     "icon": "docsearch",
+     "hue": "violet",
+     "kicker": "Not every trade's job",
+     "title": "Visibility over time, money and quality"
+    },
+    {
+     "type": "callout",
+     "at": "Assign one owner",
+     "icon": "user",
+     "text": "One *owner and deadline* for every important action.",
+     "aside": {
+      "text": "Everybody's been busy",
+      "at": "Accountability means",
+      "strikeAt": "has been busy"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Before Exit",
+   "kicker": "Before Exit",
+   "headline": "Ready to *exit*?",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      400
+     ],
+     "items": [
+      {
+       "title": "Completion and defects",
+       "icon": "home",
+       "hue": "blue",
+       "at": "check physical completion"
+      },
+      {
+       "title": "Certificates",
+       "icon": "file",
+       "hue": "green",
+       "at": "certificates"
+      },
+      {
+       "title": "Commercial reconciliations",
+       "icon": "money",
+       "hue": "violet",
+       "at": "commercial reconciliations"
+      },
+      {
+       "title": "Exit readiness",
+       "icon": "send",
+       "hue": "amber",
+       "at": "and exit readiness"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      400
+     ],
+     "at": "Your original sale price",
+     "icon": "chart",
+     "kicker": "Your original sale price",
+     "title": "A hypothesis",
+     "lines": [
+      "Current market evidence matters now."
+     ],
+     "outlineAt": "Your current market",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "Make sure the relevant",
+     "icon": "users",
+     "text": "Handover duties and *open obligations*, understood by all."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Your checkpoint is",
+   "title": [
+    "Your",
+    "checkpoint."
+   ],
+   "titleAt": "Your checkpoint is",
+   "checklist": [
+    {
+     "text": "A live programme.",
+     "tickAt": "a live"
+    },
+    {
+     "text": "A forecast final budget.",
+     "tickAt": "a forecast final"
+    },
+    {
+     "text": "Issues or variations register.",
+     "tickAt": "an issues or variations"
+    }
+   ],
+   "closing": {
+    "at": "A deal that appears",
+    "lines": [
+     "On schedule, but undocumented?",
+     "Hard to *coach or finance.*"
+    ],
+    "lines2At": "is difficult to coach"
+   },
+   "upNext": {
+    "at": "Next comes Exit",
+    "lesson": "Lesson 06",
+    "title": "Exit",
+    "line": "Measure the realised result, not the projected one.",
+    "cta": "Up next"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Deal Path · Lesson 05 complete",
+   "next": "Next: Lesson 06 · Exit",
+   "hold": 6
+  }
+ ]
+}

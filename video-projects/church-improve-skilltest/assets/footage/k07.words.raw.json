@@ -1,0 +1,40 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Sige,",
+   "start": 0.62,
+   "end": 0.76
+  },
+  {
+   "text": "Lord,",
+   "start": 0.76,
+   "end": 0.98
+  },
+  {
+   "text": "hesitant",
+   "start": 1.24,
+   "end": 1.72
+  },
+  {
+   "text": "ako,",
+   "start": 1.74,
+   "end": 2.56
+  },
+  {
+   "text": "pero",
+   "start": 2.72,
+   "end": 3.55
+  },
+  {
+   "text": "susunod",
+   "start": 3.57,
+   "end": 4.97
+  },
+  {
+   "text": "ako.",
+   "start": 5.12,
+   "end": 5.22
+  }
+ ]
+}

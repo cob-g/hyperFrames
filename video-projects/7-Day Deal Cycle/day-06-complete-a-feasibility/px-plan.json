@@ -1,0 +1,1249 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 06: Complete a Feasibility. Built with proptix-editing-v5. Cover from cover/cover.json. Captions show the example's figures as numerals (script/c09-c11).",
+ "title": "7-Day Deal Cycle, Day 06: Complete a Feasibility",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 06",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "During the previous days",
+   "headlineAt": "During the previous days",
+   "kicker": "Day 6 · Complete a feasibility",
+   "headline": "Test the *numbers*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Buy Box",
+       "icon": "layers",
+       "at": "defined your Property Buy Box"
+      },
+      {
+       "text": "Market",
+       "icon": "pin",
+       "at": "selected a target market"
+      },
+      {
+       "text": "Shortlist",
+       "icon": "home",
+       "at": "shortlisted suitable properties"
+      },
+      {
+       "text": "Assessment",
+       "icon": "chart",
+       "at": "completed a preliminary assessment"
+      },
+      {
+       "text": "Agent feedback",
+       "icon": "chat",
+       "at": "gathered feedback from an agent"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Support",
+       "desc": "Do the numbers support it?",
+       "icon": "chart",
+       "at": "whether the numbers support"
+      },
+      {
+       "title": "Assumptions",
+       "desc": "What still needs checking",
+       "icon": "help",
+       "at": "what assumptions still need checking"
+      },
+      {
+       "title": "Vulnerability",
+       "desc": "Price, cost or time",
+       "icon": "alert",
+       "at": "how vulnerable the deal"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "By the end of this lesson",
+       "at": "By the end of this lesson",
+       "segments": [
+        {
+         "text": "One feasibility saved in Proptix",
+         "hue": "blue",
+         "width": 0.4,
+         "at": "save one preliminary feasibility"
+        },
+        {
+         "text": "Key results understood",
+         "hue": "green",
+         "width": 0.29,
+         "at": "understand its key results"
+        },
+        {
+         "text": "What to verify",
+         "hue": "amber",
+         "width": 0.24,
+         "at": "record what you still need"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "Before opening the numbers",
+   "kicker": "Today's outcome",
+   "headline": "One property, one *feasibility*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "One feasibility",
+       "icon": "chart",
+       "at": "We want one feasibility"
+      },
+      {
+       "title": "Linked to your property",
+       "icon": "home",
+       "at": "linked to the property"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Price",
+       "icon": "money",
+       "at": "purchase-price assumption"
+      },
+      {
+       "text": "Acquisition",
+       "icon": "file",
+       "at": "acquisition costs"
+      },
+      {
+       "text": "Works",
+       "icon": "home",
+       "at": "construction costs"
+      },
+      {
+       "text": "Holding and finance",
+       "icon": "clock",
+       "at": "holding and finance expenses"
+      },
+      {
+       "text": "Contingency",
+       "icon": "shield",
+       "at": "contingency and your proposed"
+      },
+      {
+       "text": "Exit",
+       "icon": "trend",
+       "at": "other exit assumption"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "area": [
+      0,
+      130,
+      1180,
+      300
+     ],
+     "rows": [
+      {
+       "label": "Know your inputs",
+       "at": "You also need to know",
+       "segments": [
+        {
+         "text": "Supported by evidence",
+         "hue": "green",
+         "width": 0.5,
+         "at": "supported by evidence"
+        },
+        {
+         "text": "Estimates",
+         "hue": "amber",
+         "width": 0.35,
+         "at": "which are estimates"
+        }
+       ]
+      },
+      {
+       "label": "Completed means attractive",
+       "at": "A completed feasibility",
+       "strikeAt": "an attractive feasibility"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If the result tells you",
+     "icon": "check",
+     "text": "A deal that doesn't fit is *valuable information*."
+    }
+   ]
+  },
+  {
+   "at": "Here's the progression",
+   "kicker": "How it connects",
+   "headline": "From evidence to *assumptions*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "chart",
+       "label": "Day 4: evidence",
+       "at": "On Day 4 you gathered"
+      },
+      {
+       "icon": "chat",
+       "label": "Day 5: the agent",
+       "at": "On Day 5 you spoke"
+      },
+      {
+       "icon": "money",
+       "label": "Day 6: the numbers",
+       "at": "On Day 6 we translate"
+      }
+     ],
+     "complete": {
+      "at": "into financial assumptions"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "Keep in mind that agent feedback",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Keep in mind",
+     "title": "Estimates aren't verified facts"
+    },
+    {
+     "type": "callout",
+     "at": "If an inspection builder quote",
+     "icon": "edit",
+     "text": "Something missing? *Record the uncertainty.*"
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      290,
+      530,
+      130
+     ],
+     "at": "Our goal is a model",
+     "icon": "trend",
+     "hue": "green",
+     "kicker": "Our goal",
+     "title": "A model you can update"
+    }
+   ]
+  },
+  {
+   "at": "The process is straightforward",
+   "kicker": "Five steps",
+   "headline": "Model, test, *decide*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Choose the model",
+       "icon": "layers",
+       "hue": "blue",
+       "at": "First choose a feasibility model"
+      },
+      {
+       "title": "Acquisition",
+       "icon": "money",
+       "hue": "green",
+       "at": "Second enter the full acquisition"
+      },
+      {
+       "title": "Delivery, holding and exit",
+       "icon": "home",
+       "hue": "violet",
+       "at": "Third build out delivery"
+      },
+      {
+       "title": "Test the downside",
+       "icon": "chart",
+       "hue": "amber",
+       "at": "Fourth review the result"
+      },
+      {
+       "title": "Save and decide",
+       "icon": "check",
+       "hue": "rose",
+       "at": "Fifth save the work"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "You don't have to know every answer",
+     "kicker": "First pass",
+     "title": "Make the gaps visible",
+     "lines": [
+      "More checks come before any commitment."
+     ],
+     "outlineAt": "before any commitment",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Begin by matching the model",
+   "kicker": "Choose the model",
+   "headline": "Match the model to the *strategy*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "kicker": "Strategy",
+       "title": "Renovate and resell",
+       "desc": "Works allowances, achievable resale",
+       "icon": "home",
+       "hue": "blue",
+       "at": "A renovation and resale"
+      },
+      {
+       "kicker": "Strategy",
+       "title": "Knockdown and rebuild",
+       "desc": "Building allowances, longer schedule",
+       "icon": "layers",
+       "hue": "green",
+       "at": "a knockdown and rebuild"
+      },
+      {
+       "kicker": "Strategy",
+       "title": "Subdivision",
+       "desc": "Planning, consultants, civil works",
+       "icon": "grid",
+       "hue": "violet",
+       "at": "or a subdivision"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      260,
+      1100,
+      130
+     ],
+     "at": "In Proptix use the feasibility type",
+     "icon": "check",
+     "hue": "blue",
+     "kicker": "In Proptix",
+     "title": "The type that matches your proposal"
+    },
+    {
+     "type": "callout",
+     "at": "If the exact scenario cannot",
+     "icon": "x",
+     "text": "*Don't force* the numbers into an unsuitable model."
+    }
+   ]
+  },
+  {
+   "at": "Now start with the acquisition",
+   "kicker": "Acquisition",
+   "headline": "The *all-in* acquisition cost",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Now start with the acquisition",
+     "title": "Acquisition costs",
+     "icon": "money",
+     "items": [
+      {
+       "text": "Purchase price assumption",
+       "at": "Enter the proposed purchase price"
+      },
+      {
+       "text": "Transfer duty",
+       "at": "Add transfer duty"
+      },
+      {
+       "text": "Legal and conveyancing",
+       "at": "legal and conveyancing costs"
+      },
+      {
+       "text": "Searches and inspections",
+       "at": "searches inspections"
+      },
+      {
+       "text": "Other buying costs",
+       "at": "any other relevant buying costs"
+      }
+     ],
+     "highlight": {
+      "index": 1,
+      "at": "so it must be checked"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      0,
+      530,
+      330
+     ],
+     "at": "The duty amount depends",
+     "icon": "alert",
+     "hue": "amber",
+     "kicker": "Check it",
+     "title": "Duty depends on your state",
+     "lines": [
+      "And on the purchaser."
+     ],
+     "foot": {
+      "text": "Record the source and date",
+      "hue": "green",
+      "icon": "edit",
+      "at": "record the source and date"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      370,
+      530,
+      160
+     ],
+     "at": "At this stage we are building",
+     "icon": "money",
+     "hue": "blue",
+     "kicker": "All-in",
+     "title": "More than the price"
+    }
+   ]
+  },
+  {
+   "at": "Next describe what must happen",
+   "kicker": "Delivery costs",
+   "headline": "What creates the *uplift*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      300
+     ],
+     "at": "For a renovation",
+     "icon": "home",
+     "hue": "blue",
+     "kicker": "Renovation",
+     "title": "Works and trades",
+     "lines": [
+      "Materials, demolition, repairs",
+      "Permits, professional services"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      300
+     ],
+     "at": "For a development",
+     "icon": "layers",
+     "hue": "violet",
+     "kicker": "Development",
+     "title": "Planning and design",
+     "lines": [
+      "Engineering, civil works",
+      "Infrastructure, contributions"
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      330,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Actual quotes",
+       "icon": "file",
+       "at": "use actual quotes"
+      },
+      {
+       "text": "Scope documents",
+       "icon": "edit",
+       "at": "scope documents"
+      },
+      {
+       "text": "Professional advice",
+       "icon": "users",
+       "at": "relevant professional advice"
+      },
+      {
+       "text": "Label estimates",
+       "icon": "flag",
+       "hue": "amber",
+       "at": "label them as such"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Include a contingency",
+     "icon": "shield",
+     "text": "Contingency is *not a substitute* for investigating risks."
+    }
+   ]
+  },
+  {
+   "at": "The next part is easy",
+   "kicker": "Time and exit",
+   "headline": "The cost of *time*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "kicker": "Holding",
+       "title": "A realistic period",
+       "desc": "Settlement, approvals, works, sale",
+       "icon": "clock",
+       "hue": "blue",
+       "at": "Model a realistic holding period"
+      },
+      {
+       "kicker": "Running costs",
+       "title": "Finance and fees",
+       "desc": "Interest, rates, insurance, utilities",
+       "icon": "money",
+       "hue": "green",
+       "at": "Consider loan establishment"
+      },
+      {
+       "kicker": "Exit",
+       "title": "Resale and selling costs",
+       "desc": "Commissions, marketing, settlement",
+       "icon": "trend",
+       "hue": "violet",
+       "at": "Then enter your expected exit"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1150,
+      260,
+      530,
+      130
+     ],
+     "at": "Use indicative finance assumptions",
+     "icon": "alert",
+     "hue": "amber",
+     "kicker": "Until confirmed",
+     "title": "Indicative finance"
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      260,
+      1100,
+      130
+     ],
+     "at": "Never assume that the highest",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Never assume",
+     "title": "The highest sale is your price",
+     "strike": {
+      "at": "automatically represents"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Tax GST treatment",
+     "icon": "alert",
+     "text": "Tax, GST and funding can *change the outcome*. Get advice."
+    }
+   ]
+  },
+  {
+   "at": "Let's work through an illustrative",
+   "kicker": "Worked example",
+   "headline": "Add up *every* cost",
+   "beats": [
+    {
+     "type": "html",
+     "area": [
+      0,
+      0,
+      1100,
+      530
+     ],
+     "html": "<div id=\"fx-box\" class=\"px-card px-pre\" style=\"position:absolute;inset:0;padding:22px 34px;display:flex;flex-direction:column\"><div id=\"fx-r0\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Purchase price</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$850,000</b></div><div id=\"fx-r1\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Acquisition costs</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$42,000</b></div><div id=\"fx-r2\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Works</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$190,000</b></div><div id=\"fx-r3\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Consultants and other project expenses</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$35,000</b></div><div id=\"fx-r4\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Holding and finance</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$74,000</b></div><div id=\"fx-r5\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Selling costs</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$29,000</b></div><div id=\"fx-r6\" class=\"px-pre\" style=\"display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 8px;border-bottom:1.5px solid #E6EDF6\"><span style=\"font:400 28px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">Contingency</span><b style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$30,000</b></div><div id=\"fx-tot\" class=\"px-pre\" style=\"margin-top:18px;display:flex;align-items:center;justify-content:space-between;height:74px;padding:0 24px;border-radius:12px;background:#EAF5FF;border:1.5px solid #BFDDF7;box-shadow:inset 8px 0 0 #008AFA\"><span style=\"font:600 32px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">Total modelled cost</span><b style=\"font:700 40px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#1D6DE8\">$1,250,000</b></div></div>",
+     "steps": [
+      {
+       "sel": "#fx-box",
+       "do": "in",
+       "at": "Assume a purchase price"
+      },
+      {
+       "sel": "#fx-r0",
+       "do": "in",
+       "at": "Assume a purchase price"
+      },
+      {
+       "sel": "#fx-r1",
+       "do": "in",
+       "at": "$42,000 in acquisition"
+      },
+      {
+       "sel": "#fx-r2",
+       "do": "in",
+       "at": "$190,000 in works"
+      },
+      {
+       "sel": "#fx-r3",
+       "do": "in",
+       "at": "$35,000 in consultants"
+      },
+      {
+       "sel": "#fx-r4",
+       "do": "in",
+       "at": "$74,000 in holding"
+      },
+      {
+       "sel": "#fx-r5",
+       "do": "in",
+       "at": "$29,000 in selling"
+      },
+      {
+       "sel": "#fx-r6",
+       "do": "in",
+       "at": "$30,000 in contingency"
+      },
+      {
+       "sel": "#fx-tot",
+       "do": "in",
+       "at": "those items add up"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1160,
+      0,
+      520,
+      300
+     ],
+     "at": "Notice how far this is",
+     "icon": "money",
+     "hue": "blue",
+     "kicker": "Notice",
+     "title": "Far above the $850,000",
+     "lines": [
+      "Price vs. resale alone misleads."
+     ],
+     "outlineAt": "a misleading view of profit"
+    },
+    {
+     "type": "card",
+     "area": [
+      1160,
+      340,
+      520,
+      190
+     ],
+     "at": "These are invented teaching figures",
+     "icon": "alert",
+     "hue": "amber",
+     "kicker": "Illustration only",
+     "title": "Invented teaching figures"
+    }
+   ]
+  },
+  {
+   "at": "Continuing our example",
+   "kicker": "Worked example",
+   "headline": "How the result is *produced*",
+   "beats": [
+    {
+     "type": "html",
+     "area": [
+      0,
+      0,
+      1680,
+      200
+     ],
+     "html": "<div style=\"position:absolute;inset:0;display:flex;align-items:center;gap:18px\"><div id=\"eq-a\" class=\"px-card px-pre\" style=\"flex:1;height:190px;padding:30px 34px;display:flex;flex-direction:column;justify-content:center;gap:14px\"><span style=\"font:600 24px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7B8799\">Projected resale</span><b style=\"font:600 52px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$1,380,000</b></div><div id=\"eq-m\" class=\"px-pre\" style=\"flex:none;width:70px;text-align:center;font:500 60px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#7B8EAE\">&#8722;</div><div id=\"eq-b\" class=\"px-card px-pre\" style=\"flex:1;height:190px;padding:30px 34px;display:flex;flex-direction:column;justify-content:center;gap:14px\"><span style=\"font:600 24px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7B8799\">Total modelled cost</span><b style=\"font:600 52px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em\">$1,250,000</b></div><div id=\"eq-e\" class=\"px-pre\" style=\"flex:none;width:70px;text-align:center;font:500 60px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#7B8EAE\">=</div><div id=\"eq-c\" class=\"px-card px-pre\" style=\"flex:1;height:190px;padding:30px 34px;display:flex;flex-direction:column;justify-content:center;gap:14px;background:#EAF5FF;border-color:#BFDDF7;box-shadow:inset 8px 0 0 #008AFA\"><span style=\"font:600 24px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7B8799;color:#1556C4\">Pre-tax surplus</span><b style=\"font:600 52px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B;letter-spacing:-.01em;color:#1D6DE8\">$130,000</b><span id=\"eq-p\" class=\"px-pre\" style=\"font:500 26px/1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">&#8776; 10.4% of the modelled cost</span></div></div>",
+     "steps": [
+      {
+       "sel": "#eq-a",
+       "do": "in",
+       "at": "assume the projected resale value"
+      },
+      {
+       "sel": "#eq-m",
+       "do": "in",
+       "at": "Subtract the modelled total cost"
+      },
+      {
+       "sel": "#eq-b",
+       "do": "in",
+       "at": "Subtract the modelled total cost"
+      },
+      {
+       "sel": "#eq-e",
+       "do": "in",
+       "at": "the indicative pre-tax surplus"
+      },
+      {
+       "sel": "#eq-c",
+       "do": "in",
+       "at": "the indicative pre-tax surplus"
+      },
+      {
+       "sel": "#eq-p",
+       "do": "in",
+       "at": "That is approximately"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      250,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Resale evidence?",
+       "icon": "chart",
+       "at": "whether your resale evidence"
+      },
+      {
+       "text": "Every cost?",
+       "icon": "file",
+       "at": "whether every meaningful cost"
+      },
+      {
+       "text": "Finance and time?",
+       "icon": "clock",
+       "at": "whether the finance and time"
+      },
+      {
+       "text": "Your criteria?",
+       "icon": "target",
+       "at": "whether the return meets"
+      },
+      {
+       "text": "Tax and GST",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "Also remember that income tax"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The takeaway is not",
+     "icon": "check",
+     "text": "Understand *exactly how* the result was produced."
+    }
+   ]
+  },
+  {
+   "at": "Now we stress-test",
+   "kicker": "Stress test",
+   "headline": "Small changes *compound*",
+   "beats": [
+    {
+     "type": "html",
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "html": "<div style=\"position:absolute;inset:0;display:flex;flex-direction:column;gap:14px\"><div id=\"st-r0\" class=\"px-card px-pre\" style=\"height:66px;display:flex;align-items:center;gap:28px;padding:0 28px\"><div style=\"flex:none;width:330px;display:flex;flex-direction:column;gap:4px\"><span style=\"font:600 30px/1.1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">Base case</span></div><div style=\"flex:none;width:900px;height:22px;border-radius:11px;background:#DBE5F1;overflow:hidden\"><div style=\"width:900px;height:100%;border-radius:11px;background:#1D6DE8\"></div></div><b style=\"flex:1;text-align:right;font:600 34px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">$130,000</b></div><div id=\"st-r1\" class=\"px-card px-pre\" style=\"height:66px;display:flex;align-items:center;gap:28px;padding:0 28px\"><div style=\"flex:none;width:330px;display:flex;flex-direction:column;gap:4px\"><span style=\"font:600 30px/1.1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">Resale</span><span style=\"font:400 24px/1.1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">5% lower</span></div><div style=\"flex:none;width:900px;height:22px;border-radius:11px;background:#DBE5F1;overflow:hidden\"><div style=\"width:422px;height:100%;border-radius:11px;background:#ED9A12\"></div></div><b style=\"flex:1;text-align:right;font:600 34px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">$61,000</b></div><div id=\"st-r2\" class=\"px-card px-pre\" style=\"height:66px;display:flex;align-items:center;gap:28px;padding:0 28px\"><div style=\"flex:none;width:330px;display:flex;flex-direction:column;gap:4px\"><span style=\"font:600 30px/1.1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">Works</span><span style=\"font:400 24px/1.1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">20% higher</span></div><div style=\"flex:none;width:900px;height:22px;border-radius:11px;background:#DBE5F1;overflow:hidden\"><div style=\"width:637px;height:100%;border-radius:11px;background:#ED9A12\"></div></div><b style=\"flex:1;text-align:right;font:600 34px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">$92,000</b></div><div id=\"st-r3\" class=\"px-card px-pre\" style=\"height:66px;display:flex;align-items:center;gap:28px;padding:0 28px\"><div style=\"flex:none;width:330px;display:flex;flex-direction:column;gap:4px\"><span style=\"font:600 30px/1.1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">Time</span><span style=\"font:400 24px/1.1 'Inter',sans-serif;font-family:'Inter',sans-serif;color:#42516B\">3 more months</span></div><div style=\"flex:none;width:900px;height:22px;border-radius:11px;background:#DBE5F1;overflow:hidden\"><div style=\"width:713px;height:100%;border-radius:11px;background:#ED9A12\"></div></div><b style=\"flex:1;text-align:right;font:600 34px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">$103,000</b></div><div id=\"st-r4\" class=\"px-card px-pre\" style=\"height:66px;display:flex;align-items:center;gap:28px;padding:0 28px\"><div style=\"flex:none;width:330px;display:flex;flex-direction:column;gap:4px\"><span style=\"font:600 30px/1.1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#0B1F3B\">All three together</span></div><div style=\"flex:none;width:900px;height:22px;border-radius:11px;background:#DBE5F1;overflow:hidden\"><div style=\"width:27px;height:100%;border-radius:11px;background:#DE4468\"></div></div><b style=\"flex:1;text-align:right;font:600 34px/1 'Outfit',sans-serif;font-family:'Outfit',sans-serif;color:#C2304F\">&#8722;$4,000</b></div></div>",
+     "steps": [
+      {
+       "sel": "#st-r0",
+       "do": "in",
+       "at": "pre-tax surplus was $130,000"
+      },
+      {
+       "sel": "#st-r1",
+       "do": "in",
+       "at": "falls to about $61,000"
+      },
+      {
+       "sel": "#st-r2",
+       "do": "in",
+       "at": "falls to about $92,000"
+      },
+      {
+       "sel": "#st-r3",
+       "do": "in",
+       "at": "falls to about $103,000"
+      },
+      {
+       "sel": "#st-r4",
+       "do": "in",
+       "at": "loss of about $4,000"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "That is the point of sensitivity",
+     "icon": "alert",
+     "text": "Test *your project's* actual risks, not a universal benchmark."
+    }
+   ]
+  },
+  {
+   "at": "When you review your assumptions",
+   "kicker": "Label your inputs",
+   "headline": "Documented, indicative, *unresolved*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      140
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "title": "Documented",
+       "desc": "Written quotes, signed terms",
+       "icon": "check",
+       "hue": "green",
+       "at": "The first is documented"
+      },
+      {
+       "title": "Indicative",
+       "desc": "Estimates and allowances",
+       "icon": "chart",
+       "hue": "amber",
+       "at": "The second is indicative"
+      },
+      {
+       "title": "Unresolved",
+       "desc": "Planning, engineering, funding",
+       "icon": "help",
+       "hue": "rose",
+       "at": "The third is unresolved"
+      }
+     ],
+     "style": "accent"
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      210,
+      1100,
+      130
+     ],
+     "at": "Each uncertain item should",
+     "icon": "help",
+     "hue": "blue",
+     "kicker": "For each uncertain item",
+     "title": "What, by whom, by when?"
+    },
+    {
+     "type": "callout",
+     "at": "A transparent feasibility",
+     "icon": "check",
+     "text": "*Transparent* beats a polished spreadsheet that hides gaps."
+    }
+   ]
+  },
+  {
+   "at": "Let's now put this into practice",
+   "kicker": "In the platform",
+   "headline": "Save it in *Proptix*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Let's now put this into practice",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "Property",
+       "icon": "home"
+      },
+      {
+       "text": "Feasibility",
+       "icon": "chart"
+      },
+      {
+       "text": "Next Actions",
+       "icon": "calendar"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Priority property",
+         "value": "Example property 1",
+         "icon": "flag",
+         "hue": "rose"
+        },
+        {
+         "kicker": "Feasibility",
+         "value": "To complete",
+         "icon": "chart",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example property 1",
+         "Agent called on Day 5"
+        ]
+       ]
+      },
+      {
+       "title": "Example property 1",
+       "icon": "home",
+       "rows": [
+        [
+         "Day 4 assessment",
+         "Proceed to feasibility"
+        ],
+        [
+         "Agent notes",
+         "Saved on Day 5"
+        ]
+       ]
+      },
+      {
+       "title": "Feasibility: example",
+       "icon": "chart",
+       "rows": [
+        [
+         "Purchase and transaction costs",
+         "Example estimate"
+        ],
+        [
+         "Project costs and contingency",
+         "Indicative"
+        ],
+        [
+         "Holding and finance",
+         "Indicative"
+        ],
+        [
+         "Exit assumption",
+         "Example range"
+        ]
+       ]
+      },
+      {
+       "title": "Next Actions",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Verify the works budget",
+         "Builder, due Friday"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 2,
+       "at": "Open the relevant saved property"
+      },
+      {
+       "nav": 3,
+       "at": "access the appropriate feasibility tool"
+      },
+      {
+       "row": 0,
+       "at": "Enter your purchase price assumption",
+       "tag": {
+        "text": "Entered",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 1,
+       "at": "project costs",
+       "tag": {
+        "text": "Entered",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 2,
+       "at": "holding and finance allowances",
+       "tag": {
+        "text": "Entered",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 3,
+       "at": "your exit assumption",
+       "tag": {
+        "text": "Entered",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "nav": 4,
+       "at": "Finally record one next action"
+      },
+      {
+       "row": 0,
+       "at": "the person who can help verify",
+       "tag": {
+        "text": "Dated",
+        "hue": "green",
+        "icon": "calendar"
+       }
+      }
+     ]
+    },
+    {
+     "type": "modal",
+     "theme": "navy",
+     "at": "Save the feasibility and document",
+     "closeAt": "Finally record one next action",
+     "kicker": "Preliminary status",
+     "title": "Proceed, hold or *reject*",
+     "chips": [
+      {
+       "text": "Proceed: keep checking, not buy now",
+       "at": "Proceed means continue"
+      },
+      {
+       "text": "Hold: information missing",
+       "at": "Hold means important"
+      },
+      {
+       "text": "Reject: no longer fits",
+       "at": "Reject means the opportunity"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "To complete Day 6",
+   "title": [
+    "Day 6,",
+    "complete."
+   ],
+   "titleAt": "To complete Day 6",
+   "checklist": [
+    {
+     "text": "The right feasibility chosen.",
+     "tickAt": "you have chosen an appropriate feasibility"
+    },
+    {
+     "text": "Costs, holding and exit entered.",
+     "tickAt": "entered acquisition and project costs"
+    },
+    {
+     "text": "Estimates labelled, downside tested.",
+     "tickAt": "Make sure your major estimates"
+    },
+    {
+     "text": "Saved in Proptix, decision recorded.",
+     "tickAt": "You should also have a clear"
+    }
+   ],
+   "upNext": {
+    "at": "Tomorrow in Day 7",
+    "lesson": "Day 07",
+    "title": "Review your week",
+    "line": "What moved forward, the blockers, and a 30-day target.",
+    "cta": "Continue to Day 7"
+   },
+   "closing": {
+    "at": "There is no requirement",
+    "lines": [
+     "An informed rejection is still progress.",
+     "Evidence-led action, *not a rushed purchase.*"
+    ],
+    "lines2At": "The goal of the seven-day cycle"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · Day 06 complete",
+   "next": "Next: Day 07, Review your week",
+   "hold": 6
+  }
+ ]
+}

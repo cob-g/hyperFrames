@@ -1,0 +1,32 @@
+{
+  "transcript": "assets/transcript.json",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "duration": 8,
+  "defaults": {
+    "anchor": "lower"
+  },
+  "phrases": [
+    {
+      "text": "I *tested* 100 plus / Claude Code skills."
+    },
+    {
+      "text": "Most of them, / no *business* / actually needs.",
+      "hero": "business"
+    },
+    {
+      "text": "They're cool, / but *pointless.*",
+      "anchor": {
+        "x": 0.66,
+        "y": 0.42,
+        "align": "left"
+      }
+    }
+  ],
+  "style": {
+    "scrim": 0.38
+  }
+}

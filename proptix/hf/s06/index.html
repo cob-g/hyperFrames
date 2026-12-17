@@ -1,0 +1,206 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S06 Orbit</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  #headline { left: 192px; top: 128px; width: 1500px; font: 500 64px/1.12 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+  #ringSvg { position: absolute; left: 0; top: 0; }
+  #core { position: absolute; left: 760px; top: 560px; width: 400px; text-align: center; font: 800 88px/1 var(--sans); letter-spacing: -.04em; color: var(--white); text-shadow: 0 0 40px rgba(132, 84, 192, .9); }
+  .sat { position: absolute; width: 0; height: 0; }
+  .sat .d { position: absolute; left: -50px; top: -50px; width: 100px; height: 100px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 40% 35%, #3a4fa0, #17275a 70%); border: 3px solid rgba(185, 154, 240, .8); box-shadow: 0 0 36px rgba(132, 84, 192, .6); }
+  .sat .l { position: absolute; left: -220px; width: 440px; top: 60px; text-align: center; font: 600 40px/1 var(--sans); white-space: nowrap; }
+  .sat.up .l { top: -108px; }
+  .bubble { left: 1000px; top: 170px; }
+
+  .chip6 { position: absolute; display: flex; align-items: center; gap: 20px; padding: 24px 34px; border-radius: 26px; }
+  #res { left: 192px; top: 330px; width: 600px; flex-direction: column; align-items: flex-start; }
+  #res .bar { width: 520px; height: 18px; border-radius: 9px; background: rgba(169, 179, 204, .3); overflow: hidden; }
+  #res .bar b { display: block; height: 100%; width: 0; background: var(--mist); border-radius: 9px; }
+  #part { left: 192px; top: 560px; background: rgba(132, 84, 192, .55); border: 2px solid var(--violet-ink); box-shadow: 0 0 50px rgba(132, 84, 192, .6); }
+
+  /* fork */
+  #fork { position: absolute; inset: 0; }
+  #forkSvg path { fill: none; stroke: var(--violet-ink); stroke-width: 5; stroke-linecap: round; }
+  .fn { position: absolute; box-sizing: border-box; display: flex; align-items: center; padding: 0 34px; }
+  .fq { font: 500 44px/1.1 var(--sans); width: 520px; height: 130px; border-radius: 24px; }
+  .fr { font: 800 50px/1.05 var(--sans); letter-spacing: -.02em; width: 480px; height: 150px; border-radius: 26px; }
+  #you6 { left: 196px; top: 470px; width: 140px; height: 140px; border-radius: 50%; justify-content: center; font: 800 44px/1 var(--sans); padding: 0; background: var(--violet); box-shadow: 0 0 60px rgba(132, 84, 192, .6); }
+  .mini6 { position: absolute; display: flex; align-items: center; gap: 14px; padding: 16px 26px; border-radius: 40px; font: 500 38px/1 var(--sans); }
+  .mini6 i { width: 16px; height: 16px; border-radius: 50%; background: var(--violet-ink); }
+  .stg { display: inline-flex; gap: 10px; margin-left: 8px; }
+  .stg b { width: 18px; height: 18px; border-radius: 50%; background: rgba(169, 179, 204, .4); }
+
+  /* modules vs the next step */
+  .mb { position: absolute; top: 700px; width: 92px; height: 92px; border-radius: 18px; border: 4px solid rgba(169, 179, 204, .7); box-sizing: border-box; }
+  .mb svg { position: absolute; left: 10px; top: 10px; opacity: 0; }
+  #modLab { left: 300px; top: 630px; font: 500 38px/1 var(--sans); color: var(--mist); }
+  #arrow { position: absolute; left: 260px; top: 300px; width: 1400px; height: 220px; transform-origin: 50% 50%; }
+  #arrow .t { position: absolute; left: 40px; top: 0; font: 800 64px/1 var(--sans); letter-spacing: -.03em; }
+</style>
+</head>
+<body>
+<div class="stage" id="s06" data-composition-id="s06" data-start="0" data-duration="35.9333" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate"><video id="v-d15" src="media/desk-D15.mp4" data-start="11.7667" data-duration="4.6" data-track-index="1" muted playsinline></video></div>
+
+  <div class="abs" id="headline"><span>Launch</span><span>and</span><span>Orbit</span><span>connect;</span><span>your</span><span class="em">property</span><span class="em">work</span><span class="em">continues</span><span class="em">throughout.</span></div>
+
+  <!-- the Orbit ring and its five satellites -->
+  <div id="orbit" class="fill">
+    <svg id="ringSvg" width="1920" height="1080" viewBox="0 0 1920 1080">
+      <ellipse cx="960" cy="640" rx="600" ry="214" fill="none" stroke="rgba(185,154,240,.18)" stroke-width="2"/>
+      <ellipse id="ring" cx="960" cy="640" rx="560" ry="190" fill="none" stroke="#b99af0" stroke-width="5"/>
+      <g id="spokes" stroke="#b99af0" stroke-width="3" stroke-dasharray="5 10" opacity="0"></g>
+      <circle id="comet" r="12" fill="#f4f6fb" opacity="0" style="filter:drop-shadow(0 0 10px #b99af0)"/>
+    </svg>
+    <div id="core" style="opacity:0">Orbit</div>
+    <div class="sat up" id="sa2" style="opacity:0"><div class="d"><svg width="46" height="46" viewBox="0 0 100 100"><circle cx="50" cy="50" r="18" fill="#ff7a4d"/><circle cx="50" cy="50" r="36" fill="none" stroke="#f4f6fb" stroke-width="7"/></svg></div><div class="l">Live sessions</div></div>
+    <div class="sat up" id="sa3" style="opacity:0"><div class="d"><svg width="46" height="46" viewBox="0 0 100 100"><path d="m18 54 20 20 44-48" fill="none" stroke="#f4f6fb" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="l">Accountability</div></div>
+    <div class="sat" id="sa1" style="opacity:0"><div class="d"><svg width="46" height="46" viewBox="0 0 100 100"><path d="M12 22 Q50 8 50 26 Q50 8 88 22 V82 Q50 70 50 86 Q50 70 12 82 Z" fill="none" stroke="#f4f6fb" stroke-width="7" stroke-linejoin="round"/></svg></div><div class="l">Learning</div></div>
+    <div class="sat" id="sa4" style="opacity:0"><div class="d"><svg width="48" height="48" viewBox="0 0 100 100"><path d="M10 20 H62 V58 H32 L18 70 V58 H10 Z" fill="#b99af0"/><path d="M44 48 H90 V82 H82 V92 L70 82 H44 Z" fill="none" stroke="#f4f6fb" stroke-width="7" stroke-linejoin="round"/></svg></div><div class="l">Coaching</div></div>
+    <div class="sat" id="sa5" style="opacity:0"><div class="d"><svg width="46" height="46" viewBox="0 0 100 100"><path d="M14 46 L50 14 L86 46 V88 H14 Z" fill="none" stroke="#f4f6fb" stroke-width="9" stroke-linejoin="round"/></svg></div><div class="l">Property decisions</div></div>
+  </div>
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+
+  <!-- desk: you do not need to finish every resource -->
+  <div class="chip6 glass" id="res" style="opacity:0"><span class="label">Resources</span><div class="bar"><b id="resBar"></b></div></div>
+  <div class="chip6" id="part" style="opacity:0"><svg width="44" height="44" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#f4f6fb"/><path d="m28 52 15 15 30-34" fill="none" stroke="#8454c0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="label" style="font-weight:800">Participate</span></div>
+
+  <!-- fork: more opportunities / a live property -->
+  <div id="fork" style="opacity:0">
+    <svg id="forkSvg" class="abs" style="left:0;top:0" width="1920" height="1080" viewBox="0 0 1920 1080">
+      <path id="fp1" d="M336 520 C430 420 470 315 610 315"/><path id="fp2" d="M1130 315 L1230 315"/>
+      <path id="fp3" d="M336 560 C430 660 470 765 610 765"/><path id="fp4" d="M1130 765 L1230 765"/>
+    </svg>
+    <div class="fn" id="you6">You</div>
+    <div class="fn fq glass" id="q1" style="left:610px;top:250px;opacity:0">Need more opportunities?</div>
+    <div class="fn fr glass" id="r1" style="left:1240px;top:240px;opacity:0">7-day deal cycle</div>
+    <div class="mini6 glass" id="m1a" style="left:1240px;top:410px;opacity:0"><i></i>Sourcing</div>
+    <div class="mini6 glass" id="m1b" style="left:1500px;top:410px;opacity:0"><i></i>Analysis</div>
+    <div class="fn fq glass" id="q2" style="left:610px;top:700px;opacity:0">Have a live property?</div>
+    <div class="fn fr glass" id="r2" style="left:1240px;top:690px;opacity:0">Execution resources</div>
+    <div class="mini6 glass" id="m2a" style="left:1240px;top:860px;opacity:0"><i></i>Matched to its stage<span class="stg"><b></b><b></b><b id="stOn"></b><b></b></span></div>
+  </div>
+
+  <!-- not how many modules you can tick off -->
+  <div id="mods" class="fill" style="opacity:0">
+    <div class="abs" id="modLab">Modules</div>
+    <div id="boxes"></div>
+    <div id="arrow" style="opacity:0"><div class="t">Next evidence-based step</div>
+      <svg class="abs" style="left:0;top:90px" width="1400" height="130" viewBox="0 0 1400 130"><path id="arPath" d="M40 65 H1300" stroke="#b99af0" stroke-width="16" stroke-linecap="round"/><path id="arHead" d="M1240 15 L1330 65 L1240 115" fill="none" stroke="#b99af0" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  </div>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s06", O = 205.0667, D = 35.9333;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  // ---- headline, then the ring forms on "Orbit"
+  gsap.set("#headline span", { opacity: 0 });
+  tl.fromTo("#headline span", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.32, ease: "power3.out", stagger: 0.06, immediateRender: false }, 0.12);
+  tl.to("#headline", { opacity: 0, y: -40, duration: 0.4, ease: "power2.in" }, h(K.p6_week) - 0.2);
+  const ring = document.getElementById("ring"), RL = ring.getTotalLength();
+  gsap.set(ring, { strokeDasharray: RL + " " + (RL + 40), strokeDashoffset: RL });
+  const ob = h(K.p6_orbit);
+  tl.to(ring, { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut" }, ob);
+  tl.fromTo("#core", { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(1.6)" }, ob);
+  // satellites ride the ellipse; their angle drifts slowly (seekable proxy)
+  const sats = [["#sa1", 200, K.p6_learning], ["#sa2", 248, K.p6_live], ["#sa3", 292, K.p6_accountability], ["#sa4", 340, K.p6_coaching], ["#sa5", 90, K.p6_property]];
+  const drift = { a: 0 };
+  const place = () => sats.forEach(([s, a0]) => {
+    const a = (a0 + drift.a) * Math.PI / 180, x = 960 + 560 * Math.cos(a), y = 640 + 190 * Math.sin(a);
+    const depth = 0.86 + 0.14 * (Math.sin(a) + 1) / 2;
+    gsap.set(s, { x: x, y: y, scale: depth });
+  });
+  place();
+  tl.fromTo(drift, { a: 0 }, { a: 14, duration: 11.3, ease: "sine.inOut", onUpdate: place, immediateRender: false }, ob);
+  sats.forEach(([s, a0, w]) => tl.fromTo(s + " .d", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.37, ease: "back.out(1.8)", immediateRender: false }, h(w)));
+  sats.forEach(([s, a0, w]) => { tl.set(s, { opacity: 1 }, h(w)); P.slide(tl, s + " .l", h(w) + 0.06, 0, 16, "power2.out"); });
+  // "week after week": a light travels round the ring
+  const cm = { v: 0 };
+  // the ring is the ellipse (960, 640, 560, 190); its path starts at angle 0 and runs clockwise
+  const cplace = () => { const a = (cm.v % 1) * 2 * Math.PI; gsap.set("#comet", { attr: { cx: 960 + 560 * Math.cos(a), cy: 640 + 190 * Math.sin(a) } }); };
+  tl.set("#comet", { opacity: 1 }, h(K.p6_week));
+  tl.fromTo(cm, { v: 0 }, { v: 1.5, duration: 1.4, ease: "power1.inOut", onUpdate: cplace, immediateRender: false }, h(K.p6_week));
+  tl.to("#comet", { opacity: 0, duration: 0.2 }, h(K.p6_week) + 1.4);
+  // "come together": spokes to the core
+  const sp = document.getElementById("spokes");
+  sats.forEach(([s, a0]) => { const a = (a0 + 14) * Math.PI / 180; const l = document.createElementNS("http://www.w3.org/2000/svg", "line");
+    l.setAttribute("x1", 960 + 560 * Math.cos(a)); l.setAttribute("y1", 640 + 190 * Math.sin(a)); l.setAttribute("x2", 960); l.setAttribute("y2", 600); sp.appendChild(l); });
+  const ct = h(K.p6_together);
+  tl.to("#spokes", { opacity: 1, duration: 0.35 }, ct);
+  tl.fromTo("#core", { scale: 1 }, { keyframes: [{ scale: 1.18, duration: 0.14 }, { scale: 1, duration: 0.4, ease: "power2.out" }] }, ct + 0.1);
+  // bubble in the pause before "You do not need to finish every resource"
+  P.bubble(tl, document.getElementById("bub"), "Must I finish everything first?", g(214.95), null);
+  const c1 = g(216.8333);
+  tl.set(["#orbit", "#bub"], { opacity: 0 }, c1);
+
+  // ---- desk: you can participate before you finish
+  P.pop(tl, "#res", h(K.p6_every));
+  tl.to("#resBar", { width: "30%", duration: 0.8, ease: "power2.out" }, h(K.p6_every) + 0.2);
+  P.pop(tl, "#part", h(K.p6_participate), { from: { scale: 0.5 } });
+  tl.fromTo("#part", { boxShadow: "0 0 50px rgba(132,84,192,.6)" }, { boxShadow: "0 0 90px rgba(132,84,192,1)", duration: 0.5, yoyo: true, repeat: 3, ease: "sine.inOut", immediateRender: false }, h(K.p6_participate) + 0.4);
+
+  // ---- fork
+  const c2 = g(221.4333);
+  tl.set(["#res", "#part"], { opacity: 0 }, c2);
+  tl.set("#fork", { opacity: 1 }, c2);
+  tl.fromTo("#you6", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }, c2);
+  ["#fp1", "#fp2", "#fp3", "#fp4"].forEach((s) => { const L = document.querySelector(s).getTotalLength(); gsap.set(s, { strokeDasharray: L + " " + (L + 40), strokeDashoffset: L }); });
+  const draw = (s, t) => tl.to(s, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, t);
+  const q1 = h(K.p6_more);
+  draw("#fp1", q1 - 0.3); P.pop(tl, "#q1", q1);
+  draw("#fp2", h(K.p6_7day) - 0.2); P.pop(tl, "#r1", h(K.p6_7day));
+  P.pop(tl, "#m1a", h(K.p6_sourcing)); P.pop(tl, "#m1b", h(K.p6_analysis));
+  const q2 = h(K.p6_live2) - 0.3;
+  tl.to(["#q1", "#r1", "#m1a", "#m1b", "#fp1", "#fp2"], { opacity: 0.38, duration: 0.4 }, q2 - 0.1);
+  draw("#fp3", q2 - 0.3); P.pop(tl, "#q2", q2);
+  draw("#fp4", h(K.p6_execution) - 0.2); P.pop(tl, "#r2", h(K.p6_execution));
+  P.pop(tl, "#m2a", h(K.p6_stage));
+  tl.to("#stOn", { background: "#b99af0", scale: 1.3, duration: 0.25 }, h(K.p6_stage) + 0.35);
+  tl.fromTo("#fork", { y: 50, scale: 1 }, { y: 50, scale: 1.02, duration: q2 - c2 - 0.4, ease: "power1.inOut" }, c2);
+  tl.to("#fork", { y: -60, duration: 0.8, ease: "power3.inOut" }, q2 - 0.4);
+
+  // ---- tick boxes vs the next evidence-based step
+  const c3 = g(233.9);
+  tl.set("#fork", { opacity: 0 }, c3);
+  tl.set("#mods", { opacity: 1 }, c3);
+  const bx = document.getElementById("boxes");
+  for (let i = 0; i < 10; i++) {
+    const b = document.createElement("div"); b.className = "mb"; b.id = "mb" + i; b.style.left = (300 + i * 132) + "px";
+    b.innerHTML = '<svg width="64" height="64" viewBox="0 0 100 100"><path d="m18 54 20 20 44-48" fill="none" stroke="#a9b3cc" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    bx.appendChild(b);
+  }
+  P.slide(tl, "#modLab", c3, -30, 0);
+  tl.fromTo(".mb", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(1.6)", stagger: 0.05 }, c3 + 0.05);
+  for (let i = 0; i < 7; i++) tl.to("#mb" + i + " svg", { opacity: 1, duration: 0.08 }, c3 + 0.9 + i * 0.32);
+  const nx = h(K.p6_next);
+  tl.set("#arrow", { opacity: 1 }, nx);
+  P.slide(tl, "#arrow .t", nx, -60, 0, "expo.out");
+  tl.fromTo("#arPath", { strokeDasharray: "1260 1300", strokeDashoffset: 1260 }, { strokeDashoffset: 0, duration: 0.6, ease: "power3.out" }, nx);
+  tl.fromTo("#arHead", { opacity: 0, x: -60 }, { opacity: 1, x: 0, duration: 0.3, ease: "power3.out" }, nx + 0.45);
+  const nt = h(K.p6_not);
+  tl.to(".mb, #modLab", { opacity: 0, y: 60, duration: 0.45, ease: "power2.in", stagger: 0.04 }, nt);
+  tl.to("#arrow", { y: 150, scale: 1.08, duration: 0.8, ease: "power3.inOut" }, h(K.p6_modules));
+  tl.fromTo("#arrow", { x: 0 }, { x: 30, duration: 0.5, ease: "power2.inOut", yoyo: true, repeat: 1, immediateRender: false }, h(K.p6_tick));
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

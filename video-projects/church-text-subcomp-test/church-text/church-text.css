@@ -1,0 +1,78 @@
+/* church-text-effect: the look. The builder writes the project tokens (--ct-*) on .ct-root.
+   Words keep their final layout from frame 0 (opacity only), so nothing reflows while a phrase
+   builds. See ../SKILL.md and ../references/type-and-layout.md. */
+
+@font-face {
+  font-family: "CT Sans";
+  src: url("fonts/Inter-VF.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: block;
+}
+@font-face {
+  font-family: "CT Serif";
+  src: url("fonts/Newsreader-Italic-VF.ttf") format("truetype");
+  font-style: italic;
+  font-weight: 200 800;
+  font-display: block;
+}
+
+.ct-stage { position: relative; overflow: hidden; background: #000; }
+.ct-video-wrap { position: absolute; inset: 0; overflow: hidden; }
+.ct-video-wrap video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.ct-scrim { position: absolute; pointer-events: none; opacity: 0; }
+
+.ct-root {
+  position: absolute; inset: 0; pointer-events: none;
+  -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision;
+  font-kerning: normal; font-optical-sizing: auto;
+}
+
+/* A phrase is positioned by the builder (left/right/top/width) and hidden until its first box. */
+.ct-phrase { position: absolute; opacity: 0; will-change: transform, opacity; }
+.ct-align-center { text-align: center; }
+.ct-align-left { text-align: left; }
+.ct-align-right { text-align: right; }
+
+/* The line carries the sans size too: the spaces between words are set in it. */
+.ct-line {
+  display: block; white-space: nowrap;
+  height: var(--ct-pitch); line-height: var(--ct-pitch);
+  font-family: "CT Sans", "Helvetica Neue", Arial, sans-serif;
+  font-weight: var(--ct-weight); font-size: var(--ct-size); letter-spacing: -0.022em;
+}
+
+/* One word. Padding makes the box a little larger than the glyphs; the matching negative
+   margin keeps word spacing exactly as if there were no box. */
+.ct-w {
+  display: inline-block; position: relative; vertical-align: baseline;
+  line-height: 1; padding: 0.07em 0.09em 0.11em; margin: 0 -0.09em;
+  opacity: 0; color: var(--ct-ink); background-color: rgba(255, 255, 255, 0);
+  font-family: "CT Sans", "Helvetica Neue", Arial, sans-serif;
+  font-weight: var(--ct-weight); font-size: var(--ct-size);
+  letter-spacing: -0.022em;
+  text-shadow: var(--ct-shadow);
+}
+/* Emphasis: the italic serif the speaker leans on. */
+.ct-w.ct-em {
+  font-family: "CT Serif", Georgia, serif; font-style: italic; font-weight: 400;
+  font-size: var(--ct-serif); letter-spacing: -0.008em;
+}
+/* Scripture reference or small label under a block. */
+.ct-w.ct-ref {
+  font-weight: 600; font-size: calc(var(--ct-size) * 0.4);
+  letter-spacing: 0.16em; text-transform: uppercase;
+}
+.ct-refline { height: calc(var(--ct-pitch) * 0.72); line-height: calc(var(--ct-pitch) * 0.72); }
+
+/* Staircase: one run of words, each starting where the last ended, one step lower. */
+.ct-stairs .ct-line { height: auto; }
+.ct-stairs .ct-w { margin-right: calc(-0.09em + 0.05em); }
+
+/* The surviving keyword, large. Positioned by the builder; flown in by the runtime. */
+.ct-hero { position: absolute; opacity: 0; text-align: center; will-change: transform, filter, opacity; }
+.ct-hero .ct-w {
+  font-family: "CT Serif", Georgia, serif; font-style: italic; font-weight: 400;
+  font-size: var(--ct-hero); letter-spacing: -0.01em;
+  line-height: 0.95; padding: 0.03em 0.1em 0.08em; margin: 0;
+}

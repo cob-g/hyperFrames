@@ -1,0 +1,199 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S01 Welcome</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  .card2 { position: absolute; top: 410px; width: 600px; height: 250px; display: flex; align-items: center; gap: 34px; padding: 0 44px; box-sizing: border-box; }
+  #cardA { left: 300px; } #cardB { left: 1020px; }
+  #same { left: 760px; top: 340px; width: 400px; height: 400px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; }
+  #same .ring { width: 220px; height: 220px; border-radius: 50%; border: 10px solid var(--violet); box-shadow: 0 0 80px rgba(132, 84, 192, .55), inset 0 0 40px rgba(132, 84, 192, .35); display: flex; align-items: center; justify-content: center; }
+  #same .ring i { width: 70px; height: 70px; border-radius: 50%; background: var(--violet-ink); }
+  #clarityHead { left: 0; right: 0; top: 230px; text-align: center; }
+  .ic { position: absolute; top: 360px; width: 400px; display: flex; flex-direction: column; align-items: center; gap: 40px; }
+  .ic .label { text-align: center; }
+  #ic1 { left: 360px; } #ic2 { left: 760px; } #ic3 { left: 1160px; }
+  .pv { position: absolute; left: 320px; top: 180px; width: 1280px; height: 720px; border-radius: 30px; overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #182c62, #0b1636 75%);
+    border: 3px solid rgba(185, 154, 240, .5); box-shadow: 0 30px 90px rgba(0, 0, 0, .6); }
+  .pv .tag { position: absolute; left: 40px; top: 36px; display: flex; gap: 16px; align-items: center; }
+  .pv .tag .n { font: 800 36px/1 var(--sans); color: #0a1430; background: var(--violet-ink); border-radius: 10px; padding: 8px 12px; }
+  .pv .tag .t { font: 500 44px/1 var(--sans); }
+  #pv1 .shot { position: absolute; left: 90px; top: 190px; width: 620px; height: 349px; border-radius: 16px; background: url(media/explorer-map.jpg) center/cover; transform: perspective(1200px) rotateY(18deg) rotateX(6deg); box-shadow: 0 30px 60px rgba(0, 0, 0, .5); }
+  #pv1 .mini { position: absolute; left: 820px; width: 360px; height: 120px; display: flex; align-items: center; justify-content: center; }
+  .loopring { position: absolute; left: 340px; top: 150px; width: 600px; height: 500px; }
+  .loopring .blk { position: absolute; width: 230px; height: 96px; display: flex; align-items: center; justify-content: center; }
+  #pv3 .ss { position: absolute; left: 250px; top: 150px; width: 780px; height: 480px; padding: 34px 40px; box-sizing: border-box; }
+  #pv3 .ss .row { display: flex; align-items: center; gap: 24px; height: 62px; }
+  #pv3 .ss .row .bar { height: 18px; border-radius: 9px; background: rgba(185, 154, 240, .55); }
+  .pfcard { position: absolute; top: 250px; height: 580px; padding: 40px 44px; box-sizing: border-box; display: flex; flex-direction: column; gap: 26px; }
+  #profile { left: 250px; width: 560px; }
+  #form { left: 980px; width: 690px; }
+  .pfrow { display: flex; align-items: center; gap: 22px; height: 76px; }
+  .pfrow .lab { width: 210px; font: 500 36px/1 var(--sans); color: var(--mist); }
+  .pfrow .val { height: 26px; border-radius: 13px; background: var(--violet-ink); }
+  .pfrow .field { flex: 1; height: 60px; border-radius: 14px; border: 2.5px dashed rgba(169, 179, 204, .55); position: relative; overflow: hidden; }
+  .pfrow .field .val { position: absolute; left: 18px; top: 17px; transform-origin: 0 50%; }
+  #formTag { left: 1314px; top: 862px; }
+  .fly { position: absolute; height: 26px; border-radius: 13px; background: var(--violet-ink); }
+</style>
+</head>
+<body>
+<div class="stage" id="s01" data-composition-id="s01" data-start="0" data-duration="36.6667" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <!-- plates (track 1, sequential) -->
+  <div class="plate"><video id="v-desk-D1" src="media/desk-D1.mp4" data-start="0" data-duration="5.1" data-track-index="1" muted playsinline></video></div>
+  <div class="plate" id="demoWrap" style="filter:brightness(.5) saturate(.85) blur(3px)"><video id="v-demo-one" src="media/demo-one.mp4" data-start="5.1" data-duration="7.5667" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-desk-D2" src="media/desk-D2.mp4" data-start="18.8" data-duration="1.63" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-desk-D3" src="media/desk-D3.mp4" data-start="21.5" data-duration="1.35" data-media-start="0.1" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-desk-D4" src="media/desk-D4.mp4" data-start="23.9" data-duration="1.85" data-media-start="0.1" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-desk-D5" src="media/desk-D5.mp4" data-start="26.8333" data-duration="2.0667" data-media-start="0.0833" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-desk-D6" src="media/desk-D6.mp4" data-start="32.6" data-duration="4.0667" data-media-start="0.1" data-track-index="1" muted playsinline></video></div>
+
+  <!-- cards over real Proptix footage -->
+  <div class="abs glass card2" id="cardA" style="opacity:0">
+    <svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#b99af0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18h76L60 52v26l-20 10V52z"/></svg>
+    <div class="label">First pipeline</div></div>
+  <div class="abs glass card2" id="cardB" style="opacity:0">
+    <svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#b99af0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 48 44 22l30 26v34H14z"/><circle cx="66" cy="66" r="14" fill="#12214a"/><path d="m76 76 12 12"/></svg>
+    <div class="label">Existing opportunity</div></div>
+  <div class="abs" id="same" style="opacity:0"><div class="ring"><i></i></div><div class="label">Same goal</div></div>
+
+  <!-- clarity on: three icons -->
+  <div id="iconsBeat" class="fill" style="opacity:0">
+    <div class="abs kicker" id="clarityHead">Clarity on</div>
+    <div class="ic" id="ic1"><div class="icon-disc"><svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#b99af0" stroke-width="7" stroke-linejoin="round"><circle cx="50" cy="50" r="38"/><path d="M50 22 60 50 50 78 40 50z" fill="#b99af0"/></svg></div><div class="label">Direction</div></div>
+    <div class="ic" id="ic2"><div class="icon-disc"><svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#b99af0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M50 90V40M50 40 26 22M50 40l24-18M18 30l8-8 8 8M66 22l8 0 0 8" /></svg></div><div class="label">Next decision</div></div>
+    <div class="ic" id="ic3"><div class="icon-disc"><svg width="120" height="120" viewBox="0 0 100 100" fill="none" stroke="#b99af0" stroke-width="7"><circle cx="50" cy="50" r="36"/><circle cx="50" cy="50" r="16"/><path d="M50 14v20M50 66v20M14 50h20M66 50h20"/></svg></div><div class="label">Support</div></div>
+  </div>
+
+  <!-- three one-second previews (scenes 04, 09, 11) -->
+  <div class="pv" id="pv1" style="opacity:0"><div class="tag"><span class="n">04</span><span class="t">How it works</span></div>
+    <div class="shot"></div>
+    <svg class="abs" style="left:0;top:0" width="1280" height="720"><path id="pvline" d="M700 300 C 760 300, 780 250, 830 250 M700 420 C 760 420, 780 470, 830 470" stroke="#8454c0" stroke-width="6" fill="none" stroke-linecap="round"/></svg>
+    <div class="mini glass" style="top:190px"><span class="label">Learning</span></div>
+    <div class="mini glass" style="top:410px"><span class="label">Coaching</span></div></div>
+  <div class="pv" id="pv2" style="opacity:0"><div class="tag"><span class="n">09</span><span class="t">What we expect</span></div>
+    <div class="loopring">
+      <svg class="abs" width="600" height="500"><ellipse cx="300" cy="250" rx="250" ry="190" stroke="rgba(185,154,240,.45)" stroke-width="5" fill="none"/></svg>
+      <div class="blk glass" style="left:185px;top:10px"><span class="label">Action</span></div>
+      <div class="blk glass" style="left:420px;top:200px"><span class="label">Research</span></div>
+      <div class="blk glass" style="left:185px;top:390px"><span class="label">Session</span></div>
+      <div class="blk glass" style="left:-50px;top:200px"><span class="label">Review</span></div>
+      <div class="abs" id="pulse" style="left:290px;top:50px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 0 30px 10px rgba(185,154,240,.8)"></div>
+    </div></div>
+  <div class="pv" id="pv3" style="opacity:0"><div class="tag"><span class="n">11</span><span class="t">Your first action</span></div>
+    <div class="ss glass"><div class="label" style="margin-bottom:18px">Situation &amp; Strategy</div>
+      <div class="row"><span class="label-s" style="width:250px">Experience</span><span class="bar" style="width:300px"></span></div>
+      <div class="row"><span class="label-s" style="width:250px">Strategy</span><span class="bar" style="width:220px"></span></div>
+      <div class="row"><span class="label-s" style="width:250px">Goals</span><span class="bar" style="width:340px"></span></div>
+      <div class="row"><span class="label-s" style="width:250px">Markets</span><span class="bar" style="width:180px"></span></div>
+    </div>
+    <div class="abs illustration-tag" style="left:860px;top:650px;padding:4px 12px">Illustration</div></div>
+
+  <!-- start from zero: a blank form fills itself from an existing profile -->
+  <div id="formBeat" class="fill" style="opacity:0">
+    <div class="pfcard glass" id="profile">
+      <div style="display:flex;align-items:center;gap:22px"><svg width="80" height="80" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#12214a" stroke="#b99af0" stroke-width="5"/><circle cx="50" cy="40" r="15" fill="#b99af0"/><path d="M24 80c4-16 14-22 26-22s22 6 26 22" fill="#b99af0"/></svg><span class="label">Your profile</span></div>
+      <div class="pfrow"><span class="lab">Strategy</span><span class="val" style="width:200px"></span></div>
+      <div class="pfrow"><span class="lab">Goals</span><span class="val" style="width:150px"></span></div>
+      <div class="pfrow"><span class="lab">Experience</span><span class="val" style="width:230px"></span></div>
+      <div class="pfrow"><span class="lab">Capital</span><span class="val" style="width:120px"></span></div>
+    </div>
+    <div class="pfcard glass" id="form">
+      <span class="label" style="height:80px;display:flex;align-items:center">Operator profile</span>
+      <div class="pfrow"><span class="lab">Strategy</span><span class="field"><span class="val" style="width:200px"></span></span></div>
+      <div class="pfrow"><span class="lab">Goals</span><span class="field"><span class="val" style="width:150px"></span></span></div>
+      <div class="pfrow"><span class="lab">Experience</span><span class="field"><span class="val" style="width:230px"></span></span></div>
+      <div class="pfrow"><span class="lab">Capital</span><span class="field"><span class="val" style="width:120px"></span></span></div>
+    </div>
+    <div class="abs illustration-tag" id="formTag">Illustration</div>
+  </div>
+
+  <!-- corner checklist (appears on "what matters next") -->
+  <div class="checklist" id="check" style="opacity:0">
+    <div class="panel glass" id="ckPanel"></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I know what Operator is for</div></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I know where my work lives</div></div>
+    <div class="row"><div class="box"><i class="fillv"></i></div><div class="txt">I've reviewed my profile</div></div>
+  </div>
+
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s01", O = 10.6, D = 36.6667;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  // Cards over real Proptix footage (15.70 to 23.25)
+  tl.fromTo("#demoWrap", { scale: 1.0 }, { scale: 1.07, duration: 7.5667, ease: "power1.inOut" }, g(15.7));
+  P.pop(tl, "#cardA", h(K.p1_first));
+  P.pop(tl, "#cardB", h(K.p1_existing));
+  tl.to("#cardA", { x: 330, scale: 0.8, opacity: 0, duration: 0.36, ease: "power3.in" }, h(K.p1_same) - 0.2);
+  tl.to("#cardB", { x: -390, scale: 0.8, opacity: 0, duration: 0.36, ease: "power3.in" }, h(K.p1_same) - 0.2);
+  P.pop(tl, "#same", h(K.p1_same) + 0.1, { from: { scale: 0.4 }, to: { ease: "back.out(1.8)" } });
+  tl.set("#same", { opacity: 0 }, g(23.2667));
+
+  // Clarity on: direction, next decision, support (23.25 to 29.40)
+  P.show(tl, "#iconsBeat", g(23.2667), g(29.4));
+  P.slide(tl, "#clarityHead", h(K.p1_clarity), 0, -24);
+  // three dim outlines arrive on the cut, then each lights up on its word
+  tl.fromTo(".ic .icon-disc", { opacity: 0, scale: 0.6 }, { opacity: 0.22, scale: 0.86, duration: 0.36, ease: "power3.out", stagger: 0.07 }, g(23.2667));
+  [["#ic1", K.p1_direction], ["#ic2", K.p1_next], ["#ic3", K.p1_support]].forEach(([s, t]) => {
+    tl.to(s + " .icon-disc", { opacity: 1, scale: 1, duration: 0.37, ease: "back.out(2.2)" }, h(t));
+    P.slide(tl, s + " .label", h(t) + 0.08, 0, 20, "power2.out");
+  });
+  tl.fromTo("#iconsBeat", { scale: 1 }, { scale: 1.04, duration: 6.15, ease: "power1.inOut" }, g(23.25));
+
+  // Preview flashes: one second each, on the words that name them
+  // each preview ends exactly where the next desk plate starts (frame grid)
+  [["#pv1", K.p1_how, 32.1], ["#pv2", K.p1_expect, 34.5], ["#pv3", K.p1_firstaction, 37.4333]].forEach(([s, t, tEnd], i) => {
+    const t0 = h(t);
+    tl.fromTo(s, { opacity: 0, scale: 0.9, filter: "blur(10px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.14, ease: "power3.out" }, t0);
+    tl.fromTo(s, { scale: 1 }, { scale: 1.035, duration: g(tEnd) - t0 - 0.14, ease: "power1.out", immediateRender: false }, t0 + 0.14);
+    tl.set(s, { opacity: 0 }, g(tEnd));
+  });
+  tl.fromTo("#pvline", { strokeDasharray: 400, strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.6, ease: "power2.out" }, h(K.p1_how) + 0.15);
+  tl.fromTo("#pulse", { x: 0, y: 0 }, { keyframes: [{ x: 230, y: 180, duration: 0.33 }, { x: 0, y: 380, duration: 0.33 }, { x: -230, y: 180, duration: 0.33 }], ease: "power1.inOut" }, h(K.p1_expect) + 0.05);
+  tl.fromTo("#pv3 .bar", { scaleX: 0, transformOrigin: "0 50%" }, { scaleX: 1, duration: 0.4, ease: "power3.out", stagger: 0.08 }, h(K.p1_firstaction) + 0.12);
+
+  // Start from zero: the form fills itself from the existing profile (39.50 to 43.20)
+  P.show(tl, "#formBeat", g(39.5), g(43.2));
+  P.slide(tl, "#profile", g(39.5), -60, 0);
+  P.slide(tl, "#form", g(39.58), 60, 0, "expo.out");
+  P.slide(tl, "#formTag", g(39.7), 0, 16, "power2.out");
+  tl.set("#form .field .val", { scaleX: 0 }, 0);
+  const rowsP = document.querySelectorAll("#profile .pfrow .val");
+  document.querySelectorAll("#form .field .val").forEach((v, i) => {
+    const t = h(K.p1_start) + i * 0.24;
+    // a copy of the existing value travels across, then the field fills
+    const fly = document.createElement("div"); fly.className = "fly"; fly.style.width = rowsP[i].style.width; fly.style.opacity = 0;
+    document.getElementById("formBeat").appendChild(fly);
+    const a = rowsP[i].getBoundingClientRect(), b = v.getBoundingClientRect();
+    gsap.set(fly, { left: 527, top: 250 + 40 + 80 + 26 + i * 102 + 25 });
+    tl.fromTo(fly, { opacity: 1, x: 0, y: 0 }, { x: 747, y: 0, duration: 0.42, ease: "power3.inOut" }, t);
+    tl.set(fly, { opacity: 0 }, t + 0.42);
+    tl.to(v, { scaleX: 1, duration: 0.3, ease: "back.out(1.4)" }, t + 0.38);
+  });
+  tl.fromTo("#formBeat", { scale: 1 }, { scale: 1.03, duration: 3.7, ease: "power1.inOut" }, g(39.5));
+
+  // Corner checklist appears on "what matters next"
+  const ck = h(K.p1_nextword);
+  tl.set("#check", { opacity: 1 }, ck);
+  tl.fromTo("#ckPanel", { scaleX: 0.08, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.4, ease: "power3.out" }, ck);
+  tl.fromTo("#check .box", { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.34, ease: "back.out(1.8)", stagger: 0.09 }, ck + 0.05);
+  tl.fromTo("#check .txt", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.38, ease: "power3.out", stagger: 0.09 }, ck + 0.12);
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

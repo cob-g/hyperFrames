@@ -1,0 +1,936 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "work/transcript/transcript.json",
+ "words": [
+  {
+   "text": "The",
+   "start": 1.1,
+   "end": 1.18,
+   "nucleus": 1.16
+  },
+  {
+   "text": "target",
+   "start": 1.22,
+   "end": 1.54,
+   "nucleus": 1.32
+  },
+  {
+   "text": "page",
+   "start": 1.56,
+   "end": 1.9,
+   "nucleus": 1.66
+  },
+  {
+   "text": "gives",
+   "start": 1.94,
+   "end": 2.12,
+   "nucleus": 1.98
+  },
+  {
+   "text": "you",
+   "start": 2.14,
+   "end": 2.22,
+   "nucleus": 2.14
+  },
+  {
+   "text": "more",
+   "start": 2.32,
+   "end": 2.52,
+   "nucleus": 2.38
+  },
+  {
+   "text": "than",
+   "start": 2.54,
+   "end": 2.66,
+   "nucleus": 2.6
+  },
+  {
+   "text": "a",
+   "start": 2.68,
+   "end": 2.7,
+   "nucleus": 2.68
+  },
+  {
+   "text": "table",
+   "start": 2.76,
+   "end": 3.08,
+   "nucleus": 2.86
+  },
+  {
+   "text": "of",
+   "start": 3.12,
+   "end": 3.18,
+   "nucleus": 3.12
+  },
+  {
+   "text": "scored",
+   "start": 3.24,
+   "end": 3.5,
+   "nucleus": 3.36
+  },
+  {
+   "text": "suburbs,",
+   "start": 3.58,
+   "end": 4.12,
+   "nucleus": 3.64
+  },
+  {
+   "text": "it",
+   "start": 4.6,
+   "end": 4.66,
+   "nucleus": 4.6
+  },
+  {
+   "text": "also",
+   "start": 4.7,
+   "end": 4.88,
+   "nucleus": 4.7
+  },
+  {
+   "text": "includes",
+   "start": 4.94,
+   "end": 5.32,
+   "nucleus": 4.94
+  },
+  {
+   "text": "a",
+   "start": 5.34,
+   "end": 5.36,
+   "nucleus": 5.34
+  },
+  {
+   "text": "map",
+   "start": 5.42,
+   "end": 5.62,
+   "nucleus": 5.5
+  },
+  {
+   "text": "view",
+   "start": 5.7,
+   "end": 5.88,
+   "nucleus": 5.76
+  },
+  {
+   "text": "which",
+   "start": 6.26,
+   "end": 6.42,
+   "nucleus": 6.32
+  },
+  {
+   "text": "can",
+   "start": 6.44,
+   "end": 6.56,
+   "nucleus": 6.48
+  },
+  {
+   "text": "make",
+   "start": 6.6,
+   "end": 6.76,
+   "nucleus": 6.62
+  },
+  {
+   "text": "the",
+   "start": 6.76,
+   "end": 6.84,
+   "nucleus": 6.82
+  },
+  {
+   "text": "geography",
+   "start": 6.86,
+   "end": 7.34,
+   "nucleus": 6.92
+  },
+  {
+   "text": "easier",
+   "start": 7.56,
+   "end": 7.84,
+   "nucleus": 7.56
+  },
+  {
+   "text": "to",
+   "start": 7.86,
+   "end": 7.92,
+   "nucleus": 7.9
+  },
+  {
+   "text": "understand.",
+   "start": 8.0,
+   "end": 8.64,
+   "nucleus": 8.0
+  },
+  {
+   "text": "Scroll",
+   "start": 9.24,
+   "end": 9.52,
+   "nucleus": 9.4
+  },
+  {
+   "text": "between",
+   "start": 9.56,
+   "end": 9.82,
+   "nucleus": 9.6
+  },
+  {
+   "text": "the",
+   "start": 9.84,
+   "end": 9.92,
+   "nucleus": 9.88
+  },
+  {
+   "text": "map",
+   "start": 9.94,
+   "end": 10.18,
+   "nucleus": 10.0
+  },
+  {
+   "text": "and",
+   "start": 10.42,
+   "end": 10.52,
+   "nucleus": 10.42
+  },
+  {
+   "text": "the",
+   "start": 10.54,
+   "end": 10.62,
+   "nucleus": 10.58
+  },
+  {
+   "text": "list.",
+   "start": 10.64,
+   "end": 11.0,
+   "nucleus": 10.72
+  },
+  {
+   "text": "Notice",
+   "start": 11.54,
+   "end": 11.84,
+   "nucleus": 11.6
+  },
+  {
+   "text": "how",
+   "start": 11.86,
+   "end": 11.98,
+   "nucleus": 11.9
+  },
+  {
+   "text": "the",
+   "start": 12.0,
+   "end": 12.08,
+   "nucleus": 12.06
+  },
+  {
+   "text": "tier",
+   "start": 12.14,
+   "end": 12.34,
+   "nucleus": 12.22
+  },
+  {
+   "text": "colors",
+   "start": 12.38,
+   "end": 12.74,
+   "nucleus": 12.48
+  },
+  {
+   "text": "help",
+   "start": 12.8,
+   "end": 12.96,
+   "nucleus": 12.84
+  },
+  {
+   "text": "you",
+   "start": 13.0,
+   "end": 13.06,
+   "nucleus": 13.0
+  },
+  {
+   "text": "identify",
+   "start": 13.16,
+   "end": 13.62,
+   "nucleus": 13.16
+  },
+  {
+   "text": "clusters",
+   "start": 13.68,
+   "end": 14.1,
+   "nucleus": 13.8
+  },
+  {
+   "text": "of",
+   "start": 14.14,
+   "end": 14.2,
+   "nucleus": 14.14
+  },
+  {
+   "text": "suburbs",
+   "start": 14.28,
+   "end": 14.8,
+   "nucleus": 14.34
+  },
+  {
+   "text": "and",
+   "start": 15.16,
+   "end": 15.26,
+   "nucleus": 15.16
+  },
+  {
+   "text": "look",
+   "start": 15.3,
+   "end": 15.44,
+   "nucleus": 15.34
+  },
+  {
+   "text": "for",
+   "start": 15.48,
+   "end": 15.56,
+   "nucleus": 15.5
+  },
+  {
+   "text": "the",
+   "start": 15.58,
+   "end": 15.66,
+   "nucleus": 15.62
+  },
+  {
+   "text": "home",
+   "start": 15.7,
+   "end": 15.94,
+   "nucleus": 15.76
+  },
+  {
+   "text": "base",
+   "start": 15.96,
+   "end": 16.22,
+   "nucleus": 16.02
+  },
+  {
+   "text": "pin",
+   "start": 16.24,
+   "end": 16.44,
+   "nucleus": 16.34
+  },
+  {
+   "text": "that",
+   "start": 16.48,
+   "end": 16.6,
+   "nucleus": 16.52
+  },
+  {
+   "text": "anchors",
+   "start": 16.72,
+   "end": 17.02,
+   "nucleus": 16.72
+  },
+  {
+   "text": "your",
+   "start": 17.06,
+   "end": 17.18,
+   "nucleus": 17.06
+  },
+  {
+   "text": "chosen",
+   "start": 17.2,
+   "end": 17.52,
+   "nucleus": 17.3
+  },
+  {
+   "text": "radius.",
+   "start": 17.58,
+   "end": 18.06,
+   "nucleus": 17.64
+  },
+  {
+   "text": "The",
+   "start": 19.08,
+   "end": 19.16,
+   "nucleus": 19.14
+  },
+  {
+   "text": "list",
+   "start": 19.22,
+   "end": 19.42,
+   "nucleus": 19.26
+  },
+  {
+   "text": "is",
+   "start": 19.48,
+   "end": 19.56,
+   "nucleus": 19.48
+  },
+  {
+   "text": "useful",
+   "start": 19.66,
+   "end": 19.96,
+   "nucleus": 19.66
+  },
+  {
+   "text": "when",
+   "start": 20.0,
+   "end": 20.12,
+   "nucleus": 20.06
+  },
+  {
+   "text": "you're",
+   "start": 20.14,
+   "end": 20.28,
+   "nucleus": 20.14
+  },
+  {
+   "text": "comparing",
+   "start": 20.28,
+   "end": 20.7,
+   "nucleus": 20.3
+  },
+  {
+   "text": "numbers.",
+   "start": 20.74,
+   "end": 21.18,
+   "nucleus": 20.78
+  },
+  {
+   "text": "The",
+   "start": 21.64,
+   "end": 21.72,
+   "nucleus": 21.7
+  },
+  {
+   "text": "map",
+   "start": 21.78,
+   "end": 21.96,
+   "nucleus": 21.84
+  },
+  {
+   "text": "helps",
+   "start": 22.04,
+   "end": 22.28,
+   "nucleus": 22.08
+  },
+  {
+   "text": "you",
+   "start": 22.3,
+   "end": 22.38,
+   "nucleus": 22.3
+  },
+  {
+   "text": "understand",
+   "start": 22.44,
+   "end": 22.96,
+   "nucleus": 22.44
+  },
+  {
+   "text": "something",
+   "start": 23.02,
+   "end": 23.32,
+   "nucleus": 23.06
+  },
+  {
+   "text": "different,",
+   "start": 23.36,
+   "end": 23.76,
+   "nucleus": 23.42
+  },
+  {
+   "text": "which",
+   "start": 24.12,
+   "end": 24.3,
+   "nucleus": 24.18
+  },
+  {
+   "text": "suburbs",
+   "start": 24.38,
+   "end": 24.8,
+   "nucleus": 24.44
+  },
+  {
+   "text": "sit",
+   "start": 24.88,
+   "end": 25.02,
+   "nucleus": 24.94
+  },
+  {
+   "text": "near",
+   "start": 25.08,
+   "end": 25.22,
+   "nucleus": 25.12
+  },
+  {
+   "text": "each",
+   "start": 25.28,
+   "end": 25.42,
+   "nucleus": 25.28
+  },
+  {
+   "text": "other,",
+   "start": 25.46,
+   "end": 25.64,
+   "nucleus": 25.46
+  },
+  {
+   "text": "how",
+   "start": 26.12,
+   "end": 26.26,
+   "nucleus": 26.16
+  },
+  {
+   "text": "they",
+   "start": 26.3,
+   "end": 26.42,
+   "nucleus": 26.36
+  },
+  {
+   "text": "are",
+   "start": 26.44,
+   "end": 26.54,
+   "nucleus": 26.44
+  },
+  {
+   "text": "positioned",
+   "start": 26.58,
+   "end": 27.08,
+   "nucleus": 26.62
+  },
+  {
+   "text": "in",
+   "start": 27.14,
+   "end": 27.2,
+   "nucleus": 27.14
+  },
+  {
+   "text": "relation",
+   "start": 27.24,
+   "end": 27.64,
+   "nucleus": 27.28
+  },
+  {
+   "text": "to",
+   "start": 27.68,
+   "end": 27.74,
+   "nucleus": 27.72
+  },
+  {
+   "text": "your",
+   "start": 27.78,
+   "end": 27.9,
+   "nucleus": 27.78
+  },
+  {
+   "text": "home",
+   "start": 27.94,
+   "end": 28.16,
+   "nucleus": 28.0
+  },
+  {
+   "text": "base,",
+   "start": 28.18,
+   "end": 28.56,
+   "nucleus": 28.26
+  },
+  {
+   "text": "and",
+   "start": 28.9,
+   "end": 28.98,
+   "nucleus": 28.9
+  },
+  {
+   "text": "where",
+   "start": 29.02,
+   "end": 29.2,
+   "nucleus": 29.08
+  },
+  {
+   "text": "roads,",
+   "start": 29.26,
+   "end": 29.76,
+   "nucleus": 29.36
+  },
+  {
+   "text": "natural",
+   "start": 30.1,
+   "end": 30.46,
+   "nucleus": 30.16
+  },
+  {
+   "text": "boundaries",
+   "start": 30.48,
+   "end": 31.04,
+   "nucleus": 30.56
+  },
+  {
+   "text": "or",
+   "start": 31.14,
+   "end": 31.2,
+   "nucleus": 31.14
+  },
+  {
+   "text": "neighboring",
+   "start": 31.26,
+   "end": 31.66,
+   "nucleus": 31.32
+  },
+  {
+   "text": "areas",
+   "start": 31.74,
+   "end": 32.1,
+   "nucleus": 31.74
+  },
+  {
+   "text": "may",
+   "start": 32.18,
+   "end": 32.3,
+   "nucleus": 32.22
+  },
+  {
+   "text": "influence",
+   "start": 32.38,
+   "end": 32.82,
+   "nucleus": 32.38
+  },
+  {
+   "text": "your",
+   "start": 32.84,
+   "end": 32.94,
+   "nucleus": 32.84
+  },
+  {
+   "text": "search.",
+   "start": 33.0,
+   "end": 33.36,
+   "nucleus": 33.06
+  },
+  {
+   "text": "As",
+   "start": 33.92,
+   "end": 34.02,
+   "nucleus": 33.92
+  },
+  {
+   "text": "you",
+   "start": 34.06,
+   "end": 34.14,
+   "nucleus": 34.06
+  },
+  {
+   "text": "look",
+   "start": 34.18,
+   "end": 34.32,
+   "nucleus": 34.22
+  },
+  {
+   "text": "around",
+   "start": 34.34,
+   "end": 34.6,
+   "nucleus": 34.34
+  },
+  {
+   "text": "the",
+   "start": 34.62,
+   "end": 34.68,
+   "nucleus": 34.66
+  },
+  {
+   "text": "map,",
+   "start": 34.72,
+   "end": 35.0,
+   "nucleus": 34.8
+  },
+  {
+   "text": "consider",
+   "start": 35.4,
+   "end": 35.8,
+   "nucleus": 35.44
+  },
+  {
+   "text": "whether",
+   "start": 35.86,
+   "end": 36.1,
+   "nucleus": 35.92
+  },
+  {
+   "text": "several",
+   "start": 36.22,
+   "end": 36.58,
+   "nucleus": 36.28
+  },
+  {
+   "text": "adjacent",
+   "start": 36.64,
+   "end": 37.12,
+   "nucleus": 36.64
+  },
+  {
+   "text": "suburbs",
+   "start": 37.2,
+   "end": 37.66,
+   "nucleus": 37.26
+  },
+  {
+   "text": "could",
+   "start": 37.72,
+   "end": 37.86,
+   "nucleus": 37.74
+  },
+  {
+   "text": "form",
+   "start": 37.9,
+   "end": 38.14,
+   "nucleus": 37.98
+  },
+  {
+   "text": "one",
+   "start": 38.32,
+   "end": 38.5,
+   "nucleus": 38.32
+  },
+  {
+   "text": "manageable",
+   "start": 38.6,
+   "end": 39.1,
+   "nucleus": 38.66
+  },
+  {
+   "text": "research",
+   "start": 39.16,
+   "end": 39.56,
+   "nucleus": 39.22
+  },
+  {
+   "text": "area.",
+   "start": 39.64,
+   "end": 39.92,
+   "nucleus": 39.64
+  },
+  {
+   "text": "You",
+   "start": 41.0,
+   "end": 41.1,
+   "nucleus": 41.0
+  },
+  {
+   "text": "might",
+   "start": 41.12,
+   "end": 41.3,
+   "nucleus": 41.18
+  },
+  {
+   "text": "discover",
+   "start": 41.34,
+   "end": 41.72,
+   "nucleus": 41.36
+  },
+  {
+   "text": "that",
+   "start": 41.78,
+   "end": 41.9,
+   "nucleus": 41.82
+  },
+  {
+   "text": "an",
+   "start": 41.92,
+   "end": 42.0,
+   "nucleus": 41.92
+  },
+  {
+   "text": "apparently",
+   "start": 42.04,
+   "end": 42.54,
+   "nucleus": 42.04
+  },
+  {
+   "text": "attractive",
+   "start": 42.6,
+   "end": 43.08,
+   "nucleus": 42.6
+  },
+  {
+   "text": "suburb",
+   "start": 43.1,
+   "end": 43.46,
+   "nucleus": 43.18
+  },
+  {
+   "text": "is",
+   "start": 43.54,
+   "end": 43.62,
+   "nucleus": 43.54
+  },
+  {
+   "text": "farther",
+   "start": 43.78,
+   "end": 44.12,
+   "nucleus": 43.86
+  },
+  {
+   "text": "away",
+   "start": 44.18,
+   "end": 44.52,
+   "nucleus": 44.18
+  },
+  {
+   "text": "or",
+   "start": 44.94,
+   "end": 45.0,
+   "nucleus": 44.94
+  },
+  {
+   "text": "harder",
+   "start": 45.12,
+   "end": 45.44,
+   "nucleus": 45.2
+  },
+  {
+   "text": "to",
+   "start": 45.48,
+   "end": 45.54,
+   "nucleus": 45.52
+  },
+  {
+   "text": "reach",
+   "start": 45.64,
+   "end": 45.86,
+   "nucleus": 45.7
+  },
+  {
+   "text": "than",
+   "start": 45.9,
+   "end": 46.02,
+   "nucleus": 45.96
+  },
+  {
+   "text": "you",
+   "start": 46.06,
+   "end": 46.14,
+   "nucleus": 46.06
+  },
+  {
+   "text": "expected.",
+   "start": 46.18,
+   "end": 46.72,
+   "nucleus": 46.18
+  },
+  {
+   "text": "Use",
+   "start": 47.28,
+   "end": 47.44,
+   "nucleus": 47.28
+  },
+  {
+   "text": "the",
+   "start": 47.46,
+   "end": 47.54,
+   "nucleus": 47.52
+  },
+  {
+   "text": "two",
+   "start": 47.58,
+   "end": 47.76,
+   "nucleus": 47.74
+  },
+  {
+   "text": "views",
+   "start": 47.82,
+   "end": 48.06,
+   "nucleus": 47.86
+  },
+  {
+   "text": "together.",
+   "start": 48.1,
+   "end": 48.46,
+   "nucleus": 48.14
+  },
+  {
+   "text": "The",
+   "start": 48.92,
+   "end": 49.0,
+   "nucleus": 48.98
+  },
+  {
+   "text": "map",
+   "start": 49.04,
+   "end": 49.24,
+   "nucleus": 49.12
+  },
+  {
+   "text": "does",
+   "start": 49.3,
+   "end": 49.46,
+   "nucleus": 49.34
+  },
+  {
+   "text": "not",
+   "start": 49.52,
+   "end": 49.68,
+   "nucleus": 49.58
+  },
+  {
+   "text": "replace",
+   "start": 49.72,
+   "end": 50.04,
+   "nucleus": 49.74
+  },
+  {
+   "text": "the",
+   "start": 50.06,
+   "end": 50.12,
+   "nucleus": 50.1
+  },
+  {
+   "text": "scoreboard",
+   "start": 50.16,
+   "end": 50.68,
+   "nucleus": 50.28
+  },
+  {
+   "text": "and",
+   "start": 51.0,
+   "end": 51.06,
+   "nucleus": 51.0
+  },
+  {
+   "text": "the",
+   "start": 51.08,
+   "end": 51.16,
+   "nucleus": 51.14
+  },
+  {
+   "text": "scoreboard",
+   "start": 51.2,
+   "end": 51.7,
+   "nucleus": 51.32
+  },
+  {
+   "text": "does",
+   "start": 51.74,
+   "end": 51.9,
+   "nucleus": 51.78
+  },
+  {
+   "text": "not",
+   "start": 51.98,
+   "end": 52.14,
+   "nucleus": 52.04
+  },
+  {
+   "text": "replace",
+   "start": 52.18,
+   "end": 52.56,
+   "nucleus": 52.22
+  },
+  {
+   "text": "practical",
+   "start": 52.6,
+   "end": 53.06,
+   "nucleus": 52.7
+  },
+  {
+   "text": "local",
+   "start": 53.1,
+   "end": 53.36,
+   "nucleus": 53.16
+  },
+  {
+   "text": "knowledge.",
+   "start": 53.38,
+   "end": 53.8,
+   "nucleus": 53.46
+  }
+ ]
+}

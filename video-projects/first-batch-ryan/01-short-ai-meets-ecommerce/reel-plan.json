@@ -1,0 +1,160 @@
+{
+ "title": "Ryan - When AI meets e-commerce (Short)",
+ "duration": 38.03,
+ "accent": "#FCD444",
+ "ring": "#A4CC74",
+ "headline": {
+  "kicker": "Vidorra \u00b7 AI content",
+  "text": "When *AI* meets|e-commerce"
+ },
+ "captions": {
+  "maxWords": 4,
+  "maxChars": 22,
+  "keywords": [
+   "Vidorra",
+   "Vidorra.io",
+   "Higgsfield",
+   "Kalodata",
+   "30%"
+  ],
+  "fixes": {
+   "execution": "execution.",
+   "i'll": "I'll"
+  }
+ },
+ "beats": [
+  {
+   "type": "hook",
+   "t": 0,
+   "until": "First,-0.08",
+   "clips": [
+    "assets/media/clip1.mp4",
+    "assets/media/clip2.mp4",
+    "assets/media/clip3.mp4"
+   ],
+   "exit": "flash"
+  },
+  {
+   "type": "callout",
+   "t": "Vidorra.io-0.1",
+   "until": "This is about-0.15",
+   "icon": "globe",
+   "title": "Vidorra.io",
+   "sub": "Sign up for a plan"
+  },
+  {
+   "type": "counter",
+   "t": "This is about-0.1",
+   "until": "connect-0.12",
+   "kicker": "Vidorra vs Higgsfield",
+   "to": 30,
+   "suffix": "%",
+   "countAt": "30-0.06",
+   "countDur": 0.9,
+   "label": {
+    "text": "cheaper",
+    "at": "cheaper"
+   },
+   "pill": {
+    "text": "than Higgsfield",
+    "at": "Higgsfield"
+   }
+  },
+  {
+   "type": "hub",
+   "t": "connect-0.12",
+   "until": "you can actually-0.1",
+   "kicker": "Not only can you",
+   "title": "Connect",
+   "hub": "Vidorra",
+   "icon": "play",
+   "items": [
+    {
+     "label": "TikTok",
+     "icon": "phone",
+     "at": "TikTok"
+    },
+    {
+     "label": "Instagram",
+     "icon": "image",
+     "at": "Instagram"
+    },
+    {
+     "label": "Facebook",
+     "icon": "user",
+     "at": "Facebook"
+    }
+   ],
+   "exit": "gold"
+  },
+  {
+   "type": "callout",
+   "t": "all of the data-0.1",
+   "until": "You can even-0.12",
+   "icon": "chart",
+   "title": "All the data",
+   "sub": "Like Kalodata \u00b7 TikTok Shop"
+  },
+  {
+   "type": "section",
+   "t": "estimated earnings-0.1",
+   "until": "Now, if you-0.1",
+   "icon": "dollar",
+   "title": "Estimated earnings",
+   "sub": "Per video you post"
+  },
+  {
+   "type": "phones",
+   "t": "create-0.1",
+   "until": "go ahead-0.1",
+   "center": "assets/media/ai.mp4",
+   "sides": [
+    "assets/media/still1.png",
+    "assets/media/still2.png"
+   ],
+   "badge": {
+    "text": "Flawless execution",
+    "icon": "sparkle",
+    "at": "Flawless"
+   },
+   "exit": "gold"
+  },
+  {
+   "type": "endslate",
+   "t": "for Vidorra>+0.35",
+   "kicker": "",
+   "title": "Comment Vidorra"
+  }
+ ],
+ "screen": {
+  "src": "assets/media/screen.mp4",
+  "crop": [
+   0,
+   0,
+   1606,
+   903
+  ]
+ },
+ "voice": "assets/audio/voice.wav",
+ "transcript": "assets/transcript.json",
+ "cam": {
+  "src": "assets/media/cam.mp4"
+ },
+ "bubble": {
+  "d": 250,
+  "pos": [
+   770,
+   280
+  ],
+  "shape": "circle",
+  "face": [
+   140,
+   140,
+   280
+  ],
+  "ring": false,
+  "glow": "edge",
+  "radius": 125,
+  "states": []
+ }
+}

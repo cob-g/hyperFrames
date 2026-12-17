@@ -1,0 +1,445 @@
+{
+ "duration": 62.18,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 53.58,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 7.2,
+   "until": 11.55,
+   "r": "matchA"
+  },
+  {
+   "t": 20.05,
+   "until": 21.9,
+   "r": "matchA"
+  },
+  {
+   "t": 22.02,
+   "until": 23.25,
+   "r": "condA"
+  },
+  {
+   "t": 23.62,
+   "until": 25.7,
+   "r": "priceA"
+  },
+  {
+   "t": 26.48,
+   "until": 28.3,
+   "r": "analyseB"
+  },
+  {
+   "t": 30.24,
+   "until": 32.9,
+   "r": "matchC"
+  },
+  {
+   "t": 34.5,
+   "until": 37.5,
+   "r": "matchD"
+  },
+  {
+   "t": 38.04,
+   "until": 40.5,
+   "r": "priceD"
+  },
+  {
+   "t": 42.2,
+   "until": 44.1,
+   "r": "bulletsD"
+  },
+  {
+   "t": 44.2,
+   "until": 46.8,
+   "r": "propRowD"
+  },
+  {
+   "t": 47.22,
+   "until": 50.5,
+   "r": "matchD"
+  },
+  {
+   "t": 48.28,
+   "until": 50.5,
+   "r": "bulletsD"
+  },
+  {
+   "t": 51.46,
+   "until": 53.5,
+   "r": "analyseC"
+  }
+ ],
+ "clicks": [],
+ "captions": [
+  {
+   "t": 1.76,
+   "out": 4.5,
+   "text": "A property can have a high match strength percentage"
+  },
+  {
+   "t": 4.52,
+   "out": 6.86,
+   "text": "and still be a poor investment."
+  },
+  {
+   "t": 7.12,
+   "out": 9.68,
+   "text": "Match strength is intended to show how closely"
+  },
+  {
+   "t": 9.7,
+   "out": 12.48,
+   "text": "a listing aligns with your selected strategy."
+  },
+  {
+   "t": 12.5,
+   "out": 15.54,
+   "text": "It is a relevant signal, not a feasibility result,"
+  },
+  {
+   "t": 15.56,
+   "out": 18.54,
+   "text": "a valuation or a guarantee of profit."
+  },
+  {
+   "t": 18.92,
+   "out": 21.5,
+   "text": "Imagine a property with a 90% match"
+  },
+  {
+   "t": 21.52,
+   "out": 23.2,
+   "text": "that needs expensive work"
+  },
+  {
+   "t": 23.22,
+   "out": 25.7,
+   "text": "or has a price well above market value."
+  },
+  {
+   "t": 25.72,
+   "out": 28.44,
+   "text": "You still need to test the numbers and risks."
+  },
+  {
+   "t": 28.46,
+   "out": 30.78,
+   "text": "Similarly, a property with a lower match"
+  },
+  {
+   "t": 30.8,
+   "out": 33.42,
+   "text": "might be worth exploring for a specific reason."
+  },
+  {
+   "t": 33.44,
+   "out": 36.16,
+   "text": "Compare the range of percentages in your results"
+  },
+  {
+   "t": 36.18,
+   "out": 37.4,
+   "text": "and investigate anything"
+  },
+  {
+   "t": 37.42,
+   "out": 40.52,
+   "text": "that seems unusually cheap or inconsistent."
+  },
+  {
+   "t": 40.54,
+   "out": 42.1,
+   "text": "Also, review the explanatory"
+  },
+  {
+   "t": 42.12,
+   "out": 43.92,
+   "text": "bullet points beneath the scores"
+  },
+  {
+   "t": 43.94,
+   "out": 46.8,
+   "text": "and verify the property specific details."
+  },
+  {
+   "t": 46.82,
+   "out": 50.44,
+   "text": "Use the percentage and the explanations as starting points,"
+  },
+  {
+   "t": 50.46,
+   "out": 53.48,
+   "text": "then make your own decision through investigation."
+  },
+  {
+   "t": 53.5,
+   "out": 56.46,
+   "text": "The score helps you decide what to look at first."
+  },
+  {
+   "t": 56.48,
+   "out": 58.64,
+   "text": "It does not tell you what to buy."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 3.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 5.3,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 6.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 7.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.4,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 14.3,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 15.72,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 16.84,
+   "kind": "deny",
+   "sound": "deny",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 18.3,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 20.05,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 22.02,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 23.62,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 26.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 30.24,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34.5,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 38.04,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 42.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 44.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 47.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 48.28,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 51.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 53.78,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 54.25,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 54.67,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 55.09,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 55.58,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

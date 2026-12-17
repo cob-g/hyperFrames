@@ -1,0 +1,451 @@
+{
+ "stepP": {
+  "plate": "location",
+  "r": [
+   312,
+   178,
+   514,
+   246
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "radius": 34,
+  "approx": [
+   312,
+   178,
+   516,
+   246
+  ],
+  "hug": true
+ },
+ "stepS": {
+  "plate": "location",
+  "r": [
+   615,
+   178,
+   794,
+   246
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "radius": 34,
+  "approx": [
+   616,
+   178,
+   800,
+   246
+  ],
+  "hug": true
+ },
+ "stepL": {
+  "plate": "location",
+  "r": [
+   895,
+   178,
+   1074,
+   246
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "radius": 34,
+  "approx": [
+   898,
+   178,
+   1078,
+   246
+  ],
+  "hug": true
+ },
+ "stepSt": {
+  "plate": "location",
+  "r": [
+   1175,
+   178,
+   1351,
+   246
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "radius": 34,
+  "approx": [
+   1178,
+   178,
+   1352,
+   246
+  ],
+  "hug": true
+ },
+ "stepC": {
+  "plate": "location",
+  "r": [
+   1452,
+   178,
+   1686,
+   246
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "radius": 34,
+  "approx": [
+   1455,
+   178,
+   1690,
+   246
+  ],
+  "hug": true
+ },
+ "quizTitle": {
+  "plate": "personality",
+  "r": [
+   663,
+   295,
+   1348,
+   338
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   660,
+   294,
+   1350,
+   338
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "locTitle": {
+  "plate": "location",
+  "r": [
+   829,
+   295,
+   1183,
+   338
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   820,
+   292,
+   1190,
+   338
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "homeLabel": {
+  "plate": "location",
+  "r": [
+   83,
+   566,
+   285,
+   601
+  ],
+  "snap": "ink",
+  "pad": 7,
+  "approx": [
+   84,
+   566,
+   300,
+   602
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "driveChips": {
+  "plate": "location",
+  "r": [
+   89,
+   854,
+   442,
+   910
+  ],
+  "snap": "box",
+  "contrast": 10,
+  "radius": 8,
+  "approx": [
+   82,
+   846,
+   450,
+   918
+  ],
+  "hug": true
+ },
+ "stratHead": {
+  "plate": "strategy",
+  "r": [
+   72,
+   503,
+   396,
+   541
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   70,
+   498,
+   410,
+   546
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "sitHead": {
+  "plate": "situation",
+  "r": [
+   116,
+   600,
+   406,
+   636
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   110,
+   596,
+   420,
+   642
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "rowTime": {
+  "plate": "situation",
+  "r": [
+   108,
+   654,
+   1898,
+   704
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "rowCap": {
+  "plate": "situation",
+  "r": [
+   108,
+   711,
+   1898,
+   761
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "rowExp": {
+  "plate": "situation",
+  "r": [
+   108,
+   768,
+   1898,
+   818
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "rowConf": {
+  "plate": "situation",
+  "r": [
+   108,
+   826,
+   1898,
+   876
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "rowGoal": {
+  "plate": "situation",
+  "r": [
+   108,
+   883,
+   1898,
+   933
+  ],
+  "hug": true,
+  "radius": 12
+ },
+ "pillTime": {
+  "plate": "situation",
+  "r": [
+   1815,
+   659,
+   1888,
+   700
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   1805,
+   652,
+   1895,
+   707
+  ],
+  "hug": true
+ },
+ "pillCap": {
+  "plate": "situation",
+  "r": [
+   1764,
+   717,
+   1887,
+   757
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   1752,
+   709,
+   1895,
+   764
+  ],
+  "hug": true
+ },
+ "pillExp": {
+  "plate": "situation",
+  "r": [
+   1815,
+   774,
+   1887,
+   814
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   1805,
+   766,
+   1895,
+   821
+  ],
+  "hug": true
+ },
+ "pillConf": {
+  "plate": "situation",
+  "r": [
+   1777,
+   832,
+   1887,
+   871
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   1768,
+   823,
+   1895,
+   878
+  ],
+  "hug": true
+ },
+ "pillGoal": {
+  "plate": "situation",
+  "r": [
+   1705,
+   888,
+   1887,
+   929
+  ],
+  "snap": "fill",
+  "radius": 8,
+  "approx": [
+   1694,
+   880,
+   1895,
+   935
+  ],
+  "hug": true
+ },
+ "recHead": {
+  "plate": "situation",
+  "r": [
+   82,
+   996,
+   540,
+   1037
+  ],
+  "snap": "ink",
+  "pad": 8,
+  "approx": [
+   80,
+   994,
+   550,
+   1036
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "timePoor": {
+  "plate": "situation",
+  "r": [
+   122,
+   1088,
+   254,
+   1130
+  ],
+  "snap": "fill",
+  "radius": 6,
+  "approx": [
+   116,
+   1083,
+   262,
+   1137
+  ],
+  "hug": true
+ },
+ "stratFit": {
+  "plate": "situation",
+  "r": [
+   116,
+   1146,
+   1478,
+   1185
+  ],
+  "snap": "ink",
+  "words": true,
+  "pad": 8,
+  "approx": [
+   116,
+   1146,
+   1482,
+   1184
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "coachTitle": {
+  "plate": "coach",
+  "r": [
+   37,
+   472,
+   433,
+   524
+  ],
+  "snap": "ink",
+  "pad": 9,
+  "approx": [
+   34,
+   474,
+   440,
+   518
+  ],
+  "hug": true,
+  "radius": 8
+ },
+ "homeValue": {
+  "plate": "location",
+  "r": [
+   99,
+   667,
+   315,
+   703
+  ],
+  "snap": "ink",
+  "pad": 10,
+  "approx": [
+   98,
+   666,
+   330,
+   706
+  ],
+  "hug": true,
+  "radius": 8
+ }
+}

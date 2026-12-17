@@ -1,0 +1,30 @@
+{
+ "src": "assets/media/raw.mp4",
+ "transcript": "work/transcript-fixed.json",
+ "hold": 3.0,
+ "segments": [
+  {
+   "label": "hook",
+   "from": "So this is what happens",
+   "to": "cheaper than Higgsfield"
+  },
+  {
+   "label": "data",
+   "from": "So not only can you",
+   "to": "video like this,"
+  },
+  {
+   "label": "cta",
+   "from": "flawless execution",
+   "to": "discount code for vidora"
+  }
+ ],
+ "spell": {
+  "Vidora": "Vidorra",
+  "vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Caladata": "Kalodata",
+  "Higgsfield": "Higgsfield"
+ }
+}

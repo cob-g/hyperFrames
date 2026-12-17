@@ -1,0 +1,6 @@
+const fs=require('fs'),sharp=require('sharp'),{execFileSync}=require('child_process');
+const master=process.argv[2]||'renders/edusphere-freeze-draft.mp4';const prefix=process.argv[3]||'v3-draft';
+const dir=`renders/${prefix}-frames`;fs.mkdirSync(dir,{recursive:true});
+execFileSync('ffmpeg',['-v','error','-y','-i',master,'-vf','fps=1,scale=480:270',`${dir}/%03d.png`]);
+const label=s=>Buffer.from(`<svg width="480" height="28"><rect width="100%" height="28" fill="#222"/><text x="12" y="20" fill="white" font-size="17">${s}</text></svg>`);
+(async()=>{const files=fs.readdirSync(dir).sort();for(let k=0;k<files.length;k+=12){const tiles=[];for(let [j,f]of files.slice(k,k+12).entries()){const x=j%4*480,y=Math.floor(j/4)*300;tiles.push({input:`${dir}/${f}`,left:x,top:y},{input:label(`${parseInt(f)-.5}s`),left:x,top:y+270})}await sharp({create:{width:1920,height:900,channels:3,background:'#222'}}).composite(tiles).jpeg().toFile(`renders/${prefix}-page-${k/12+1}.jpg`)}for(const t of [.3,1.5,2.9,3.15,3.4,3.7,4,4.4,4.8,5.3,5.9,6.5,6.85,7.3,34.5,85.5])execFileSync('ffmpeg',['-v','error','-y','-ss',String(t),'-i',master,'-frames:v','1',`renders/${prefix}-${t}.png`]);console.log('Contact sheets and opening transition frames saved')})();

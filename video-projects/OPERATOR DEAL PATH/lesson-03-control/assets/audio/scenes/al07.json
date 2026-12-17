@@ -1,0 +1,480 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr07/transcript.json",
+ "words": [
+  {
+   "text": "Physical",
+   "start": 0.45,
+   "end": 0.81,
+   "nucleus": 0.53
+  },
+  {
+   "text": "diligence",
+   "start": 0.85,
+   "end": 1.33,
+   "nucleus": 0.91
+  },
+  {
+   "text": "tests",
+   "start": 1.37,
+   "end": 1.71,
+   "nucleus": 1.49
+  },
+  {
+   "text": "whether",
+   "start": 1.75,
+   "end": 1.93,
+   "nucleus": 1.81
+  },
+  {
+   "text": "the",
+   "start": 1.97,
+   "end": 2.05,
+   "nucleus": 2.03
+  },
+  {
+   "text": "project",
+   "start": 2.07,
+   "end": 2.45,
+   "nucleus": 2.17
+  },
+  {
+   "text": "is",
+   "start": 2.49,
+   "end": 2.57,
+   "nucleus": 2.49
+  },
+  {
+   "text": "deliverable,",
+   "start": 2.61,
+   "end": 3.15,
+   "nucleus": 2.65
+  },
+  {
+   "text": "is",
+   "start": 3.69,
+   "end": 3.77,
+   "nucleus": 3.69
+  },
+  {
+   "text": "there",
+   "start": 3.79,
+   "end": 3.93,
+   "nucleus": 3.83
+  },
+  {
+   "text": "practical",
+   "start": 3.93,
+   "end": 4.35,
+   "nucleus": 4.03
+  },
+  {
+   "text": "access",
+   "start": 4.43,
+   "end": 4.77,
+   "nucleus": 4.43
+  },
+  {
+   "text": "for",
+   "start": 4.79,
+   "end": 4.89,
+   "nucleus": 4.83
+  },
+  {
+   "text": "machinery,",
+   "start": 4.93,
+   "end": 5.39,
+   "nucleus": 4.95
+  },
+  {
+   "text": "do",
+   "start": 5.95,
+   "end": 6.03,
+   "nucleus": 6.01
+  },
+  {
+   "text": "services",
+   "start": 6.13,
+   "end": 6.55,
+   "nucleus": 6.19
+  },
+  {
+   "text": "need",
+   "start": 6.59,
+   "end": 6.73,
+   "nucleus": 6.63
+  },
+  {
+   "text": "upgrading,",
+   "start": 6.79,
+   "end": 7.27,
+   "nucleus": 6.79
+  },
+  {
+   "text": "is",
+   "start": 7.71,
+   "end": 7.81,
+   "nucleus": 7.71
+  },
+  {
+   "text": "there",
+   "start": 7.85,
+   "end": 7.99,
+   "nucleus": 7.89
+  },
+  {
+   "text": "slope,",
+   "start": 8.07,
+   "end": 8.45,
+   "nucleus": 8.21
+  },
+  {
+   "text": "drainage",
+   "start": 8.69,
+   "end": 9.17,
+   "nucleus": 8.79
+  },
+  {
+   "text": "or",
+   "start": 9.23,
+   "end": 9.31,
+   "nucleus": 9.23
+  },
+  {
+   "text": "soil",
+   "start": 9.39,
+   "end": 9.63,
+   "nucleus": 9.45
+  },
+  {
+   "text": "risk?",
+   "start": 9.69,
+   "end": 9.99,
+   "nucleus": 9.75
+  },
+  {
+   "text": "What",
+   "start": 10.63,
+   "end": 10.75,
+   "nucleus": 10.69
+  },
+  {
+   "text": "is",
+   "start": 10.79,
+   "end": 10.87,
+   "nucleus": 10.79
+  },
+  {
+   "text": "the",
+   "start": 10.89,
+   "end": 10.97,
+   "nucleus": 10.95
+  },
+  {
+   "text": "condition",
+   "start": 11.01,
+   "end": 11.43,
+   "nucleus": 11.05
+  },
+  {
+   "text": "beneath",
+   "start": 11.47,
+   "end": 11.77,
+   "nucleus": 11.51
+  },
+  {
+   "text": "the",
+   "start": 11.79,
+   "end": 11.87,
+   "nucleus": 11.83
+  },
+  {
+   "text": "finishes?",
+   "start": 11.91,
+   "end": 12.39,
+   "nucleus": 11.95
+  },
+  {
+   "text": "Are",
+   "start": 12.93,
+   "end": 13.01,
+   "nucleus": 12.93
+  },
+  {
+   "text": "there",
+   "start": 13.01,
+   "end": 13.17,
+   "nucleus": 13.07
+  },
+  {
+   "text": "asbestos,",
+   "start": 13.19,
+   "end": 13.83,
+   "nucleus": 13.19
+  },
+  {
+   "text": "pest",
+   "start": 14.17,
+   "end": 14.61,
+   "nucleus": 14.29
+  },
+  {
+   "text": "or",
+   "start": 14.73,
+   "end": 14.81,
+   "nucleus": 14.73
+  },
+  {
+   "text": "structural",
+   "start": 14.91,
+   "end": 15.39,
+   "nucleus": 15.07
+  },
+  {
+   "text": "concerns?",
+   "start": 15.43,
+   "end": 16.09,
+   "nucleus": 15.49
+  },
+  {
+   "text": "Get",
+   "start": 16.63,
+   "end": 16.73,
+   "nucleus": 16.67
+  },
+  {
+   "text": "appropriate",
+   "start": 16.77,
+   "end": 17.25,
+   "nucleus": 16.77
+  },
+  {
+   "text": "inspections",
+   "start": 17.29,
+   "end": 17.87,
+   "nucleus": 17.29
+  },
+  {
+   "text": "and",
+   "start": 17.95,
+   "end": 18.05,
+   "nucleus": 17.95
+  },
+  {
+   "text": "preliminary",
+   "start": 18.07,
+   "end": 18.59,
+   "nucleus": 18.15
+  },
+  {
+   "text": "professional",
+   "start": 18.65,
+   "end": 19.11,
+   "nucleus": 18.71
+  },
+  {
+   "text": "advice.",
+   "start": 19.15,
+   "end": 19.63,
+   "nucleus": 19.15
+  },
+  {
+   "text": "Use",
+   "start": 20.23,
+   "end": 20.39,
+   "nucleus": 20.23
+  },
+  {
+   "text": "a",
+   "start": 20.41,
+   "end": 20.43,
+   "nucleus": 20.41
+  },
+  {
+   "text": "due",
+   "start": 20.51,
+   "end": 20.67,
+   "nucleus": 20.59
+  },
+  {
+   "text": "diligence",
+   "start": 20.73,
+   "end": 21.17,
+   "nucleus": 20.79
+  },
+  {
+   "text": "register",
+   "start": 21.19,
+   "end": 21.59,
+   "nucleus": 21.23
+  },
+  {
+   "text": "showing",
+   "start": 21.69,
+   "end": 21.99,
+   "nucleus": 21.77
+  },
+  {
+   "text": "each",
+   "start": 22.09,
+   "end": 22.25,
+   "nucleus": 22.09
+  },
+  {
+   "text": "item,",
+   "start": 22.41,
+   "end": 22.61,
+   "nucleus": 22.41
+  },
+  {
+   "text": "the",
+   "start": 23.01,
+   "end": 23.09,
+   "nucleus": 23.05
+  },
+  {
+   "text": "evidence",
+   "start": 23.17,
+   "end": 23.55,
+   "nucleus": 23.17
+  },
+  {
+   "text": "needed,",
+   "start": 23.59,
+   "end": 23.93,
+   "nucleus": 23.63
+  },
+  {
+   "text": "who",
+   "start": 24.27,
+   "end": 24.35,
+   "nucleus": 24.33
+  },
+  {
+   "text": "owns",
+   "start": 24.51,
+   "end": 24.75,
+   "nucleus": 24.51
+  },
+  {
+   "text": "it,",
+   "start": 24.79,
+   "end": 24.91,
+   "nucleus": 24.79
+  },
+  {
+   "text": "the",
+   "start": 25.23,
+   "end": 25.31,
+   "nucleus": 25.29
+  },
+  {
+   "text": "deadline",
+   "start": 25.35,
+   "end": 25.91,
+   "nucleus": 25.41
+  },
+  {
+   "text": "and",
+   "start": 25.99,
+   "end": 26.09,
+   "nucleus": 25.99
+  },
+  {
+   "text": "what",
+   "start": 26.13,
+   "end": 26.25,
+   "nucleus": 26.17
+  },
+  {
+   "text": "happens",
+   "start": 26.31,
+   "end": 26.69,
+   "nucleus": 26.37
+  },
+  {
+   "text": "if",
+   "start": 26.71,
+   "end": 26.79,
+   "nucleus": 26.71
+  },
+  {
+   "text": "the",
+   "start": 26.81,
+   "end": 26.89,
+   "nucleus": 26.87
+  },
+  {
+   "text": "answer",
+   "start": 26.97,
+   "end": 27.25,
+   "nucleus": 26.97
+  },
+  {
+   "text": "is",
+   "start": 27.29,
+   "end": 27.35,
+   "nucleus": 27.29
+  },
+  {
+   "text": "unfavourable.",
+   "start": 27.43,
+   "end": 28.09,
+   "nucleus": 27.43
+  },
+  {
+   "text": "This",
+   "start": 29.19,
+   "end": 29.35,
+   "nucleus": 29.25
+  },
+  {
+   "text": "turns",
+   "start": 29.41,
+   "end": 29.69,
+   "nucleus": 29.51
+  },
+  {
+   "text": "anxiety",
+   "start": 29.71,
+   "end": 30.17,
+   "nucleus": 29.71
+  },
+  {
+   "text": "about",
+   "start": 30.23,
+   "end": 30.45,
+   "nucleus": 30.23
+  },
+  {
+   "text": "unknowns",
+   "start": 30.51,
+   "end": 31.11,
+   "nucleus": 30.51
+  },
+  {
+   "text": "into",
+   "start": 31.23,
+   "end": 31.41,
+   "nucleus": 31.23
+  },
+  {
+   "text": "a",
+   "start": 31.47,
+   "end": 31.49,
+   "nucleus": 31.47
+  },
+  {
+   "text": "managed",
+   "start": 31.59,
+   "end": 32.01,
+   "nucleus": 31.65
+  },
+  {
+   "text": "process.",
+   "start": 32.07,
+   "end": 32.55,
+   "nucleus": 32.15
+  }
+ ]
+}

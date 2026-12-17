@@ -1,0 +1,55 @@
+/* Proptix Operator, Lesson 01: shared tokens and components (see ../DESIGN.md) */
+:root {
+  --navy-0: #050a18; --navy-1: #0a1430; --navy-2: #12214a; --navy-3: #1d3266;
+  --violet: #8454c0; --violet-deep: #3c0c84; --violet-ink: #b99af0;
+  --white: #f4f6fb; --mist: #a9b3cc; --warm: #ff7a4d; --warm-light: #ffb27a; --paper: #eef0f7;
+  --sans: "Hanken Grotesk", sans-serif; --mono: "JetBrains Mono", monospace; --loud: "Anton", sans-serif;
+}
+html, body { margin: 0; padding: 0; background: var(--navy-1); }
+.stage { position: relative; width: 1920px; height: 1080px; overflow: hidden; background: var(--navy-1); font-family: var(--sans); color: var(--white); }
+.abs { position: absolute; }
+.fill { position: absolute; inset: 0; }
+.bg-glow { position: absolute; inset: 0; background: radial-gradient(ellipse 70% 60% at 50% 46%, #15275a 0%, #0c1838 50%, #070e24 85%, #050a18 100%); }
+.plate { position: absolute; inset: 0; }
+.plate video { width: 1920px; height: 1080px; display: block; object-fit: cover; }
+.vignette { position: absolute; inset: 0; pointer-events: none; z-index: 90; background: radial-gradient(ellipse 75% 70% at 50% 50%, transparent 55%, rgba(5, 10, 24, .55) 85%, rgba(5, 10, 24, .85) 100%); }
+.grain { position: absolute; inset: -64px; pointer-events: none; z-index: 91; opacity: .07; mix-blend-mode: overlay; background-image: url(media/grain.png); background-size: 256px 256px; }
+
+/* glass card */
+.glass { background: linear-gradient(150deg, rgba(29, 50, 102, .72), rgba(14, 26, 60, .78)); border: 1.5px solid rgba(185, 154, 240, .28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), 0 24px 60px rgba(2, 5, 15, .55); border-radius: 26px; backdrop-filter: blur(14px) saturate(1.1); }
+.kicker { font: 600 36px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--violet-ink); }
+.label { font: 500 44px/1.1 var(--sans); letter-spacing: -.015em; color: var(--white); }
+.label-s { font: 500 36px/1.1 var(--sans); color: var(--mist); }
+.word-xl { font: 800 150px/0.95 var(--sans); letter-spacing: -.045em; color: var(--white); }
+.illustration-tag { font: 500 36px/1 var(--sans); color: var(--mist); border: 2px dashed rgba(169, 179, 204, .55); border-radius: 12px; padding: 8px 16px; }
+
+/* thought bubble: the viewer's voice */
+.bubble { position: absolute; padding: 30px 40px; background: var(--paper); color: #18224a; border-radius: 48px; font: 500 40px/1 var(--mono);
+  box-shadow: 0 18px 50px rgba(2, 5, 15, .5), 0 0 0 3px rgba(132, 84, 192, .85); white-space: nowrap; transform-origin: 18% 120%; }
+.bubble .typed { display: inline-block; overflow: hidden; vertical-align: bottom; white-space: pre; border-right: 4px solid #8454c0; padding-right: 4px; }
+.bubble .dot { position: absolute; border-radius: 50%; background: var(--paper); }
+.bubble .dot.d1 { width: 34px; height: 34px; left: 44px; bottom: -44px; }
+.bubble .dot.d2 { width: 20px; height: 20px; left: 22px; bottom: -78px; }
+
+/* the "not" style: loud, warm, tilted */
+.loud { font: 400 72px/1 var(--loud); text-transform: uppercase; color: #1b0e08; background: var(--warm); padding: 18px 30px 14px; border-radius: 10px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .45); letter-spacing: .01em; }
+
+/* cursor (the viewer's hand) */
+.cursor { position: absolute; width: 50px; height: 70px; left: 0; top: 0; z-index: 80; filter: drop-shadow(0 6px 10px rgba(0, 0, 0, .45)); }
+.ripple { position: absolute; width: 90px; height: 90px; margin: -45px 0 0 -45px; border-radius: 50%; border: 4px solid var(--violet-ink); opacity: 0; z-index: 79; }
+
+/* corner checklist */
+.checklist { position: absolute; right: 192px; top: 108px; z-index: 70; }
+.checklist .panel { position: absolute; right: -22px; top: -20px; width: 700px; height: 262px; transform-origin: 100% 0; border-radius: 24px; }
+.checklist .row { position: relative; display: flex; flex-direction: row-reverse; align-items: center; gap: 22px; height: 60px; margin-bottom: 14px; }
+.checklist .box { flex: none; width: 52px; height: 52px; border-radius: 12px; border: 3.5px solid var(--violet-ink); background: rgba(10, 20, 48, .55); position: relative; }
+.checklist .box svg { position: absolute; left: 4px; top: 3px; }
+.checklist .box .fillv { position: absolute; inset: -3.5px; border-radius: 12px; background: var(--violet); transform: scale(0); }
+.checklist .txt { font: 500 36px/1 var(--sans); color: var(--white); white-space: nowrap; transform-origin: 100% 50%; }
+
+/* icons */
+.icon-disc { width: 190px; height: 190px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 40% 35%, #23397a, #12214a 70%); border: 2px solid rgba(185, 154, 240, .35); box-shadow: 0 0 60px rgba(132, 84, 192, .25); }
+.tab { font-variant-numeric: tabular-nums; }

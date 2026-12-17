@@ -1,0 +1,338 @@
+<!doctype html>
+<!-- TIME STOP — worked example (Selena, MLBB, 60 s). Timing comes from edit-plan.js
+     (scripts/plates.py from edit.json) and voice-cues.js (scripts/voices.py). Per-edit
+     blocks to adapt: HIT overrides, the CALL ladder, HERO_EXIT, clip ids in the
+     transition list, the two time-stop blocks, the dust RATE table, and the end card. -->
+<html lang="en"><head><meta charset="utf-8"><title>Selena Time Stop</title>
+<script src="assets/gsap.min.js"></script>
+<script src="edit-plan.js"></script>
+<script src="voice-cues.js"></script>
+<style>
+:root{--night:#06070B;--fire:#FF7A1A;--abyss:#8B5CFF;--bone:#F3F0EA;--ash:#9AA3AE}
+*{box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--night)}
+#timestop{position:relative;width:1920px;height:1080px;overflow:hidden;background:var(--night);color:var(--bone);font-family:'JetBrains Mono',monospace}
+.full{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#cam,#zoom{position:absolute;left:0;top:0;width:1920px;height:1080px}
+#zoom{--sat:.78;--bri:.9;--con:1.06;--blur:0px;filter:saturate(var(--sat)) brightness(var(--bri)) contrast(var(--con)) blur(var(--blur))}
+#zoom video{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.hold{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0}
+
+#abyss{background:#5B2BE0;mix-blend-mode:color;opacity:0}
+#vig{background:radial-gradient(ellipse 78% 72% at 50% 50%,transparent 40%,rgba(6,7,11,.55) 78%,rgba(6,7,11,.92) 100%)}
+#leak{opacity:0;mix-blend-mode:screen;background:radial-gradient(ellipse 60% 80% at 85% 30%,rgba(255,150,70,.85),rgba(255,90,60,.35) 45%,transparent 75%),radial-gradient(ellipse 40% 50% at 15% 85%,rgba(255,200,120,.5),transparent 70%)}
+#bloom{position:absolute;left:0;top:0;width:1400px;height:1400px;margin:-700px 0 0 -700px;border-radius:50%;opacity:0;mix-blend-mode:screen;background:radial-gradient(circle,rgba(255,255,255,.95) 0%,rgba(255,240,225,.6) 18%,rgba(255,200,160,.18) 42%,transparent 66%)}
+#vflare{position:absolute;left:0;top:0;width:2200px;height:2200px;margin:-1100px 0 0 -1100px;border-radius:50%;opacity:0;mix-blend-mode:screen;background:radial-gradient(circle,rgba(190,160,255,.8) 0%,rgba(139,92,255,.45) 25%,rgba(139,92,255,.08) 55%,transparent 70%)}
+.ring{position:absolute;left:0;top:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;border:2px solid rgba(243,240,234,.9);box-shadow:0 0 30px rgba(255,255,255,.5);opacity:0}
+#dust{opacity:.85}
+#dust i{position:absolute;left:0;top:0;display:block;border-radius:50%}
+
+/* scope (time-stop 1) */
+#scope{position:absolute;left:0;top:0;width:1920px;height:1080px;opacity:0;overflow:visible}
+#scope line{stroke:var(--fire);stroke-width:2;stroke-dasharray:8 10}
+#tgt{position:absolute;left:0;top:0;width:120px;height:120px;margin:-60px 0 0 -60px;opacity:0}
+#tgt svg{width:120px;height:120px;overflow:visible}
+#tgt span{position:absolute;left:78px;top:-14px;font-size:18px;letter-spacing:.3em;color:var(--fire);white-space:nowrap}
+
+/* letterbox 2.39:1 with readouts */
+.bar{position:absolute;left:0;width:1920px;height:139px;background:var(--night);transform:scaleY(0)}
+#bar-t{top:0;transform-origin:50% 0}
+#bar-b{bottom:0;transform-origin:50% 100%}
+.ro{position:absolute;font-size:24px;letter-spacing:.32em;color:var(--ash);white-space:nowrap;opacity:0}
+.ro b{color:var(--fire);font-weight:700;letter-spacing:.06em;font-size:38px;vertical-align:-4px}
+#ro-ts{left:72px;top:56px}
+#ro-sp{right:72px;top:46px}
+#ro-imp{left:72px;bottom:44px}
+
+/* Selena's voice: serif italic, typed word by word */
+.hero{position:absolute;left:118px;max-width:1300px;font-family:'EB Garamond',serif;font-style:italic;font-weight:500;font-size:56px;line-height:1.12;color:var(--bone);text-shadow:0 2px 24px rgba(6,7,11,.85)}
+.hero .w{display:inline-block;margin-right:.24em;opacity:0}
+.hero .key{font-size:84px;color:#fff;text-shadow:0 0 24px rgba(139,92,255,.95),0 0 60px rgba(139,92,255,.6),0 2px 24px rgba(6,7,11,.85)}
+.hero .tag{display:block;font-family:'JetBrains Mono',monospace;font-style:normal;font-size:18px;letter-spacing:.42em;color:var(--abyss);margin-bottom:14px;opacity:0}
+#h-trap{top:118px}
+#h-waves{top:792px}
+#h-lurk{top:430px}
+#h-forms{top:700px}
+#h-forms .key{display:block;font-size:112px;margin-top:6px}
+
+/* the world's voice: wide tracked caps, growing with the streak */
+.call{position:absolute;left:0;width:1920px;display:flex;flex-direction:column;align-items:center;opacity:0}
+.call .rule{width:640px;height:1px;background:linear-gradient(90deg,transparent,rgba(243,240,234,.85),transparent);margin-bottom:22px}
+.call .word{font-family:'Montserrat',sans-serif;font-weight:300;text-transform:uppercase;letter-spacing:.32em;padding-left:.32em;line-height:1;white-space:nowrap;text-shadow:0 4px 40px rgba(6,7,11,.9)}
+.call .sub{font-size:24px;letter-spacing:.42em;color:var(--fire);margin-top:20px;padding-left:.42em}
+
+/* end */
+#stamp{position:absolute;right:84px;bottom:76px;text-align:right;opacity:0}
+#stamp .n{font-family:'Montserrat',sans-serif;font-weight:600;font-size:30px;letter-spacing:.42em}
+#stamp .h{font-size:18px;letter-spacing:.5em;color:var(--ash);margin-top:10px}
+#card{position:absolute;left:0;top:0;width:1920px;height:1080px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+#card .mvp{font-size:24px;letter-spacing:.8em;padding-left:.8em;color:var(--abyss)}
+#card .score{font-family:'Montserrat',sans-serif;font-weight:200;font-size:230px;line-height:1;margin:6px 0 10px}
+#card .who{font-family:'Montserrat',sans-serif;font-weight:600;font-size:40px;letter-spacing:.5em;padding-left:.5em}
+#card .kda{font-size:22px;letter-spacing:.5em;padding-left:.5em;color:var(--ash);margin-top:18px}
+
+#dip{background:var(--night);opacity:1}
+#flash{background:var(--bone);opacity:0}
+#grain{position:absolute;left:-256px;top:-256px;width:2432px;height:1592px;opacity:.08;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='256' height='256'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 1.4 -.2'/></filter><rect width='256' height='256' filter='url(%23n)'/></svg>")}
+</style></head><body>
+<div id="timestop" data-composition-id="timestop" data-start="0" data-duration="60" data-width="1920" data-height="1080">
+
+<div id="cam"><div id="zoom">
+  <video id="gameplay" src="assets/clips/gameplay.mp4" data-start="0" data-duration="60" data-track-index="0" muted playsinline></video>
+  <!-- fire holds: times match tools/holds.mjs (analysis/holds.json) -->
+  <div id="hw1" class="hold"><video id="hold1" src="assets/clips/hold1.mp4" data-start="11.6" data-duration="8" data-track-index="2" muted playsinline></video></div>
+  <div id="hw2" class="hold"><video id="hold2" src="assets/clips/hold2.mp4" data-start="38" data-duration="5.6" data-track-index="3" muted playsinline></video></div>
+</div></div>
+
+<div id="abyss" class="full"></div>
+<div id="vig" class="full"></div>
+<div id="dust" class="full"></div>
+<div id="leak" class="full"></div>
+<div id="vflare"></div>
+<div id="bloom"></div>
+<div id="ring1" class="ring"></div><div id="ring2" class="ring"></div>
+
+<svg id="scope" viewBox="0 0 1920 1080"><line id="sl" x1="0" y1="0" x2="0" y2="0"/></svg>
+<div id="tgt"><svg viewBox="0 0 120 120"><g fill="none" stroke="#FF7A1A" stroke-width="2"><circle cx="60" cy="60" r="34"/><path d="M60 8v22M60 90v22M8 60h22M90 60h22"/></g><circle cx="60" cy="60" r="3" fill="#FF7A1A"/></svg><span>TARGET</span></div>
+
+
+<div id="heroes"></div>
+<div id="calls"></div>
+
+<div id="stamp"><div class="n">HEYHOWYOUDOIN</div><div class="h">SELENA · MYTHIC</div></div>
+<div id="card"><div class="mvp">MVP</div><div class="score">9.8</div><div class="who">HEYHOWYOUDOIN</div><div class="kda">SELENA · 13 / 6 / 6</div></div>
+
+<div id="flash" class="full"></div>
+<div id="bar-t" class="bar"><div id="ro-ts" class="ro">TIME STOP</div><div id="ro-sp" class="ro"><b id="sp-v">0.00×</b></div></div>
+<div id="bar-b" class="bar"><div id="ro-imp" class="ro">IMPACT IN&nbsp;&nbsp;<b id="imp-v">0.60 s</b></div></div>
+<div id="dip" class="full"></div>
+<div id="grain"></div>
+
+<audio id="mix" src="assets/audio/soundtrack.wav" data-start="0" data-duration="60" data-track-index="1" data-volume="1"></audio>
+</div>
+
+<script>
+(function () {
+  const P = window.PLAN, V = window.VOICE, F = 1 / P.fps;
+  const C = Object.fromEntries(P.clips.map((c) => [c.id, c]));
+  const tl = gsap.timeline({ paused: true });
+  function mulberry32(a) { return function () { a |= 0; a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+  const rnd = mulberry32(57261);
+  const major = (id) => C[id].impacts.filter((i) => i.s >= 1);
+  // Hit points measured on the rendered plates where the camera projection lands on a name bar.
+  const HIT = { spree: [1330, 500], mega: [1270, 560], godlike: [1470, 520] };
+  const hitXY = (id) => HIT[id] || major(id).slice(-1)[0].xy;
+
+  // ── helpers ────────────────────────────────────────────────────────────────
+  const flash = (t, peak, dur) => tl.fromTo('#flash', { opacity: peak }, { opacity: 0, duration: dur, ease: 'power2.out', immediateRender: false }, t);
+  const bars = (t, on, dur = .3) => tl.to(['#bar-t', '#bar-b'], { scaleY: on ? 1 : 0, duration: dur, ease: on ? 'power2.inOut' : 'expo.out' }, t);
+  const grade = (t, v, dur = .3, ease = 'power2.out') => tl.to('#zoom', { '--sat': v[0], '--bri': v[1], '--con': v[2], duration: dur, ease }, t);
+  function defocus(t, peak = 14, dur = .45) {
+    tl.to('#zoom', { '--blur': peak + 'px', duration: .12, ease: 'power2.in' }, t - .12);
+    tl.to('#zoom', { '--blur': '0px', duration: dur, ease: 'power3.out' }, t);
+    tl.fromTo('#cam', { scale: 1.045 }, { scale: 1, duration: dur + .2, ease: 'power3.out', immediateRender: false }, t);
+  }
+  function bloomAt(t, x, y, k = 1, dur = .7) {
+    tl.set('#bloom', { x, y }, t);
+    tl.fromTo('#bloom', { opacity: .95 * k, scale: .35 }, { opacity: 0, scale: 1.4, duration: dur, ease: 'power2.out', immediateRender: false }, t);
+  }
+  function vflare(t, k = 1) {
+    tl.set('#vflare', { x: 960, y: 540 }, t);
+    tl.fromTo('#vflare', { opacity: .9 * k, scale: .5 }, { opacity: 0, scale: 1.3, duration: .8, ease: 'power2.out', immediateRender: false }, t - .1);
+  }
+  function shake(t, dur, amp) {
+    const kf = [], n = Math.round(dur * 30);
+    for (let i = 0; i < n; i++) { const a = amp * (1 - i / n); kf.push({ x: (rnd() - .5) * 2 * a, y: (rnd() - .5) * 2 * a, duration: 1 / 30, ease: 'none' }); }
+    kf.push({ x: 0, y: 0, duration: 1 / 30, ease: 'none' });
+    tl.to('#cam', { keyframes: kf }, t);
+  }
+  function rings(t, x, y, k = 1) {
+    tl.set(['#ring1', '#ring2'], { x, y }, t);
+    tl.fromTo('#ring1', { opacity: 1, scale: .15 }, { opacity: 0, scale: 3.2 * k, duration: .7, ease: 'power3.out', immediateRender: false }, t);
+    tl.fromTo('#ring2', { opacity: .7, scale: .1 }, { opacity: 0, scale: 2.2 * k, duration: .85, ease: 'power2.out', immediateRender: false }, t + .08);
+  }
+  function impact(t, x, y, s) {
+    const k = Math.min(1, s / 1.6);
+    grade(t - .1, [.5, .7, 1.15], .1, 'power3.in');
+    grade(t, [1.15, 1.25, 1.12], .06, 'expo.out');
+    grade(t + .12, [.78, .9, 1.06], .7);
+    flash(t, .2 + .75 * k ** 3, .3 + .45 * k);   // full white-out only on the time-stop impacts
+    bloomAt(t, x, y, 1, .5 + .4 * k);
+    rings(t, x, y, .7 + .5 * k);
+    shake(t, .3 + .3 * k, 10 + 18 * k);
+  }
+  const ro = (sel, t0, t1) => { tl.fromTo(sel, { opacity: 0 }, { opacity: 1, duration: .25, immediateRender: false }, t0); tl.to(sel, { opacity: 0, duration: .15 }, t1); };
+  const setText = (sel, txt, t) => tl.set(sel, { textContent: txt }, t);
+  function countdown(sel, from, t0, t1) {
+    const steps = Math.round(from / 0.05);
+    for (let i = 0; i <= steps; i++) setText(sel, ((steps - i) * 5 / 100).toFixed(2) + ' s', t0 + (t1 - t0) * i / steps);
+  }
+
+  // ── base state ─────────────────────────────────────────────────────────────
+  grade(0, [.78, .9, 1.06], .01);
+  tl.set('#bloom', { x: 960, y: 540 }, 0);
+
+  // ── dust that obeys the edit's clock: drifts, slows, and stops with time ───
+  const RATE = [[0, 1], [10.55, .3], [12.0, 0], [16.8, .25], [19.2, 1], [36.77, .3], [38.4, 0], [42.0, .25], [43.2, 1], [52.8, 0], [54.0, .6], [60, .6]];
+  const W = [0];
+  for (let i = 1; i < RATE.length; i++) W.push(W[i - 1] + RATE[i - 1][1] * (RATE[i][0] - RATE[i - 1][0]));
+  const dust = document.getElementById('dust');
+  for (let i = 0; i < 42; i++) {
+    const d = document.createElement('i'), s = 2 + rnd() * 4.5, v = 9 + rnd() * 16, sw = 10 + rnd() * 28, x0 = rnd() * 1920, y0 = 200 + rnd() * 1000;
+    const col = rnd() > .7 ? '190,160,255' : '243,240,234';
+    d.style.cssText = `width:${s}px;height:${s}px;background:rgba(${col},${(.25 + rnd() * .5).toFixed(2)});box-shadow:0 0 ${s * 3}px rgba(${col},.5)`;
+    dust.appendChild(d);
+    const ph = rnd() * 6.28, pos = (w) => ({ x: x0 + Math.sin(w * .6 + ph) * sw, y: y0 - v * w });
+    tl.set(d, pos(0), 0);
+    for (let k = 1; k < RATE.length; k++) {
+      const a = RATE[k - 1][0], b = RATE[k][0];
+      if (RATE[k - 1][1] === 0) continue;
+      tl.to(d, { ...pos(W[k]), duration: b - a, ease: 'none' }, a);
+    }
+  }
+  tl.fromTo('#dust', { opacity: 0 }, { opacity: .85, duration: 2, immediateRender: false }, .5);
+
+  // ── Selena's voice (typed word by word on its own audio) ───────────────────
+  const heroes = document.getElementById('heroes');
+  const HERO_EXIT = { trap: 4.75, waves: 8.25, lurk: 27.25, forms: 58.4 };
+  for (const c of V.filter((v) => v.kind === 'hero' && v.words)) {
+    const el = document.createElement('div');
+    el.className = 'hero'; el.id = 'h-' + c.id;
+    for (const [w, , t] of c.words) {
+      const s = document.createElement('span');
+      s.className = 'w' + (w === c.key ? ' key' : ''); s.textContent = w;
+      el.appendChild(s);
+      tl.fromTo(s, { opacity: 0, y: 16, filter: 'blur(10px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: .34, ease: 'power3.out', immediateRender: false }, t - .04);
+    }
+    heroes.appendChild(el);
+    tl.to(el, { opacity: 0, filter: 'blur(12px)', y: -10, duration: .45, ease: 'power2.in' }, HERO_EXIT[c.id] - .45);
+  }
+
+  // ── the world's voice: announcer calls, growing with the streak ─────────────
+  const CALL = { perfect: ['Perfect Shot', 108, 'Flameshot · 0.60 s', 20.4], spree: ['Killing Spree', 68, '', 24.1],
+    instant: ['Instant Kill', 82, '', 31.3], unstop: ['Unstoppable', 98, '', 34.7], double: ['Double Kill', 124, 'Flameshot · 0.30 s', 44.4],
+    godlike: ['Godlike', 152, '', 47.9], legendary: ['Legendary', 196, '', 50.4] };
+  const calls = document.getElementById('calls');
+  for (const c of V.filter((v) => v.kind === 'call')) {
+    const [word, size, sub, out] = CALL[c.id];
+    const el = document.createElement('div');
+    el.className = 'call'; el.id = 'c-' + c.id;
+    el.style.top = (930 - size - (sub ? 44 : 0)) + 'px';
+    el.innerHTML = `<div class="rule"></div><div class="word" style="font-size:${size}px">${word}</div>` + (sub ? `<div class="sub">${sub.toUpperCase()}</div>` : '');
+    calls.appendChild(el);
+    const t = c.out[0];
+    tl.set(el, { opacity: 1 }, t);
+    tl.fromTo(`#c-${c.id} .word`, { opacity: 0, scaleX: 1.45, filter: 'blur(14px)' }, { opacity: 1, scaleX: 1, filter: 'blur(0px)', duration: .5, ease: 'expo.out', immediateRender: false }, t);
+    tl.fromTo(`#c-${c.id} .rule`, { scaleX: 0 }, { scaleX: 1, duration: .6, ease: 'power3.out', immediateRender: false }, t + .05);
+    if (sub) tl.fromTo(`#c-${c.id} .sub`, { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: .35, ease: 'power2.out', immediateRender: false }, t + .25);
+    tl.to(el, { opacity: 0, filter: 'blur(10px)', duration: .3, ease: 'power2.in' }, out - .3);
+  }
+
+  // ── open: from black and silence ───────────────────────────────────────────
+  tl.to('#dip', { opacity: 0, duration: 1.6, ease: 'power1.inOut' }, .3);
+  tl.fromTo('#zoom', { '--blur': '16px' }, { '--blur': '0px', duration: 2.2, ease: 'power2.out', immediateRender: false }, .3);
+
+  // ── optical transitions at every clip head ─────────────────────────────────
+  vflare(C.perfect.start, .8); defocus(C.perfect.start, 16, .55);
+  defocus(C.spree.start, 12);
+  defocus(C.power.start, 10, .7);
+  bloomAt(C.mega.start, 960, 540, .55, .6); defocus(C.mega.start, 8);
+  defocus(C.unstop.start, 12);
+  vflare(C.double.start, .8); defocus(C.double.start, 14);
+  bloomAt(C.godlike.start, 960, 540, .55, .6); defocus(C.godlike.start, 8);
+  defocus(C.legend1.start, 10, .35);
+  bloomAt(C.legend2.start, 960, 540, .5, .6); defocus(C.legend2.start, 8);
+
+  // ── time stop 1: Perfect Shot ──────────────────────────────────────────────
+  const T1 = C.perfect.freeze, imp1 = major('perfect')[0];
+  bars(10.55, true, 1.3);
+  ro('#ro-sp', 10.8, imp1.t); setText('#sp-v', '0.30×', 10.8); setText('#sp-v', '0.00×', T1[0]); setText('#sp-v', '0.25×', T1[1]);
+  ro('#ro-ts', T1[0] + .1, T1[1]);
+  ro('#ro-imp', T1[0] + .3, imp1.t);
+  setText('#imp-v', '0.60 s', T1[0]); countdown('#imp-v', .60, T1[1], imp1.t);
+  flash(T1[0], .8, .45); shake(T1[0], .25, 8);
+  tl.to('#hw1', { opacity: 1, duration: .12, ease: 'power2.out' }, T1[0]);
+  // scope: the bolt's predicted path, locked to the frozen frame through the camera move
+  const tr = (track, t) => track.reduce((a, b) => (Math.abs(b[0] - t) < Math.abs(a[0] - t) ? b : a));
+  const SC = [T1[0] + .15, 13.2, 14.2, 14.42, 14.6, 15.6, 16.6];
+  const at0 = (t) => ({ x1: tr(C.perfect.fs_track, t)[1], y1: tr(C.perfect.fs_track, t)[2], x2: tr(C.perfect.track, t)[1], y2: tr(C.perfect.track, t)[2] });
+  tl.set('#sl', { attr: at0(SC[0]) }, SC[0]);
+  tl.set('#tgt', { x: at0(SC[0]).x2, y: at0(SC[0]).y2 }, SC[0]);
+  for (let i = 1; i < SC.length; i++) {
+    const a = at0(SC[i]), jump = SC[i] === 14.42;
+    tl.to('#sl', { attr: a, duration: jump ? .02 : SC[i] - SC[i - 1], ease: 'none' }, jump ? 14.4 : SC[i - 1]);
+    tl.to('#tgt', { x: a.x2, y: a.y2, duration: jump ? .02 : SC[i] - SC[i - 1], ease: 'none' }, jump ? 14.4 : SC[i - 1]);
+  }
+  tl.fromTo('#scope', { opacity: 0 }, { opacity: 1, duration: .2, immediateRender: false }, T1[0] + .15);
+  tl.fromTo('#sl', { attr: { 'stroke-dashoffset': 400 } }, { attr: { 'stroke-dashoffset': 0 }, duration: 2.4, ease: 'none', immediateRender: false }, T1[0] + .15);
+  tl.fromTo('#tgt', { opacity: 0, scale: 1.8, rotation: -45 }, { opacity: 1, scale: 1, rotation: 0, duration: .5, ease: 'expo.out', immediateRender: false }, T1[0] + .45);
+  tl.to(['#scope', '#tgt'], { opacity: 0, duration: .08 }, 14.3); tl.to(['#scope', '#tgt'], { opacity: 1, duration: .2 }, 14.55);
+  defocus(14.4, 18, .5);   // second angle inside the same instant
+  tl.to(['#scope', '#tgt'], { opacity: 0, duration: .35 }, T1[1] + .05);
+  tl.to('#hw1', { opacity: 0, duration: .05 }, imp1.t);
+  bars(imp1.t, false, .5);
+  impact(imp1.t, ...imp1.xy, imp1.s);
+
+  // ── kills in the streak ────────────────────────────────────────────────────
+  impact(major('spree')[0].t, ...hitXY('spree'), 1.0);
+  impact(major('mega')[0].t, ...hitXY('mega'), 1.0);
+
+  // ── the breath: abyssal power ──────────────────────────────────────────────
+  tl.to('#abyss', { opacity: .5, duration: .8, ease: 'power2.out' }, C.power.start + .05);
+  grade(C.power.start, [.6, .82, 1.1], .8);
+  tl.to('#abyss', { opacity: 0, duration: .35, ease: 'power2.in' }, C.power.end - .35);
+  grade(C.power.end - .2, [.78, .9, 1.06], .3);
+
+  // ── time stop 2: the bolt from below, heartbeat only ───────────────────────
+  const T2 = C.double.freeze, imp2 = major('double')[0];
+  bars(36.77, true, 1.2);
+  ro('#ro-sp', 36.9, imp2.t); setText('#sp-v', '0.25×', 36.9); setText('#sp-v', '0.00×', T2[0]); setText('#sp-v', '0.25×', T2[1]);
+  ro('#ro-ts', T2[0] + .1, T2[1]);
+  ro('#ro-imp', T2[0] + .3, imp2.t);
+  setText('#imp-v', '0.30 s', T2[0]); countdown('#imp-v', .30, T2[1], imp2.t);
+  flash(T2[0], .5, .35);
+  tl.to('#hw2', { opacity: 1, duration: .12, ease: 'power2.out' }, T2[0]);
+  for (const hb of [38.4, 39.6, 40.8, 42.0]) for (const [d, k] of [[0, 1], [.2, .6]]) {
+    tl.fromTo('#cam', { scale: 1 + .022 * k }, { scale: 1, duration: .22, ease: 'power2.out', immediateRender: false }, hb + d);
+    tl.fromTo('#vig', { opacity: 1 }, { opacity: .75, duration: .3, ease: 'power2.out', immediateRender: false }, hb + d);
+  }
+  defocus(40.8, 16, .5);   // second angle
+  tl.to('#hw2', { opacity: 0, duration: .05 }, imp2.t);
+  bars(imp2.t, false, .5);
+  impact(imp2.t, ...imp2.xy, imp2.s);
+
+  impact(major('godlike')[0].t, ...hitXY('godlike'), 1.1);
+
+  // ── final kill: frozen in the abyss ────────────────────────────────────────
+  const imp3 = major('legend2')[0], T3 = C.legend2.freeze;
+  impact(imp3.t, ...imp3.xy, 1.3);
+  bars(T3[0], true, .5);
+  tl.to('#abyss', { opacity: .55, duration: .2, ease: 'power2.out' }, T3[0]);
+  vflare(T3[0] + .1, .7);
+
+  // ── outro: "So do I." ──────────────────────────────────────────────────────
+  const O = C.outro;
+  bars(O.start, false, .8);
+  tl.to('#abyss', { opacity: 0, duration: .9, ease: 'power1.inOut' }, O.start);
+  tl.fromTo('#dip', { opacity: .85 }, { opacity: 0, duration: 1.1, ease: 'power2.out', immediateRender: false }, O.start);
+  defocus(O.start + .05, 18, 1.4);
+  tl.fromTo('#stamp', { opacity: 0, x: 30 }, { opacity: 1, x: 0, duration: .9, ease: 'power3.out', immediateRender: false }, 55.2);
+  tl.to('#stamp', { opacity: 0, duration: .4 }, 58.2);
+  tl.fromTo('#leak', { opacity: 0, x: 120 }, { opacity: .9, x: -60, duration: 2.2, ease: 'power1.inOut', immediateRender: false }, 57.4);
+  tl.to('#zoom', { '--blur': '12px', duration: .7, ease: 'power2.inOut' }, 58.2);
+  grade(58.2, [.55, .62, 1.05], .7, 'power2.inOut');
+  tl.set('#card', { opacity: 1 }, 58.45);
+  tl.fromTo('#card .mvp', { opacity: 0, y: -14 }, { opacity: 1, y: 0, duration: .4, ease: 'power2.out', immediateRender: false }, 58.45);
+  tl.fromTo('#card .score', { opacity: 0, scale: 1.25, filter: 'blur(16px)' }, { opacity: 1, scale: 1, filter: 'blur(0px)', duration: .6, ease: 'expo.out', immediateRender: false }, 58.5);
+  tl.fromTo('#card .who', { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .45, ease: 'power3.out', immediateRender: false }, 58.65);
+  tl.fromTo('#card .kda', { opacity: 0 }, { opacity: 1, duration: .4, immediateRender: false }, 58.8);
+  tl.to('#dip', { opacity: 1, duration: .75, ease: 'power2.in' }, 59.25);
+
+  tl.fromTo('#grain', { x: 0, y: 0 }, { x: 173 * 900, y: 97 * 900, duration: 60, ease: 'steps(900)' }, 0);
+  tl.to({}, { duration: 60 }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines['timestop'] = tl;
+})();
+</script>
+</body></html>

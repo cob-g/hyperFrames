@@ -1,0 +1,164 @@
+<!doctype html>
+<!-- Example: the 32-state demo that matched the reference reel with Pexels stock.
+     Times come from hype-plan.js, which was planned against that track's hit map;
+     replan for any other track. Shot files come from prep-shots.mjs with shots.json. -->
+<html lang="en"><head><meta charset="utf-8"><title>hype-mask-demo</title>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/hype-mask.js"></script>
+<script src="hype-plan.js"></script>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#000}
+#hype-mask-demo{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000}
+#band{position:absolute;left:0;top:656px;width:1080px;height:608px;overflow:hidden;background:#000}
+#cam{position:absolute;left:0;top:0;width:1080px;height:608px;transform-origin:50% 50%}
+.layer{position:absolute;left:0;top:0;width:1080px;height:608px}
+.layer video{position:absolute;left:0;top:0;width:1080px;height:608px;object-fit:cover}
+#L-wipe{transform:translateX(1500px) scale(2.6);filter:blur(5px)}
+#L-twin-l{transform:translate(-240px,130px) scale(.56)}
+#L-twin-r{transform:scaleX(-1) translate(-240px,130px) scale(.56)}
+#L-real{transform:translate(42px,67px) scale(.78)}
+#card{position:absolute;left:470px;top:58px;width:540px;height:304px;transform:rotate(-7deg)}
+#card video{position:absolute;left:0;top:0;width:540px;height:304px;object-fit:cover}
+#card-frame{position:absolute;left:0;top:0;width:540px;height:304px;border:3px solid #f2efe9;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.dot{position:absolute;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%}
+#dot-c{left:500px;top:258px;background:#2de2ff;z-index:63}
+#dot-p{left:618px;top:258px;background:#ff2d7a;z-index:63}
+#flash{position:absolute;left:0;top:0;width:1080px;height:608px;background:#fff;opacity:0;z-index:500}
+</style></head><body>
+<div id="hype-mask-demo" data-composition-id="hype-mask-demo" data-start="0" data-duration="14.6" data-width="1080" data-height="1920">
+<div id="band"><div id="cam">
+
+<!-- A. cold open and count-in -->
+<div class="layer" id="L-garage" style="z-index:10"><video id="v-garage" src="assets/shots/garage.mp4" data-start="0" data-duration="2.933" data-track-index="1" muted playsinline></video></div>
+<div class="layer" id="L-slats" style="z-index:20"><video id="v-slats" src="assets/shots/slatfill.thermal.mp4" data-start="0.766" data-duration="1.467" data-track-index="2" muted playsinline></video></div>
+<div class="layer" id="L-glitch-a" style="z-index:30"><video id="v-glitch-a" src="assets/shots/slatfill.thermal.mp4" data-start="2.233" data-duration="0.7" data-media-start="1.467" data-track-index="3" muted playsinline></video></div>
+<div class="layer" id="L-glitch-b" style="z-index:31"><video id="v-glitch-b" src="assets/shots/helmet-a.mp4" data-start="2.233" data-duration="0.7" data-track-index="4" muted playsinline></video></div>
+
+<!-- B. drop: three helmets in one framing -->
+<div class="layer" id="L-helmet-a" style="z-index:40"><video id="v-helmet-a" src="assets/shots/helmet-a.mp4" data-start="2.933" data-duration="0.533" data-track-index="5" muted playsinline></video></div>
+<div class="layer" id="L-helmet-b" style="z-index:50"><video id="v-helmet-b" src="assets/shots/helmet-b.mp4" data-start="3.466" data-duration="0.567" data-track-index="6" muted playsinline></video></div>
+<div class="layer" id="L-strips" style="z-index:51"><video id="v-strips" src="assets/shots/trails.mp4" data-start="3.466" data-duration="0.567" data-track-index="7" muted playsinline></video></div>
+<div class="layer" id="L-helmet-b-cut" style="z-index:52"><video id="v-helmet-b-cut" src="assets/shots/helmet-b.cut.webm" data-start="3.466" data-duration="0.567" data-track-index="8" muted playsinline></video></div>
+<div class="layer" id="L-burst" style="z-index:60"><video id="v-burst" src="assets/shots/helmet-c.zoomburst.mp4" data-start="4.033" data-duration="0.733" data-track-index="9" muted playsinline></video></div>
+<div class="layer" id="L-helmet-c-cut" style="z-index:61"><video id="v-helmet-c-cut" src="assets/shots/helmet-c.cut.webm" data-start="4.033" data-duration="0.733" data-track-index="10" muted playsinline></video></div>
+<div class="layer" id="L-mosaic" style="z-index:62"><video id="v-mosaic" src="assets/shots/helmet-c.mosaic.mp4" data-start="4.433" data-duration="0.333" data-media-start="0.4" data-track-index="11" muted playsinline></video></div>
+<div id="dot-c" class="dot clip" data-start="4.5" data-duration="0.266" data-track-index="40"></div>
+<div id="dot-p" class="dot clip" data-start="4.633" data-duration="0.133" data-track-index="41"></div>
+
+<!-- C. slam -->
+<div class="layer" id="L-wheelie" style="z-index:70"><video id="v-wheelie" src="assets/shots/wheelie.mp4" data-start="4.766" data-duration="1.067" data-track-index="12" muted playsinline></video></div>
+<div class="layer" id="L-cross" style="z-index:71"><video id="v-cross" src="assets/shots/slatfill.mp4" data-start="4.766" data-duration="1.067" data-track-index="13" muted playsinline></video></div>
+<div class="layer" id="L-wheelie-cut" style="z-index:73"><video id="v-wheelie-cut" src="assets/shots/wheelie.cut.webm" data-start="4.766" data-duration="0.334" data-track-index="14" muted playsinline></video></div>
+<div class="layer" id="L-wheelie-neg" style="z-index:74"><video id="v-wheelie-neg" src="assets/shots/wheelie.cut.negative.webm" data-start="5.1" data-duration="0.733" data-media-start="0.334" data-track-index="15" muted playsinline></video></div>
+
+<!-- D. visor and sunset -->
+<div class="layer" id="L-visor" style="z-index:80"><video id="v-visor" src="assets/shots/visor.mp4" data-start="5.833" data-duration="1.1" data-track-index="16" muted playsinline></video></div>
+<div class="layer" id="L-visor-thermal" style="z-index:81"><video id="v-visor-thermal" src="assets/shots/visor.thermal.mp4" data-start="6.4" data-duration="0.533" data-media-start="0.567" data-track-index="17" muted playsinline></video></div>
+<div class="layer" id="L-trees-a" style="z-index:90"><video id="v-trees-a" src="assets/shots/trees-a.mp4" data-start="6.933" data-duration="0.733" data-track-index="18" muted playsinline></video></div>
+<div class="layer" id="L-body" style="z-index:91"><video id="v-body" src="assets/shots/side.cut.visor.thermal.webm" data-start="6.933" data-duration="0.733" data-track-index="19" muted playsinline></video></div>
+<div class="layer" id="L-pass" style="z-index:100"><video id="v-pass" src="assets/shots/pass.mp4" data-start="7.666" data-duration="1.067" data-track-index="20" muted playsinline></video></div>
+<div class="layer" id="L-wipe" style="z-index:120"><video id="v-wipe" src="assets/shots/night.cut.webm" data-start="5.6" data-duration="0.333" data-track-index="21" muted playsinline></video></div>
+
+<!-- E. pills and the highway hold -->
+<div class="layer" id="L-highway" style="z-index:110"><video id="v-highway" src="assets/shots/highway.mp4" data-start="8.366" data-duration="1.467" data-track-index="22" muted playsinline></video></div>
+
+<!-- F. mirror world -->
+<div class="layer" id="L-kaleido" style="z-index:130"><video id="v-kaleido" src="assets/shots/kaleido.kaleido.mp4" data-start="9.3" data-duration="2.366" data-track-index="23" muted playsinline></video></div>
+<div class="layer" id="L-twin-l" style="z-index:131"><video id="v-twin-l" src="assets/shots/night.cut.negative.webm" data-start="9.833" data-duration="1.833" data-track-index="24" muted playsinline></video></div>
+<div class="layer" id="L-twin-r" style="z-index:132"><video id="v-twin-r" src="assets/shots/night.cut.negative.webm" data-start="9.833" data-duration="1.834" data-track-index="25" muted playsinline></video></div>
+<div class="layer" id="L-real" style="z-index:133"><video id="v-real" src="assets/shots/night.cut.webm" data-start="10.566" data-duration="1.1" data-media-start="0.733" data-track-index="26" muted playsinline></video></div>
+<div class="layer" id="L-ride" style="z-index:140"><video id="v-ride" src="assets/shots/ride.mp4" data-start="11.3" data-duration="0.9" data-track-index="27" muted playsinline></video></div>
+
+<!-- G. card, torn window, neon, blinds -->
+<div class="layer" id="L-dusk" style="z-index:150"><video id="v-dusk" src="assets/shots/dusk-hwy.mp4" data-start="12.2" data-duration="0.533" data-track-index="28" muted playsinline></video></div>
+<div id="card" style="z-index:151"><video id="v-card" src="assets/shots/leaves.mp4" data-start="12.2" data-duration="0.533" data-track-index="29" muted playsinline></video><div id="card-frame" class="clip" data-start="12.2" data-duration="0.533" data-track-index="42"></div></div>
+<div class="layer" id="L-freeze" style="z-index:152"><video id="v-freeze" src="assets/shots/pass-freeze.cut.negative.webm" data-start="12.2" data-duration="0.533" data-track-index="30" muted playsinline></video></div>
+<div class="layer" id="L-sitter" style="z-index:160"><video id="v-sitter" src="assets/shots/sitter.mp4" data-start="12.733" data-duration="0.733" data-track-index="31" muted playsinline></video></div>
+<div class="layer" id="L-neon" style="z-index:161"><video id="v-neon" src="assets/shots/sitter.neon.mp4" data-start="13.466" data-duration="1.034" data-media-start="0.733" data-track-index="32" muted playsinline></video></div>
+<div class="layer" id="L-torn" style="z-index:162"><video id="v-torn" src="assets/shots/trees-b.mp4" data-start="12.733" data-duration="1.433" data-track-index="33" muted playsinline></video></div>
+<div class="layer" id="L-sitter-cut" style="z-index:165"><video id="v-sitter-cut" src="assets/shots/sitter.cut.webm" data-start="12.733" data-duration="1.767" data-track-index="34" muted playsinline></video></div>
+<div class="layer" id="L-blinds" style="z-index:170"><video id="v-blinds" src="assets/shots/garage-still.mp4" data-start="14.166" data-duration="0.434" data-track-index="35" muted playsinline></video></div>
+
+</div><div id="flash" class="clip" data-start="0" data-duration="14.6" data-track-index="43"></div></div>
+<audio id="music" src="assets/audio/track.wav" data-start="0" data-duration="14.6" data-track-index="0" data-volume="1"></audio>
+</div>
+<script>
+(function () {
+  const P = window.HYPE_PLAN, H = window.HypeMask;
+  const T = id => { const s = P.states.find(x => x.id === id); if (!s) throw new Error('No state ' + id); return s.at; };
+  const $ = id => document.getElementById(id);
+  const cam = $('cam');
+  const W = 1080, Hh = 608;
+  const win = (id, outline) => H.window($(id), { width: W, height: Hh, outline: outline && { parent: cam, color: outline.color, width: outline.width || 2, z: outline.z } });
+  const tl = gsap.timeline({ paused: true });
+
+  // A. Cold open: slow push into the garage, impact punch, slats count in on the ticks.
+  tl.fromTo('#L-garage', { scale: 1 }, { scale: 1.08, duration: 2.9, ease: 'power1.in' }, 0);
+  H.punch(tl, cam, T('impact'), { from: 1.05, dur: 0.4 });
+  const slats = win('L-slats', { color: '#d83a2e', z: 21 });
+  H.slats(tl, slats, { times: ['slat-1', 'slat-2', 'slat-3', 'slat-4', 'slat-5', 'slat-6'].map(T), top: 30, bottom: 578, gap: 0.28, jitter: 0.05 });
+  slats.end(tl, T('glitch-1'));
+  H.blocks(tl, win('L-glitch-a'), { times: [T('glitch-1'), 2.366, T('glitch-2'), 2.666, 2.8], count: 6, seed: 21, minW: 90, maxW: 320, minH: 30, maxH: 110 });
+  H.blocks(tl, win('L-glitch-b'), { times: [T('glitch-1'), 2.4, T('glitch-2'), 2.7, 2.833], count: 4, seed: 34, region: [240, 30, 600, 500], minW: 80, maxW: 240, minH: 50, maxH: 160 });
+
+  // B. Drop: matched helmets swap on each hit.
+  H.flash(tl, $('flash'), T('drop'), { peak: 0.5, dur: 0.14 });
+  H.punch(tl, cam, T('drop'), { from: 1.07 });
+  H.punch(tl, cam, T('helmet-b'), { from: 1.05 });
+  H.strips(tl, win('L-strips'), { at: T('helmet-b'), ys: [215, 380], height: 70, stagger: 0.033 });
+  H.punch(tl, cam, T('helmet-c'), { from: 1.06 });
+  tl.fromTo('#L-burst', { scale: 1.2 }, { scale: 1, duration: 0.5, ease: 'expo.out', immediateRender: false }, T('helmet-c'));
+  H.blocks(tl, win('L-mosaic'), { times: [T('silence'), 4.533, 4.633], count: 7, seed: 55, region: [330, 40, 420, 400], minW: 60, maxW: 170, minH: 40, maxH: 120 });
+  tl.fromTo('#dot-c', { scale: 0 }, { scale: 1, duration: 0.12, ease: 'back.out(3)', immediateRender: false }, 4.5);
+  tl.fromTo('#dot-p', { scale: 0 }, { scale: 1, duration: 0.12, ease: 'back.out(3)', immediateRender: false }, 4.633);
+
+  // C. Slam: cross window behind the wheelie rider, then the rider turns negative.
+  const cross = win('L-cross', { color: '#e8f4ff', z: 72 });
+  H.cross(tl, cross, { at: T('slam'), cx: 540, cy: 250, arm: 360, thick: 165, tall: 560, dur: 0.18 });
+  cross.end(tl, T('visor'));
+  H.flash(tl, $('flash'), T('slam'), { peak: 0.75, dur: 0.16 });
+  H.punch(tl, cam, T('slam'), { from: 1.1, dur: 0.4 });
+  H.shake(tl, cam, T('slam'), { amp: 16, dur: 0.22, seed: 9 });
+  tl.fromTo('#L-wipe', { x: 1500 }, { x: -1700, duration: 0.333, ease: 'none', immediateRender: false }, T('wipe'));
+
+  // D. Visor close-up, micro-mask, body as window, second rider.
+  H.punch(tl, cam, T('visor'), { from: 1.06 });
+  // The visor drifts, so the window follows positions sampled from visor.mp4 every few frames.
+  const micro = win('L-visor-thermal').rect({ x: 300, y: 80, width: 0, height: 390, rx: 150 });
+  tl.set(micro, { attr: { width: 520 } }, T('micro'));
+  [[6.533, 410, 150, 530, 350], [6.666, 410, 130, 520, 360], [6.783, 350, 140, 520, 360], [6.9, 380, 142, 510, 340]].reduce((from, [t, x, y, w, h]) => {
+    tl.to(micro, { attr: { x, y, width: w, height: h }, duration: t - from, ease: 'none' }, from);
+    return t;
+  }, T('micro'));
+  H.punch(tl, cam, T('body'), { from: 1.05 });
+  H.punch(tl, cam, T('pass'), { from: 1.06 });
+
+  // E. Pills rise on the roll and finish on the hit; then a clean hold.
+  H.pills(tl, win('L-highway'), { times: [T('pills'), 8.433, 8.5, 8.566, 8.633, 8.7], count: 6, fullAt: T('highway') });
+
+  // F. Kaleidoscope strip, mirror world with negative twins, real rider drops in.
+  const kal = win('L-kaleido');
+  H.strips(tl, kal, { at: T('strip'), ys: [304], height: 56 });
+  kal.open(tl, T('kaleido'));
+  H.punch(tl, cam, T('kaleido'), { from: 1.05 });
+  H.punch(tl, cam, T('triptych'), { from: 1.06 });
+  tl.fromTo('#L-real', { y: -50 }, { y: 0, duration: 0.24, ease: 'expo.out', immediateRender: false }, T('triptych'));
+
+  // Slashes reveal the rider's own street; full on the hit, then a clean hold.
+  H.slashes(tl, win('L-ride'), { times: [T('slashes'), 11.366, 11.433, 11.5], count: 4, fullAt: T('ride') });
+
+  // G. Tilted card and frozen negative rider; torn window; neon world; blinds back to the start.
+  H.punch(tl, cam, T('card'), { from: 1.05 });
+  tl.fromTo('#card', { scale: 0.35, rotation: -22, x: 120 }, { scale: 1, rotation: -7, x: 0, duration: 0.24, ease: 'back.out(1.7)', immediateRender: false }, T('card'));
+  tl.fromTo('#L-freeze', { x: -60 }, { x: 0, duration: 0.2, ease: 'expo.out', immediateRender: false }, T('card'));
+  H.punch(tl, cam, T('torn'), { from: 1.05 });
+  H.torn(tl, win('L-torn'), { at: T('torn'), cx: 330, cy: 250, radius: 215, seed: 11, wobble: 0.8 });
+  H.punch(tl, cam, T('neon'), { from: 1.06 });
+  H.blinds(tl, win('L-blinds'), { times: [T('blinds'), 14.216, 14.266, 14.333, 14.383, T('loop')], count: 6, fullAt: 14.466 });
+
+  window.__timelines = window.__timelines || {};
+  window.__timelines['hype-mask-demo'] = tl;
+})();
+</script>
+</body></html>

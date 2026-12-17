@@ -1,0 +1,113 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "shots": [
+    {
+      "id": "hook-0",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 15.875,
+      "dur": 2.5,
+      "at": 0,
+      "grade": "none"
+    },
+    {
+      "id": "hook-1",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 34,
+      "dur": 1.25,
+      "at": 2.5,
+      "grade": "none"
+    },
+    {
+      "id": "hook-2",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 40,
+      "dur": 2,
+      "at": 3.75,
+      "grade": "none"
+    },
+    {
+      "id": "hook-3",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 54.333333333333336,
+      "dur": 1.75,
+      "at": 5.75,
+      "grade": "none"
+    },
+    {
+      "id": "main-0",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 0,
+      "dur": 3.75,
+      "at": 7.5,
+      "grade": "none"
+    },
+    {
+      "id": "main-1",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 5.25,
+      "dur": 8,
+      "at": 11.25,
+      "grade": "none"
+    },
+    {
+      "id": "main-2",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 15,
+      "dur": 5.75,
+      "at": 19.25,
+      "grade": "none"
+    },
+    {
+      "id": "main-3",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 22,
+      "dur": 13.25,
+      "at": 25,
+      "grade": "none"
+    },
+    {
+      "id": "main-4",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 36,
+      "dur": 36.75,
+      "at": 38.25,
+      "grade": "none"
+    },
+    {
+      "id": "main-5",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 73.875,
+      "dur": 4.458333333333333,
+      "at": 75,
+      "grade": "none"
+    },
+    {
+      "id": "main-6",
+      "src": "assets/footage/story-v3.mp4",
+      "in": 79.45833333333333,
+      "dur": 10.541666666666666,
+      "at": 79.45833333333333,
+      "grade": "none"
+    }
+  ],
+  "cutouts": [
+    {
+      "id": "caller",
+      "frame": 16.5,
+      "method": "Apple Vision single foreground instance"
+    },
+    {
+      "id": "officer",
+      "frame": 43,
+      "roi": [
+        680,
+        185,
+        420,
+        895
+      ],
+      "method": "Apple Vision, manual alpha cleanup of unrelated foreground limbs"
+    }
+  ]
+}

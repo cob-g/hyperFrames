@@ -1,0 +1,63 @@
+{
+ "series": "OPERATOR LAUNCHPAD",
+ "pill": "LESSON 03",
+ "title": [
+  "Build Your",
+  "90-Day Plan"
+ ],
+ "desc": "Turn your starting position into one measurable outcome, three checkpoints and a first committed action.",
+ "rings": [
+  "target",
+  "calendar",
+  "alert",
+  "flag"
+ ],
+ "features": [
+  {
+   "icon": "target",
+   "title": "One outcome",
+   "line": "Measurable, evidenced"
+  },
+  {
+   "icon": "calendar",
+   "title": "Three checkpoints",
+   "line": "Days 30, 60 and 90"
+  },
+  {
+   "icon": "alert",
+   "title": "Know your blockers",
+   "line": "What you depend on"
+  },
+  {
+   "icon": "flag",
+   "title": "First action",
+   "line": "An owner and a date"
+  }
+ ],
+ "illustration": "corners",
+ "scene": [
+  [
+   "gantt",
+   0,
+   0,
+   1,
+   0.46
+  ],
+  [
+   "checklist",
+   0,
+   0.56,
+   1,
+   0.44,
+   3
+  ]
+ ],
+ "composition": {
+  "shape": "tall",
+  "title": "90-DAY PLAN",
+  "underline": true,
+  "rings": "sides",
+  "connector": "elbow",
+  "ringStyle": "outline"
+ }
+}

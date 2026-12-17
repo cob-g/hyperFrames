@@ -1,0 +1,147 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>S11 First practical action</title>
+<link rel="stylesheet" href="shared.css">
+<script src="gsap.min.js"></script>
+<script src="timing.js"></script>
+<script src="shared.js"></script>
+<style>
+  .shadeL { position: absolute; inset: 0; background: linear-gradient(20deg, rgba(5, 10, 24, .92) 0%, rgba(5, 10, 24, .6) 40%, rgba(5, 10, 24, 0) 65%); }
+  #headline { left: 192px; top: 600px; width: 1150px; font: 500 68px/1.12 var(--sans); letter-spacing: -.025em; }
+  #headline .em { font-weight: 800; color: var(--violet-ink); }
+  #headline span { display: inline-block; margin-right: 0.24em; }
+  #openP { left: 192px; top: 860px; display: flex; align-items: center; gap: 18px; padding: 16px 30px 16px 18px; border-radius: 60px; }
+  #openP img { width: 60px; height: 60px; }
+
+  /* the app-like screen (illustration) */
+  #screen { position: absolute; inset: 0; background: radial-gradient(ellipse 80% 70% at 50% 40%, #1d2030, #12141c 80%); }
+  #topbar { position: absolute; left: 0; right: 0; top: 0; height: 84px; background: #191c27; border-bottom: 1.5px solid rgba(185, 154, 240, .18); }
+  #topbar img { position: absolute; left: 40px; top: 18px; width: 48px; height: 48px; }
+  #topbar i { position: absolute; top: 30px; height: 24px; border-radius: 12px; background: rgba(132, 84, 192, .4); }
+  #card { position: absolute; left: 300px; top: 140px; width: 1320px; height: 800px; box-sizing: border-box; padding: 34px 54px; border-radius: 26px; background: #1f2230; border: 1.5px solid rgba(185, 154, 240, .3); box-shadow: 0 30px 80px rgba(0, 0, 0, .55); }
+  #card .hd { display: flex; align-items: center; gap: 20px; height: 100px; }
+  #card .hd .t { font: 800 54px/1 var(--sans); letter-spacing: -.025em; }
+  #card .hd .chip { font: 600 36px/1 var(--sans); padding: 12px 22px; border-radius: 30px; background: rgba(132, 84, 192, .35); color: var(--violet-ink); }
+  #card .hd .illustration-tag { margin-left: auto; }
+  .f { position: relative; display: flex; align-items: center; height: 80px; border-top: 1.5px solid rgba(169, 179, 204, .12); }
+  .f .hl { position: absolute; left: -24px; right: -24px; top: 6px; bottom: 6px; border-radius: 14px; background: rgba(132, 84, 192, .2); border-left: 5px solid var(--violet-ink); opacity: 0; }
+  .f .lb { position: relative; width: 600px; font: 500 38px/1 var(--sans); color: var(--mist); }
+  .f.sub .lb { padding-left: 44px; box-sizing: border-box; }
+  .f .val { position: relative; width: 330px; height: 20px; border-radius: 10px; background: rgba(169, 179, 204, .4); transform-origin: 0 50%; }
+  .f .tg { position: absolute; left: 960px; display: flex; align-items: center; gap: 10px; padding: 10px 20px; border-radius: 30px; font: 600 36px/1 var(--sans); white-space: nowrap; opacity: 0; }
+  .tg.ok { background: var(--violet); }
+  .tg.up { border: 3px solid var(--violet-ink); color: var(--violet-ink); }
+  .tg.unc { border: 3px dashed var(--mist); color: var(--mist); }
+  .tg.tc { border: 3px solid var(--violet-ink); background: rgba(132, 84, 192, .25); }
+  #field { position: relative; width: 330px; height: 58px; border-radius: 12px; border: 2.5px dashed rgba(169, 179, 204, .5); box-sizing: border-box; }
+  #fake { position: absolute; left: 14px; top: 8px; font: 400 44px/1 var(--loud); color: var(--warm); letter-spacing: .02em; white-space: nowrap; overflow: hidden; width: 0; }
+  #fakeHL { position: absolute; inset: 3px; border-radius: 8px; background: rgba(255, 122, 77, .22); opacity: 0; }
+  #foot { position: absolute; left: 54px; bottom: 26px; display: flex; align-items: center; gap: 16px; font: 700 40px/1 var(--sans); color: var(--violet-ink); opacity: 0; }
+  /* in the empty band under the last row: at the top it covered the card title and its Illustration tag */
+  .bubble { left: 430px; top: 846px; }
+  #rel { left: 192px; top: 860px; display: flex; align-items: center; gap: 18px; padding: 20px 32px; border-radius: 60px; }
+  #rel i { width: 22px; height: 22px; border-radius: 50%; background: var(--violet-ink); }
+</style>
+</head>
+<body>
+<div class="stage" id="s11" data-composition-id="s11" data-start="0" data-duration="39.3667" data-width="1920" data-height="1080">
+  <div class="bg-glow"></div>
+  <div class="plate"><video id="v-d23" src="media/desk-D23.mp4" data-start="0" data-duration="6.8" data-track-index="1" muted playsinline></video></div>
+  <div class="plate"><video id="v-d24" src="media/desk-D24.mp4" data-start="34.2667" data-duration="5.1" data-track-index="1" muted playsinline></video></div>
+
+  <div class="shadeL" id="shade0"></div>
+  <div class="abs" id="headline"><span>Review</span><span>your</span><span class="em">STRIDE</span><span class="em">profile</span><span>and</span><span>identify</span><span>what</span><span>needs</span><span class="em">confirming.</span></div>
+  <div class="abs glass" id="openP" style="opacity:0"><img src="media/logo.png" alt=""><span class="label" style="font-weight:700">Open Proptix</span></div>
+
+  <div id="app" class="fill" style="opacity:0">
+    <div id="screen"></div>
+    <div id="topbar"><img src="media/logo.png" alt=""><i style="left:120px;width:140px"></i><i style="left:280px;width:110px"></i><i style="left:410px;width:160px"></i></div>
+    <div id="card">
+      <div class="hd"><div class="t">Situation &amp; Strategy</div><div class="chip">STRIDE · S</div><div class="illustration-tag">Illustration</div></div>
+      <div class="f" id="f1"><i class="hl"></i><div class="lb">Experience</div><div class="val" style="width:300px"></div><div class="tg ok"><svg width="26" height="26" viewBox="0 0 100 100"><path d="m14 54 22 22 50-54" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>Confirm</div></div>
+      <div class="f" id="f2"><i class="hl"></i><div class="lb">Strategy</div><div class="val" style="width:260px"></div><div class="tg ok"><svg width="26" height="26" viewBox="0 0 100 100"><path d="m14 54 22 22 50-54" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>Confirm</div></div>
+      <div class="f" id="f3"><i class="hl"></i><div class="lb">Goals</div><div class="val" style="width:330px"></div><div class="tg ok"><svg width="26" height="26" viewBox="0 0 100 100"><path d="m14 54 22 22 50-54" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg>Confirm</div></div>
+      <div class="f" id="f4"><i class="hl"></i><div class="lb">Financial &amp; capital position</div><div class="val" style="width:220px"></div></div>
+      <div class="f sub" id="f5"><i class="hl"></i><div class="lb">Borrowing capacity</div><div id="field"><i id="fakeHL"></i><span id="fake">$1,000,000</span></div><div class="tg tc" id="tc">To confirm</div></div>
+      <div class="f" id="f6"><i class="hl"></i><div class="lb">Target markets</div><div class="val" id="v6" style="width:280px"></div><div class="tg up"><svg width="26" height="26" viewBox="0 0 100 100"><path d="M80 30 A36 36 0 1 0 86 60" fill="none" stroke="#b99af0" stroke-width="12" stroke-linecap="round"/><path d="M84 12 V36 H60" fill="none" stroke="#b99af0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>Update</div></div>
+      <div class="f" id="f7"><i class="hl"></i><div class="lb">Current opportunities</div><div class="val" style="width:240px"></div><div class="tg unc">? Uncertain</div></div>
+      <div id="foot"><svg width="40" height="40" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#8454c0"/><path d="m28 52 15 15 30-34" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>A truthful starting point</div>
+    </div>
+  </div>
+  <div class="bubble" id="bub" style="opacity:0"><span class="typed"></span><i class="dot d1"></i><i class="dot d2"></i></div>
+  <div class="abs glass" id="rel" style="opacity:0"><i></i><span class="label">Reliable information</span></div>
+
+  <svg class="cursor" id="cur" viewBox="0 0 50 70" style="opacity:0"><path d="M6 4 L6 52 L18 41 L26 60 L34 56 L26 38 L42 38 Z" fill="#fff" stroke="#0a1430" stroke-width="3.2" stroke-linejoin="round"/></svg>
+  <div class="ripple" id="rip"></div>
+  <div class="vignette"></div>
+  <div class="grain" id="grain"></div>
+</div>
+<script>
+(function () {
+  const ID = "s11", O = 394.5333, D = 39.3667;
+  const g = (t) => t - O, K = window.K, P = window.PX, h = (t) => g(P.hit(t));
+  const tl = gsap.timeline({ paused: true });
+  P.grain(tl, "#grain", D);
+
+  // ---- calm push in: the scene's headline, then "Open Proptix"
+  gsap.set("#headline span", { opacity: 0 });
+  tl.fromTo("#headline span", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out", stagger: 0.09, immediateRender: false }, 0.2);
+  tl.to(["#headline", "#shade0"], { opacity: 0, duration: 0.6, ease: "power2.inOut" }, h(K.p11_open) - 0.9);
+  tl.fromTo("#openP", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, h(K.p11_open));
+  tl.to("#openP", { opacity: 0, duration: 0.3 }, g(401.2));
+
+  // ---- the Situation & Strategy card (illustration) settles in as the push lands on the screen
+  const c1 = g(401.3333);
+  tl.fromTo("#app", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "power1.inOut" }, c1 - 0.25);
+  tl.fromTo("#card", { scale: 1.1, y: 30 }, { scale: 1, y: 0, duration: 1.4, ease: "power2.out" }, c1 - 0.25);
+  tl.fromTo("#card .f", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out", stagger: 0.07 }, c1 + 0.3);
+  const fields = [["#f1", K.p11_experience], ["#f2", K.p11_strategy], ["#f3", K.p11_goals], ["#f4", K.p11_financial], ["#f6", K.p11_targets], ["#f7", K.p11_current]];
+  fields.forEach(([f, w], i) => {
+    const t = h(w);
+    tl.fromTo(f + " .hl", { opacity: 0, scaleX: 0.7 }, { opacity: 1, scaleX: 1, duration: 0.4, ease: "power2.out", transformOrigin: "0 50%" }, t);
+    tl.to(f + " .lb", { color: "#f4f6fb", duration: 0.3 }, t);
+    if (i > 0) tl.to(fields[i - 1][0] + " .hl", { opacity: 0, duration: 0.4 }, t);
+    if (f === "#f4") { tl.fromTo("#f5 .hl", { opacity: 0 }, { opacity: 0.6, duration: 0.4 }, t); tl.to("#f5 .lb", { color: "#f4f6fb", duration: 0.3 }, t); tl.to("#f5 .hl", { opacity: 0, duration: 0.4 }, h(K.p11_targets)); }
+  });
+  tl.to("#f7 .hl", { opacity: 0, duration: 0.4 }, h(K.p11_confirm) - 0.1);
+  // Confirm / Update / mark anything uncertain
+  tl.fromTo(["#f1 .tg", "#f2 .tg", "#f3 .tg"], { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.4, ease: "back.out(1.6)", stagger: 0.14 }, h(K.p11_confirm));
+  tl.fromTo("#f6 .tg", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.4, ease: "back.out(1.6)" }, h(K.p11_update));
+  tl.fromTo("#v6", { scaleX: 1 }, { keyframes: [{ scaleX: 0.2, duration: 0.25, ease: "power2.in" }, { scaleX: 1.15, duration: 0.5, ease: "power2.out" }] }, h(K.p11_update) + 0.1);
+  tl.fromTo("#f7 .tg", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.4, ease: "back.out(1.6)" }, h(K.p11_mark));
+  // bubble in the pause before "You do not need to manufacture answers"
+  P.bubble(tl, document.getElementById("bub"), "What if I don't know my numbers?", g(417.45), h(K.p11_manufacture) - 0.2);
+  // "manufacture answers": a suspiciously round figure fills itself in; the cursor deletes it and tags the field
+  const mf = h(K.p11_manufacture);
+  tl.fromTo("#f5 .hl", { opacity: 0 }, { opacity: 1, duration: 0.3 }, mf - 0.2);
+  tl.fromTo("#fake", { width: 0 }, { width: 290, duration: 0.45, ease: "steps(10)" }, mf);
+  tl.fromTo("#fakeHL", { opacity: 0 }, { opacity: 1, duration: 0.2 }, mf + 0.45);
+  tl.fromTo("#field", { x: 0 }, { keyframes: [{ x: -6, duration: 0.05 }, { x: 6, duration: 0.05 }, { x: 0, duration: 0.05 }] }, mf + 0.5);
+  // field centre in stage coordinates: card 300+54 padding, label 600 + sub indent -> field at x ~954..1284, row 5 at y ~ 140+34+100+4*80+40
+  const FX = 1180, FY = 630;
+  tl.set("#cur", { opacity: 1, x: 1700, y: 980, scale: 1, rotation: 0 }, mf + 0.55);
+  P.cursorTo(tl, "#cur", mf + 0.57, FX, FY, 0.65, "power2.inOut");
+  P.click(tl, "#cur", "#rip", mf + 1.3);
+  tl.set("#rip", { x: FX, y: FY }, 0);
+  tl.to("#fake", { width: 0, duration: 0.4, ease: "steps(10)" }, mf + 1.42);
+  tl.to("#fakeHL", { opacity: 0, duration: 0.2 }, mf + 1.6);
+  tl.fromTo("#tc", { opacity: 0, x: 20 }, { opacity: 1, x: 0, duration: 0.4, ease: "back.out(1.6)" }, h(K.p11_borrowing) + 0.4);
+  tl.to("#cur", { x: 1500, y: 860, opacity: 0, duration: 0.6, ease: "power2.inOut" }, h(K.p11_borrowing) + 1.0);
+  tl.to("#f5 .hl", { opacity: 0, duration: 0.5 }, h(K.p11_dealstrategy));
+  // "a truthful starting point"
+  tl.fromTo("#foot", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.5, ease: "power2.out" }, h(K.p11_truthful));
+  tl.fromTo("#card", { scale: 1 }, { scale: 1.03, duration: g(428.8) - c1 - 1.4, ease: "sine.inOut", immediateRender: false }, c1 + 1.4);
+  tl.to("#app", { opacity: 0, duration: 0.3, ease: "power1.inOut" }, g(428.8) - 0.05);
+
+  // ---- pull back to the desk: "on reliable information"
+  tl.fromTo("#rel", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: "power2.out" }, h(K.p11_reliable));
+
+  tl.to({}, { duration: D }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines[ID] = tl;
+})();
+</script>
+</body>
+</html>

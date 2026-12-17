@@ -1,0 +1,1318 @@
+{
+ "_comment": "7-Day Deal Cycle, Day 04: Analyse Your Priority Property. Built with proptix-editing-v5. Cover from cover/cover.json.",
+ "title": "7-Day Deal Cycle, Day 04: Analyse Your Priority Property",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "7-DAY DEAL CYCLE",
+  "label": "7-Day Deal Cycle · Day 04",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Buy Box",
+   "CircleO"
+  ],
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt",
+   "script/c12.txt",
+   "script/c13.txt",
+   "script/c14.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "We now have a",
+   "headlineAt": "We now have a",
+   "kicker": "Day 4 · Preliminary analysis",
+   "headline": "Is there enough *evidence?*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      70
+     ],
+     "items": [
+      {
+       "text": "Buy Box",
+       "icon": "layers",
+       "at": "a Property Buy Box"
+      },
+      {
+       "text": "Target market",
+       "icon": "pin",
+       "at": "a chosen target market"
+      },
+      {
+       "text": "Shortlist",
+       "icon": "home",
+       "at": "and a shortlist"
+      },
+      {
+       "text": "Do I like it?",
+       "icon": "x",
+       "hue": "rose",
+       "at": "Do I like it"
+      },
+      {
+       "text": "Enough evidence?",
+       "icon": "check",
+       "hue": "green",
+       "at": "Is there enough evidence"
+      }
+     ]
+    },
+    {
+     "type": "rings",
+     "area": [
+      0,
+      130,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Below the median",
+       "desc": "Not automatically a bargain",
+       "icon": "money",
+       "at": "below the suburb median"
+      },
+      {
+       "title": "A large block",
+       "desc": "Not automatically development",
+       "icon": "grid",
+       "at": "a large block does not"
+      },
+      {
+       "title": "An older home",
+       "desc": "Not automatically a profitable renovation",
+       "icon": "home",
+       "at": "an older home is not"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "Your preliminary assessment, in Proptix",
+       "at": "By the end of today",
+       "segments": [
+        {
+         "text": "Comparable sales",
+         "hue": "blue",
+         "width": 0.22,
+         "at": "with comparable sales"
+        },
+        {
+         "text": "Value thinking",
+         "hue": "violet",
+         "width": 0.22,
+         "at": "indicative value thinking"
+        },
+        {
+         "text": "Costs and risks",
+         "hue": "amber",
+         "width": 0.22,
+         "at": "key cost assumptions"
+        },
+        {
+         "text": "Decision",
+         "hue": "green",
+         "width": 0.22,
+         "at": "a clear proceed"
+        }
+       ]
+      },
+      {
+       "label": "A final purchase recommendation",
+       "at": "This is not a final purchase",
+       "strikeAt": "completed financial feasibility"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "Our target today",
+   "kicker": "Today's outcome",
+   "headline": "One property, *not ten*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      330
+     ],
+     "items": [
+      {
+       "title": "One priority property",
+       "icon": "home",
+       "at": "deliberately one property"
+      },
+      {
+       "title": "Not every listing",
+       "icon": "x",
+       "at": "deeply analyse every listing"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      440
+     ],
+     "items": [
+      {
+       "title": "Check the basic facts",
+       "icon": "file",
+       "at": "First open the priority"
+      },
+      {
+       "title": "Examine sold comparables",
+       "icon": "chart",
+       "at": "Second examine relevant"
+      },
+      {
+       "title": "A value range, if supported",
+       "icon": "trend",
+       "at": "Third form an indicative"
+      },
+      {
+       "title": "Scope, costs and constraints",
+       "icon": "money",
+       "at": "Fourth identify the broad"
+      },
+      {
+       "title": "A decision and a next action",
+       "icon": "flag",
+       "at": "Finally record a preliminary"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      80
+     ],
+     "items": [
+      {
+       "text": "Hold",
+       "icon": "clock",
+       "hue": "amber",
+       "at": "A hold"
+      },
+      {
+       "text": "Reject",
+       "icon": "x",
+       "hue": "rose",
+       "at": "or a reject"
+      },
+      {
+       "text": "Reasons behind it",
+       "icon": "edit",
+       "at": "has reasons behind it"
+      },
+      {
+       "text": "Recorded in Proptix",
+       "icon": "check",
+       "at": "the property record in Proptix"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Look at the progression",
+   "kicker": "Across the course",
+   "headline": "A candidate becomes a *question*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "pin",
+       "label": "Day 2: where",
+       "at": "On Day 2 you chose"
+      },
+      {
+       "icon": "home",
+       "label": "Day 3: candidates",
+       "at": "On Day 3 you translated"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Day 4: evidence",
+       "at": "Day 4 is where"
+      }
+     ],
+     "complete": {
+      "at": "our assumptions are credible"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "That does not mean",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Not yet",
+     "title": "Ready to acquire a property",
+     "strike": {
+      "at": "acquire a property"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Today's task is to move",
+     "icon": "docsearch",
+     "text": "Move beyond *a first impression*."
+    }
+   ]
+  },
+  {
+   "at": "Here's our plan",
+   "kicker": "Today's plan",
+   "headline": "Every step is *useful*",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Open the property",
+       "icon": "home",
+       "hue": "blue",
+       "at": "We will open the property"
+      },
+      {
+       "title": "Review sold comparables",
+       "icon": "chart",
+       "hue": "green",
+       "at": "Next we will review sold"
+      },
+      {
+       "title": "Judge value as a range",
+       "icon": "trend",
+       "hue": "violet",
+       "at": "We will then make"
+      },
+      {
+       "title": "Costs and constraints",
+       "icon": "money",
+       "hue": "amber",
+       "at": "From there we consider"
+      },
+      {
+       "title": "Proceed, hold or reject",
+       "icon": "flag",
+       "hue": "rose",
+       "at": "Finally we choose whether"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "The goal is not to make",
+     "kicker": "Not the goal",
+     "title": "Nice numbers",
+     "strike": {
+      "at": "look attractive"
+     },
+     "lines": [
+      "Find which assumptions have support."
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Let's begin by opening",
+   "kicker": "Open the property",
+   "headline": "Facts, not *marketing*",
+   "beats": [
+    {
+     "type": "checklist",
+     "area": [
+      0,
+      0,
+      1040,
+      530
+     ],
+     "at": "Let's begin by opening",
+     "title": "Confirm",
+     "icon": "home",
+     "items": [
+      {
+       "text": "Address and location",
+       "at": "Confirm the property address"
+      },
+      {
+       "text": "Land and dwelling details",
+       "at": "basic land and dwelling"
+      },
+      {
+       "text": "Condition information",
+       "at": "available condition information"
+      },
+      {
+       "text": "Price or guide",
+       "at": "the advertised price"
+      },
+      {
+       "text": "Your strategy",
+       "at": "the strategy you are exploring"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "style": "layers",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "“Renovator's delight”",
+       "desc": "Not a measured construction scope",
+       "icon": "home",
+       "hue": "rose",
+       "tag": {
+        "text": "Marketing",
+        "hue": "rose"
+       },
+       "at": "Renovator's delight"
+      },
+      {
+       "title": "“Subdivision potential”",
+       "desc": "Not planning approval",
+       "icon": "grid",
+       "hue": "rose",
+       "tag": {
+        "text": "Marketing",
+        "hue": "rose"
+       },
+       "at": "Subdivision potential in a listing"
+      },
+      {
+       "title": "The seller's guide",
+       "desc": "Not a bank valuation or the end value",
+       "icon": "money",
+       "hue": "amber",
+       "tag": {
+        "text": "Not a valuation",
+        "hue": "amber"
+       },
+       "at": "The seller's guide is not"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Also record where",
+     "icon": "edit",
+     "text": "Unclear? Write it down, with *where and when* you got it."
+    }
+   ]
+  },
+  {
+   "at": "For a preliminary assessment",
+   "kicker": "Three lenses",
+   "headline": "Each lens, a different *question*",
+   "beats": [
+    {
+     "type": "cards",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "cols": 3,
+     "cursor": false,
+     "items": [
+      {
+       "kicker": "Lens 1",
+       "title": "Comparable sales",
+       "desc": "What have similar properties sold for?",
+       "icon": "chart",
+       "hue": "blue",
+       "at": "The first is comparable sales"
+      },
+      {
+       "kicker": "Lens 2",
+       "title": "Broad costs",
+       "desc": "Acquisition, works, finance, holding, selling",
+       "icon": "money",
+       "hue": "amber",
+       "at": "The second is broad cost"
+      },
+      {
+       "kicker": "Lens 3",
+       "title": "Constraints",
+       "desc": "Planning, condition, title, access, environment",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "The third is constraints"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Comparable renovated sales",
+     "icon": "home",
+     "text": "Renovated sales hint at an exit range, *not condition or works cost*."
+    }
+   ]
+  },
+  {
+   "at": "Now let's talk about comparables",
+   "kicker": "Choosing comparables",
+   "headline": "Not every sale is a *comparable*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      260
+     ],
+     "items": [
+      {
+       "icon": "clock",
+       "label": "Timing",
+       "at": "Start with timing"
+      },
+      {
+       "icon": "pin",
+       "label": "Location",
+       "at": "Then location"
+      },
+      {
+       "icon": "layers",
+       "label": "Size and type",
+       "at": "Compare land area"
+      },
+      {
+       "icon": "home",
+       "label": "Condition",
+       "at": "Consider the condition"
+      },
+      {
+       "icon": "check",
+       "label": "Confirmed?",
+       "at": "Finally ask whether"
+      }
+     ],
+     "complete": {
+      "at": "quality matters more than count"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      290,
+      1100,
+      130
+     ],
+     "at": "a fully renovated four-bedroom",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Not equivalent",
+     "title": "Renovated 4-bed vs tired 3-bed"
+    },
+    {
+     "type": "callout",
+     "at": "If comparables are weak",
+     "icon": "alert",
+     "text": "Weak or contradictory? *Say so.* No reliable value yet."
+    }
+   ]
+  },
+  {
+   "at": "Let's put the process",
+   "kicker": "In the platform",
+   "headline": "Analyse it in *Proptix*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "Let's put the process",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "Property",
+       "icon": "home"
+      },
+      {
+       "text": "Comparables",
+       "icon": "chart"
+      },
+      {
+       "text": "Assessment",
+       "icon": "edit"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Priority property",
+         "value": "Example property 1",
+         "icon": "flag",
+         "hue": "rose"
+        },
+        {
+         "kicker": "Strategy",
+         "value": "Cosmetic renovation",
+         "icon": "target",
+         "hue": "blue"
+        }
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example property 1",
+         "Priority for Day 4"
+        ],
+        [
+         "Example property 2",
+         "On watch"
+        ]
+       ]
+      },
+      {
+       "title": "Example property 1",
+       "icon": "home",
+       "rows": [
+        [
+         "Land and dwelling",
+         "Example details only"
+        ],
+        [
+         "Condition",
+         "Dated kitchen and bathroom"
+        ],
+        [
+         "Price guide",
+         "Example guide only"
+        ]
+       ]
+      },
+      {
+       "title": "Comparable Sales",
+       "icon": "chart",
+       "rows": [
+        [
+         "Example sale A",
+         "Similar 3-bed, renovated"
+        ],
+        [
+         "Example sale B",
+         "Larger block"
+        ],
+        [
+         "Example sale C",
+         "Different street, unrenovated"
+        ]
+       ]
+      },
+      {
+       "title": "Assessment: Example property 1",
+       "icon": "edit",
+       "rows": [
+        [
+         "Indicative end value",
+         "A range, if defensible"
+        ],
+        [
+         "Largest assumption",
+         "Works cost"
+        ],
+        [
+         "Key risk",
+         "Structural condition"
+        ],
+        [
+         "Next question",
+         "For the agent"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 1,
+       "at": "Open the priority property"
+      },
+      {
+       "row": 0,
+       "at": "already saved in your pipeline",
+       "tag": {
+        "text": "Priority",
+        "hue": "rose",
+        "icon": "flag"
+       }
+      },
+      {
+       "nav": 2,
+       "at": "Review the property details"
+      },
+      {
+       "nav": 3,
+       "at": "then navigate to the relevant"
+      },
+      {
+       "row": 0,
+       "at": "Examine genuinely similar",
+       "tag": {
+        "text": "Similar",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "identify the differences",
+       "tag": {
+        "text": "Differs",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "nav": 4,
+       "at": "Note an indicative"
+      },
+      {
+       "row": 0,
+       "at": "only if that conclusion",
+       "tag": {
+        "text": "Estimate",
+        "hue": "amber",
+        "icon": "trend"
+       }
+      },
+      {
+       "row": 1,
+       "at": "capture the largest assumptions",
+       "tag": {
+        "text": "Noted",
+        "hue": "blue",
+        "icon": "edit"
+       }
+      },
+      {
+       "row": 2,
+       "at": "risks and next question",
+       "tag": {
+        "text": "Risk",
+        "hue": "rose",
+        "icon": "alert"
+       }
+      },
+      {
+       "row": 3,
+       "at": "and save the assessment",
+       "tag": {
+        "text": "Saved",
+        "hue": "green",
+        "icon": "check"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "We want the property information",
+     "icon": "edit",
+     "text": "Keep the evidence *in Proptix*, not a CircleO worksheet."
+    }
+   ]
+  },
+  {
+   "at": "Use this comparison",
+   "kicker": "Weigh the comparables",
+   "headline": "A discipline, not a *spreadsheet*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Date and price",
+       "icon": "calendar",
+       "at": "note sale date"
+      },
+      {
+       "text": "Proximity",
+       "icon": "pin",
+       "at": "proximity"
+      },
+      {
+       "text": "Land and building",
+       "icon": "layers",
+       "at": "land and building differences"
+      },
+      {
+       "text": "Condition and layout",
+       "icon": "home",
+       "at": "condition and layout"
+      },
+      {
+       "text": "Main adjustment",
+       "icon": "edit",
+       "at": "the main adjustment"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      120,
+      820,
+      300
+     ],
+     "at": "Do not simply average",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Don't",
+     "title": "Average three prices",
+     "strike": {
+      "at": "call the answer market value"
+     },
+     "lines": [
+      "Weaker comparables carry less weight, or none."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      120,
+      820,
+      300
+     ],
+     "at": "If the subject property is going",
+     "icon": "home",
+     "hue": "green",
+     "kicker": "Renovating?",
+     "title": "Compare with completed sales",
+     "lines": [
+      "Be realistic about what the budget delivers."
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "It's often more useful",
+     "icon": "trend",
+     "text": "A cautious *range with reasons* beats one exact number."
+    }
+   ]
+  },
+  {
+   "at": "The next point is one",
+   "kicker": "Know the limits",
+   "headline": "Not *due diligence* yet",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      300
+     ],
+     "at": "It can give you",
+     "icon": "check",
+     "hue": "green",
+     "kicker": "It can give you",
+     "title": "A working view",
+     "lines": [
+      "An indicative end-value range",
+      "A list of open questions"
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      300
+     ],
+     "at": "It cannot confirm",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "It cannot confirm",
+     "title": "Approvals, price, title or finance",
+     "lines": [
+      "Or the exit value you hope for."
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      330,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "DA approval",
+       "icon": "file",
+       "at": "that a DA will be approved"
+      },
+      {
+       "text": "Builder's price",
+       "icon": "money",
+       "at": "that a builder's price"
+      },
+      {
+       "text": "Legal title",
+       "icon": "shield",
+       "at": "the legal title"
+      },
+      {
+       "text": "Finance terms",
+       "icon": "money",
+       "at": "that finance will be available"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "So resist the temptation",
+     "icon": "x",
+     "text": "No green tick next to *“deal”* yet."
+    }
+   ]
+  },
+  {
+   "at": "Next make the unknowns visible",
+   "kicker": "Make unknowns visible",
+   "headline": "What could *stop* the strategy?",
+   "beats": [
+    {
+     "type": "list",
+     "area": "wide",
+     "items": [
+      {
+       "title": "Condition and scope",
+       "desc": "Which experts should inspect it?",
+       "icon": "home",
+       "hue": "blue",
+       "at": "In condition and scope"
+      },
+      {
+       "title": "Planning and land",
+       "desc": "Zoning, overlays, easements, access, flood",
+       "icon": "file",
+       "hue": "violet",
+       "at": "In planning and land"
+      },
+      {
+       "title": "Costs and time",
+       "desc": "Works, consultants, holding, funding, selling",
+       "icon": "money",
+       "hue": "amber",
+       "at": "Under costs and time"
+      },
+      {
+       "title": "Resale evidence",
+       "desc": "Expected value and buyer demand",
+       "icon": "chart",
+       "hue": "green",
+       "at": "check the evidence behind"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": "side",
+     "at": "Do not assume a CDC",
+     "kicker": "Don't assume",
+     "title": "A CDC or DA route",
+     "lines": [
+      "Check with the right planning professional."
+     ],
+     "outlineAt": "which questions should be addressed first",
+     "outlineHue": "green"
+    }
+   ]
+  },
+  {
+   "at": "Now we make a preliminary decision",
+   "kicker": "Preliminary decision",
+   "headline": "Proceed, hold or *reject*",
+   "beats": [
+    {
+     "type": "list",
+     "style": "layers",
+     "area": [
+      0,
+      0,
+      1680,
+      420
+     ],
+     "items": [
+      {
+       "title": "Proceed",
+       "desc": "Credible enough to investigate further, not to buy",
+       "icon": "check",
+       "hue": "green",
+       "tag": {
+        "text": "Investigate",
+        "hue": "green"
+       },
+       "at": "Proceed means"
+      },
+      {
+       "title": "Hold",
+       "desc": "More information needed before deciding",
+       "icon": "clock",
+       "hue": "amber",
+       "tag": {
+        "text": "Follow up",
+        "hue": "amber"
+       },
+       "at": "Hold means"
+      },
+      {
+       "title": "Reject",
+       "desc": "Outside your criteria, or the risks don't justify it",
+       "icon": "x",
+       "hue": "rose",
+       "tag": {
+        "text": "Ruled out",
+        "hue": "rose"
+       },
+       "at": "Reject means"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "All three are valid",
+     "icon": "edit",
+     "text": "*All three* are valid. Write down the reason and the next step.",
+     "aside": {
+      "text": "A hold that sits forever",
+      "at": "If it's a hold",
+      "strikeAt": "pipeline forever"
+     }
+    }
+   ]
+  },
+  {
+   "at": "To close the task",
+   "kicker": "Save it in Proptix",
+   "headline": "Close the *task*",
+   "beats": [
+    {
+     "type": "app",
+     "at": "To close the task",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Overview",
+       "icon": "grid"
+      },
+      {
+       "text": "My Pipeline",
+       "icon": "layers"
+      },
+      {
+       "text": "Assessment",
+       "icon": "edit"
+      },
+      {
+       "text": "My Actions",
+       "icon": "check"
+      },
+      {
+       "text": "My Buy Box",
+       "icon": "target"
+      }
+     ],
+     "views": [
+      {
+       "title": "Overview",
+       "cards": [
+        {
+         "kicker": "Priority property",
+         "value": "Example property 1",
+         "icon": "flag",
+         "hue": "rose"
+        },
+        {
+         "kicker": "Assessment",
+         "value": "To record",
+         "icon": "edit",
+         "hue": "amber"
+        }
+       ]
+      },
+      {
+       "title": "My Pipeline",
+       "icon": "layers",
+       "rows": [
+        [
+         "Example property 1",
+         "Priority"
+        ]
+       ]
+      },
+      {
+       "title": "Assessment: Example property 1",
+       "icon": "edit",
+       "rows": [
+        [
+         "Facts and comparables",
+         "Clear, evidence noted"
+        ],
+        [
+         "Value range",
+         "Estimate, with assumptions"
+        ],
+        [
+         "Costs and risks",
+         "Still to check"
+        ],
+        [
+         "Decision",
+         "Hold, next action set"
+        ]
+       ]
+      },
+      {
+       "title": "My Actions",
+       "icon": "check",
+       "rows": [
+        [
+         "Call the agent",
+         "Structure, owner: you"
+        ]
+       ]
+      }
+     ],
+     "steps": [
+      {
+       "nav": 2,
+       "at": "return to the property record"
+      },
+      {
+       "row": 0,
+       "at": "Make sure the basic facts",
+       "tag": {
+        "text": "Clear",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "row": 1,
+       "at": "any indicative value range",
+       "tag": {
+        "text": "Estimate",
+        "hue": "amber",
+        "icon": "trend"
+       }
+      },
+      {
+       "row": 2,
+       "at": "List the important costs",
+       "tag": {
+        "text": "To check",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      },
+      {
+       "row": 3,
+       "at": "Finally record the proceed",
+       "tag": {
+        "text": "Decided",
+        "hue": "green",
+        "icon": "check"
+       }
+      },
+      {
+       "nav": 3,
+       "at": "along with the next action"
+      },
+      {
+       "row": 0,
+       "at": "who should do it",
+       "tag": {
+        "text": "Owner",
+        "hue": "blue",
+        "icon": "user"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If the exact notes",
+     "icon": "help",
+     "text": "Feature not released yet? Use *your coach's workflow*.",
+     "aside": {
+      "text": "An invented result",
+      "at": "Do not invent a result",
+      "strikeAt": "in the course"
+     }
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Let's check that Day 4",
+   "title": [
+    "Day 4,",
+    "complete."
+   ],
+   "titleAt": "Let's check that Day 4",
+   "checklist": [
+    {
+     "text": "Priority property reopened.",
+     "tickAt": "You have reopened"
+    },
+    {
+     "text": "Sold comparables checked.",
+     "tickAt": "You have looked at relevant"
+    },
+    {
+     "text": "Value range, if evidence allows.",
+     "tickAt": "You've formed an indicative"
+    },
+    {
+     "text": "Costs and questions identified.",
+     "tickAt": "you have identified broad costs"
+    },
+    {
+     "text": "Proceed, hold or reject saved.",
+     "tickAt": "you've saved a preliminary"
+    }
+   ],
+   "upNext": {
+    "at": "That's a genuine step forward",
+    "lesson": "Day 05",
+    "title": "Test it with an agent",
+    "line": "Specific questions that test today's assumptions.",
+    "cta": "Continue to Day 5"
+   },
+   "closing": {
+    "at": "Tomorrow on Day 5",
+    "lines": [
+     "Tomorrow: from desktop research to real market feedback.",
+     "More attractive, less attractive, *or simply clearer.*"
+    ],
+    "lines2At": "The property may become"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "7-Day Deal Cycle · Day 04 complete",
+   "next": "Next: Day 05, Test it with an agent",
+   "hold": 6
+  }
+ ]
+}

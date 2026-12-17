@@ -19,7 +19,14 @@
     "test:media": "node scripts/smoke-media.mjs",
     "validate:short-form": "node .claude/skills/short-form-edit/scripts/validate-plan.mjs",
     "validate:footage": "node .claude/skills/short-form-edit/scripts/validate-footage.mjs",
-    "preflight:all": "node scripts/preflight-all.mjs"
+    "preflight:all": "node scripts/preflight-all.mjs",
+    "audio:list": "node scripts/audio/library.mjs list",
+    "audio:status": "node scripts/audio/library.mjs status",
+    "audio:login": "node scripts/audio/library.mjs login",
+    "audio:sfx": "node scripts/audio/library.mjs sfx",
+    "audio:music": "node scripts/audio/library.mjs music",
+    "audio:search": "node scripts/audio/library.mjs search",
+    "audio:setup": "node scripts/audio/setup.mjs"
   },
   "engines": {
     "node": ">=22"

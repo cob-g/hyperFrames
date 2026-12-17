@@ -1,0 +1,87 @@
+{
+  "agent": "cut-mistakes",
+  "source_duration": 479.94,
+  "edited_duration": 459.66,
+  "removed": 20.28,
+  "delete_ranges": [
+    {
+      "start": 95.9,
+      "end": 96.7,
+      "reasons": [
+        "filler restart: 'So, okay,' before 'so first we're gonna come to this create section'"
+      ]
+    },
+    {
+      "start": 233.3,
+      "end": 242.66,
+      "reasons": [
+        "retake: 'and it's going to open up a... Hopefully you guys can see this okay. It's going to open up a website that just says Vidorra. No. Okay, select from phone.' - he restarts with 'So if I scan this QR code with my camera'; the screen is static (QR modal) across the cut"
+      ]
+    },
+    {
+      "start": 299,
+      "end": 301.98,
+      "reasons": [
+        "false start: 'replace person, let's say,' then 'replace the person in @clip1'"
+      ]
+    },
+    {
+      "start": 374.89,
+      "end": 376.16,
+      "reasons": [
+        "false start: 'This one looks actually,' then 'this one looks good too'"
+      ]
+    },
+    {
+      "start": 386.3,
+      "end": 388.26,
+      "reasons": [
+        "false start: 'And we're going to, okay,' then 'so super easy here for the directions'"
+      ]
+    },
+    {
+      "start": 420.88,
+      "end": 421.3,
+      "reasons": [
+        "filler: 'So yeah,' before 'so replace the person'"
+      ]
+    },
+    {
+      "start": 476.45,
+      "end": 479.94,
+      "reasons": [
+        "end of the edit: the raw stops mid-sentence ('I think you guys can see me on on camera right now. I think there's some'); the edit ends on '...a character that you made.'"
+      ]
+    }
+  ],
+  "keep_ranges": [
+    {
+      "start": 0,
+      "end": 95.9
+    },
+    {
+      "start": 96.7,
+      "end": 233.3
+    },
+    {
+      "start": 242.66,
+      "end": 299
+    },
+    {
+      "start": 301.98,
+      "end": 374.89
+    },
+    {
+      "start": 376.16,
+      "end": 386.3
+    },
+    {
+      "start": 388.26,
+      "end": 420.88
+    },
+    {
+      "start": 421.3,
+      "end": 476.45
+    }
+  ]
+}

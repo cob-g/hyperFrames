@@ -1,0 +1,34 @@
+{
+ "series": "OPERATOR DEAL PATH",
+ "pill": "LESSON 02",
+ "title": [
+  "Assess",
+  "the Numbers"
+ ],
+ "desc": "Test your deal thesis, back the end value with evidence, stress-test the costs and decide: proceed, revise or decline.",
+ "features": [
+  {
+   "icon": "bulb",
+   "title": "Deal thesis",
+   "line": "One testable sentence"
+  },
+  {
+   "icon": "chart",
+   "title": "End value",
+   "line": "A defensible range"
+  },
+  {
+   "icon": "money",
+   "title": "Cost stack",
+   "line": "Every cost, every stage"
+  },
+  {
+   "icon": "trend",
+   "title": "Stress test",
+   "line": "When you're wrong"
+  }
+ ],
+ "titleSize": 100,
+ "illustration": "corners",
+ "scene": "assess"
+}

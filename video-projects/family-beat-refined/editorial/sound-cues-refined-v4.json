@@ -1,0 +1,201 @@
+{
+  "duration": 42,
+  "music": {
+    "intro": "0\u201311.6",
+    "firstSong": "16\u201320.5",
+    "pauseForOfficer": "20.5\u201328.0",
+    "restart": "28.0, immediately on the visual cut"
+  },
+  "officer": {
+    "source": "assets/footage/1780.mp4",
+    "sourceStart": 10.9,
+    "sourceEnd": 18.433333,
+    "start": 20.466667,
+    "end": 28.0,
+    "processing": "local vocal separation; 25 ms denoiser latency compensated; 14% raw ambience blended"
+  },
+  "candid": {
+    "source": "assets/footage/1779.mp4",
+    "sourceStart": 14.4,
+    "start": 11.5,
+    "duration": 5.066667
+  },
+  "ambience": [
+    [
+      "assets/footage/1780.mp4",
+      27.0,
+      29.1,
+      0.95,
+      0.14
+    ],
+    [
+      "assets/footage/1780.mp4",
+      62.0,
+      33.866667,
+      1.7,
+      0.12
+    ]
+  ],
+  "effects": [
+    {
+      "file": "assets/sfx/sulitin/riser.mp3",
+      "event": 16.533333,
+      "trimStart": 1.9,
+      "duration": 0.64,
+      "peakAfterTrim": 0.59,
+      "start": 15.943333,
+      "gain": 0.11,
+      "purpose": "anticipate the first music/photo reveal"
+    },
+    {
+      "file": "assets/sfx/instagram-reference/reel-accent-a.wav",
+      "event": 16.133333,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.105,
+      "start": 16.048333,
+      "gain": 0.22,
+      "purpose": "selfie tile accent from supplied reel"
+    },
+    {
+      "file": "assets/sfx/instagram-reference/reel-accent-b.wav",
+      "event": 16.266667,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.095,
+      "start": 16.191667,
+      "gain": 0.22,
+      "purpose": "selfie tile accent from supplied reel"
+    },
+    {
+      "file": "assets/sfx/instagram-reference/reel-accent-a.wav",
+      "event": 16.4,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.105,
+      "start": 16.315,
+      "gain": 0.22,
+      "purpose": "selfie tile accent from supplied reel"
+    },
+    {
+      "file": "assets/sfx/instagram-reference/reel-accent-b.wav",
+      "event": 16.533333,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.095,
+      "start": 16.458333,
+      "gain": 0.22,
+      "purpose": "selfie tile accent from supplied reel"
+    },
+    {
+      "file": "assets/sfx/sulitin/shutter.mp3",
+      "event": 16.533333,
+      "trimStart": 0.12,
+      "duration": 0.22,
+      "peakAfterTrim": 0.07,
+      "start": 16.463333,
+      "gain": 0.17,
+      "purpose": "selfie fully reveals"
+    },
+    {
+      "file": "assets/sfx/sulitin/swoosh-fast.mp3",
+      "event": 17.866667,
+      "trimStart": 0.05,
+      "duration": 0.4,
+      "peakAfterTrim": 0.065,
+      "start": 17.801667,
+      "gain": 0.19,
+      "purpose": "first game reveal"
+    },
+    {
+      "file": "assets/sfx/sulitin/pop-whoosh.mp3",
+      "event": 18.666667,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.02,
+      "start": 18.646667,
+      "gain": 0.17,
+      "purpose": "laughing reaction"
+    },
+    {
+      "file": "assets/sfx/impact-bass-1.mp3",
+      "event": 28.04,
+      "trimStart": 1.02,
+      "duration": 0.38,
+      "peakAfterTrim": 0.04,
+      "start": 28.0,
+      "gain": 0.16,
+      "purpose": "immediate music return after officer"
+    },
+    {
+      "file": "assets/sfx/sulitin/pop-whoosh.mp3",
+      "event": 29.333333,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.02,
+      "start": 29.313333,
+      "gain": 0.16,
+      "purpose": "laugh lands after drop"
+    },
+    {
+      "file": "assets/sfx/sulitin/swoosh-fast.mp3",
+      "event": 31.466667,
+      "trimStart": 0.05,
+      "duration": 0.4,
+      "peakAfterTrim": 0.065,
+      "start": 31.401667,
+      "gain": 0.14,
+      "purpose": "masked close game shot"
+    },
+    {
+      "file": "assets/sfx/sulitin/pop-whoosh.mp3",
+      "event": 32.266667,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.02,
+      "start": 32.246667,
+      "gain": 0.13,
+      "purpose": "smile"
+    },
+    {
+      "file": "assets/sfx/sulitin/shutter.mp3",
+      "event": 34.933333,
+      "trimStart": 0.12,
+      "duration": 0.22,
+      "peakAfterTrim": 0.07,
+      "start": 34.863333,
+      "gain": 0.16,
+      "purpose": "brief freeze frame"
+    },
+    {
+      "file": "assets/sfx/sulitin/swoosh-fast.mp3",
+      "event": 36.5,
+      "trimStart": 0.05,
+      "duration": 0.4,
+      "peakAfterTrim": 0.065,
+      "start": 36.435,
+      "gain": 0.13,
+      "purpose": "reach across the game"
+    },
+    {
+      "file": "assets/sfx/sulitin/pop-whoosh.mp3",
+      "event": 38.633333,
+      "trimStart": 0,
+      "duration": 0.18,
+      "peakAfterTrim": 0.02,
+      "start": 38.613333,
+      "gain": 0.13,
+      "purpose": "child reaction"
+    },
+    {
+      "file": "assets/sfx/sulitin/shimmer.mp3",
+      "event": 39.966667,
+      "trimStart": 0.08,
+      "duration": 0.75,
+      "peakAfterTrim": 0.025,
+      "start": 39.941667,
+      "gain": 0.1,
+      "purpose": "closing family photograph"
+    }
+  ]
+}

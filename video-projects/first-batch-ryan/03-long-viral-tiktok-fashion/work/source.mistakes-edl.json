@@ -1,0 +1,58 @@
+{
+  "agent": "cut-mistakes",
+  "source_duration": 744.31,
+  "edited_duration": 742.59,
+  "removed": 1.72,
+  "delete_ranges": [
+    {
+      "start": 178.29,
+      "end": 178.83,
+      "reasons": [
+        "results. results, excuse me: repeated word restart"
+      ]
+    },
+    {
+      "start": 532.24,
+      "end": 532.78,
+      "reasons": [
+        "the the um the: stutter"
+      ]
+    },
+    {
+      "start": 624.5,
+      "end": 624.86,
+      "reasons": [
+        "or, or: stutter"
+      ]
+    },
+    {
+      "start": 659.72,
+      "end": 660,
+      "reasons": [
+        "And And: stutter"
+      ]
+    }
+  ],
+  "keep_ranges": [
+    {
+      "start": 0,
+      "end": 178.29
+    },
+    {
+      "start": 178.83,
+      "end": 532.24
+    },
+    {
+      "start": 532.78,
+      "end": 624.5
+    },
+    {
+      "start": 624.86,
+      "end": 659.72
+    },
+    {
+      "start": 660,
+      "end": 744.31
+    }
+  ]
+}

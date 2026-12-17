@@ -1,0 +1,40 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "From",
+   "start": 0.7,
+   "end": 0.88
+  },
+  {
+   "text": "a",
+   "start": 0.88,
+   "end": 1.22
+  },
+  {
+   "text": "persecutor,",
+   "start": 1.22,
+   "end": 2.5
+  },
+  {
+   "text": "he",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "text": "became",
+   "start": 2.72,
+   "end": 3.02
+  },
+  {
+   "text": "a",
+   "start": 3.02,
+   "end": 3.24
+  },
+  {
+   "text": "preacher.",
+   "start": 3.24,
+   "end": 3.48
+  }
+ ]
+}

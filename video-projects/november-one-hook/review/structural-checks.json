@@ -1,0 +1,26 @@
+{
+  "preflight": {
+    "passed": true,
+    "dimensions": "1920x1080",
+    "rootStart": 0,
+    "timeline": "main"
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 0,
+    "filesScanned": 1
+  },
+  "validate": {
+    "errors": 0,
+    "warnings": 0,
+    "contrastFailures": 0,
+    "sampledEarlierCaptionContrast": 13.24
+  },
+  "hitSync": {
+    "states": 41,
+    "failures": 0,
+    "warnings": 1,
+    "warning": "35 unused hits are deliberate holds, documented in hype-plan.js"
+  },
+  "privacy": "git check-ignore confirms project is ignored"
+}

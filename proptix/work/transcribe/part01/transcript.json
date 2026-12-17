@@ -1,0 +1,497 @@
+[
+  {
+    "text": "Welcome",
+    "start": 0.22,
+    "end": 0.65
+  },
+  {
+    "text": "to",
+    "start": 0.69,
+    "end": 0.85
+  },
+  {
+    "text": "Operator.",
+    "start": 0.85,
+    "end": 1.9
+  },
+  {
+    "text": "This",
+    "start": 2.11,
+    "end": 2.14
+  },
+  {
+    "text": "is",
+    "start": 2.14,
+    "end": 2.26
+  },
+  {
+    "text": "the",
+    "start": 2.26,
+    "end": 2.44
+  },
+  {
+    "text": "beginning",
+    "start": 2.44,
+    "end": 3
+  },
+  {
+    "text": "of",
+    "start": 3,
+    "end": 3.29
+  },
+  {
+    "text": "a",
+    "start": 3.29,
+    "end": 3.645
+  },
+  {
+    "text": "more",
+    "start": 3.645,
+    "end": 4
+  },
+  {
+    "text": "intentional",
+    "start": 4,
+    "end": 4.3
+  },
+  {
+    "text": "property",
+    "start": 4.3,
+    "end": 4.8
+  },
+  {
+    "text": "execution",
+    "start": 4.8,
+    "end": 5.4
+  },
+  {
+    "text": "journey.",
+    "start": 5.4,
+    "end": 6.4
+  },
+  {
+    "text": "Whether",
+    "start": 6.61,
+    "end": 6.8
+  },
+  {
+    "text": "you're",
+    "start": 6.8,
+    "end": 7.1
+  },
+  {
+    "text": "building",
+    "start": 7.14,
+    "end": 7.6
+  },
+  {
+    "text": "your",
+    "start": 7.6,
+    "end": 7.79
+  },
+  {
+    "text": "first",
+    "start": 7.79,
+    "end": 8.5
+  },
+  {
+    "text": "serious",
+    "start": 8.5,
+    "end": 8.56
+  },
+  {
+    "text": "pipeline",
+    "start": 8.56,
+    "end": 9.3
+  },
+  {
+    "text": "or",
+    "start": 9.3,
+    "end": 9.51
+  },
+  {
+    "text": "working",
+    "start": 9.51,
+    "end": 9.9
+  },
+  {
+    "text": "through",
+    "start": 9.9,
+    "end": 10.37
+  },
+  {
+    "text": "an",
+    "start": 10.37,
+    "end": 10.5
+  },
+  {
+    "text": "existing",
+    "start": 10.5,
+    "end": 10.69
+  },
+  {
+    "text": "opportunity,",
+    "start": 11.4,
+    "end": 11.8
+  },
+  {
+    "text": "the",
+    "start": 12.01,
+    "end": 12.13
+  },
+  {
+    "text": "goal",
+    "start": 12.13,
+    "end": 12.56
+  },
+  {
+    "text": "here",
+    "start": 12.56,
+    "end": 12.99
+  },
+  {
+    "text": "is",
+    "start": 12.99,
+    "end": 13.19
+  },
+  {
+    "text": "the",
+    "start": 13.19,
+    "end": 13.9
+  },
+  {
+    "text": "same.",
+    "start": 13.9,
+    "end": 14
+  },
+  {
+    "text": "To",
+    "start": 14,
+    "end": 14.21
+  },
+  {
+    "text": "give",
+    "start": 14.21,
+    "end": 14.42
+  },
+  {
+    "text": "you",
+    "start": 14.48,
+    "end": 14.64
+  },
+  {
+    "text": "clarity",
+    "start": 14.64,
+    "end": 15.14
+  },
+  {
+    "text": "on",
+    "start": 15.14,
+    "end": 15.24
+  },
+  {
+    "text": "your",
+    "start": 15.28,
+    "end": 15.39
+  },
+  {
+    "text": "direction,",
+    "start": 16.1,
+    "end": 16.4
+  },
+  {
+    "text": "your",
+    "start": 16.61,
+    "end": 16.77
+  },
+  {
+    "text": "next",
+    "start": 16.77,
+    "end": 17.05
+  },
+  {
+    "text": "decision,",
+    "start": 17.14,
+    "end": 17.9
+  },
+  {
+    "text": "and",
+    "start": 17.9,
+    "end": 18.12
+  },
+  {
+    "text": "the",
+    "start": 18.12,
+    "end": 18.32
+  },
+  {
+    "text": "support",
+    "start": 18.32,
+    "end": 18.81
+  },
+  {
+    "text": "available",
+    "start": 18.81,
+    "end": 19.29
+  },
+  {
+    "text": "around",
+    "start": 19.43,
+    "end": 19.84
+  },
+  {
+    "text": "you.",
+    "start": 20,
+    "end": 20.3
+  },
+  {
+    "text": "This",
+    "start": 20.52,
+    "end": 20.6
+  },
+  {
+    "text": "lesson",
+    "start": 20.6,
+    "end": 21.05
+  },
+  {
+    "text": "introduces",
+    "start": 21.05,
+    "end": 21.69
+  },
+  {
+    "text": "how",
+    "start": 21.69,
+    "end": 22.03
+  },
+  {
+    "text": "the",
+    "start": 22.03,
+    "end": 22.26
+  },
+  {
+    "text": "Operator",
+    "start": 22.4,
+    "end": 22.87
+  },
+  {
+    "text": "experience",
+    "start": 22.87,
+    "end": 23.64
+  },
+  {
+    "text": "works,",
+    "start": 23.64,
+    "end": 24.12
+  },
+  {
+    "text": "what",
+    "start": 24.41,
+    "end": 24.53
+  },
+  {
+    "text": "we",
+    "start": 24.53,
+    "end": 24.62
+  },
+  {
+    "text": "expect",
+    "start": 24.69,
+    "end": 25.12
+  },
+  {
+    "text": "from",
+    "start": 25.23,
+    "end": 25.52
+  },
+  {
+    "text": "you,",
+    "start": 25.52,
+    "end": 25.8
+  },
+  {
+    "text": "and",
+    "start": 26.01,
+    "end": 26.03
+  },
+  {
+    "text": "how",
+    "start": 26.03,
+    "end": 26.22
+  },
+  {
+    "text": "to",
+    "start": 26.28,
+    "end": 26.41
+  },
+  {
+    "text": "get",
+    "start": 26.41,
+    "end": 26.64
+  },
+  {
+    "text": "ready",
+    "start": 26.64,
+    "end": 27.02
+  },
+  {
+    "text": "for",
+    "start": 27.02,
+    "end": 27.19
+  },
+  {
+    "text": "your",
+    "start": 27.19,
+    "end": 27.9
+  },
+  {
+    "text": "first",
+    "start": 27.9,
+    "end": 27.93
+  },
+  {
+    "text": "meaningful",
+    "start": 27.93,
+    "end": 28.69
+  },
+  {
+    "text": "action.",
+    "start": 28.69,
+    "end": 29.4
+  },
+  {
+    "text": "You",
+    "start": 29.61,
+    "end": 29.63
+  },
+  {
+    "text": "do",
+    "start": 29.63,
+    "end": 29.78
+  },
+  {
+    "text": "not",
+    "start": 29.78,
+    "end": 30.01
+  },
+  {
+    "text": "have",
+    "start": 30.01,
+    "end": 30.32
+  },
+  {
+    "text": "to",
+    "start": 30.32,
+    "end": 30.47
+  },
+  {
+    "text": "start",
+    "start": 30.47,
+    "end": 30.79
+  },
+  {
+    "text": "from",
+    "start": 30.79,
+    "end": 31.1
+  },
+  {
+    "text": "zero",
+    "start": 31.1,
+    "end": 31.41
+  },
+  {
+    "text": "or",
+    "start": 31.41,
+    "end": 31.72
+  },
+  {
+    "text": "repeat",
+    "start": 31.72,
+    "end": 32.03
+  },
+  {
+    "text": "work",
+    "start": 32.03,
+    "end": 32.3
+  },
+  {
+    "text": "you've",
+    "start": 32.3,
+    "end": 32.7
+  },
+  {
+    "text": "already",
+    "start": 32.7,
+    "end": 32.89
+  },
+  {
+    "text": "completed.",
+    "start": 33.6,
+    "end": 33.94
+  },
+  {
+    "text": "We",
+    "start": 33.94,
+    "end": 34.21
+  },
+  {
+    "text": "will",
+    "start": 34.21,
+    "end": 34.34
+  },
+  {
+    "text": "work",
+    "start": 34.34,
+    "end": 34.57
+  },
+  {
+    "text": "from",
+    "start": 34.57,
+    "end": 34.8
+  },
+  {
+    "text": "your",
+    "start": 34.8,
+    "end": 34.92
+  },
+  {
+    "text": "existing",
+    "start": 35.03,
+    "end": 35.39
+  },
+  {
+    "text": "information",
+    "start": 36.1,
+    "end": 36.2
+  },
+  {
+    "text": "and",
+    "start": 36.41,
+    "end": 36.43
+  },
+  {
+    "text": "focus",
+    "start": 36.43,
+    "end": 36.82
+  },
+  {
+    "text": "on",
+    "start": 36.82,
+    "end": 36.97
+  },
+  {
+    "text": "what",
+    "start": 36.97,
+    "end": 37.28
+  },
+  {
+    "text": "matters",
+    "start": 37.28,
+    "end": 37.59
+  },
+  {
+    "text": "next.",
+    "start": 37.59,
+    "end": 38.4
+  }
+]

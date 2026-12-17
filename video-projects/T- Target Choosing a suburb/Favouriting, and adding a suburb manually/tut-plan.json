@@ -1,0 +1,274 @@
+{
+ "title": "Favouriting, and adding a suburb manually",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "top",
+  "cards",
+  "mys",
+  "typed"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1280
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "cold": {
+  "kicker": "Proptix \u00b7 Target",
+  "question": "How do you keep a<br><em>shortlist</em> of suburbs?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 52.64,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 6.83,
+    "kicker": "Target \u00b7 Choosing a suburb",
+    "title": "Favourite and <em>add&nbsp;suburbs</em>",
+    "sub": "keep a shortlist",
+    "subAt": 2.88,
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 2.92,
+      "text": "A shortlist",
+      "tone": "green"
+     },
+     {
+      "t": 4.64,
+      "text": "Not the entire scoreboard every time",
+      "tone": "rose"
+     }
+    ]
+   },
+   {
+    "t": 43.53,
+    "until": 48.48,
+    "kicker": "The goal",
+    "title": "A short, <em>deliberate</em> list",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 45.28,
+      "text": "Suburbs you are actively investigating",
+      "tone": "green"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 52.48,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Target"
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "target": "Target",
+   "favorite": "favourite",
+   "favorited,": "favourited,"
+  }
+ },
+ "recap": {
+  "at": 48.58,
+  "hold": 6.8,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "<b>Favourite</b> the suburbs you want to track",
+   "The <b>real estate scan</b> uses your favourites",
+   "Add <b>manually</b>, remove what you no longer need"
+  ],
+  "next": "Next: Interpret Suburb \u2014 the deep read"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "top",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 7.56,
+   "ring": "tip",
+   "until": 10.08,
+   "_": "Proptix lets you favourite suburbs (Tip: Click 'Favourite' to save a suburb to your shortlist)"
+  },
+  {
+   "t": 10.38,
+   "plate": "cards",
+   "_": "recorded scroll to the Buderim card"
+  },
+  {
+   "t": 11.2,
+   "ring": "favd",
+   "until": 12.63,
+   "_": "Select the favourite control"
+  },
+  {
+   "t": 12.72,
+   "ring": "budName",
+   "until": 13.83,
+   "_": "on a suburb that you want to track"
+  },
+  {
+   "t": 13.88,
+   "plate": "top"
+  },
+  {
+   "t": 14.22,
+   "ring": "mySubsBtn",
+   "until": 14.98,
+   "_": "then open your shortlist"
+  },
+  {
+   "t": 14.7,
+   "click": "mySubsBtn"
+  },
+  {
+   "t": 14.82,
+   "plate": "mys"
+  },
+  {
+   "t": 15.36,
+   "ring": "budRow",
+   "until": 17.38,
+   "_": "to see where it appears"
+  },
+  {
+   "t": 18.62,
+   "ring": "rowSearch",
+   "until": 20.53,
+   "_": "The real estate scan"
+  },
+  {
+   "t": 20.64,
+   "ring": "budRow",
+   "until": 21.43,
+   "_": "works from suburbs you've favourited"
+  },
+  {
+   "t": 21.62,
+   "ring": "myTitle",
+   "until": 24.98,
+   "_": "make sure the areas you want to search are on this list"
+  },
+  {
+   "t": 25.82,
+   "ring": "field",
+   "until": 27.23,
+   "_": "add a suburb manually"
+  },
+  {
+   "t": 27.28,
+   "plate": "typed",
+   "_": "recorded: 4556 typed, suggestions open"
+  },
+  {
+   "t": 27.84,
+   "ring": "fieldTyped",
+   "until": 29.43,
+   "_": "by entering its name or postcode"
+  },
+  {
+   "t": 30.82,
+   "ring": "tanawha",
+   "until": 34.73,
+   "_": "a particular market ... not in your initial suggestions"
+  },
+  {
+   "t": 35.28,
+   "ring": "budAdded",
+   "tone": "amber",
+   "until": 36.63,
+   "_": "Check the suburb details carefully (Buderim already Added)"
+  },
+  {
+   "t": 36.68,
+   "ring": "tanawha",
+   "until": 37.83,
+   "_": "before you add it"
+  },
+  {
+   "t": 37.93,
+   "plate": "mys"
+  },
+  {
+   "t": 38.26,
+   "ring": "budRow",
+   "until": 40.48,
+   "_": "If an area is no longer part of your search"
+  },
+  {
+   "t": 40.58,
+   "ring": "remove",
+   "until": 43.28,
+   "_": "remove it from the list"
+  }
+ ],
+ "_headTrim": "avatar and voice both start 0.92 s into the raw clip (frame-exact at 25 fps): the silent wait before her first word is cut; all times are on the trimmed voice clock"
+}

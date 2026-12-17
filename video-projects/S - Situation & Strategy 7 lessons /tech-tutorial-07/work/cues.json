@@ -1,0 +1,489 @@
+{
+ "duration": 59.6,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 51.8,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "[0,120,1920,1200]",
+   "auto": false,
+   "x": 0,
+   "y": -120,
+   "s": 1
+  },
+  {
+   "t": 26.9,
+   "dur": 0.01,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 35.7,
+   "dur": 0.01,
+   "label": "[0,120,1920,1200]",
+   "auto": false,
+   "x": 0,
+   "y": -120,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 11.54,
+   "until": 12.25,
+   "r": "formHead"
+  },
+  {
+   "t": 12.55,
+   "until": 14.45,
+   "r": "accList"
+  },
+  {
+   "t": 14.9,
+   "until": 16.6,
+   "r": "toughList"
+  },
+  {
+   "t": 16.84,
+   "until": 18.5,
+   "r": "resetField"
+  },
+  {
+   "t": 18.58,
+   "until": 20.2,
+   "r": "consent"
+  },
+  {
+   "t": 21.14,
+   "until": 23.9,
+   "r": "accField"
+  },
+  {
+   "t": 25.12,
+   "until": 26.8,
+   "r": "toughLove"
+  },
+  {
+   "t": 28.62,
+   "until": 31.2,
+   "r": "pactTitle"
+  },
+  {
+   "t": 32.58,
+   "until": 35.5,
+   "r": "stepCoach"
+  },
+  {
+   "t": 36.54,
+   "until": 41.2,
+   "r": "toughField"
+  },
+  {
+   "t": 37.74,
+   "until": 41.2,
+   "r": "accField"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 12.2,
+   "r": "accField"
+  },
+  {
+   "t": 14.56,
+   "r": "toughField"
+  },
+  {
+   "t": 23.9,
+   "r": "toughField"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.86,
+   "out": 4.1,
+   "text": "The final section of your Situation Profile"
+  },
+  {
+   "t": 4.12,
+   "out": 5.64,
+   "text": "is the Coaching Pact."
+  },
+  {
+   "t": 5.66,
+   "out": 7.88,
+   "text": "This captures how you prefer to receive feedback"
+  },
+  {
+   "t": 7.9,
+   "out": 10.56,
+   "text": "and accountability as you use the platform."
+  },
+  {
+   "t": 10.58,
+   "out": 12.14,
+   "text": "On screen, you'll see questions about"
+  },
+  {
+   "t": 12.16,
+   "out": 14.46,
+   "text": "the accountability style that suits you,"
+  },
+  {
+   "t": 14.48,
+   "out": 16.62,
+   "text": "how direct you want the feedback to be,"
+  },
+  {
+   "t": 16.64,
+   "out": 20.22,
+   "text": "a reset word, and your explicit consent to the arrangement."
+  },
+  {
+   "t": 20.24,
+   "out": 21.4,
+   "text": "Take a moment to choose"
+  },
+  {
+   "t": 21.42,
+   "out": 23.92,
+   "text": "what would genuinely help you stay engaged,"
+  },
+  {
+   "t": 23.94,
+   "out": 26.7,
+   "text": "rather than the answer that sounds toughest."
+  },
+  {
+   "t": 26.9,
+   "out": 29.36,
+   "text": "The purpose is to give Proptix more context"
+  },
+  {
+   "t": 29.38,
+   "out": 31.28,
+   "text": "about how to communicate with you."
+  },
+  {
+   "t": 31.3,
+   "out": 33.06,
+   "text": "It is also something you can revisit"
+  },
+  {
+   "t": 33.08,
+   "out": 35.36,
+   "text": "if that approach isn't working for you."
+  },
+  {
+   "t": 35.74,
+   "out": 37.64,
+   "text": "If your preferred tone changes,"
+  },
+  {
+   "t": 37.66,
+   "out": 40.04,
+   "text": "update the pact rather than struggling with a setting"
+  },
+  {
+   "t": 40.06,
+   "out": 41.46,
+   "text": "that no longer suits you."
+  },
+  {
+   "t": 41.48,
+   "out": 42.82,
+   "text": "The takeaway is simple."
+  },
+  {
+   "t": 42.84,
+   "out": 45.18,
+   "text": "This section records your feedback preferences"
+  },
+  {
+   "t": 45.2,
+   "out": 46.62,
+   "text": "and you can change them."
+  },
+  {
+   "t": 46.64,
+   "out": 48.34,
+   "text": "The precise way those preferences"
+  },
+  {
+   "t": 48.36,
+   "out": 51.78,
+   "text": "affect Sage or human coaching is being confirmed,"
+  },
+  {
+   "t": 51.8,
+   "out": 54.64,
+   "text": "so don't assume they create additional coaching access"
+  },
+  {
+   "t": 54.66,
+   "out": 56.96,
+   "text": "or a particular service commitment."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 7.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 8.08,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 10.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 11.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 12.2,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 12.55,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.56,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 14.9,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 16.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 18.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 21.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 23.9,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 25.12,
+   "kind": "tick",
+   "sound": "tick",
+   "pitch": 0,
+   "gainDb": -22,
+   "pan": 0
+  },
+  {
+   "t": 28.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 32.58,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 36.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 37.74,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 41.45,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 43.48,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 45.7,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 48.44,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 52,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 52.47,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 52.89,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 53.31,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 53.8,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

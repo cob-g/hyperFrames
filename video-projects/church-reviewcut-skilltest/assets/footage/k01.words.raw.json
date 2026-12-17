@@ -1,0 +1,30 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Sikat",
+   "start": 0.64,
+   "end": 0.64
+  },
+  {
+   "text": "talaga",
+   "start": 0.64,
+   "end": 1.07
+  },
+  {
+   "text": "si",
+   "start": 1.07,
+   "end": 1.24
+  },
+  {
+   "text": "Apostle",
+   "start": 1.24,
+   "end": 1.84
+  },
+  {
+   "text": "Paul.",
+   "start": 1.84,
+   "end": 2.48
+  }
+ ]
+}

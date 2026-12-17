@@ -1,0 +1,1028 @@
+{
+ "_comment": "Operator Deal Path, Lesson 03: Control. Built with proptix-editing-v5. Cover from cover/cover.json (cover-v2.png). VO = part1 + part2 (paragraph 11) joined.",
+ "title": "Operator Deal Path, Lesson 03: Control",
+ "brand": {
+  "name": "PROPTIX",
+  "display": "proptix.ai",
+  "series": "OPERATOR DEAL PATH",
+  "label": "Operator Deal Path · Lesson 03",
+  "logo": "assets/brand/proptix-mark.png"
+ },
+ "voice": {
+  "src": "assets/audio/voice.wav",
+  "transcript": "assets/transcript.json"
+ },
+ "captions": {
+  "keywords": [
+   "Proptix",
+   "Deal Clinic"
+  ],
+  "numberGlue": true,
+  "script": [
+   "script/c01.txt",
+   "script/c02.txt",
+   "script/c03.txt",
+   "script/c04.txt",
+   "script/c05.txt",
+   "script/c06.txt",
+   "script/c07.txt",
+   "script/c08.txt",
+   "script/c09.txt",
+   "script/c10.txt",
+   "script/c11.txt"
+  ]
+ },
+ "cover": {
+  "still": "assets/images/cover-still.png"
+ },
+ "master": {
+  "ceiling": -3
+ },
+ "chapters": [
+  {
+   "type": "statement",
+   "at": "In this presentation",
+   "headlineAt": "In this presentation",
+   "kicker": "Lesson 03 · Control",
+   "headline": "A practical *coaching* lesson",
+   "beats": [
+    {
+     "type": "rings",
+     "area": [
+      0,
+      30,
+      1680,
+      340
+     ],
+     "items": [
+      {
+       "title": "Check",
+       "desc": "What to look at",
+       "icon": "search",
+       "at": "what you should check"
+      },
+      {
+       "title": "Record",
+       "desc": "What to write down",
+       "icon": "edit",
+       "at": "what you should record"
+      },
+      {
+       "title": "Evidence",
+       "desc": "Progress in Proptix",
+       "icon": "file",
+       "at": "what evidence you'll need"
+      }
+     ]
+    },
+    {
+     "type": "meter",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1680,
+      400
+     ],
+     "rows": [
+      {
+       "label": "A repeatable decision process",
+       "at": "The aim is to develop",
+       "segments": [
+        {
+         "text": "Check",
+         "hue": "blue",
+         "width": 0.3,
+         "at": "The aim is to develop"
+        },
+        {
+         "text": "Record",
+         "hue": "green",
+         "width": 0.3,
+         "at": "a repeatable"
+        },
+        {
+         "text": "Decide",
+         "hue": "violet",
+         "width": 0.3,
+         "at": "decision-making process"
+        }
+       ]
+      },
+      {
+       "label": "Rushing into a transaction",
+       "at": "not to rush",
+       "strikeAt": "a property transaction"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "statement",
+   "at": "By the end of this session",
+   "kicker": "By the end of this session",
+   "headline": "Explain, apply, *record*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Explain the Control decision",
+       "icon": "help",
+       "at": "explain the decision"
+      },
+      {
+       "title": "Apply the checks to an opportunity",
+       "icon": "search",
+       "at": "apply the checks"
+      },
+      {
+       "title": "Produce a clear record",
+       "icon": "file",
+       "at": "produce a clear record"
+      }
+     ]
+    },
+    {
+     "type": "list",
+     "clear": true,
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What do I have evidence for?",
+       "icon": "check",
+       "at": "what do I already have"
+      },
+      {
+       "title": "What am I still assuming?",
+       "icon": "help",
+       "at": "What am I still assuming"
+      },
+      {
+       "title": "What is my next concrete action?",
+       "icon": "arrow",
+       "at": "And what is my next"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "If you are new to property",
+     "icon": "alert",
+     "text": "New to property projects? Start with a *hypothetical example*."
+    }
+   ]
+  },
+  {
+   "at": "Control is about rights",
+   "kicker": "Rights and obligations",
+   "headline": "Enforceable, not *enthusiastic*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      220
+     ],
+     "at": "An agent saying",
+     "icon": "chat",
+     "hue": "rose",
+     "kicker": "Verbal enthusiasm",
+     "title": "“The seller likes your offer”",
+     "strike": {
+      "at": "is not the same"
+     }
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      220
+     ],
+     "at": "an enforceable contractual",
+     "icon": "shield",
+     "hue": "green",
+     "kicker": "Control",
+     "title": "An enforceable contractual position"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      260,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Purchase contract",
+       "icon": "file",
+       "at": "a purchase contract"
+      },
+      {
+       "text": "Option",
+       "icon": "flag",
+       "at": "option"
+      },
+      {
+       "text": "Documented joint venture",
+       "icon": "users",
+       "at": "properly documented joint"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "clear": true,
+     "area": [
+      1250,
+      0,
+      430,
+      380
+     ],
+     "at": "In this course",
+     "icon": "help",
+     "kicker": "In this course",
+     "title": "Questions for your solicitor",
+     "lines": [
+      "Not drafting agreements."
+     ]
+    },
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "What rights you obtain",
+       "icon": "shield",
+       "hue": "green",
+       "at": "what rights you obtain"
+      },
+      {
+       "title": "What obligations you assume",
+       "icon": "layers",
+       "hue": "amber",
+       "at": "what obligations you assume"
+      },
+      {
+       "title": "How you can exit",
+       "desc": "If conditions aren't met",
+       "icon": "arrow",
+       "hue": "violet",
+       "at": "and how you can exit"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "at": "Property transactions are deadline",
+   "kicker": "Deadlines",
+   "headline": "Map every *date*",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "timeline",
+     "area": [
+      0,
+      0,
+      1680,
+      230
+     ],
+     "items": [
+      {
+       "icon": "edit",
+       "label": "Before signing",
+       "at": "before signing"
+      },
+      {
+       "icon": "file",
+       "label": "After exchange",
+       "at": "immediately after exchange"
+      },
+      {
+       "icon": "home",
+       "label": "Before settlement",
+       "at": "and before settlement"
+      }
+     ],
+     "complete": {
+      "at": "Put each date in your"
+     }
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      295,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Due diligence period",
+       "icon": "docsearch",
+       "at": "inspection and due diligence"
+      },
+      {
+       "text": "Finance date",
+       "icon": "money",
+       "at": "finance dates"
+      },
+      {
+       "text": "Deposit due",
+       "icon": "calendar",
+       "at": "deposit due dates"
+      },
+      {
+       "text": "Cooling-off rules",
+       "icon": "clock",
+       "at": "and any cooling"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Then add an earlier internal",
+     "icon": "calendar",
+     "text": "Each date in Proptix with *an owner and an earlier internal deadline*.",
+     "aside": {
+      "text": "Broker the day before",
+      "at": "If your contract needs",
+      "strikeAt": "the day before"
+     }
+    }
+   ]
+  },
+  {
+   "at": "Price is only one part",
+   "kicker": "Negotiation",
+   "headline": "More than *price*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      1680,
+      110
+     ],
+     "at": "A slightly higher price",
+     "icon": "money",
+     "hue": "amber",
+     "kicker": "Only if the total result supports it",
+     "title": "A higher price for a longer settlement?"
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      150,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Deposit amount",
+       "icon": "money",
+       "at": "Consider deposit amount"
+      },
+      {
+       "text": "Settlement length",
+       "icon": "calendar",
+       "at": "settlement length"
+      },
+      {
+       "text": "Finance conditions",
+       "icon": "file",
+       "at": "finance conditions"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      250,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Due diligence",
+       "icon": "docsearch",
+       "at": "due diligence"
+      },
+      {
+       "text": "Access",
+       "icon": "arrow",
+       "at": "access"
+      },
+      {
+       "text": "Approval-related rights",
+       "icon": "flag",
+       "at": "and approval"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "Never assume that being",
+     "icon": "alert",
+     "text": "Inspecting isn't permission to *demolish or lodge plans*.",
+     "aside": {
+      "text": "Assume it's allowed",
+      "at": "Ask your lawyer",
+      "strikeAt": "exactly what is permitted"
+     }
+    }
+   ]
+  },
+  {
+   "at": "A title search",
+   "kicker": "Title and planning",
+   "headline": "Legal limits beat *feasibility*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Easements",
+       "icon": "link",
+       "hue": "rose",
+       "at": "easements across"
+      },
+      {
+       "text": "Covenants",
+       "icon": "file",
+       "hue": "rose",
+       "at": "restrictive covenants"
+      },
+      {
+       "text": "Caveats",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "caveats"
+      },
+      {
+       "text": "Mortgages",
+       "icon": "money",
+       "hue": "rose",
+       "at": "mortgages"
+      },
+      {
+       "text": "Ownership",
+       "icon": "users",
+       "hue": "rose",
+       "at": "or ownership"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      90,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Subdivision",
+       "icon": "grid",
+       "hue": "violet",
+       "at": "restrict subdivision"
+      },
+      {
+       "text": "Height",
+       "icon": "layers",
+       "hue": "violet",
+       "at": "height"
+      },
+      {
+       "text": "Use",
+       "icon": "home",
+       "hue": "violet",
+       "at": "use"
+      },
+      {
+       "text": "Additions",
+       "icon": "edit",
+       "hue": "violet",
+       "at": "or additions"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      180,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Flood",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "Check flood"
+      },
+      {
+       "text": "Bushfire",
+       "icon": "alert",
+       "hue": "amber",
+       "at": "bushfire"
+      },
+      {
+       "text": "Heritage",
+       "icon": "book",
+       "hue": "amber",
+       "at": "heritage"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      280,
+      1680,
+      100
+     ],
+     "at": "Your role is to make",
+     "icon": "users",
+     "hue": "blue",
+     "kicker": "Your role",
+     "title": "Raised, and answered by qualified advisers"
+    },
+    {
+     "type": "callout",
+     "at": "A good-looking feasibility",
+     "icon": "shield",
+     "text": "A good feasibility *doesn't cancel a legal restriction*."
+    }
+   ]
+  },
+  {
+   "at": "Physical diligence tests",
+   "kicker": "Physical diligence",
+   "headline": "Can it be *delivered*?",
+   "beats": [
+    {
+     "type": "nodes",
+     "style": "tiles",
+     "area": [
+      0,
+      0,
+      1680,
+      250
+     ],
+     "items": [
+      {
+       "icon": "arrow",
+       "label": "Machinery access",
+       "at": "is there practical access"
+      },
+      {
+       "icon": "bolt",
+       "label": "Services",
+       "at": "do services need"
+      },
+      {
+       "icon": "trend",
+       "label": "Slope and soil",
+       "at": "is there slope"
+      },
+      {
+       "icon": "docsearch",
+       "label": "Under the finishes",
+       "at": "What is the condition"
+      },
+      {
+       "icon": "alert",
+       "label": "Asbestos, pests",
+       "at": "Are there asbestos"
+      }
+     ]
+    },
+    {
+     "type": "app",
+     "clear": true,
+     "at": "Use a due diligence register",
+     "area": [
+      0,
+      0,
+      1680,
+      396
+     ],
+     "honesty": "Illustration with example data only",
+     "nav": [
+      {
+       "text": "Due diligence",
+       "icon": "docsearch"
+      },
+      {
+       "text": "Milestones",
+       "icon": "calendar"
+      }
+     ],
+     "views": [
+      {
+       "title": "Due diligence register",
+       "icon": "docsearch",
+       "rows": [
+        [
+         "Item",
+         "Soil and drainage"
+        ],
+        [
+         "Evidence needed",
+         "Geotechnical report"
+        ],
+        [
+         "Owner and deadline",
+         "Engineer · before exchange"
+        ],
+        [
+         "If unfavourable",
+         "Renegotiate or stop"
+        ]
+       ]
+      },
+      {
+       "title": "Milestones",
+       "icon": "calendar",
+       "rows": [
+        [
+         "Exchange",
+         "Example date"
+        ]
+       ]
+      }
+     ],
+     "startView": 0,
+     "steps": [
+      {
+       "row": 1,
+       "at": "the evidence needed",
+       "tag": {
+        "text": "Evidence",
+        "hue": "blue",
+        "icon": "file"
+       }
+      },
+      {
+       "row": 2,
+       "at": "who owns it",
+       "tag": {
+        "text": "Owner",
+        "hue": "violet",
+        "icon": "user"
+       }
+      },
+      {
+       "row": 3,
+       "at": "and what happens",
+       "tag": {
+        "text": "Plan B",
+        "hue": "amber",
+        "icon": "flag"
+       }
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "This turns anxiety",
+     "icon": "check",
+     "text": "Unknowns become *a managed process*."
+    }
+   ]
+  },
+  {
+   "at": "Imagine two offers",
+   "kicker": "Two offers",
+   "headline": "Don't decide on *price alone*",
+   "beats": [
+    {
+     "type": "card",
+     "area": [
+      0,
+      0,
+      820,
+      240
+     ],
+     "at": "Offer A is cheaper",
+     "icon": "money",
+     "hue": "amber",
+     "kicker": "Offer A · cheaper",
+     "title": "Tight settlement",
+     "lines": [
+      "Little time for due diligence."
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      860,
+      0,
+      820,
+      240
+     ],
+     "at": "a little more",
+     "icon": "clock",
+     "hue": "blue",
+     "kicker": "Offer B · a little more",
+     "title": "Time to check and fund",
+     "lines": [
+      "Conditions checked, funding finalised."
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      290,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Extra purchase cost",
+       "icon": "money",
+       "at": "Model the extra purchase"
+      },
+      {
+       "text": "Bridging costs",
+       "icon": "link",
+       "at": "potential bridging costs"
+      },
+      {
+       "text": "Lost deposits",
+       "icon": "x",
+       "hue": "rose",
+       "at": "lost deposits"
+      },
+      {
+       "text": "Delayed works",
+       "icon": "clock",
+       "at": "delayed works"
+      },
+      {
+       "text": "Not settling",
+       "icon": "alert",
+       "hue": "rose",
+       "at": "the risk of not settling"
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "at": "The cheapest headline",
+     "icon": "alert",
+     "text": "The cheapest headline can be *the more expensive mistake*."
+    }
+   ]
+  },
+  {
+   "at": "At the gate",
+   "kicker": "The gate",
+   "headline": "Proceed, renegotiate or *stop*",
+   "beats": [
+    {
+     "type": "list",
+     "area": [
+      0,
+      0,
+      1180,
+      380
+     ],
+     "items": [
+      {
+       "title": "Proceed",
+       "desc": "Credible answers, lawyer confirms",
+       "icon": "check",
+       "hue": "green",
+       "at": "Proceed if material"
+      },
+      {
+       "title": "Renegotiate",
+       "desc": "Price, terms or timing",
+       "icon": "refresh",
+       "hue": "amber",
+       "at": "when new findings"
+      },
+      {
+       "title": "Stop",
+       "desc": "An issue defeats the strategy",
+       "icon": "x",
+       "hue": "rose",
+       "at": "Stop where an unmanageable"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      1250,
+      0,
+      430,
+      380
+     ],
+     "at": "Document the decision",
+     "icon": "edit",
+     "kicker": "Record",
+     "title": "The decision and what's still owed",
+     "outlineAt": "outstanding obligations",
+     "outlineHue": "green"
+    },
+    {
+     "type": "callout",
+     "at": "The objective isn't",
+     "icon": "target",
+     "text": "Make *an informed commitment*, not a forced deal.",
+     "aside": {
+      "text": "Weeks already spent",
+      "at": "because you've spent",
+      "strikeAt": "weeks on it"
+     }
+    }
+   ]
+  },
+  {
+   "at": "When you pass into Fund",
+   "kicker": "Handover to Fund",
+   "headline": "Give the *complete picture*",
+   "beats": [
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      0,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Borrower and entity",
+       "icon": "users",
+       "at": "proposed borrower"
+      },
+      {
+       "text": "Agreed price",
+       "icon": "money",
+       "at": "agreed price"
+      },
+      {
+       "text": "Deposit",
+       "icon": "money",
+       "at": "deposit"
+      },
+      {
+       "text": "Settlement dates",
+       "icon": "calendar",
+       "at": "settlement dates"
+      }
+     ]
+    },
+    {
+     "type": "chips",
+     "layout": "row",
+     "area": [
+      0,
+      100,
+      1680,
+      80
+     ],
+     "items": [
+      {
+       "text": "Project scope",
+       "icon": "edit",
+       "at": "project scope"
+      },
+      {
+       "text": "Cost plan",
+       "icon": "chart",
+       "at": "cost plan"
+      },
+      {
+       "text": "Exit plan",
+       "icon": "send",
+       "at": "exit plan"
+      },
+      {
+       "text": "Contract conditions",
+       "icon": "file",
+       "at": "and contractual conditions"
+      }
+     ]
+    },
+    {
+     "type": "card",
+     "area": [
+      0,
+      230,
+      1680,
+      110
+     ],
+     "at": "Never interpret a signed",
+     "icon": "x",
+     "hue": "rose",
+     "kicker": "Never assume",
+     "title": "A signed contract means lender approval",
+     "strike": {
+      "at": "will approve the project"
+     }
+    },
+    {
+     "type": "callout",
+     "at": "Flag funding contingencies",
+     "icon": "flag",
+     "text": "Flag *funding contingencies* early, each with an owner."
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "at": "Your evidence for this stage",
+   "title": [
+    "Your",
+    "evidence."
+   ],
+   "titleAt": "Your evidence for this stage",
+   "checklist": [
+    {
+     "text": "Contractual milestone tracker.",
+     "tickAt": "contractual milestone tracker"
+    },
+    {
+     "text": "Up-to-date due diligence register.",
+     "tickAt": "due diligence register"
+    },
+    {
+     "text": "Legal advice obtained.",
+     "tickAt": "confirmation that appropriate"
+    }
+   ],
+   "closing": {
+    "at": "Do not upload privileged",
+    "lines": [
+     "Keep privileged advice private.",
+     "Record *status and action items.*"
+    ],
+    "lines2At": "record status"
+   },
+   "upNext": {
+    "at": "Next we move to Fund",
+    "lesson": "Lesson 04",
+    "title": "Fund",
+    "line": "Can the project be financed when the money is needed?",
+    "cta": "Up next"
+   }
+  },
+  {
+   "type": "endcard",
+   "wordmark": "proptix.ai",
+   "sub": "Operator Deal Path · Lesson 03 complete",
+   "next": "Next: Lesson 04 · Fund",
+   "hold": 6
+  }
+ ]
+}

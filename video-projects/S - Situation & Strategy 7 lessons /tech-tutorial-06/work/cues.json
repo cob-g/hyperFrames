@@ -1,0 +1,524 @@
+{
+ "duration": 65.2,
+ "offset": 1.6,
+ "bar": 0,
+ "viewport": {
+  "w": 1920,
+  "h": 1080
+ },
+ "base": {
+  "x": 0,
+  "y": 0,
+  "s": 1
+ },
+ "heads": [
+  {
+   "t": 58.4,
+   "title": "Recap"
+  }
+ ],
+ "cams": [
+  {
+   "t": 0,
+   "dur": 0,
+   "label": "[0,632,1920,1712]",
+   "auto": false,
+   "x": 0,
+   "y": -632,
+   "s": 1
+  },
+  {
+   "t": 28.2,
+   "dur": 0.01,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  },
+  {
+   "t": 48.6,
+   "dur": 0.01,
+   "label": "[0,632,1920,1712]",
+   "auto": false,
+   "x": 0,
+   "y": -632,
+   "s": 1
+  },
+  {
+   "t": 53.5,
+   "dur": 1.1,
+   "label": "BASE",
+   "auto": false,
+   "x": 0,
+   "y": 0,
+   "s": 1
+  }
+ ],
+ "rings": [
+  {
+   "t": 12.66,
+   "until": 14.1,
+   "r": "recPara"
+  },
+  {
+   "t": 14.68,
+   "until": 16.5,
+   "r": "optList"
+  },
+  {
+   "t": 17.2,
+   "until": 18.9,
+   "r": "recPara"
+  },
+  {
+   "t": 20.34,
+   "until": 21.9,
+   "r": "optSub"
+  },
+  {
+   "t": 22.2,
+   "until": 25.5,
+   "r": "overrideText"
+  },
+  {
+   "t": 29.14,
+   "until": 30.7,
+   "r": "sitHead"
+  },
+  {
+   "t": 31.94,
+   "until": 37.6,
+   "r": "rowCap"
+  },
+  {
+   "t": 33.06,
+   "until": 37.6,
+   "r": "rowTime"
+  },
+  {
+   "t": 34.84,
+   "until": 37.6,
+   "r": "rowExp"
+  },
+  {
+   "t": 39.22,
+   "until": 41.1,
+   "r": "sitHead"
+  },
+  {
+   "t": 41.22,
+   "until": 43.1,
+   "r": "recHead"
+  },
+  {
+   "t": 50.46,
+   "until": 53.3,
+   "r": "dropdown"
+  },
+  {
+   "t": 56.64,
+   "until": 58.3,
+   "r": "stepS"
+  }
+ ],
+ "clicks": [
+  {
+   "t": 14.2,
+   "r": "dropdown"
+  }
+ ],
+ "captions": [
+  {
+   "t": 1.84,
+   "out": 4.32,
+   "text": "You'll see two options that sound similar"
+  },
+  {
+   "t": 4.34,
+   "out": 6.02,
+   "text": "but solve different problems,"
+  },
+  {
+   "t": 6.04,
+   "out": 8.18,
+   "text": "overriding your recommended strategy"
+  },
+  {
+   "t": 8.2,
+   "out": 10.6,
+   "text": "and asking Proptix to reassess it."
+  },
+  {
+   "t": 10.62,
+   "out": 13.66,
+   "text": "An override is useful when you understand the recommendation"
+  },
+  {
+   "t": 13.68,
+   "out": 16.18,
+   "text": "but want to select a different direction."
+  },
+  {
+   "t": 16.56,
+   "out": 18.96,
+   "text": "Your original profile remains in place."
+  },
+  {
+   "t": 18.98,
+   "out": 21.84,
+   "text": "You're telling the platform what strategy you want to use"
+  },
+  {
+   "t": 21.86,
+   "out": 25.64,
+   "text": "rather than asking it to reconsider all your circumstances."
+  },
+  {
+   "t": 25.92,
+   "out": 28.16,
+   "text": "A reassessment is different."
+  },
+  {
+   "t": 28.18,
+   "out": 30.72,
+   "text": "Use that when something meaningful has changed."
+  },
+  {
+   "t": 30.74,
+   "out": 34.08,
+   "text": "Perhaps you now have more capital, more available time"
+  },
+  {
+   "t": 34.1,
+   "out": 36.1,
+   "text": "or practical experience you didn't have"
+  },
+  {
+   "t": 36.12,
+   "out": 38.38,
+   "text": "when you first completed the quiz."
+  },
+  {
+   "t": 38.62,
+   "out": 40.24,
+   "text": "Update the relevant information"
+  },
+  {
+   "t": 40.26,
+   "out": 43.2,
+   "text": "so Proptix can recalculate its recommendation."
+  },
+  {
+   "t": 43.22,
+   "out": 44.64,
+   "text": "Think of override as a choice"
+  },
+  {
+   "t": 44.66,
+   "out": 46.36,
+   "text": "about the direction you want to pursue"
+  },
+  {
+   "t": 46.38,
+   "out": 49.94,
+   "text": "and reassess as a reset for a new set of circumstances."
+  },
+  {
+   "t": 49.96,
+   "out": 51.38,
+   "text": "Follow the options on this screen"
+  },
+  {
+   "t": 51.4,
+   "out": 53.32,
+   "text": "to see where each action lives."
+  },
+  {
+   "t": 53.34,
+   "out": 55.32,
+   "text": "If you're uncertain which to choose,"
+  },
+  {
+   "t": 55.34,
+   "out": 58.32,
+   "text": "ask whether your underlying situation has changed."
+  },
+  {
+   "t": 58.34,
+   "out": 59.4,
+   "text": "If it hasn't,"
+  },
+  {
+   "t": 59.42,
+   "out": 62.5,
+   "text": "an override may be the more appropriate action."
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.12,
+   "kind": "swell",
+   "sound": "swell",
+   "pitch": 0,
+   "gainDb": -16,
+   "pan": 0
+  },
+  {
+   "t": 0.3,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 1.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 1.6,
+   "kind": "whoosh",
+   "sound": "whoosh",
+   "pitch": 0,
+   "gainDb": -15,
+   "pan": 0
+  },
+  {
+   "t": 6.12,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 9.54,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 10.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 12.66,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 14.2,
+   "kind": "click",
+   "sound": "click",
+   "pitch": 0,
+   "gainDb": -14,
+   "pan": 0
+  },
+  {
+   "t": 14.68,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 17.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 20.34,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 22.2,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 28.3,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 29.14,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 31.94,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 33.06,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 34.84,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 39.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 41.22,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 43.2,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": -0.16
+  },
+  {
+   "t": 43.62,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 46.6,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 2,
+   "gainDb": -13,
+   "pan": 0.21
+  },
+  {
+   "t": 48.7,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 49.35,
+   "kind": "swish",
+   "sound": "swish",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0.15
+  },
+  {
+   "t": 50.46,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 53.6,
+   "kind": "glide",
+   "sound": "glide",
+   "pitch": 0,
+   "gainDb": -27,
+   "pan": 0
+  },
+  {
+   "t": 56.64,
+   "kind": "pop",
+   "sound": "pop",
+   "pitch": 0,
+   "gainDb": -13,
+   "pan": 0
+  },
+  {
+   "t": 58.6,
+   "kind": "land",
+   "sound": "land",
+   "pitch": 0,
+   "gainDb": -10,
+   "pan": 0
+  },
+  {
+   "t": 59.07,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 0,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 59.49,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 1,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 59.91,
+   "kind": "check",
+   "sound": "check",
+   "pitch": 2,
+   "gainDb": -12,
+   "pan": -0.16
+  },
+  {
+   "t": 60.4,
+   "kind": "resolve",
+   "sound": "resolve",
+   "pitch": 0,
+   "gainDb": -9,
+   "pan": 0
+  }
+ ]
+}

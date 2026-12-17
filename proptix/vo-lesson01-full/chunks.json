@@ -1,0 +1,86 @@
+[
+ {
+  "name": "c01-welcome",
+  "target": 157,
+  "lines": 6,
+  "words": 99
+ },
+ {
+  "name": "c02-execution",
+  "target": 148,
+  "lines": 9,
+  "words": 104
+ },
+ {
+  "name": "c03-outcomes",
+  "target": 140,
+  "lines": 8,
+  "words": 90
+ },
+ {
+  "name": "c04-connected",
+  "target": 150,
+  "lines": 5,
+  "words": 89
+ },
+ {
+  "name": "c05-lessons",
+  "target": 142,
+  "lines": 9,
+  "words": 88
+ },
+ {
+  "name": "c06-orbit",
+  "target": 150,
+  "lines": 6,
+  "words": 86
+ },
+ {
+  "name": "c07-layers",
+  "target": 145,
+  "lines": 7,
+  "words": 85
+ },
+ {
+  "name": "c08-workspace",
+  "target": 150,
+  "lines": 5,
+  "words": 89
+ },
+ {
+  "name": "c09-rhythm",
+  "target": 150,
+  "lines": 7,
+  "words": 95
+ },
+ {
+  "name": "c10-support",
+  "target": 142,
+  "lines": 7,
+  "words": 89
+ },
+ {
+  "name": "c11-first-action",
+  "target": 135,
+  "lines": 6,
+  "words": 85
+ },
+ {
+  "name": "c12a-wrapup",
+  "target": 150,
+  "lines": 5,
+  "words": 95
+ },
+ {
+  "name": "c12b-final-line",
+  "target": 112,
+  "lines": 1,
+  "words": 14
+ },
+ {
+  "name": "c13-signoff",
+  "target": 130,
+  "lines": 2,
+  "words": 7
+ }
+]

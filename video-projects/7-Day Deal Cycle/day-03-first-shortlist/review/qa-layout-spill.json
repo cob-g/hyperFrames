@@ -1,0 +1,37 @@
+{
+ "step": 0.5,
+ "issues": [
+  {
+   "kind": "spill",
+   "text": "Within your target market",
+   "ch": "ch01",
+   "by": "27 px into the padding",
+   "from": 29.75,
+   "to": 49.25
+  },
+  {
+   "kind": "spill",
+   "text": "Against your Buy Box",
+   "ch": "ch01",
+   "by": "27 px into the padding",
+   "from": 31.75,
+   "to": 49.25
+  },
+  {
+   "kind": "spill",
+   "text": "For Day 4",
+   "ch": "ch01",
+   "by": "21 px past the edge",
+   "from": 38.25,
+   "to": 49.25
+  },
+  {
+   "kind": "spill",
+   "text": "Rule in or out",
+   "ch": "ch02",
+   "by": "7 px into the padding",
+   "from": 78.25,
+   "to": 78.25
+  }
+ ]
+}

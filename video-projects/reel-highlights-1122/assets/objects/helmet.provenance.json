@@ -1,0 +1,31 @@
+{
+  "title": "File:Ancient Greece Bronze Corinthian Helmet (28474034462).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_Greece_Bronze_Corinthian_Helmet_(28474034462).jpg",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "kind": "free",
+  "artist": "Gary Todd from Xinzheng, China",
+  "credit": "Ancient Greece Bronze Corinthian Helmet",
+  "width": 5184,
+  "height": 3456,
+  "download": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Ancient_Greece_Bronze_Corinthian_Helmet_%2828474034462%29.jpg/1920px-Ancient_Greece_Bronze_Corinthian_Helmet_%2828474034462%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "query": "ancient helmet",
+  "file": "helmet.source.jpg",
+  "sha256": "e243ef6ae8d6f6ae53f371e867c512fdc5a35180143b3f72b3ee609495fd0128",
+  "retrieved": "2026-12-06",
+  "attributionRequired": false,
+  "cutout": {
+    "file": "helmet.png",
+    "tool": "Apple Vision foreground instance mask",
+    "trim": {
+      "coverage": 1,
+      "crop": {
+        "x": 0,
+        "y": 0,
+        "w": 1074,
+        "h": 975
+      }
+    },
+    "sha256": "e628721d43b63abdea7ed3d34998e639520f1480947b06d82585903377e16eda"
+  }
+}

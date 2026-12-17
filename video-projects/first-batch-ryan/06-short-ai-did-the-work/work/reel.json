@@ -1,0 +1,68 @@
+{
+ "src": "assets/media/raw.clean.mp4",
+ "transcript": "work/transcript-source.json",
+ "hold": 3.0,
+ "crop": [
+  0,
+  66,
+  1680,
+  945
+ ],
+ "bubble": [
+  1695,
+  855,
+  202
+ ],
+ "spell": {
+  "Vidora": "Vidorra",
+  "Vidura": "Vidorra",
+  "Fedora": "Vidorra",
+  "Vadora": "Vidorra",
+  "vidora": "Vidorra",
+  "Caladata": "Kalodata",
+  "Hicksfield": "Higgsfield",
+  "Haas": "also",
+  "cloud": "Claude"
+ },
+ "merge": [
+  [
+   "chat GPT",
+   "ChatGPT"
+  ]
+ ],
+ "segments": [
+  {
+   "label": "proof",
+   "from": "I did all of this",
+   "to": "do any work.",
+   "after": 640
+  },
+  {
+   "label": "ask 1",
+   "from": "i'm gonna say make me",
+   "to": "eight second video",
+   "after": 400
+  },
+  {
+   "label": "ask 2",
+   "from": "of my character cassie",
+   "to": "in her bedroom"
+  },
+  {
+   "label": "assistant done",
+   "from": "cool so the assistant is done",
+   "to": "wrote a script for me."
+  },
+  {
+   "label": "prompt",
+   "from": "It already wrote the prompt for me.",
+   "to": "It already wrote the prompt for me."
+  },
+  {
+   "label": "result",
+   "from": "this is how it turned out",
+   "to": "Tap to shop it.",
+   "after": 495
+  }
+ ]
+}

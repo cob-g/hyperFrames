@@ -1,0 +1,175 @@
+{
+ "addHead": {
+  "plate": "top",
+  "r": [
+   178,
+   328,
+   373,
+   344
+  ],
+  "ringPad": 12
+ },
+ "addField": {
+  "plate": "top",
+  "r": [
+   177,
+   394,
+   667,
+   443
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 4,
+  "approx": [
+   172,
+   389,
+   671,
+   447
+  ],
+  "hug": true
+ },
+ "suggList": {
+  "plate": "sugg",
+  "r": [
+   176,
+   450,
+   667,
+   833
+  ],
+  "hug": true,
+  "radius": 6
+ },
+ "num175": {
+  "plate": "sugg",
+  "r": [
+   186,
+   402,
+   221,
+   435
+  ],
+  "band": true,
+  "radius": 4
+ },
+ "selectField": {
+  "plate": "top",
+  "r": [
+   159,
+   522,
+   1757,
+   568
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 4,
+  "approx": [
+   154,
+   516,
+   1763,
+   573
+  ],
+  "hug": true
+ },
+ "selectFieldS": {
+  "plate": "sel",
+  "r": [
+   159,
+   522,
+   1757,
+   568
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 4,
+  "approx": [
+   154,
+   516,
+   1763,
+   573
+  ],
+  "hug": true
+ },
+ "loadBtn": {
+  "plate": "top",
+  "r": [
+   179,
+   1626,
+   337,
+   1668
+  ],
+  "snap": "box",
+  "contrast": 12,
+  "radius": 6,
+  "approx": [
+   172,
+   1620,
+   344,
+   1674
+  ],
+  "hug": true
+ },
+ "overview": {
+  "plate": "top",
+  "r": [
+   180,
+   1427,
+   569,
+   1604
+  ],
+  "ringPad": 14
+ },
+ "rowBud": {
+  "plate": "sugg",
+  "r": [
+   180,
+   458,
+   663,
+   492
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "rowBoa": {
+  "plate": "sugg",
+  "r": [
+   180,
+   494,
+   663,
+   528
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "rowLot": {
+  "plate": "sugg",
+  "r": [
+   180,
+   532,
+   663,
+   566
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "rowUnit": {
+  "plate": "sugg",
+  "r": [
+   180,
+   570,
+   663,
+   604
+  ],
+  "band": true,
+  "radius": 6
+ },
+ "selOpt": {
+  "plate": "sel",
+  "r": [
+   164,
+   582,
+   852,
+   623
+  ],
+  "band": true,
+  "radius": 6
+ }
+}

@@ -1,0 +1,6 @@
+{
+ "cap84": "Checked: 'Fifth,' is one word followed by a 0.46 s pause in Sage's voice (-44 dB); the caption holds through the pause and changes as 'save the work' starts. Natural.",
+ "cap121": "Checked: 'Now,' is one word followed by a 0.84 s pause (-39 dB) before 'start with the acquisition'; the caption holds through the pause. Natural.",
+ "cap230": "Checked: 'Also,' is one word with a 0.5 s breath before 'remember'; the caption changes exactly as 'remember' starts. Natural.",
+ "cap109": "Checked: whisper hears 'in prop ticks', so the matcher cannot pair it. Transcript timing: 'In Proptix,' spoken 219.56-220.18 s, caption 219.50-220.64 s: on time."
+}

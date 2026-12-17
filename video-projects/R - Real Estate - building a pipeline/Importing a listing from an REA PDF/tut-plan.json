@@ -1,0 +1,247 @@
+{
+ "title": "Importing a listing from an REA PDF",
+ "brand": {
+  "name": "proptix.ai",
+  "logo": "assets/brand/logo.png"
+ },
+ "voice": "assets/audio/vo.wav",
+ "transcript": "assets/transcript.json",
+ "rects": "work/rects.json",
+ "plates": [
+  "re",
+  "modal",
+  "inv"
+ ],
+ "plateDir": "assets/plates",
+ "plateSize": {
+  "w": 1920,
+  "h": 1080
+ },
+ "header": false,
+ "base": [
+  0,
+  0,
+  1920
+ ],
+ "captionZone": 190,
+ "maxZoom": 1.6,
+ "offset": 1.6,
+ "_headTrim": "avatar and voice both start 0.96 s into the raw clip (frame-exact at 25 fps); all times are on the trimmed voice clock",
+ "cold": {
+  "kicker": "Proptix \u00b7 Real Estate",
+  "question": "Found a listing <em>outside</em><br>a Proptix scan?"
+ },
+ "steps": [],
+ "rail": false,
+ "presenter": {
+  "src": "assets/video/avatar.mp4",
+  "size": [
+   816,
+   1080
+  ],
+  "card": [
+   150,
+   70,
+   800
+  ],
+  "duration": 54.68,
+  "segments": [
+   {
+    "t": -0.25,
+    "until": 5.9,
+    "kicker": "Real Estate \u00b7 Building a pipeline",
+    "title": "Importing a listing <em>from&nbsp;an&nbsp;REA&nbsp;PDF</em>",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 1.76,
+      "text": "Found outside a Proptix scan"
+     },
+     {
+      "t": 3.84,
+      "text": "Bring it into your pipeline",
+      "tone": "green"
+     }
+    ]
+   },
+   {
+    "t": 31.3,
+    "until": 37.2,
+    "kicker": "Before you go further",
+    "title": "Check the <em>address</em> carefully",
+    "chipsRow": true,
+    "chips": [
+     {
+      "t": 34.16,
+      "text": "Unit number"
+     },
+     {
+      "t": 35.04,
+      "text": "Street"
+     },
+     {
+      "t": 35.8,
+      "text": "Suburb"
+     },
+     {
+      "t": 36.52,
+      "text": "State"
+     }
+    ]
+   }
+  ],
+  "pip": {
+   "at": [
+    1722,
+    12
+   ],
+   "d": 160,
+   "face": [
+    396,
+    420,
+    460
+   ],
+   "dur": 0.85,
+   "glow": true,
+   "tag": {
+    "name": "Sage",
+    "w": 96
+   },
+   "end": 54.5,
+   "recap": {
+    "at": [
+     1500,
+     300
+    ],
+    "d": 290
+   },
+   "holdLast": "assets/video/avatar-last.png"
+  }
+ },
+ "captions": {
+  "maxChars": 60,
+  "keywords": [
+   "Proptix",
+   "Import",
+   "REA",
+   "PDF",
+   "Choose",
+   "Investigation."
+  ],
+  "fixes": {
+   "PropTix": "Proptix",
+   "PropTix,": "Proptix,",
+   "investigation.": "Investigation."
+  },
+  "contextFixes": {
+   "choose import": "Import",
+   "choose import.": "Import.",
+   "select choose": "Choose"
+  }
+ },
+ "recap": {
+  "at": 48.98,
+  "hold": 8.4,
+  "title": "Recap",
+  "padLeft": 160,
+  "padRight": 470,
+  "fontSize": 42,
+  "lines": [
+   "Save the REA listing as a <b>PDF</b>, then <b>Import</b>",
+   "Check the <b>unit, street, suburb, state</b>",
+   "Accurate <b>identification</b> beats a quick upload"
+  ],
+  "next": "Next: Favouriting a deal, or sending it to Investigation"
+ },
+ "music": false,
+ "sfx": {
+  "level": -1
+ },
+ "timeline": [
+  {
+   "t": -1.6,
+   "plate": "re",
+   "dur": 0
+  },
+  {
+   "t": -1.6,
+   "cam": "BASE",
+   "dur": 0
+  },
+  {
+   "t": 6.26,
+   "ring": "reNote",
+   "until": 11.45,
+   "_": "save a listing from realestate.com.au as a PDF"
+  },
+  {
+   "t": 11.62,
+   "ring": "importBtn",
+   "until": 13.5,
+   "_": "choose Import from REA PDF"
+  },
+  {
+   "t": 13.3,
+   "click": "importBtn"
+  },
+  {
+   "t": 13.42,
+   "plate": "modal",
+   "_": "the import window (recorded)"
+  },
+  {
+   "t": 14.28,
+   "ring": "modalBox",
+   "until": 15.55,
+   "_": "In the import window"
+  },
+  {
+   "t": 15.7,
+   "ring": "chooseBtn",
+   "until": 19.5,
+   "_": "select Choose PDF file to locate the listing brochure"
+  },
+  {
+   "t": 19.98,
+   "ring": "importModal",
+   "until": 21.8,
+   "_": "then choose Import"
+  },
+  {
+   "t": 21.96,
+   "ring": "modalText",
+   "until": 26.1,
+   "_": "look up the property and add it to your pipeline"
+  },
+  {
+   "t": 27.72,
+   "ring": "chooseBtn",
+   "tone": "amber",
+   "until": 31.1,
+   "_": "without uploading a file"
+  },
+  {
+   "t": 37.0,
+   "plate": "inv",
+   "_": "behind the card"
+  },
+  {
+   "t": 37.36,
+   "ring": "selectField",
+   "tone": "amber",
+   "until": 44.7,
+   "_": "a similar-looking address can refer to a completely different property"
+  },
+  {
+   "t": 45.54,
+   "ring": "invTab",
+   "until": 46.25,
+   "_": "the separate address entry workflow in Investigation"
+  },
+  {
+   "t": 46.32,
+   "ring": "addrField",
+   "until": 48.9
+  }
+ ]
+}

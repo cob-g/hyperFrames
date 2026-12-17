@@ -1,0 +1,20 @@
+{
+ "source": "assets/footage/service.words.json",
+ "words": [
+  {
+   "text": "Service",
+   "start": 0.607,
+   "end": 1.207
+  },
+  {
+   "text": "over",
+   "start": 1.207,
+   "end": 2.247
+  },
+  {
+   "text": "spectatorship.",
+   "start": 2.247,
+   "end": 3.987
+  }
+ ]
+}

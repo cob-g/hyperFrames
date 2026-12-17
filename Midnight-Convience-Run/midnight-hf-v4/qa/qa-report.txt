@@ -1,0 +1,67 @@
+=================== renders/MIDNIGHT_CONVENIENCE_RUN_V4.mp4
+codec_name=h264 profile=High width=1080 height=1920 display_aspect_ratio=9:16 pix_fmt=yuv420p color_primaries=bt709 r_frame_rate=24/1 start_time=0.000000 duration=14.333333 bit_rate=13261619 nb_frames=344 codec_name=aac profile=LC sample_rate=48000 channels=2 r_frame_rate=0/0 start_time=0.000000 duration=14.333333 bit_rate=194245 nb_frames=673 duration=14.333333 size=24117935 bit_rate=13461173
+-- black / frozen intervals (the photo hold 12.833-13.417 keeps moving: push-in + flash):
+   none
+-- decode errors:
+   (end)
+-- loudness (encoded AAC):
+      I:         -14.2 LUFS
+      LRA:         2.6 LU
+      Peak:       -3.0 dBFS
+=================== renders/MIDNIGHT_CONVENIENCE_RUN_CLEAN_V4.mp4
+codec_name=h264 profile=High width=1080 height=1920 display_aspect_ratio=9:16 pix_fmt=yuv420p color_primaries=bt709 r_frame_rate=24/1 start_time=0.000000 duration=14.333333 bit_rate=13181755 nb_frames=344 codec_name=aac profile=LC sample_rate=48000 channels=2 r_frame_rate=0/0 start_time=0.000000 duration=14.333333 bit_rate=194245 nb_frames=673 duration=14.333333 size=23974849 bit_rate=13381311
+-- black / frozen intervals (the photo hold 12.833-13.417 keeps moving: push-in + flash):
+   none
+-- decode errors:
+   (end)
+-- loudness (encoded AAC):
+      I:         -14.2 LUFS
+      LRA:         2.6 LU
+      Peak:       -3.0 dBFS
+=================== trim alignment (renders/MIDNIGHT_CONVENIENCE_RUN_CLEAN_V4.mp4)
+A1  render#40  vs shot1_coffee_run#51  average:29.776988 
+A1  render#40  vs shot1_coffee_run#52  average:44.005230 <- EDL
+A1  render#40  vs shot1_coffee_run#53  average:33.338679 
+A2  render#70  vs shot1_coffee_run#113 average:30.916345 
+A2  render#70  vs shot1_coffee_run#114 average:44.597708 <- EDL
+A2  render#70  vs shot1_coffee_run#115 average:31.592897 
+B1  render#100 vs shot2_casual_pose#78  average:30.820805 
+B1  render#100 vs shot2_casual_pose#79  average:44.280563 <- EDL
+B1  render#100 vs shot2_casual_pose#80  average:27.066195 
+B2  render#125 vs shot2_casual_pose#113 average:42.580527 
+B2  render#125 vs shot2_casual_pose#114 average:44.276879 <- EDL
+B2  render#125 vs shot2_casual_pose#115 average:27.775779 
+B3  render#155 vs shot2_casual_pose#168 average:33.603444 
+B3  render#155 vs shot2_casual_pose#169 average:44.904716 <- EDL
+B3  render#155 vs shot2_casual_pose#170 average:44.151067 
+D   render#185 vs shot4_outfit_details#52  average:24.418991 
+D   render#185 vs shot4_outfit_details#53  average:42.546573 <- EDL
+D   render#185 vs shot4_outfit_details#54  average:25.257121 
+C1  render#284 vs shot3_look_back#90  average:28.960877 
+C1  render#284 vs shot3_look_back#91  average:43.090354 <- EDL
+C1  render#284 vs shot3_look_back#92  average:26.028271 
+C2  render#340 vs shot3_look_back#133 average:28.056157 
+C2  render#340 vs shot3_look_back#134 average:44.582275 <- EDL
+C2  render#340 vs shot3_look_back#135 average:28.016195 
+=================== flash peaks on the cut frames (luma YAVG, renders/MIDNIGHT_CONVENIENCE_RUN_CLEAN_V4.mp4)
+   frame 54  YAVG=129.691
+   frame 55  YAVG=129.724
+   frame 56  YAVG=231.613
+   frame 57  YAVG=202.7
+   frame 58  YAVG=171.362
+   frame 59  YAVG=148.395
+   frame 306 YAVG=98.3698
+   frame 307 YAVG=98.4291
+   frame 308 YAVG=230.849
+   frame 309 YAVG=193.768
+   frame 310 YAVG=153.912
+   frame 311 YAVG=124.795
+=================== audio sync (renders/MIDNIGHT_CONVENIENCE_RUN_V4.mp4 vs assets/audio/master.wav)
+best lag 0 samples (0.00 ms); residual -24.1 dB rel. signal; render samples 688000, master 688000
+=================== text/interactive layers present in V4 only (PSNR V4 vs CLEAN; inf/high = identical)
+   t=0.5 opening-caption  average:21.446583
+   t=6.0 opening-caption  average:19.354719
+   t=8.6 fit-check  average:12.618630
+   t=11.5 none-expected  average:inf
+   t=13.0 hearts  average:20.075463
+   t=14.2 rate-the-fit-prompt  average:17.708647

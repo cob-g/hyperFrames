@@ -1,0 +1,28 @@
+{
+  "errors": [],
+  "frames": [
+    {
+      "url": "http://localhost:4575/#project/november-one-hype?v=1&t=43.8&tab=design&rc=0",
+      "state": {
+        "keys": [],
+        "H": false,
+        "plan": false,
+        "build": "undefined"
+      }
+    },
+    {
+      "url": "http://localhost:4575/api/projects/november-one-hype/preview?__hf_shader_capture_scale=1&__hf_shader_loading=player",
+      "state": {
+        "keys": [
+          "main",
+          "__proxied"
+        ],
+        "H": true,
+        "plan": true,
+        "build": "function",
+        "time": 43.8,
+        "duration": 90
+      }
+    }
+  ]
+}

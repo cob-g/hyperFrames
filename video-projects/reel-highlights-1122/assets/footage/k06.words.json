@@ -1,0 +1,113 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "words": [
+  {
+   "text": "The",
+   "start": 0.64,
+   "end": 0.7,
+   "nucleus": 0.68
+  },
+  {
+   "text": "church",
+   "start": 0.76,
+   "end": 1.06,
+   "nucleus": 0.86
+  },
+  {
+   "text": "is",
+   "start": 1.2,
+   "end": 1.32,
+   "nucleus": 1.2
+  },
+  {
+   "text": "an",
+   "start": 1.44,
+   "end": 1.52,
+   "nucleus": 1.44
+  },
+  {
+   "text": "army,",
+   "start": 1.72,
+   "end": 2.08,
+   "nucleus": 1.72
+  },
+  {
+   "text": "under",
+   "start": 2.34,
+   "end": 2.8,
+   "nucleus": 2.34
+  },
+  {
+   "text": "command.",
+   "start": 4.4,
+   "end": 4.82,
+   "nucleus": 4.46
+  },
+  {
+   "text": "Tayo",
+   "start": 5.52,
+   "end": 5.78,
+   "nucleus": 5.58
+  },
+  {
+   "text": "po",
+   "start": 5.86,
+   "end": 5.96,
+   "nucleus": 5.94
+  },
+  {
+   "text": "ay",
+   "start": 6.22,
+   "end": 6.3,
+   "nucleus": 6.22
+  },
+  {
+   "text": "isang",
+   "start": 6.38,
+   "end": 6.72,
+   "nucleus": 6.38
+  },
+  {
+   "text": "batalyon",
+   "start": 7.16,
+   "end": 7.86,
+   "nucleus": 7.2
+  },
+  {
+   "text": "ng",
+   "start": 8.4,
+   "end": 8.76,
+   "nucleus": 8.4
+  },
+  {
+   "text": "mga",
+   "start": 10.06,
+   "end": 10.28,
+   "nucleus": 10.26
+  },
+  {
+   "text": "sundalo",
+   "start": 10.34,
+   "end": 10.96,
+   "nucleus": 10.4
+  },
+  {
+   "text": "ng",
+   "start": 11.34,
+   "end": 11.46,
+   "nucleus": 11.34
+  },
+  {
+   "text": "ating",
+   "start": 11.52,
+   "end": 11.78,
+   "nucleus": 11.52
+  },
+  {
+   "text": "Panginoon.",
+   "start": 11.82,
+   "end": 12.44,
+   "nucleus": 11.88
+  }
+ ]
+}

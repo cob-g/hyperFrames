@@ -1,0 +1,34 @@
+{
+  "range": {
+    "status": 206,
+    "contentRange": "bytes 0-1023/214861118",
+    "bytes": 1024
+  },
+  "checks": [
+    {
+      "time": 16.91859,
+      "frames": 16,
+      "error": null
+    },
+    {
+      "time": 44.112111,
+      "frames": 47,
+      "error": null
+    },
+    {
+      "time": 54.804215,
+      "frames": 104,
+      "error": null
+    },
+    {
+      "time": 83.30259,
+      "frames": 133,
+      "error": null
+    }
+  ],
+  "metadata": {
+    "duration": 90,
+    "width": 1920,
+    "height": 1080
+  }
+}

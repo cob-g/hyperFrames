@@ -1,0 +1,308 @@
+{
+ "nav": {
+  "plate": "strategy",
+  "r": [
+   680,
+   14,
+   1525,
+   86
+  ]
+ },
+ "tabS": {
+  "plate": "strategy",
+  "r": [
+   700,
+   22,
+   800,
+   78
+  ]
+ },
+ "tabT": {
+  "plate": "strategy",
+  "r": [
+   820,
+   20,
+   908,
+   78
+  ]
+ },
+ "tabR": {
+  "plate": "strategy",
+  "r": [
+   930,
+   22,
+   1048,
+   78
+  ]
+ },
+ "tabI": {
+  "plate": "strategy",
+  "r": [
+   1069,
+   20,
+   1200,
+   78
+  ]
+ },
+ "tabD": {
+  "plate": "strategy",
+  "r": [
+   1222,
+   20,
+   1392,
+   78
+  ]
+ },
+ "tabE": {
+  "plate": "strategy",
+  "r": [
+   1414,
+   22,
+   1512,
+   78
+  ]
+ },
+ "stepper": {
+  "plate": "strategy",
+  "r": [
+   166,
+   135,
+   1754,
+   213
+  ]
+ },
+ "stepSitu": {
+  "plate": "strategy",
+  "r": [
+   636,
+   150,
+   790,
+   196
+  ]
+ },
+ "stepAfter": {
+  "plate": "snapshot",
+  "r": [
+   866,
+   150,
+   1530,
+   196
+  ]
+ },
+ "snapHead": {
+  "plate": "snapshot",
+  "r": [
+   780,
+   240,
+   1140,
+   275
+  ]
+ },
+ "curSit": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   492,
+   480,
+   530
+  ]
+ },
+ "rowTime": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   542,
+   560,
+   578
+  ]
+ },
+ "rowCap": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   590,
+   560,
+   626
+  ]
+ },
+ "rowExp": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   638,
+   560,
+   674
+  ]
+ },
+ "rowConf": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   686,
+   560,
+   722
+  ]
+ },
+ "rowGoal": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   734,
+   560,
+   770
+  ]
+ },
+ "recs": {
+  "plate": "snapshot",
+  "r": [
+   190,
+   820,
+   700,
+   856
+  ]
+ },
+ "stratFit": {
+  "plate": "snapshot",
+  "r": [
+   214,
+   895,
+   1370,
+   975
+  ]
+ },
+ "tgtTitle": {
+  "plate": "target",
+  "r": [
+   158,
+   130,
+   410,
+   168
+  ]
+ },
+ "tgtDesc1": {
+  "plate": "target",
+  "r": [
+   280,
+   176,
+   612,
+   206
+  ]
+ },
+ "tgtDesc2": {
+  "plate": "target",
+  "r": [
+   734,
+   176,
+   934,
+   206
+  ]
+ },
+ "tgtDesc3": {
+  "plate": "target",
+  "r": [
+   1012,
+   176,
+   1240,
+   206
+  ]
+ },
+ "btnMy": {
+  "plate": "target",
+  "r": [
+   318,
+   290,
+   480,
+   338
+  ]
+ },
+ "btnNext": {
+  "plate": "target",
+  "r": [
+   746,
+   290,
+   1010,
+   338
+  ]
+ },
+ "map": {
+  "plate": "target",
+  "r": [
+   164,
+   525,
+   1754,
+   940
+  ]
+ },
+ "pins": {
+  "plate": "target",
+  "r": [
+   922,
+   560,
+   1010,
+   770
+  ]
+ },
+ "invTitle": {
+  "plate": "invest",
+  "r": [
+   158,
+   134,
+   316,
+   170
+  ]
+ },
+ "invLead": {
+  "plate": "invest",
+  "r": [
+   174,
+   214,
+   700,
+   246
+  ]
+ },
+ "invInput": {
+  "plate": "invest",
+  "r": [
+   174,
+   256,
+   676,
+   382
+  ]
+ },
+ "invEmpty": {
+  "plate": "invest",
+  "r": [
+   184,
+   446,
+   560,
+   516
+  ]
+ },
+ "dealCard": {
+  "plate": "deal",
+  "r": [
+   157,
+   139,
+   1761,
+   258
+  ]
+ },
+ "dealPipe": {
+  "plate": "deal",
+  "r": [
+   464,
+   198,
+   912,
+   230
+  ]
+ },
+ "dealText": {
+  "plate": "deal",
+  "r": [
+   176,
+   160,
+   912,
+   232
+  ]
+ }
+}

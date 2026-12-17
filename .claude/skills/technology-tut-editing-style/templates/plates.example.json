@@ -1,0 +1,19 @@
+{
+  "source": "2026-11-17 17-44-06.mov",
+  "crop": [1920, 984, 0, 37],
+  "plates": {
+    "strategy": [5, 31.4],
+    "snapshot": [32.2, 48.2],
+    "target": [58.5, 86.3],
+    "invest": [87.2, 107.0],
+    "deal": [108, 162.8, 0.5]
+  },
+  "patches": [
+    { "plate": "snapshot", "from": "strategy", "box": [700, 148, 792, 206] },
+    { "plate": "target", "from": "deal", "box": [912, 8, 1062, 80] },
+    { "plate": "invest", "from": "deal", "box": [1074, 22, 1195, 75], "tintAt": [1080, 30] }
+  ],
+  "redact": [[1538, 10, 1708, 78]],
+  "upscale": 2,
+  "out": "assets/plates"
+}

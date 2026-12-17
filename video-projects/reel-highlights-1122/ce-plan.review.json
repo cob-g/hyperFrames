@@ -1,0 +1,102 @@
+{
+ "_notes": "The cut-only review reel, written by review-cut.mjs from review/selection.json. Plain captions, no design. After approval, copy these shots (with any framing fixes) into ce-plan.json.",
+ "title": "On Assignment: Command Responsibility",
+ "fps": 30,
+ "clips": {
+  "k01": "assets/footage/k01.mov",
+  "k02": "assets/footage/k02.mov",
+  "k03": "assets/footage/k03.mov",
+  "k04": "assets/footage/k04.mov",
+  "k05": "assets/footage/k05.mov",
+  "k06": "assets/footage/k06.mov",
+  "k07": "assets/footage/k07.mov",
+  "k08": "assets/footage/k08.mov",
+  "k09": "assets/footage/k09.mov",
+  "k10": "assets/footage/k10.mov"
+ },
+ "transcripts": {
+  "k01": "assets/footage/k01.words.json",
+  "k02": "assets/footage/k02.words.json",
+  "k03": "assets/footage/k03.words.json",
+  "k04": "assets/footage/k04.words.json",
+  "k05": "assets/footage/k05.words.json",
+  "k06": "assets/footage/k06.words.json",
+  "k07": "assets/footage/k07.words.json",
+  "k08": "assets/footage/k08.words.json",
+  "k09": "assets/footage/k09.words.json",
+  "k10": "assets/footage/k10.words.json"
+ },
+ "brand": {
+  "wordmark": "north.cal"
+ },
+ "palette": {
+  "ink": "#1c2024",
+  "cream": "#f2f1e5",
+  "gold": "#e4c37d"
+ },
+ "grade": "clean",
+ "openHit": false,
+ "endHold": 0.6,
+ "shots": [
+  {
+   "clip": "k01",
+   "in": 0.5,
+   "out": 2.6,
+   "scale": 2.05
+  },
+  {
+   "clip": "k02",
+   "in": 0.5,
+   "out": 5.167,
+   "scale": 2
+  },
+  {
+   "clip": "k03",
+   "in": 0.5,
+   "out": 6.5,
+   "scale": 2.25
+  },
+  {
+   "clip": "k04",
+   "in": 0.5,
+   "out": 6.8,
+   "scale": 2.1
+  },
+  {
+   "clip": "k05",
+   "in": 0.5,
+   "out": 8.567,
+   "scale": 2.15
+  },
+  {
+   "clip": "k06",
+   "in": 0.5,
+   "out": 12.733,
+   "scale": 2.3
+  },
+  {
+   "clip": "k07",
+   "in": 0.5,
+   "out": 14.434,
+   "scale": 1.95
+  },
+  {
+   "clip": "k08",
+   "in": 0.5,
+   "out": 8.5,
+   "scale": 2.05
+  },
+  {
+   "clip": "k09",
+   "in": 0.5,
+   "out": 12.267,
+   "scale": 2
+  },
+  {
+   "clip": "k10",
+   "in": 0.5,
+   "out": 3.6,
+   "scale": 2.25
+  }
+ ]
+}

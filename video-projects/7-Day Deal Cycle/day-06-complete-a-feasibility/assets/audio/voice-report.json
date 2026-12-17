@@ -1,0 +1,152 @@
+{
+ "fixed": [
+  "Add",
+  "in",
+  "$35,000",
+  "and",
+  "in",
+  "Notice",
+  "$1,380,000.",
+  "is",
+  "If",
+  "If",
+  "higher,",
+  "per",
+  "And",
+  "That",
+  "7,"
+ ],
+ "gaps": [
+  {
+   "after": "decision.",
+   "why": "chapter break",
+   "was": 0.91,
+   "now": 1.4,
+   "gap": [
+    49.66,
+    51.06
+   ]
+  },
+  {
+   "after": "mistake.",
+   "why": "chapter break",
+   "was": 1.05,
+   "now": 1.4,
+   "gap": [
+    101.06,
+    102.46
+   ]
+  },
+  {
+   "after": "arrives.",
+   "why": "chapter break",
+   "was": 1.0,
+   "now": 1.4,
+   "gap": [
+    149.18,
+    150.58
+   ]
+  },
+  {
+   "after": "commitment.",
+   "why": "chapter break",
+   "was": 1.07,
+   "now": 1.4,
+   "gap": [
+    195.22,
+    196.62
+   ]
+  },
+  {
+   "after": "do.",
+   "why": "chapter break",
+   "was": 1.26,
+   "now": 1.4,
+   "gap": [
+    240.28,
+    241.68
+   ]
+  },
+  {
+   "after": "included.",
+   "why": "chapter break",
+   "was": 1.12,
+   "now": 1.4,
+   "gap": [
+    284.28,
+    285.68
+   ]
+  },
+  {
+   "after": "viable.",
+   "why": "chapter break",
+   "was": 1.19,
+   "now": 1.4,
+   "gap": [
+    333.22,
+    334.62
+   ]
+  },
+  {
+   "after": "required.",
+   "why": "chapter break",
+   "was": 1.09,
+   "now": 1.4,
+   "gap": [
+    387.72,
+    389.12
+   ]
+  },
+  {
+   "after": "strategy.",
+   "why": "chapter break",
+   "was": 1.25,
+   "now": 1.4,
+   "gap": [
+    438.24,
+    439.64
+   ]
+  },
+  {
+   "after": "produced.",
+   "why": "chapter break",
+   "was": 1.12,
+   "now": 1.4,
+   "gap": [
+    489.48,
+    490.88
+   ]
+  },
+  {
+   "after": "benchmark.",
+   "why": "chapter break",
+   "was": 1.17,
+   "now": 1.4,
+   "gap": [
+    540.12,
+    541.52
+   ]
+  },
+  {
+   "after": "improves.",
+   "why": "chapter break",
+   "was": 0.99,
+   "now": 1.4,
+   "gap": [
+    590.3,
+    591.7
+   ]
+  },
+  {
+   "after": "up.",
+   "why": "chapter break",
+   "was": 1.01,
+   "now": 1.4,
+   "gap": [
+    643.08,
+    644.48
+   ]
+  }
+ ],
+ "duration": 693.76
+}

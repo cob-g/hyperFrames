@@ -1,0 +1,144 @@
+{
+ "source": "assets/footage/service.mp4",
+ "words": "assets/footage/service.words.json",
+ "handle": 0.5,
+ "mask": {
+  "from": 742,
+  "solid": 806,
+  "ink": "#0e2a30"
+ },
+ "keeps": [
+  {
+   "id": "k01",
+   "role": "hook",
+   "why": "Everyone knows Paul: sets up the question",
+   "roughStart": 2027.68,
+   "roughEnd": 2029.48,
+   "sourceStart": 2027.5,
+   "sourceEnd": 2029.8,
+   "heard": "Sikat talaga si Apostle Paul."
+  },
+  {
+   "id": "k02",
+   "role": "hook",
+   "why": "Open loop: who first shared the gospel with him?",
+   "roughStart": 2052.73,
+   "roughEnd": 2057.34,
+   "sourceStart": 2052.8,
+   "sourceEnd": 2057.633,
+   "heard": "Pero, sino yung unang nag-share ng gospel sa kanya?"
+  },
+  {
+   "id": "k03",
+   "role": "context",
+   "why": "Thesis: an ordinary disciple used by God to win an extraordinary man",
+   "roughStart": 2073.76,
+   "roughEnd": 2083.36,
+   "sourceStart": 2073.633,
+   "sourceEnd": 2083.533,
+   "heard": "So there was an ordinary disciple that was used by God to win an extraordinary man."
+  },
+  {
+   "id": "k04",
+   "role": "context",
+   "why": "Partial answer: names Ananias",
+   "roughStart": 2097.9,
+   "roughEnd": 2100.02,
+   "sourceStart": 2097.767,
+   "sourceEnd": 2100.367,
+   "heard": "And that is Ananias."
+  },
+  {
+   "id": "k05",
+   "role": "tension",
+   "why": "Stakes: Ananias knew Saul's past, God knew his future",
+   "roughStart": 3696.62,
+   "roughEnd": 3702.62,
+   "sourceStart": 3696.5,
+   "sourceEnd": 3702.933,
+   "heard": "Ananias knew Saul's past, God knew Saul's future."
+  },
+  {
+   "id": "k06",
+   "role": "point-1",
+   "why": "Point 1 named",
+   "roughStart": 4247.12,
+   "roughEnd": 4249.88,
+   "sourceStart": 4246.833,
+   "sourceEnd": 4250.4,
+   "heard": "Submission over hesitation."
+  },
+  {
+   "id": "k07",
+   "role": "point-1",
+   "why": "Point 1 felt: hesitant, but I will follow",
+   "roughStart": 4263.22,
+   "roughEnd": 4267.98,
+   "sourceStart": 4263.1,
+   "sourceEnd": 4268.267,
+   "heard": "Sige, Lord, hesitant ako, pero susunod ako."
+  },
+  {
+   "id": "k08",
+   "role": "point-2",
+   "why": "Point 2 named",
+   "roughStart": 4298.34,
+   "roughEnd": 4301.72,
+   "sourceStart": 4298.233,
+   "sourceEnd": 4301.867,
+   "heard": "Service over spectatorship."
+  },
+  {
+   "id": "k09",
+   "role": "point-2",
+   "why": "Point 2 felt: serve up close, not from afar",
+   "roughStart": 4305.4,
+   "roughEnd": 4311.14,
+   "sourceStart": 4305.3,
+   "sourceEnd": 4311.5,
+   "heard": "Ito yung tipo na pag nagsaserve ka, hindi sa malayuan. Malapitan."
+  },
+  {
+   "id": "k10",
+   "role": "point-3",
+   "why": "Point 3 named",
+   "roughStart": 4332.7,
+   "roughEnd": 4334.86,
+   "sourceStart": 4332.567,
+   "sourceEnd": 4335.233,
+   "heard": "Grace over judgment."
+  },
+  {
+   "id": "k11",
+   "role": "point-3",
+   "why": "Point 3 felt: he called the persecutor 'Brother Saul'",
+   "roughStart": 4343.58,
+   "roughEnd": 4345.02,
+   "sourceStart": 4343.467,
+   "sourceEnd": 4345.333,
+   "heard": "He said, Brother Saul."
+  },
+  {
+   "id": "k12",
+   "role": "payoff",
+   "why": "Payoff: the persecutor became a preacher (closes the Saul past/future stakes)",
+   "roughStart": 4715.7,
+   "roughEnd": 4718.87,
+   "fixStart": 4715.5,
+   "sourceStart": 4715.5,
+   "sourceEnd": 4719.1,
+   "heard": "From a persecutor, he became a preacher."
+  },
+  {
+   "id": "k13",
+   "role": "close",
+   "why": "Closes the opening loop: ordinary disciple -> to God you are beyond ordinary (sermon title)",
+   "roughStart": 4802.87,
+   "roughEnd": 4811.08,
+   "tail": 0.45,
+   "sourceStart": 4802.767,
+   "sourceEnd": 4811.533,
+   "heard": "kung feeling mo, you are just an ordinary person. To God, you are beyond ordinary."
+  }
+ ]
+}

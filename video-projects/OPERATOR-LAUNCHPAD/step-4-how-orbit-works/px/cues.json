@@ -1,0 +1,629 @@
+{
+  "duration": 622.74,
+  "chapters": [
+    {
+      "id": "ch01",
+      "num": 1,
+      "type": "statement",
+      "start": 0,
+      "kicker": "How Orbit works",
+      "headline": "Your plan, *week by week*",
+      "exitAt": 31.76
+    },
+    {
+      "id": "ch02",
+      "num": 1,
+      "type": "statement",
+      "start": 32.51,
+      "kicker": "In this lesson",
+      "headline": "Whatever your *stage*",
+      "exitAt": 53
+    },
+    {
+      "id": "ch03",
+      "num": 2,
+      "type": "lesson",
+      "start": 54.25,
+      "kicker": "Three things together",
+      "headline": "Action, evidence, *support*",
+      "exitAt": 111.16
+    },
+    {
+      "id": "ch04",
+      "num": 3,
+      "type": "lesson",
+      "start": 111.91,
+      "kicker": "Five essentials",
+      "headline": "How you *operate* in Orbit",
+      "exitAt": 159.66
+    },
+    {
+      "id": "ch05",
+      "num": 4,
+      "type": "lesson",
+      "start": 160.41,
+      "kicker": "Orbit and STRIDE",
+      "headline": "Rhythm vs. *map*",
+      "exitAt": 212.88
+    },
+    {
+      "id": "ch06",
+      "num": 5,
+      "type": "lesson",
+      "start": 213.63,
+      "kicker": "Your weekly routine",
+      "headline": "Keep it *simple*",
+      "exitAt": 262.04
+    },
+    {
+      "id": "ch07",
+      "num": 6,
+      "type": "lesson",
+      "start": 262.79,
+      "kicker": "Three weekly checkpoints",
+      "headline": "Start, during, *end*",
+      "exitAt": 314.8
+    },
+    {
+      "id": "ch08",
+      "num": 7,
+      "type": "lesson",
+      "start": 315.55,
+      "kicker": "Proof of work",
+      "headline": "Three useful *questions*",
+      "exitAt": 367.44
+    },
+    {
+      "id": "ch09",
+      "num": 8,
+      "type": "lesson",
+      "start": 368.19,
+      "kicker": "Choose the right support",
+      "headline": "Four support *routes*",
+      "exitAt": 418.26
+    },
+    {
+      "id": "ch10",
+      "num": 9,
+      "type": "lesson",
+      "start": 419.01,
+      "kicker": "Prepare for support",
+      "headline": "Before the *session*",
+      "exitAt": 468.86
+    },
+    {
+      "id": "ch11",
+      "num": 10,
+      "type": "lesson",
+      "start": 469.61,
+      "kicker": "Every stage",
+      "headline": "Orbit doesn't stop at *search*",
+      "exitAt": 516.66
+    },
+    {
+      "id": "ch12",
+      "num": 11,
+      "type": "lesson",
+      "start": 517.41,
+      "kicker": "Your practical action",
+      "headline": "Your first *weekly action*",
+      "exitAt": 570.9
+    },
+    {
+      "id": "ch13",
+      "num": 12,
+      "type": "outro",
+      "start": 572.15,
+      "exitAt": 615.79
+    },
+    {
+      "id": "ch14",
+      "num": 12,
+      "type": "endcard",
+      "start": 616.54,
+      "exitAt": null
+    }
+  ],
+  "events": [
+    {
+      "t": 5.07,
+      "what": "cover dissolves into the first chapter"
+    },
+    {
+      "t": 5.47,
+      "what": "ch01 headline \"Your plan, week by week\""
+    },
+    {
+      "t": 6.54,
+      "what": "ch01-b1 chip \"Your strategy\""
+    },
+    {
+      "t": 8.24,
+      "what": "ch01-b1 chip \"Your readiness\""
+    },
+    {
+      "t": 9.62,
+      "what": "ch01-b1 chip \"Your 90-day plan\""
+    },
+    {
+      "t": 25.26,
+      "what": "ch01-b2 in #ov0"
+    },
+    {
+      "t": 26.82,
+      "what": "ch01-b2 in #ov1"
+    },
+    {
+      "t": 28.1,
+      "what": "ch01-b2 in #ov2"
+    },
+    {
+      "t": 31.76,
+      "what": "ch01 clears"
+    },
+    {
+      "t": 32.76,
+      "what": "ch02-b1 row \"Researching a market\""
+    },
+    {
+      "t": 33.36,
+      "what": "ch02 headline \"Whatever your stage\""
+    },
+    {
+      "t": 35.18,
+      "what": "ch02-b1 row \"Analysing a purchase\""
+    },
+    {
+      "t": 36.58,
+      "what": "ch02-b1 row \"Preparing funding\""
+    },
+    {
+      "t": 37.9,
+      "what": "ch02-b1 row \"Delivering a project\""
+    },
+    {
+      "t": 42.01,
+      "what": "ch02-b2 clears the stage"
+    },
+    {
+      "t": 42.46,
+      "what": "ch02-b2 row \"The next useful action\""
+    },
+    {
+      "t": 44.76,
+      "what": "ch02-b2 row \"Blockers, raised early\""
+    },
+    {
+      "t": 46.6,
+      "what": "ch02-b2 row \"A reliable record\""
+    },
+    {
+      "t": 53,
+      "what": "ch02 clears"
+    },
+    {
+      "t": 53.6,
+      "what": "dissolve to page"
+    },
+    {
+      "t": 54.95,
+      "what": "ch03 headline \"Action, evidence, support\""
+    },
+    {
+      "t": 56.86,
+      "what": "ch03-b1 node \"Action\""
+    },
+    {
+      "t": 58.64,
+      "what": "ch03-b1 focus 0"
+    },
+    {
+      "t": 72.74,
+      "what": "ch03-b1 node \"Evidence\""
+    },
+    {
+      "t": 74.58,
+      "what": "ch03-b1 focus 1"
+    },
+    {
+      "t": 84.84,
+      "what": "ch03-b1 node \"Support\""
+    },
+    {
+      "t": 86.66,
+      "what": "ch03-b1 focus 2"
+    },
+    {
+      "t": 91.44,
+      "what": "ch03-b1 complete"
+    },
+    {
+      "t": 93.68,
+      "what": "ch03-b2 modal"
+    },
+    {
+      "t": 107.36,
+      "what": "ch03-b3 callout"
+    },
+    {
+      "t": 107.46,
+      "what": "ch03-b2 modal closes"
+    },
+    {
+      "t": 111.16,
+      "what": "ch03 clears"
+    },
+    {
+      "t": 112.76,
+      "what": "ch04 headline \"How you operate in Orbit\""
+    },
+    {
+      "t": 115.8,
+      "what": "ch04-b1 check \"Know this week's priority\""
+    },
+    {
+      "t": 119.62,
+      "what": "ch04-b1 check \"Do the work, keep evidence\""
+    },
+    {
+      "t": 123.22,
+      "what": "ch04-b1 check \"Use the support available\""
+    },
+    {
+      "t": 126.8,
+      "what": "ch04-b1 check \"Raise blockers early\""
+    },
+    {
+      "t": 131.64,
+      "what": "ch04-b1 check \"Leave with action, owner, timeframe\""
+    },
+    {
+      "t": 137.72,
+      "what": "ch04-b2 card \"Finish orientation first\""
+    },
+    {
+      "t": 159.66,
+      "what": "ch04 clears"
+    },
+    {
+      "t": 161.26,
+      "what": "ch05 headline \"Rhythm vs. map\""
+    },
+    {
+      "t": 166.68,
+      "what": "ch05-b1 card 0"
+    },
+    {
+      "t": 174.42,
+      "what": "ch05-b1 card 1"
+    },
+    {
+      "t": 177.14,
+      "what": "ch05-b2 node \"Situation\""
+    },
+    {
+      "t": 178.82,
+      "what": "ch05-b2 node \"Target\""
+    },
+    {
+      "t": 179.7,
+      "what": "ch05-b2 node \"Pipeline\""
+    },
+    {
+      "t": 181.14,
+      "what": "ch05-b2 node \"Investigate\""
+    },
+    {
+      "t": 182.24,
+      "what": "ch05-b2 node \"Deal\""
+    },
+    {
+      "t": 182.68,
+      "what": "ch05-b2 node \"Execute\""
+    },
+    {
+      "t": 201.04,
+      "what": "ch05-b3 callout"
+    },
+    {
+      "t": 212.88,
+      "what": "ch05 clears"
+    },
+    {
+      "t": 214.48,
+      "what": "ch06 headline \"Keep it simple\""
+    },
+    {
+      "t": 216.18,
+      "what": "ch06-b1 node \"Review\""
+    },
+    {
+      "t": 223.1,
+      "what": "ch06-b1 node \"Work\""
+    },
+    {
+      "t": 231.96,
+      "what": "ch06-b1 node \"Support\""
+    },
+    {
+      "t": 239.04,
+      "what": "ch06-b1 node \"Record\""
+    },
+    {
+      "t": 243.78,
+      "what": "ch06-b1 node \"Reset\""
+    },
+    {
+      "t": 248.93,
+      "what": "ch06-b1 complete (green)"
+    },
+    {
+      "t": 249.3,
+      "what": "ch06-b2 chart \"Some weeks move quickly\""
+    },
+    {
+      "t": 251.08,
+      "what": "ch06-b2 chart \"Some weeks you wait\""
+    },
+    {
+      "t": 262.04,
+      "what": "ch06 clears"
+    },
+    {
+      "t": 263.64,
+      "what": "ch07 headline \"Start, during, end\""
+    },
+    {
+      "t": 266.28,
+      "what": "ch07-b1 node \"Start\""
+    },
+    {
+      "t": 271.7,
+      "what": "ch07-b1 focus 0"
+    },
+    {
+      "t": 276.08,
+      "what": "ch07-b1 node \"During\""
+    },
+    {
+      "t": 289.02,
+      "what": "ch07-b1 focus 1"
+    },
+    {
+      "t": 293.12,
+      "what": "ch07-b1 node \"End\""
+    },
+    {
+      "t": 295.22,
+      "what": "ch07-b1 focus 2"
+    },
+    {
+      "t": 298.78,
+      "what": "ch07-b1 complete"
+    },
+    {
+      "t": 300.24,
+      "what": "ch07-b2 callout"
+    },
+    {
+      "t": 314.8,
+      "what": "ch07 clears"
+    },
+    {
+      "t": 316.4,
+      "what": "ch08 headline \"Three useful questions\""
+    },
+    {
+      "t": 320.88,
+      "what": "ch08-b1 row \"What progressed?\""
+    },
+    {
+      "t": 336.18,
+      "what": "ch08-b1 row \"What's the blocker?\""
+    },
+    {
+      "t": 347.66,
+      "what": "ch08-b1 row \"What's next?\""
+    },
+    {
+      "t": 354.66,
+      "what": "ch08-b2 callout"
+    },
+    {
+      "t": 367.44,
+      "what": "ch08 clears"
+    },
+    {
+      "t": 368.44,
+      "what": "ch09-b1 card 0"
+    },
+    {
+      "t": 368.69,
+      "what": "ch09-b1 card 1"
+    },
+    {
+      "t": 368.94,
+      "what": "ch09-b1 card 2"
+    },
+    {
+      "t": 369.04,
+      "what": "ch09 headline \"Four support routes\""
+    },
+    {
+      "t": 369.19,
+      "what": "ch09-b1 card 3"
+    },
+    {
+      "t": 374.82,
+      "what": "ch09-b1 focus 0"
+    },
+    {
+      "t": 384.06,
+      "what": "ch09-b1 focus 1"
+    },
+    {
+      "t": 389.1,
+      "what": "ch09-b1 focus 2"
+    },
+    {
+      "t": 395.6,
+      "what": "ch09-b1 focus 3"
+    },
+    {
+      "t": 403.76,
+      "what": "ch09-b2 callout"
+    },
+    {
+      "t": 418.26,
+      "what": "ch09 clears"
+    },
+    {
+      "t": 419.86,
+      "what": "ch10 headline \"Before the session\""
+    },
+    {
+      "t": 424.22,
+      "what": "ch10-b1 node \"Context\""
+    },
+    {
+      "t": 431.1,
+      "what": "ch10-b1 node \"Evidence\""
+    },
+    {
+      "t": 439.9,
+      "what": "ch10-b1 node \"Be specific\""
+    },
+    {
+      "t": 442.94,
+      "what": "ch10-b2 card \"Which assumptions should I verify?\""
+    },
+    {
+      "t": 449.58,
+      "what": "ch10-b1 node \"Capture\""
+    },
+    {
+      "t": 455.67,
+      "what": "ch10-b1 complete (green)"
+    },
+    {
+      "t": 456.3,
+      "what": "ch10-b3 callout"
+    },
+    {
+      "t": 468.86,
+      "what": "ch10 clears"
+    },
+    {
+      "t": 470.46,
+      "what": "ch11 headline \"Orbit doesn't stop at search\""
+    },
+    {
+      "t": 472.64,
+      "what": "ch11-b1 row \"Finding and assessing\""
+    },
+    {
+      "t": 478.72,
+      "what": "ch11-b1 row \"Securing and financing\""
+    },
+    {
+      "t": 488.98,
+      "what": "ch11-b1 row \"Delivering a project\""
+    },
+    {
+      "t": 497.08,
+      "what": "ch11-b1 row \"Review and reset\""
+    },
+    {
+      "t": 506.08,
+      "what": "ch11-b2 card \"Evidence on its record\""
+    },
+    {
+      "t": 516.66,
+      "what": "ch11 clears"
+    },
+    {
+      "t": 518.26,
+      "what": "ch12 headline \"Your first weekly action\""
+    },
+    {
+      "t": 519.96,
+      "what": "ch12-b1 node \"Check plan\""
+    },
+    {
+      "t": 525.54,
+      "what": "ch12-b1 node \"One action\""
+    },
+    {
+      "t": 537.3,
+      "what": "ch12-b1 node \"Evidence\""
+    },
+    {
+      "t": 542.6,
+      "what": "ch12-b1 node \"Owner, date\""
+    },
+    {
+      "t": 548.13,
+      "what": "ch12-b1 complete (green)"
+    },
+    {
+      "t": 551.44,
+      "what": "ch12-b2 chip \"Property notes\""
+    },
+    {
+      "t": 552.86,
+      "what": "ch12-b2 chip \"Pipeline activity\""
+    },
+    {
+      "t": 554.2,
+      "what": "ch12-b2 chip \"Action records\""
+    },
+    {
+      "t": 563.76,
+      "what": "ch12-b3 callout"
+    },
+    {
+      "t": 570.9,
+      "what": "ch12 clears"
+    },
+    {
+      "t": 571.65,
+      "what": "cut to navy"
+    },
+    {
+      "t": 571.95,
+      "what": "ch13 outro title"
+    },
+    {
+      "t": 581.12,
+      "what": "ch13 tick 0"
+    },
+    {
+      "t": 582.72,
+      "what": "ch13 tick 1"
+    },
+    {
+      "t": 584.56,
+      "what": "ch13 tick 2"
+    },
+    {
+      "t": 587.7,
+      "what": "ch13 tick 3"
+    },
+    {
+      "t": 599.46,
+      "what": "ch13 up next card"
+    },
+    {
+      "t": 603.58,
+      "what": "ch13 closing statement"
+    },
+    {
+      "t": 615.79,
+      "what": "ch13 clears"
+    },
+    {
+      "t": 616.64,
+      "what": "ch14 end card"
+    }
+  ]
+}

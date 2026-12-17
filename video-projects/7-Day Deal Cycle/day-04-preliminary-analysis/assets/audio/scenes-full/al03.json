@@ -1,0 +1,726 @@
+{
+ "aligner": "mms-300m-1130-forced-aligner (CTC, 20 ms)",
+ "source": "assets/audio/scenes/asr03/transcript.json",
+ "words": [
+  {
+   "text": "Look",
+   "start": 0.48,
+   "end": 0.6,
+   "nucleus": 0.5
+  },
+  {
+   "text": "at",
+   "start": 0.62,
+   "end": 0.68,
+   "nucleus": 0.62
+  },
+  {
+   "text": "the",
+   "start": 0.7,
+   "end": 0.76,
+   "nucleus": 0.74
+  },
+  {
+   "text": "progression",
+   "start": 0.8,
+   "end": 1.26,
+   "nucleus": 0.86
+  },
+  {
+   "text": "across",
+   "start": 1.34,
+   "end": 1.6,
+   "nucleus": 1.34
+  },
+  {
+   "text": "the",
+   "start": 1.64,
+   "end": 1.72,
+   "nucleus": 1.7
+  },
+  {
+   "text": "course.",
+   "start": 1.76,
+   "end": 2.16,
+   "nucleus": 1.84
+  },
+  {
+   "text": "On",
+   "start": 2.72,
+   "end": 2.8,
+   "nucleus": 2.72
+  },
+  {
+   "text": "day",
+   "start": 2.86,
+   "end": 3.0,
+   "nucleus": 2.92
+  },
+  {
+   "text": "two,",
+   "start": 3.1,
+   "end": 3.34,
+   "nucleus": 3.3
+  },
+  {
+   "text": "you",
+   "start": 3.48,
+   "end": 3.58,
+   "nucleus": 3.48
+  },
+  {
+   "text": "chose",
+   "start": 3.62,
+   "end": 3.92,
+   "nucleus": 3.74
+  },
+  {
+   "text": "where",
+   "start": 3.94,
+   "end": 4.06,
+   "nucleus": 3.98
+  },
+  {
+   "text": "to",
+   "start": 4.08,
+   "end": 4.12,
+   "nucleus": 4.1
+  },
+  {
+   "text": "search.",
+   "start": 4.2,
+   "end": 4.6,
+   "nucleus": 4.26
+  },
+  {
+   "text": "On",
+   "start": 5.1,
+   "end": 5.18,
+   "nucleus": 5.1
+  },
+  {
+   "text": "day",
+   "start": 5.22,
+   "end": 5.36,
+   "nucleus": 5.28
+  },
+  {
+   "text": "three,",
+   "start": 5.48,
+   "end": 5.76,
+   "nucleus": 5.64
+  },
+  {
+   "text": "you",
+   "start": 5.94,
+   "end": 6.04,
+   "nucleus": 5.94
+  },
+  {
+   "text": "translated",
+   "start": 6.08,
+   "end": 6.68,
+   "nucleus": 6.24
+  },
+  {
+   "text": "that",
+   "start": 6.7,
+   "end": 6.84,
+   "nucleus": 6.76
+  },
+  {
+   "text": "market",
+   "start": 6.88,
+   "end": 7.16,
+   "nucleus": 6.94
+  },
+  {
+   "text": "selection",
+   "start": 7.22,
+   "end": 7.68,
+   "nucleus": 7.26
+  },
+  {
+   "text": "and",
+   "start": 7.86,
+   "end": 8.02,
+   "nucleus": 7.86
+  },
+  {
+   "text": "your",
+   "start": 8.06,
+   "end": 8.18,
+   "nucleus": 8.06
+  },
+  {
+   "text": "buy",
+   "start": 8.22,
+   "end": 8.38,
+   "nucleus": 8.28
+  },
+  {
+   "text": "box",
+   "start": 8.42,
+   "end": 8.64,
+   "nucleus": 8.5
+  },
+  {
+   "text": "into",
+   "start": 8.8,
+   "end": 8.98,
+   "nucleus": 8.8
+  },
+  {
+   "text": "real",
+   "start": 9.1,
+   "end": 9.32,
+   "nucleus": 9.16
+  },
+  {
+   "text": "candidates.",
+   "start": 9.36,
+   "end": 9.98,
+   "nucleus": 9.48
+  },
+  {
+   "text": "Day",
+   "start": 10.46,
+   "end": 10.62,
+   "nucleus": 10.52
+  },
+  {
+   "text": "four",
+   "start": 10.72,
+   "end": 11.0,
+   "nucleus": 10.82
+  },
+  {
+   "text": "is",
+   "start": 11.2,
+   "end": 11.28,
+   "nucleus": 11.2
+  },
+  {
+   "text": "where",
+   "start": 11.3,
+   "end": 11.48,
+   "nucleus": 11.36
+  },
+  {
+   "text": "a",
+   "start": 11.5,
+   "end": 11.52,
+   "nucleus": 11.5
+  },
+  {
+   "text": "candidate",
+   "start": 11.58,
+   "end": 12.04,
+   "nucleus": 11.7
+  },
+  {
+   "text": "becomes",
+   "start": 12.06,
+   "end": 12.36,
+   "nucleus": 12.08
+  },
+  {
+   "text": "a",
+   "start": 12.4,
+   "end": 12.42,
+   "nucleus": 12.4
+  },
+  {
+   "text": "question",
+   "start": 12.48,
+   "end": 12.98,
+   "nucleus": 12.54
+  },
+  {
+   "text": "we",
+   "start": 13.06,
+   "end": 13.12,
+   "nucleus": 13.1
+  },
+  {
+   "text": "can",
+   "start": 13.16,
+   "end": 13.28,
+   "nucleus": 13.2
+  },
+  {
+   "text": "investigate",
+   "start": 13.3,
+   "end": 13.88,
+   "nucleus": 13.3
+  },
+  {
+   "text": "with",
+   "start": 13.9,
+   "end": 14.0,
+   "nucleus": 13.92
+  },
+  {
+   "text": "evidence.",
+   "start": 14.08,
+   "end": 14.56,
+   "nucleus": 14.08
+  },
+  {
+   "text": "The",
+   "start": 15.04,
+   "end": 15.12,
+   "nucleus": 15.1
+  },
+  {
+   "text": "steps",
+   "start": 15.18,
+   "end": 15.5,
+   "nucleus": 15.3
+  },
+  {
+   "text": "work",
+   "start": 15.56,
+   "end": 15.72,
+   "nucleus": 15.6
+  },
+  {
+   "text": "together.",
+   "start": 15.8,
+   "end": 16.16,
+   "nucleus": 15.84
+  },
+  {
+   "text": "The",
+   "start": 16.78,
+   "end": 16.86,
+   "nucleus": 16.84
+  },
+  {
+   "text": "market",
+   "start": 16.9,
+   "end": 17.22,
+   "nucleus": 16.96
+  },
+  {
+   "text": "limits",
+   "start": 17.28,
+   "end": 17.58,
+   "nucleus": 17.32
+  },
+  {
+   "text": "where",
+   "start": 17.62,
+   "end": 17.76,
+   "nucleus": 17.68
+  },
+  {
+   "text": "we",
+   "start": 17.78,
+   "end": 17.86,
+   "nucleus": 17.84
+  },
+  {
+   "text": "search,",
+   "start": 17.96,
+   "end": 18.38,
+   "nucleus": 18.04
+  },
+  {
+   "text": "the",
+   "start": 18.76,
+   "end": 18.84,
+   "nucleus": 18.82
+  },
+  {
+   "text": "shortlist",
+   "start": 18.94,
+   "end": 19.44,
+   "nucleus": 19.02
+  },
+  {
+   "text": "keeps",
+   "start": 19.5,
+   "end": 19.72,
+   "nucleus": 19.56
+  },
+  {
+   "text": "our",
+   "start": 19.76,
+   "end": 19.88,
+   "nucleus": 19.76
+  },
+  {
+   "text": "attention",
+   "start": 19.9,
+   "end": 20.3,
+   "nucleus": 19.9
+  },
+  {
+   "text": "focused,",
+   "start": 20.4,
+   "end": 20.92,
+   "nucleus": 20.48
+  },
+  {
+   "text": "and",
+   "start": 21.3,
+   "end": 21.38,
+   "nucleus": 21.3
+  },
+  {
+   "text": "the",
+   "start": 21.4,
+   "end": 21.48,
+   "nucleus": 21.46
+  },
+  {
+   "text": "analysis",
+   "start": 21.52,
+   "end": 22.1,
+   "nucleus": 21.52
+  },
+  {
+   "text": "starts",
+   "start": 22.16,
+   "end": 22.46,
+   "nucleus": 22.28
+  },
+  {
+   "text": "to",
+   "start": 22.5,
+   "end": 22.56,
+   "nucleus": 22.54
+  },
+  {
+   "text": "test",
+   "start": 22.64,
+   "end": 22.96,
+   "nucleus": 22.76
+  },
+  {
+   "text": "whether",
+   "start": 23.0,
+   "end": 23.22,
+   "nucleus": 23.06
+  },
+  {
+   "text": "our",
+   "start": 23.28,
+   "end": 23.42,
+   "nucleus": 23.28
+  },
+  {
+   "text": "assumptions",
+   "start": 23.44,
+   "end": 23.96,
+   "nucleus": 23.44
+  },
+  {
+   "text": "are",
+   "start": 23.98,
+   "end": 24.08,
+   "nucleus": 23.98
+  },
+  {
+   "text": "credible.",
+   "start": 24.08,
+   "end": 24.5,
+   "nucleus": 24.18
+  },
+  {
+   "text": "That",
+   "start": 25.5,
+   "end": 25.64,
+   "nucleus": 25.56
+  },
+  {
+   "text": "does",
+   "start": 25.66,
+   "end": 25.82,
+   "nucleus": 25.7
+  },
+  {
+   "text": "not",
+   "start": 25.86,
+   "end": 26.0,
+   "nucleus": 25.92
+  },
+  {
+   "text": "mean",
+   "start": 26.04,
+   "end": 26.22,
+   "nucleus": 26.1
+  },
+  {
+   "text": "we",
+   "start": 26.26,
+   "end": 26.34,
+   "nucleus": 26.32
+  },
+  {
+   "text": "are",
+   "start": 26.38,
+   "end": 26.48,
+   "nucleus": 26.38
+  },
+  {
+   "text": "ready",
+   "start": 26.5,
+   "end": 26.7,
+   "nucleus": 26.54
+  },
+  {
+   "text": "to",
+   "start": 26.76,
+   "end": 26.82,
+   "nucleus": 26.8
+  },
+  {
+   "text": "acquire",
+   "start": 26.9,
+   "end": 27.28,
+   "nucleus": 26.9
+  },
+  {
+   "text": "a",
+   "start": 27.32,
+   "end": 27.34,
+   "nucleus": 27.32
+  },
+  {
+   "text": "property.",
+   "start": 27.38,
+   "end": 27.74,
+   "nucleus": 27.48
+  },
+  {
+   "text": "It",
+   "start": 28.18,
+   "end": 28.26,
+   "nucleus": 28.18
+  },
+  {
+   "text": "means",
+   "start": 28.3,
+   "end": 28.54,
+   "nucleus": 28.34
+  },
+  {
+   "text": "we",
+   "start": 28.58,
+   "end": 28.66,
+   "nucleus": 28.64
+  },
+  {
+   "text": "are",
+   "start": 28.7,
+   "end": 28.78,
+   "nucleus": 28.7
+  },
+  {
+   "text": "becoming",
+   "start": 28.78,
+   "end": 29.14,
+   "nucleus": 28.8
+  },
+  {
+   "text": "more",
+   "start": 29.18,
+   "end": 29.32,
+   "nucleus": 29.22
+  },
+  {
+   "text": "disciplined.",
+   "start": 29.36,
+   "end": 29.92,
+   "nucleus": 29.4
+  },
+  {
+   "text": "If",
+   "start": 30.7,
+   "end": 30.76,
+   "nucleus": 30.7
+  },
+  {
+   "text": "an",
+   "start": 30.8,
+   "end": 30.86,
+   "nucleus": 30.8
+  },
+  {
+   "text": "opportunity",
+   "start": 30.92,
+   "end": 31.42,
+   "nucleus": 30.92
+  },
+  {
+   "text": "fails",
+   "start": 31.5,
+   "end": 31.8,
+   "nucleus": 31.58
+  },
+  {
+   "text": "your",
+   "start": 31.84,
+   "end": 31.94,
+   "nucleus": 31.84
+  },
+  {
+   "text": "buy",
+   "start": 31.98,
+   "end": 32.16,
+   "nucleus": 32.06
+  },
+  {
+   "text": "box,",
+   "start": 32.2,
+   "end": 32.44,
+   "nucleus": 32.28
+  },
+  {
+   "text": "that",
+   "start": 32.86,
+   "end": 33.04,
+   "nucleus": 32.94
+  },
+  {
+   "text": "issue",
+   "start": 33.12,
+   "end": 33.38,
+   "nucleus": 33.12
+  },
+  {
+   "text": "should",
+   "start": 33.42,
+   "end": 33.58,
+   "nucleus": 33.48
+  },
+  {
+   "text": "already",
+   "start": 33.64,
+   "end": 33.96,
+   "nucleus": 33.64
+  },
+  {
+   "text": "have",
+   "start": 34.0,
+   "end": 34.14,
+   "nucleus": 34.04
+  },
+  {
+   "text": "been",
+   "start": 34.14,
+   "end": 34.28,
+   "nucleus": 34.18
+  },
+  {
+   "text": "caught.",
+   "start": 34.34,
+   "end": 34.68,
+   "nucleus": 34.46
+  },
+  {
+   "text": "Today's",
+   "start": 35.1,
+   "end": 35.46,
+   "nucleus": 35.16
+  },
+  {
+   "text": "task",
+   "start": 35.5,
+   "end": 35.94,
+   "nucleus": 35.64
+  },
+  {
+   "text": "is",
+   "start": 36.0,
+   "end": 36.08,
+   "nucleus": 36.0
+  },
+  {
+   "text": "to",
+   "start": 36.12,
+   "end": 36.2,
+   "nucleus": 36.18
+  },
+  {
+   "text": "move",
+   "start": 36.28,
+   "end": 36.52,
+   "nucleus": 36.34
+  },
+  {
+   "text": "beyond",
+   "start": 36.56,
+   "end": 36.84,
+   "nucleus": 36.6
+  },
+  {
+   "text": "a",
+   "start": 36.9,
+   "end": 36.92,
+   "nucleus": 36.9
+  },
+  {
+   "text": "first",
+   "start": 36.98,
+   "end": 37.24,
+   "nucleus": 37.04
+  },
+  {
+   "text": "impression",
+   "start": 37.28,
+   "end": 37.78,
+   "nucleus": 37.28
+  },
+  {
+   "text": "and",
+   "start": 38.14,
+   "end": 38.22,
+   "nucleus": 38.14
+  },
+  {
+   "text": "identify",
+   "start": 38.3,
+   "end": 38.8,
+   "nucleus": 38.3
+  },
+  {
+   "text": "the",
+   "start": 38.84,
+   "end": 38.92,
+   "nucleus": 38.9
+  },
+  {
+   "text": "right",
+   "start": 39.02,
+   "end": 39.3,
+   "nucleus": 39.16
+  },
+  {
+   "text": "next",
+   "start": 39.34,
+   "end": 39.58,
+   "nucleus": 39.4
+  },
+  {
+   "text": "level",
+   "start": 39.64,
+   "end": 39.86,
+   "nucleus": 39.68
+  },
+  {
+   "text": "of",
+   "start": 39.88,
+   "end": 39.94,
+   "nucleus": 39.88
+  },
+  {
+   "text": "investigation.",
+   "start": 39.98,
+   "end": 40.76,
+   "nucleus": 39.98
+  }
+ ]
+}

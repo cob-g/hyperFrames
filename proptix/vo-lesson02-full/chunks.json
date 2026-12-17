@@ -1,0 +1,100 @@
+[
+ {
+  "name": "c01-welcome",
+  "target": 145,
+  "lines": 7,
+  "sections": 4,
+  "words": 126
+ },
+ {
+  "name": "c02-three-checks",
+  "target": 145,
+  "lines": 10,
+  "sections": 6,
+  "words": 118
+ },
+ {
+  "name": "c03-five-outcomes",
+  "target": 145,
+  "lines": 8,
+  "sections": 4,
+  "words": 112
+ },
+ {
+  "name": "c04-two-groups",
+  "target": 145,
+  "lines": 8,
+  "sections": 8,
+  "words": 111
+ },
+ {
+  "name": "c05-five-areas",
+  "target": 145,
+  "lines": 9,
+  "sections": 4,
+  "words": 123
+ },
+ {
+  "name": "c06-three-cs",
+  "target": 145,
+  "lines": 8,
+  "sections": 5,
+  "words": 135
+ },
+ {
+  "name": "c07-pressure-test",
+  "target": 145,
+  "lines": 8,
+  "sections": 4,
+  "words": 121
+ },
+ {
+  "name": "c08-proptix-review",
+  "target": 145,
+  "lines": 10,
+  "sections": 3,
+  "words": 134
+ },
+ {
+  "name": "c09-gap-types",
+  "target": 145,
+  "lines": 8,
+  "sections": 5,
+  "words": 123
+ },
+ {
+  "name": "c10-three-statuses",
+  "target": 145,
+  "lines": 8,
+  "sections": 6,
+  "words": 124
+ },
+ {
+  "name": "c11-practical-action",
+  "target": 145,
+  "lines": 8,
+  "sections": 6,
+  "words": 123
+ },
+ {
+  "name": "c12-wrapup",
+  "target": 145,
+  "lines": 5,
+  "sections": 4,
+  "words": 75
+ },
+ {
+  "name": "c12b-final-lines",
+  "target": 118,
+  "lines": 2,
+  "sections": 1,
+  "words": 31
+ },
+ {
+  "name": "c13-signoff",
+  "target": 130,
+  "lines": 2,
+  "sections": 1,
+  "words": 8
+ }
+]

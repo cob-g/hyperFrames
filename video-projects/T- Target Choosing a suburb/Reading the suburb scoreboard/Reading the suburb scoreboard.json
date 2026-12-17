@@ -1,0 +1,1263 @@
+{
+  "title": "Reading the suburb scoreboard",
+  "source": "/Users/cob/Movies/2026-11-21 11-37-27.mp4",
+  "provider": "local mlx-whisper",
+  "model": "mlx-community/whisper-large-v3-turbo",
+  "language": "en",
+  "audio_duration_secs": 152.0,
+  "text": "Once your situation profile is set, open Target. This is where Proptix starts identifying suburbs that may suit the strategy and search radius you've provided. You'll see a suburb scoreboard. Each suburb receives a mark out of 10 and sits within a tier, from tier 1 through tier 4. These tiers are a way of organising opportunity against your current strategy, not a universal good suburb or bad suburb label. A Tier 2 suburb may be a different kind of opportunity rather than simply an inferior one. Notice the data quality label on the suburb cards, for example, data, medium. This matters. A strong score based on limited evidence should be treated more carefully than the same score backed by a larger volume of reliable data. Start by looking at the overall list, then select a suburb that interests you. That takes you towards more detailed research. Don't make a decision from the scoreboard alone. Its job is to help you decide which suburb deserves closer investigation.",
+  "words": [
+    {
+      "text": "Once",
+      "start": 2.66,
+      "end": 3.28,
+      "type": "word",
+      "probability": 0.938
+    },
+    {
+      "text": "your",
+      "start": 3.28,
+      "end": 3.42,
+      "type": "word",
+      "probability": 0.984
+    },
+    {
+      "text": "situation",
+      "start": 3.42,
+      "end": 3.74,
+      "type": "word",
+      "probability": 0.836
+    },
+    {
+      "text": "profile",
+      "start": 3.74,
+      "end": 4.26,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "is",
+      "start": 4.26,
+      "end": 4.54,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "set,",
+      "start": 4.54,
+      "end": 4.9,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "open",
+      "start": 5.1,
+      "end": 5.52,
+      "type": "word",
+      "probability": 0.979
+    },
+    {
+      "text": "Target.",
+      "start": 5.52,
+      "end": 5.84,
+      "type": "word",
+      "probability": 0.458
+    },
+    {
+      "text": "This",
+      "start": 6.22,
+      "end": 6.78,
+      "type": "word",
+      "probability": 0.994
+    },
+    {
+      "text": "is",
+      "start": 6.78,
+      "end": 6.9,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "where",
+      "start": 6.9,
+      "end": 7.04,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "Proptix",
+      "start": 7.04,
+      "end": 7.52,
+      "type": "word",
+      "probability": 0.934
+    },
+    {
+      "text": "starts",
+      "start": 7.52,
+      "end": 7.8,
+      "type": "word",
+      "probability": 0.977
+    },
+    {
+      "text": "identifying",
+      "start": 7.8,
+      "end": 8.38,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "suburbs",
+      "start": 8.38,
+      "end": 8.92,
+      "type": "word",
+      "probability": 0.978
+    },
+    {
+      "text": "that",
+      "start": 8.92,
+      "end": 9.18,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "may",
+      "start": 9.18,
+      "end": 9.34,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "suit",
+      "start": 9.34,
+      "end": 9.64,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "the",
+      "start": 9.64,
+      "end": 9.8,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "strategy",
+      "start": 9.8,
+      "end": 10.18,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "and",
+      "start": 10.18,
+      "end": 10.48,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "search",
+      "start": 10.48,
+      "end": 10.8,
+      "type": "word",
+      "probability": 0.995
+    },
+    {
+      "text": "radius",
+      "start": 10.8,
+      "end": 11.16,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "you've",
+      "start": 11.16,
+      "end": 11.44,
+      "type": "word",
+      "probability": 0.975
+    },
+    {
+      "text": "provided.",
+      "start": 11.44,
+      "end": 11.86,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "You'll",
+      "start": 12.2,
+      "end": 12.74,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "see",
+      "start": 12.74,
+      "end": 12.88,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "a",
+      "start": 12.88,
+      "end": 13.02,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "suburb",
+      "start": 13.02,
+      "end": 13.36,
+      "type": "word",
+      "probability": 0.901
+    },
+    {
+      "text": "scoreboard.",
+      "start": 13.36,
+      "end": 13.94,
+      "type": "word",
+      "probability": 0.972
+    },
+    {
+      "text": "Each",
+      "start": 14.12,
+      "end": 14.62,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "suburb",
+      "start": 14.62,
+      "end": 15.08,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "receives",
+      "start": 15.08,
+      "end": 15.46,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "a",
+      "start": 15.46,
+      "end": 15.66,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "mark",
+      "start": 15.66,
+      "end": 15.92,
+      "type": "word",
+      "probability": 0.96
+    },
+    {
+      "text": "out",
+      "start": 15.92,
+      "end": 16.12,
+      "type": "word",
+      "probability": 0.988
+    },
+    {
+      "text": "of",
+      "start": 16.12,
+      "end": 16.26,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "10",
+      "start": 16.26,
+      "end": 16.5,
+      "type": "word",
+      "probability": 0.661
+    },
+    {
+      "text": "and",
+      "start": 16.5,
+      "end": 16.88,
+      "type": "word",
+      "probability": 0.884
+    },
+    {
+      "text": "sits",
+      "start": 16.88,
+      "end": 17.2,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "within",
+      "start": 17.2,
+      "end": 17.42,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "a",
+      "start": 17.42,
+      "end": 17.56,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "tier,",
+      "start": 17.56,
+      "end": 17.86,
+      "type": "word",
+      "probability": 0.973
+    },
+    {
+      "text": "from",
+      "start": 18.1,
+      "end": 18.46,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "tier",
+      "start": 18.46,
+      "end": 18.7,
+      "type": "word",
+      "probability": 0.587
+    },
+    {
+      "text": "1",
+      "start": 18.7,
+      "end": 19.0,
+      "type": "word",
+      "probability": 0.732
+    },
+    {
+      "text": "through",
+      "start": 19.0,
+      "end": 19.38,
+      "type": "word",
+      "probability": 0.972
+    },
+    {
+      "text": "tier",
+      "start": 19.38,
+      "end": 19.64,
+      "type": "word",
+      "probability": 0.984
+    },
+    {
+      "text": "4.",
+      "start": 19.64,
+      "end": 19.98,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "These",
+      "start": 20.71,
+      "end": 21.02,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "tiers",
+      "start": 21.02,
+      "end": 21.32,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "are",
+      "start": 21.32,
+      "end": 21.54,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "a",
+      "start": 21.54,
+      "end": 21.68,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "way",
+      "start": 21.68,
+      "end": 21.78,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "of",
+      "start": 21.78,
+      "end": 21.94,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "organising",
+      "start": 21.94,
+      "end": 22.52,
+      "type": "word",
+      "probability": 0.757
+    },
+    {
+      "text": "opportunity",
+      "start": 22.52,
+      "end": 23.08,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "against",
+      "start": 23.08,
+      "end": 23.5,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "your",
+      "start": 23.5,
+      "end": 23.76,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "current",
+      "start": 23.76,
+      "end": 24.12,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "strategy,",
+      "start": 24.12,
+      "end": 24.62,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "not",
+      "start": 24.92,
+      "end": 25.3,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "a",
+      "start": 25.3,
+      "end": 25.42,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "universal",
+      "start": 25.42,
+      "end": 25.9,
+      "type": "word",
+      "probability": 0.974
+    },
+    {
+      "text": "good",
+      "start": 25.9,
+      "end": 26.18,
+      "type": "word",
+      "probability": 0.792
+    },
+    {
+      "text": "suburb",
+      "start": 26.18,
+      "end": 26.7,
+      "type": "word",
+      "probability": 0.975
+    },
+    {
+      "text": "or",
+      "start": 26.7,
+      "end": 26.88,
+      "type": "word",
+      "probability": 0.99
+    },
+    {
+      "text": "bad",
+      "start": 26.88,
+      "end": 27.16,
+      "type": "word",
+      "probability": 0.994
+    },
+    {
+      "text": "suburb",
+      "start": 27.16,
+      "end": 27.62,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "label.",
+      "start": 27.62,
+      "end": 27.96,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "A",
+      "start": 27.96,
+      "end": 28.62,
+      "type": "word",
+      "probability": 0.915
+    },
+    {
+      "text": "Tier",
+      "start": 28.62,
+      "end": 28.84,
+      "type": "word",
+      "probability": 0.634
+    },
+    {
+      "text": "2",
+      "start": 28.84,
+      "end": 29.06,
+      "type": "word",
+      "probability": 0.949
+    },
+    {
+      "text": "suburb",
+      "start": 29.06,
+      "end": 29.52,
+      "type": "word",
+      "probability": 0.986
+    },
+    {
+      "text": "may",
+      "start": 29.52,
+      "end": 29.72,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "be",
+      "start": 29.72,
+      "end": 29.86,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "a",
+      "start": 29.86,
+      "end": 30.0,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "different",
+      "start": 30.0,
+      "end": 30.28,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "kind",
+      "start": 30.28,
+      "end": 30.5,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "of",
+      "start": 30.5,
+      "end": 30.66,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "opportunity",
+      "start": 30.66,
+      "end": 31.14,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "rather",
+      "start": 31.14,
+      "end": 31.76,
+      "type": "word",
+      "probability": 0.842
+    },
+    {
+      "text": "than",
+      "start": 31.76,
+      "end": 32.04,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "simply",
+      "start": 32.04,
+      "end": 32.4,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "an",
+      "start": 32.4,
+      "end": 32.6,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "inferior",
+      "start": 32.6,
+      "end": 33.02,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "one.",
+      "start": 33.02,
+      "end": 33.38,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "Notice",
+      "start": 33.68,
+      "end": 34.32,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "the",
+      "start": 34.32,
+      "end": 34.54,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "data",
+      "start": 34.54,
+      "end": 34.76,
+      "type": "word",
+      "probability": 0.972
+    },
+    {
+      "text": "quality",
+      "start": 34.76,
+      "end": 35.14,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "label",
+      "start": 35.14,
+      "end": 35.46,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "on",
+      "start": 35.46,
+      "end": 35.68,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "the",
+      "start": 35.68,
+      "end": 35.78,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "suburb",
+      "start": 35.78,
+      "end": 36.12,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "cards,",
+      "start": 36.12,
+      "end": 36.56,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "for",
+      "start": 36.76,
+      "end": 36.98,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "example,",
+      "start": 36.98,
+      "end": 37.36,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "data,",
+      "start": 37.56,
+      "end": 37.86,
+      "type": "word",
+      "probability": 0.909
+    },
+    {
+      "text": "medium.",
+      "start": 38.12,
+      "end": 38.58,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "This",
+      "start": 38.98,
+      "end": 39.46,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "matters.",
+      "start": 39.46,
+      "end": 39.84,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "A",
+      "start": 40.26,
+      "end": 40.62,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "strong",
+      "start": 40.62,
+      "end": 41.0,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "score",
+      "start": 41.0,
+      "end": 41.44,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "based",
+      "start": 41.44,
+      "end": 41.8,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "on",
+      "start": 41.8,
+      "end": 42.02,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "limited",
+      "start": 42.02,
+      "end": 42.34,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "evidence",
+      "start": 42.34,
+      "end": 42.86,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "should",
+      "start": 42.86,
+      "end": 43.38,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "be",
+      "start": 43.38,
+      "end": 43.54,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "treated",
+      "start": 43.54,
+      "end": 43.84,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "more",
+      "start": 43.84,
+      "end": 44.1,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "carefully",
+      "start": 44.1,
+      "end": 44.6,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "than",
+      "start": 44.6,
+      "end": 44.88,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "the",
+      "start": 44.88,
+      "end": 45.04,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "same",
+      "start": 45.04,
+      "end": 45.34,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "score",
+      "start": 45.34,
+      "end": 45.74,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "backed",
+      "start": 45.74,
+      "end": 46.08,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "by",
+      "start": 46.08,
+      "end": 46.3,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "a",
+      "start": 46.3,
+      "end": 46.46,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "larger",
+      "start": 46.46,
+      "end": 46.8,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "volume",
+      "start": 46.8,
+      "end": 47.2,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "of",
+      "start": 47.2,
+      "end": 47.42,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "reliable",
+      "start": 47.42,
+      "end": 47.82,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "data.",
+      "start": 47.82,
+      "end": 48.22,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "Start",
+      "start": 48.64,
+      "end": 49.16,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "by",
+      "start": 49.16,
+      "end": 49.38,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "looking",
+      "start": 49.38,
+      "end": 49.62,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "at",
+      "start": 49.62,
+      "end": 49.78,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "the",
+      "start": 49.78,
+      "end": 49.88,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "overall",
+      "start": 49.88,
+      "end": 50.26,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "list,",
+      "start": 50.26,
+      "end": 50.72,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "then",
+      "start": 50.92,
+      "end": 51.38,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "select",
+      "start": 51.38,
+      "end": 51.8,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "a",
+      "start": 51.8,
+      "end": 51.96,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "suburb",
+      "start": 51.96,
+      "end": 52.32,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "that",
+      "start": 52.32,
+      "end": 52.5,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "interests",
+      "start": 52.5,
+      "end": 52.84,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "you.",
+      "start": 52.84,
+      "end": 53.18,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "That",
+      "start": 53.36,
+      "end": 53.86,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "takes",
+      "start": 53.86,
+      "end": 54.12,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "you",
+      "start": 54.12,
+      "end": 54.28,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "towards",
+      "start": 54.28,
+      "end": 54.62,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "more",
+      "start": 54.62,
+      "end": 54.86,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "detailed",
+      "start": 54.86,
+      "end": 55.34,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "research.",
+      "start": 55.34,
+      "end": 55.84,
+      "type": "word",
+      "probability": 1.0
+    },
+    {
+      "text": "Don't",
+      "start": 55.84,
+      "end": 56.84,
+      "type": "word",
+      "probability": 0.957
+    },
+    {
+      "text": "make",
+      "start": 56.84,
+      "end": 57.0,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "a",
+      "start": 57.0,
+      "end": 57.1,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "decision",
+      "start": 57.1,
+      "end": 57.44,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "from",
+      "start": 57.44,
+      "end": 57.66,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "the",
+      "start": 57.66,
+      "end": 57.8,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "scoreboard",
+      "start": 57.8,
+      "end": 58.24,
+      "type": "word",
+      "probability": 0.863
+    },
+    {
+      "text": "alone.",
+      "start": 58.24,
+      "end": 58.56,
+      "type": "word",
+      "probability": 0.995
+    },
+    {
+      "text": "Its",
+      "start": 58.78,
+      "end": 59.28,
+      "type": "word",
+      "probability": 0.883
+    },
+    {
+      "text": "job",
+      "start": 59.28,
+      "end": 59.52,
+      "type": "word",
+      "probability": 0.995
+    },
+    {
+      "text": "is",
+      "start": 59.52,
+      "end": 59.7,
+      "type": "word",
+      "probability": 0.998
+    },
+    {
+      "text": "to",
+      "start": 59.7,
+      "end": 59.8,
+      "type": "word",
+      "probability": 0.999
+    },
+    {
+      "text": "help",
+      "start": 59.8,
+      "end": 59.94,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "you",
+      "start": 59.94,
+      "end": 60.1,
+      "type": "word",
+      "probability": 0.997
+    },
+    {
+      "text": "decide",
+      "start": 60.1,
+      "end": 60.4,
+      "type": "word",
+      "probability": 0.993
+    },
+    {
+      "text": "which",
+      "start": 60.4,
+      "end": 60.78,
+      "type": "word",
+      "probability": 0.996
+    },
+    {
+      "text": "suburb",
+      "start": 60.78,
+      "end": 61.26,
+      "type": "word",
+      "probability": 0.991
+    },
+    {
+      "text": "deserves",
+      "start": 61.26,
+      "end": 61.52,
+      "type": "word",
+      "probability": 0.994
+    },
+    {
+      "text": "closer",
+      "start": 61.52,
+      "end": 62.1,
+      "type": "word",
+      "probability": 0.987
+    },
+    {
+      "text": "investigation.",
+      "start": 62.1,
+      "end": 62.7,
+      "type": "word",
+      "probability": 0.995
+    }
+  ],
+  "segments": [
+    {
+      "start": 2.66,
+      "end": 5.84,
+      "text": "Once your situation profile is set, open Target."
+    },
+    {
+      "start": 6.22,
+      "end": 11.16,
+      "text": "This is where Proptix starts identifying suburbs that may suit the strategy and search radius"
+    },
+    {
+      "start": 11.16,
+      "end": 11.86,
+      "text": "you've provided."
+    },
+    {
+      "start": 12.2,
+      "end": 13.94,
+      "text": "You'll see a suburb scoreboard."
+    },
+    {
+      "start": 14.12,
+      "end": 19.64,
+      "text": "Each suburb receives a mark out of 10 and sits within a tier, from tier 1 through tier"
+    },
+    {
+      "start": 19.64,
+      "end": 19.98,
+      "text": "4."
+    },
+    {
+      "start": 20.94,
+      "end": 25.9,
+      "text": "These tiers are a way of organising opportunity against your current strategy, not a universal"
+    },
+    {
+      "start": 25.9,
+      "end": 27.96,
+      "text": "good suburb or bad suburb label."
+    },
+    {
+      "start": 27.96,
+      "end": 33.38,
+      "text": "A Tier 2 suburb may be a different kind of opportunity rather than simply an inferior one."
+    },
+    {
+      "start": 33.68,
+      "end": 38.58,
+      "text": "Notice the data quality label on the suburb cards, for example, data, medium."
+    },
+    {
+      "start": 38.98,
+      "end": 39.84,
+      "text": "This matters."
+    },
+    {
+      "start": 40.26,
+      "end": 48.22,
+      "text": "A strong score based on limited evidence should be treated more carefully than the same score backed by a larger volume of reliable data."
+    },
+    {
+      "start": 48.64,
+      "end": 53.18,
+      "text": "Start by looking at the overall list, then select a suburb that interests you."
+    },
+    {
+      "start": 53.36,
+      "end": 55.84,
+      "text": "That takes you towards more detailed research."
+    },
+    {
+      "start": 55.84,
+      "end": 60.1,
+      "text": "Don't make a decision from the scoreboard alone. Its job is to help you"
+    },
+    {
+      "start": 60.1,
+      "end": 62.7,
+      "text": "decide which suburb deserves closer investigation."
+    }
+  ],
+  "notes": "Speech ends at 62.94 s (ffmpeg silencedetect -40 dB); the rest of the 152 s recording is silent. Removed 3 hallucinated 'Thank you.' segments at 85.8, 115.8 and 148.0 s."
+}
